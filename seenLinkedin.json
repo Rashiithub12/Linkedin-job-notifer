@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/renewable-fuels-specialist-bioenergy-development-engineer-at-apex-crew-management-4504134027": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-b2b-saas-at-searchability%c2%ae-4504106491": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-helcim-4455760808": 1,
     "https://www.linkedin.com/jobs/view/lead-product-marketing-manager-at-appfire-4473568148": 1,
     "https://www.linkedin.com/jobs/view/lead-product-marketing-manager-at-deepset-makers-of-haystack-4504126426": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/marketing-executive-at-wgsn-4503527823": 1,
     "https://www.linkedin.com/jobs/view/partnership-development-representative-at-chrysalis-health-4504491541": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-product-marketer-at-dawlat-4503538319": 1,
-    "https://www.linkedin.com/jobs/view/remote-lead-generation-specialist-at-task-buddie-virtual-assistance-services-4503189955": 1
+    "https://www.linkedin.com/jobs/view/remote-lead-generation-specialist-at-task-buddie-virtual-assistance-services-4503189955": 1,
+    "https://www.linkedin.com/jobs/view/abm-y-demand-generation-manager-at-neo-consulting-consultora-de-data-e-ia-4503526826": 1,
+    "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-student-visionaries-of-the-year-seattle-at-blood-cancer-united-4442124036": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,7 +8721,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 66,
+    "cyclesToday": 67,
     "matchedToday": 37,
     "sentToday": 37,
     "lastSummaryDate": ""
