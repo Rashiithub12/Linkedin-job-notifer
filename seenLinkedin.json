@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-duetto-4504120430": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-at-mobility-global-4422758646": 1,
-    "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-%e2%80%93-tailings-at-klohn-crippen-berger-4482149220": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-nutritics-4502548467": 1,
     "https://www.linkedin.com/jobs/view/outbound-sales-lead-generation-specialist-at-devroute-smc-pvt-ltd-4502544481": 1,
     "https://www.linkedin.com/jobs/view/renewable-fuels-specialist-bioenergy-development-engineer-at-apex-crew-management-4504134027": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/paid-media-manager-at-axon-4496796972": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-engineer-%e2%80%93-automotive-silicon-carbide-power-modules-at-wolfspeed-4496725596": 1,
     "https://www.linkedin.com/jobs/view/technical-marketing-specialist-at-hitachi-energy-4496338269": 1,
-    "https://www.linkedin.com/jobs/view/ausbildung-2027-praktikum-m%c3%b6glich-4504485233": 1
+    "https://www.linkedin.com/jobs/view/ausbildung-2027-praktikum-m%c3%b6glich-4504485233": 1,
+    "https://www.linkedin.com/jobs/view/ip-admin-analyst-entry-level-at-clarivate-4505444344": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-wgsn-4503527823": 1,
+    "https://www.linkedin.com/jobs/view/partnership-development-representative-at-chrysalis-health-4504491541": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,7 +8721,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 64,
+    "cyclesToday": 65,
     "matchedToday": 37,
     "sentToday": 37,
     "lastSummaryDate": ""
