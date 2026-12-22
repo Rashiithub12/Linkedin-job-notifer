@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-curd-rice-4502925928": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-social-at-live-nation-entertainment-4504126067": 1,
-    "https://www.linkedin.com/jobs/view/executive-marketing-at-frasers-property-limited-4502091096": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-4502957084": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-sage-4495806473": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-emea-at-retool-4502579367": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-the-nudge-group-4503327703": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/director-revenue-operations-at-movable-ink-4504607673": 1,
     "https://www.linkedin.com/jobs/view/bdr-legal-partnerships-german-market-berlin-at-lexroom-4505410907": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505473648": 1,
-    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505486093": 1
+    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505486093": 1,
+    "https://www.linkedin.com/jobs/view/gtm-marketing-manager-nordics-at-withsecure-4505478387": 1,
+    "https://www.linkedin.com/jobs/view/gtm-marketing-manager-nordics-at-withsecure-4505491028": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-uniti-4505410918": 1,
+    "https://www.linkedin.com/jobs/view/bdr-it-partnerships-german-market-berlin-at-lexroom-4505405988": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8717,13 +8717,14 @@
     "manager, gtm field operations|||jobgether": "2026-12-22T15:18:08.001Z",
     "business systems analyst, gtm|||pandadoc": "2026-12-22T16:43:30.656Z",
     "gtm systems manager|||ironclad": "2026-12-22T16:43:33.703Z",
-    "gtm engineer|||riverside": "2026-12-22T16:54:45.356Z"
+    "gtm engineer|||riverside": "2026-12-22T16:54:45.356Z",
+    "gtm marketing manager - nordics|||withsecure": "2026-12-22T22:36:54.460Z"
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 116,
-    "matchedToday": 37,
-    "sentToday": 37,
+    "cyclesToday": 117,
+    "matchedToday": 38,
+    "sentToday": 38,
     "lastSummaryDate": ""
   }
 }
