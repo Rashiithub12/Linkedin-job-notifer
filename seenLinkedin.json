@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-dentsu-4495061281": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-updent-4504119009": 1,
     "https://www.linkedin.com/jobs/view/senior-campaign-manager-in-programmatic-advertising-m-w-d-x-at-pilot-group-4499830766": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-duetto-4504120430": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-at-mobility-global-4422758646": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/t%c3%b8mrer-4503527239": 1,
     "https://www.linkedin.com/jobs/view/excavator-operator-at-baker-construction-4505442350": 1,
     "https://www.linkedin.com/jobs/view/marketing-content-specialist-at-bartlett-cocke-general-contractors-4496222544": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-axon-4496796972": 1
+    "https://www.linkedin.com/jobs/view/paid-media-manager-at-axon-4496796972": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-engineer-%e2%80%93-automotive-silicon-carbide-power-modules-at-wolfspeed-4496725596": 1,
+    "https://www.linkedin.com/jobs/view/technical-marketing-specialist-at-hitachi-energy-4496338269": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,7 +8721,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 62,
+    "cyclesToday": 63,
     "matchedToday": 37,
     "sentToday": 37,
     "lastSummaryDate": ""
