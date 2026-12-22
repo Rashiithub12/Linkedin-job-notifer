@@ -77,3 +77,10 @@ C:/Users/lenovo/Desktop/Claude work/linkedin job notifer/
 - Log files showed old dates but notifier was still running (output went to pm2 logs, not notifier.log)
 - `~/.pm2/logs/linkedin-notifier-out.log` is the live output — **pm2-logrotate** is installed (max_size 20M, max_files 5, compressed)
 - seenLinkedin.json is the real indicator of activity (updated on each cycle)
+
+## Scheduling
+- Primary: external timer at cron-job.org (free) POSTs `repository_dispatch` every 5 min.
+- Backup: GitHub's own cron, hourly (`17 * * * *`) - its scheduler drifts 3-10h on free runners.
+- Local pm2 instance is STOPPED while the cloud runs, to avoid duplicate scans.
+- Timer job id: 9139851. Auth = fine-grained PAT scoped to this repo only, Contents: read+write, no expiry.
+- If the timer breaks, the hourly GitHub cron still catches jobs (up to ~1h late, within the 24h window).

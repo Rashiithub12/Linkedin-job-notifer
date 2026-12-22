@@ -90,17 +90,32 @@ If you add or rename a pm2 app, run `npx pm2 save` so it is restored on boot.
 npx pm2 conf    # show current rotation settings
 ```
 
-## GitHub Actions (primary 24/7 runner)
+## Scheduling (24/7)
 
-The **cloud runner is the primary** - it keeps working when the laptop is
-closed, asleep or off. The schedule runs every 10 minutes.
+The notifier runs on GitHub's servers, so it keeps working when the laptop is
+closed, asleep or off.
 
-The local pm2 instance is **stopped** while the cloud runner is active.
-Running both at once causes duplicate scans and two processes racing on
-`seenLinkedin.json`.
+**An external timer wakes it every 5 minutes.** GitHub's own cron scheduler
+drifts by 3-10 hours on free runners, so it is only a backup (hourly).
 
-To use the local bot instead, pause the schedule in the Actions tab first,
-then:
+| Piece | Where |
+|---|---|
+| Bot code | GitHub Actions runner |
+| Timer | cron-job.org (free), every 5 min, POSTs `repository_dispatch` |
+| Local pm2 instance | Stopped (it would double-scan) |
+
+**If alerts ever stop**, check the timer first:
+`https://api.cron-job.org/jobs/9139851/history` (or the cron-job.org account).
+
+### Token expiry
+
+The timer's GitHub token is a fine-grained PAT scoped to **only this repo**
+(`Contents: Read and write`). It has **no expiry**. If you ever rotate it,
+update the cron job's auth field in cron-job.org as well.
+
+### Switching to the local bot
+
+Pause the timer in cron-job.org first, then:
 
 ```bash
 npx pm2 start linkedin-notifier
