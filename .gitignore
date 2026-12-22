@@ -3,3 +3,7 @@ node_modules/
 _tmp_*.html
 notifier.log
 notifier.lock
+
+# Helper scripts with hardcoded Telegram bot tokens — never commit these
+check-telegram*.js
+send-test.js
