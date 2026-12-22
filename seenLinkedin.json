@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-r-d-scientist-sustainable-barrier-coatings-for-paper-at-h-b-fuller-4502923627": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-uk-market-at-mollie-4495521170": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-salesforce-4442568959": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-welfare-napoli-at-satispay-4439955878": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-i-full-time-united-states-splunk-at-cisco-4487215576": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-shields-group-search-4502469492": 1,
     "https://www.linkedin.com/jobs/view/operator-odlewnia-misek-nalewanie-m-k-at-geberit-polska-4502927602": 1,
     "https://www.linkedin.com/jobs/view/glass-plant-operator-laverton-at-alex-fraser-4464766791": 1,
     "https://www.linkedin.com/jobs/view/adviseur-bodemsanering-at-boot-organiserend-ingenieursburo-bv-4495090473": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/observability-%0aaiops-reliability-consultant-at-kirey-4464310468": 1,
     "https://www.linkedin.com/jobs/view/senior-business-systems-analyst-gtm-at-pandadoc-4504475061": 1,
     "https://www.linkedin.com/jobs/view/senior-gtm-systems-manager-at-ironclad-4496560327": 1,
-    "https://www.linkedin.com/jobs/view/senior-gtm-systems-manager-at-ironclad-4496551987": 1
+    "https://www.linkedin.com/jobs/view/senior-gtm-systems-manager-at-ironclad-4496551987": 1,
+    "https://www.linkedin.com/jobs/view/senior-geo-environmental-engineer-at-pick-everard-4505432058": 1,
+    "https://www.linkedin.com/jobs/view/landscape-construction-and-hardscaping-crew-members-with-sign-on-bonus-at-creative-landscaping-design-4503505989": 1,
+    "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-home-building-group-4504063524": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-riverside-4503525080": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-riverside-4503510779": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-ethico-4504488069": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8716,13 +8716,14 @@
     "software engineer, gtm engineering|||mattermost": "2026-12-22T15:18:03.743Z",
     "manager, gtm field operations|||jobgether": "2026-12-22T15:18:08.001Z",
     "business systems analyst, gtm|||pandadoc": "2026-12-22T16:43:30.656Z",
-    "gtm systems manager|||ironclad": "2026-12-22T16:43:33.703Z"
+    "gtm systems manager|||ironclad": "2026-12-22T16:43:33.703Z",
+    "gtm engineer|||riverside": "2026-12-22T16:54:45.356Z"
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 56,
-    "matchedToday": 36,
-    "sentToday": 36,
+    "cyclesToday": 57,
+    "matchedToday": 37,
+    "sentToday": 37,
     "lastSummaryDate": ""
   }
 }
