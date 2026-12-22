@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lms-administrator-at-clayco-4502947827": 1,
-    "https://www.linkedin.com/jobs/view/seniorprojektleder-seniorr%c3%a5dgiver-til-afdeling-for-jord-grundvand-og-bygningsforurening-i-hele-danmark-at-ramboll-4504121426": 1,
-    "https://www.linkedin.com/jobs/view/analista-ambiental-planta-cartago-at-holcim-costa-rica-4496612900": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4504118573": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4504115591": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4503787591": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/sales-process-specialist-sales-area-south-west-europe-at-sandvik-coromant-4503524767": 1,
     "https://www.linkedin.com/jobs/view/ai-optimization-and-governance-lead-at-trackunit-4504473591": 1,
     "https://www.linkedin.com/jobs/view/paid-acquisition-lead-at-respond-io-4500944574": 1,
-    "https://www.linkedin.com/jobs/view/program-manager-portugal-at-iceye-4505428577": 1
+    "https://www.linkedin.com/jobs/view/program-manager-portugal-at-iceye-4505428577": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-digital-symphony-4504478435": 1,
+    "https://www.linkedin.com/jobs/view/backend-engineer-go-remote-work-at-bairesdev-4504475093": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-bannerflow-4494031385": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,7 +8721,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 59,
+    "cyclesToday": 60,
     "matchedToday": 37,
     "sentToday": 37,
     "lastSummaryDate": ""
