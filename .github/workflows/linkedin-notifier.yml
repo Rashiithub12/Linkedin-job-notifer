@@ -1,10 +1,12 @@
-name: LinkedIn Notifier (Manual Only)
+name: LinkedIn Notifier (Free 24/7)
 
 # The scheduled run was disabled on Dec 22, 2026 — the notifier now runs
 # locally under pm2 every 10 minutes. Running both caused duplicate scans
 # and two processes racing on seenLinkedin.json.
 # This workflow is kept for manual runs only (Actions tab -> Run workflow).
 on:
+  schedule:
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
