@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operator-odlewnia-misek-nalewanie-m-k-at-geberit-polska-4502927602": 1,
-    "https://www.linkedin.com/jobs/view/glass-plant-operator-laverton-at-alex-fraser-4464766791": 1,
-    "https://www.linkedin.com/jobs/view/adviseur-bodemsanering-at-boot-organiserend-ingenieursburo-bv-4495090473": 1,
-    "https://www.linkedin.com/jobs/view/senior-civil-technology-solutions-specialist-at-cpl-4502035274": 1,
     "https://www.linkedin.com/jobs/view/research-and-development-scientist-at-mindcapture-4504101850": 1,
     "https://www.linkedin.com/jobs/view/senior-civil-technology-solutions-specialist-at-cpl-4502042024": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-revenue-intelligence-at-chainalysis-4504120414": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-home-building-group-4504063524": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-riverside-4503525080": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-riverside-4503510779": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-ethico-4504488069": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-ethico-4504488069": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-automation-specialist-at-digitanimal-4503523391": 1,
+    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4503532328": 1,
+    "https://www.linkedin.com/jobs/view/ai-automation-engineer-revenue-operations-at-motus-4496537166": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-engageware-4505426327": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,7 +8721,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 57,
+    "cyclesToday": 58,
     "matchedToday": 37,
     "sentToday": 37,
     "lastSummaryDate": ""
