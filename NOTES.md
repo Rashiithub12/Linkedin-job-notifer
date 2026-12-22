@@ -4,20 +4,27 @@
 Monitors LinkedIn for job postings and hiring posts matching your keywords, then sends Telegram notifications.
 
 ## Search Queries (linkedin-notifier.js → JOB_SEARCH_QUERIES)
-34 queries, grouped:
+31 queries, grouped:
 - **Clay**: clay operator, clay specialist, clay consultant, clay expert, clay builder, clay.com
-- **GTM**: gtm engineer, go to market engineer, go-to-market engineer, gtm specialist, gtm automation, gtm operations, growth operations engineer, growth operations, gtm, campaign executive, campaign manager, marketing operations
-- **RevOps**: revenue operations, revops, sales operations
+- **GTM**: gtm engineer, go to market engineer, go-to-market engineer, gtm specialist, gmt automation, gtm operations, growth operations engineer, growth operations, gtm, campaign executive, campaign manager, marketing operations
 - **Outbound**: cold email, cold email specialist, outbound sales, outbound engineer, outbound marketing, outbound campaign manager, lead generation, growth outreach specialist, outreach specialist
 - **Automation/tools**: sales automation, smartlead, instantly, apollo.io
 
-Removed Dec 22, 2026: `bdr`, `sales development representative`, `account executive` (SDR + AE noise was ~63% of alerts).
+Removed Dec 22, 2026: `bdr`, `sales development representative`, `account executive`, `revenue operations`, `revops`, `sales operations` (SDR + AE + RevOps noise was ~63% of alerts).
+
+## Excluded Titles (EXCLUDED_TITLE_PATTERNS)
+- SEM / SEO / PPC / paid social / content marketing / social media manager
+- Director, Head of, VP, Chief, EVP, SVP levels
+- Founding GTM Engineer, GTM Director
+- **RevOps / Sales Ops** — `revops`, `revenue operations`, `sales operations`, `sales ops`
+  - Note: `marketing operations` / `growth operations` are NOT blocked — those are marketing-ops roles, not RevOps.
 
 ## Keyword Filter (linkedin-keywords.json)
-56 keywords. Two different scopes:
-- **Role keywords** (gtm, revops, outbound specialist, clay expert…) must appear in the **job TITLE**. Matching them against the body is far too loose — every software-company description contains "go to market", which let unrelated engineering roles through.
+53 keywords. Two different scopes:
+- **Role keywords** (gtm, outbound specialist, clay expert…) must appear in the **job TITLE**. Matching them against the body is far too loose — every software-company description contains "go to market", which let unrelated engineering roles through.
 - **Tool keywords** (smartlead, instantly, apollo.io, clay.com) are matched against the **full job text** — tool names live in the description, not the title.
 - Matching is word-boundary based, so "clay" no longer matches "Clayton".
+- No RevOps/Sales Ops keywords — those roles are blocked by title pattern instead.
 
 ## Alert Groups → how each maps
 - Alert 1 GTM → queries `gtm engineer`, `go to market engineer`, `gtm specialist`, `gtm automation`, `gtm operations`

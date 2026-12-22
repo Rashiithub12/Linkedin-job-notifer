@@ -46,6 +46,11 @@ const EXCLUDED_TITLE_PATTERNS = [
   /^\s*chief/i,
   /^\s*sVP\s+/i,
   /^\s*evp\s+/i,
+  // Exclude RevOps / Sales Ops roles entirely
+  /\brevops\b/i,
+  /\brevenue\s+operations?\b/i,
+  /\bsales\s+operations?\b/i,
+  /\bsales\s+ops\b/i,
   // Exclude Founding GTM Engineer and GTM Director
   /founding\s+gtm\s*engineer/i,
   /gtm\s+director/i
@@ -86,9 +91,6 @@ const JOB_SEARCH_QUERIES = [
   "campaign executive",
   "campaign manager",
   "marketing operations",
-  "revenue operations",
-  "revops",
-  "sales operations",
   // --- Outbound ---
   "cold email",
   "cold email specialist",
