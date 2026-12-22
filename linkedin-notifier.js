@@ -666,6 +666,11 @@ function remoteVerdict(item) {
 
 // --- Telegram ---
 
+// Tracks Telegram failures across a cycle. A send failure must be visible:
+// the cloud runner would otherwise report "success" every time while
+// delivering nothing, which is how a revoked bot token went unnoticed.
+let telegramFailures = 0;
+
 // Where to send. A channel is addressed by @username or by its numeric id
 // (channels always start with -100). Groups and DMs use the plain chat id.
 // Accepts several targets separated by commas — the message goes to all of them.
@@ -727,6 +732,7 @@ async function sendTelegram(message) {
         } else if (attempt === 3) {
           const detail = err.response?.data?.description || err.message;
           console.log(`Telegram failed [${chatId}]:`, detail);
+          telegramFailures++;
           // "chat not found" almost always means the bot is not in the chat —
           // for a channel it must be added as an admin with post rights.
           if (/not found|chat not found/i.test(String(detail))) {
@@ -1002,6 +1008,13 @@ async function runCycle() {
   console.log(`Done: sent=${sent}, skipped(seen=${skippedSeen}, keyword=${skippedKeyword}, age=${skippedAge}, country=${skippedCountry}, titlePattern=${skippedTitlePattern}, remote=${skippedRemote}, titleDup=${skippedTitle})`);
 
   await maybeSendDailySummary(state);
+
+  // A failed Telegram send must fail the process, so the scheduled run shows
+  // as broken instead of quietly reporting success while delivering nothing.
+  if (telegramFailures > 0) {
+    console.log(`ERROR: ${telegramFailures} Telegram send(s) failed`);
+    process.exitCode = 1;
+  }
 }
 
 // --- Entry point ---
