@@ -4,8 +4,11 @@ name: LinkedIn Notifier (Free 24/7)
 # The local pm2 instance is stopped while this is active. Run both at once
 # and they double-scan and race on seenLinkedin.json.
 on:
+  # GitHub's own cron scheduler can delay runs by 3-10 hours on free
+  # runners, so the trigger comes from an external 5-minute timer
+  # (cron-job.org) instead. Kept as a backup.
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   # Triggered by an external timer so alerts do not wait on GitHub's own
   # scheduler, which can delay runs by many hours.
