@@ -1,9 +1,8 @@
 name: LinkedIn Notifier (Free 24/7)
 
-# The scheduled run was disabled on Dec 22, 2026 — the notifier now runs
-# locally under pm2 every 10 minutes. Running both caused duplicate scans
-# and two processes racing on seenLinkedin.json.
-# This workflow is kept for manual runs only (Actions tab -> Run workflow).
+# PRIMARY runner - keeps working when the laptop is closed.
+# The local pm2 instance is stopped while this is active. Run both at once
+# and they double-scan and race on seenLinkedin.json.
 on:
   schedule:
     - cron: "*/10 * * * *"
@@ -41,6 +40,8 @@ jobs:
           REQUIRE_REMOTE: "1"
           LINKEDIN_LOCATION: "Worldwide"
           LINKEDIN_REMOTE_ONLY: "1"
+          TELEGRAM_FORMAT: "channel"
+          LINKEDIN_REQUEST_GAP_MS: "900"
           STARTUP_PING: "0"
           DAILY_SUMMARY: "0"
           RUN_ONCE: "1"
