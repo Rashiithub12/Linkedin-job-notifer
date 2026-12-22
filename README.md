@@ -90,12 +90,20 @@ If you add or rename a pm2 app, run `npx pm2 save` so it is restored on boot.
 npx pm2 conf    # show current rotation settings
 ```
 
-## GitHub Actions (disabled)
+## GitHub Actions (primary 24/7 runner)
 
-`.github/workflows/linkedin-notifier.yml` is kept for **manual runs only**.
-The 10-minute schedule was turned off on Dec 22, 2026 because running both
-GitHub Actions and the local pm2 instance caused duplicate scans and two
-processes racing on `seenLinkedin.json`.
+The **cloud runner is the primary** - it keeps working when the laptop is
+closed, asleep or off. The schedule runs every 10 minutes.
 
-To run it manually: GitHub repo -> Actions -> "LinkedIn Notifier (Manual
-Only)" -> Run workflow.
+The local pm2 instance is **stopped** while the cloud runner is active.
+Running both at once causes duplicate scans and two processes racing on
+`seenLinkedin.json`.
+
+To use the local bot instead, pause the schedule in the Actions tab first,
+then:
+
+```bash
+npx pm2 start linkedin-notifier
+```
+
+To go back to the cloud runner: `npx pm2 stop linkedin-notifier`.
