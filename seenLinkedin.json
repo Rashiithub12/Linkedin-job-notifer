@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/muestreador-a-de-concreto-at-holcim-m%c3%a9xico-4495590355": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-asuntos-corporativos-at-holcim-costa-rica-4503947478": 1,
     "https://www.linkedin.com/jobs/view/geotechnical-engineer-senior-level-at-kleinschmidt-associates-4503334788": 1,
     "https://www.linkedin.com/jobs/view/teknikansvarig-milj%c3%b6-och-uppdragsledare-inom-f%c3%b6rorenade-omr%c3%a5den-at-ramboll-4504121523": 1,
     "https://www.linkedin.com/jobs/view/manager-strategic-growth-customer-success-at-clay-4486952328": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/auxiliar-ped-i-at-klabin-4504175174": 1,
     "https://www.linkedin.com/jobs/view/go-to-market-gtm-engineer-at-farmer-s-fridge-4490845142": 1,
     "https://www.linkedin.com/jobs/view/service-dispatcher-at-slash-staffing-4503528716": 1,
-    "https://www.linkedin.com/jobs/view/senior-information-technology-engineer-at-stealth-startup-4504491987": 1
+    "https://www.linkedin.com/jobs/view/senior-information-technology-engineer-at-stealth-startup-4504491987": 1,
+    "https://www.linkedin.com/jobs/view/sp%c3%a9cialiste-marketing-b2b-%e2%80%93-r%c3%a9seau-d%e2%80%99installateurs-chauffage-at-daikin-belux-4503503953": 1,
+    "https://www.linkedin.com/jobs/view/brand-specialist-data-center-at-allnet-italia-4505197717": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,7 +8721,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 96,
+    "cyclesToday": 97,
     "matchedToday": 37,
     "sentToday": 37,
     "lastSummaryDate": ""
