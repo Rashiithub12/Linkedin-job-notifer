@@ -1,3 +1,5 @@
 node_modules/
 .env
 _tmp_*.html
+notifier.log
+notifier.lock

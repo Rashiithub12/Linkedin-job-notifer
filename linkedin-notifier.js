@@ -34,7 +34,7 @@ const EXCLUDED_TITLE_PATTERNS = [
   /content\s*marketing/,
   // Exclude all Director-level titles
   /^\s*director\s+/i,
-  /\s+director\s+/i,
+  /\s+director[\s,:-]+/i,
   // Exclude all Head-level titles
   /^\s*head\s+of\s+/i,
   /\s+head\s+of\s+/i,
@@ -62,28 +62,59 @@ const RSS_QUERY_GROUPS = [
 ];
 
 // LinkedIn jobs API search queries
+// Each query is a plain phrase sent to the LinkedIn guest jobs API.
+// The API does not support OR/AND grouping, so grouped alert searches are
+// expanded here into one query per phrase.
 const JOB_SEARCH_QUERIES = [
+  // --- Clay ---
   "clay operator",
   "clay specialist",
   "clay consultant",
   "clay expert",
   "clay builder",
+  "clay.com",
+  // --- GTM ---
   "gtm engineer",
   "go to market engineer",
+  "go-to-market engineer",
+  "gtm specialist",
+  "gtm automation",
+  "gtm operations",
   "growth operations engineer",
+  "growth operations",
   "gtm",
   "campaign executive",
   "campaign manager",
   "marketing operations",
+  "revenue operations",
+  "revops",
+  "sales operations",
+  // --- Outbound ---
   "cold email",
+  "cold email specialist",
   "outbound sales",
-  "bdr",
+  "outbound engineer",
+  "outbound marketing",
+  "outbound campaign manager",
   "lead generation",
   "growth outreach specialist",
   "outreach specialist",
-  "account executive",
-  "sales development representative"
+  // --- Automation / tools ---
+  "sales automation",
+  "smartlead",
+  "instantly",
+  "apollo.io"
 ];
+
+// Tool-based searches: the job must mention one of these tools AND one of
+// these function terms (the AND group from the Alert 4 search).
+// Standalone Clay roles ("Clay Specialist") still pass on their own via the
+// plain "clay" keyword — this gate only applies to explicit tool mentions.
+const TOOL_TERMS = ["smartlead", "instantly", "apollo.io", "clay.com"];
+const TOOL_FUNCTION_TERMS = ["outbound", "gtm", "lead generation"];
+
+// Search queries that return tool-named jobs — these need a description fetch.
+const TOOL_QUERIES = ["smartlead", "instantly", "apollo.io", "clay.com"];
 
 // Only fetch LinkedIn POSTS that contain explicit hiring phrases alongside the role keywords
 const DEFAULT_RSS_FEEDS = RSS_QUERY_GROUPS.flatMap((q, idx) => {
@@ -261,37 +292,104 @@ function parseLinkedinJobCards(html, query) {
       contentSnippet: [company, location, timeText].filter(Boolean).join(" | "),
       pubDate: datetime || new Date().toISOString(),
       isoDate: datetime || new Date().toISOString(),
-      sourceFeed: `linkedin-jobs:${query}`
+      sourceFeed: `linkedin-jobs:${query}`,
+      query
     });
   }
 
   return items;
 }
 
+const LINKEDIN_JOB_DETAIL_BASE =
+  "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/";
+
+const REQUEST_HEADERS = {
+  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+  "Accept-Language": "en-US,en;q=0.9"
+};
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+// Get with retry + exponential backoff. LinkedIn returns 429 when we hit it
+// too hard, so back off and retry instead of dropping the query entirely.
+async function getWithRetry(url, attempts = 3, baseDelayMs = 1500) {
+  let lastErr = null;
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    try {
+      const res = await axios.get(url, { timeout: 20000, headers: REQUEST_HEADERS });
+      return res.data;
+    } catch (err) {
+      lastErr = err;
+      const status = err.response?.status;
+      if (status !== 429 && status !== 503) throw err;
+      if (attempt === attempts) break;
+      const delay = baseDelayMs * Math.pow(2, attempt - 1) + Math.floor(Math.random() * 500);
+      console.log(`  429/503 on attempt ${attempt}, backing off ${delay}ms`);
+      await sleep(delay);
+    }
+  }
+  throw lastErr;
+}
+
+// Extract the numeric job id from a /jobs/view/ URL.
+function extractJobId(link) {
+  const m = (link || "").match(/\/jobs\/view\/[^?]*?-(\d{6,})/i);
+  return m ? m[1] : null;
+}
+
+// Fetch a job's full description text. Needed for tool-based searches where
+// the tool name ("Smartlead", "Apollo.io") appears in the body, not the title,
+// and for confirming whether a role is actually remote — that signal lives in
+// the body too ("Location: Remote US", "100% remote work environment").
+async function fetchJobDescription(link) {
+  const jobId = extractJobId(link);
+  if (!jobId) return "";
+  try {
+    const html = await getWithRetry(`${LINKEDIN_JOB_DETAIL_BASE}${jobId}`, 2, 1200);
+    const body = extractFirst(html || "", /class="show-more-less-html__markup"[\s\S]*?>([\s\S]*?)<\/div>/i);
+    if (body && body.length > 40) return body;
+
+    // The markup div nests other divs, so the first `</div>` can cut the body
+    // short. Fall back to a generous slice of the whole document.
+    const marker = html.indexOf("show-more-less-html__markup");
+    const slice = marker >= 0 ? html.slice(marker, marker + 12000) : html;
+    return cleanText(slice).slice(0, 6000);
+  } catch (err) {
+    console.log(`Job detail failed [${jobId}]: ${err.message}`);
+    return "";
+  }
+}
+
 async function fetchLinkedinJobs() {
   const allItems = [];
+
+  // Location to search. "Worldwide" covers every country; set LINKEDIN_LOCATION
+  // to a specific country/region (e.g. "India", "United Kingdom") to narrow it.
+  const location = (process.env.LINKEDIN_LOCATION || "Worldwide").trim() || "Worldwide";
+  // f_WT=2 = remote only. Set LINKEDIN_REMOTE_ONLY=0 to include onsite/hybrid.
+  const remoteOnly = process.env.LINKEDIN_REMOTE_ONLY !== "0";
+  // f_TPR = time posted. r86400 = last 24 hours.
+  const timePosted = (process.env.LINKEDIN_TIME_POSTED || "r86400").trim() || "r86400";
+  // Pause between requests to avoid tripping LinkedIn's rate limiter.
+  const gapMs = Number(process.env.LINKEDIN_REQUEST_GAP_MS || 900) || 900;
 
   for (const query of JOB_SEARCH_QUERIES) {
     try {
       const url =
         `${LINKEDIN_JOB_SEARCH_BASE}?keywords=${encodeURIComponent(query)}` +
-        `&location=${encodeURIComponent("Worldwide")}` +
-        `&f_WT=2&f_TPR=r86400&sortBy=DD&start=0`;
+        `&location=${encodeURIComponent(location)}` +
+        `&${remoteOnly ? "f_WT=2" : ""}&f_TPR=${encodeURIComponent(timePosted)}&sortBy=DD&start=0`;
 
-      const res = await axios.get(url, {
-        timeout: 20000,
-        headers: {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-          "Accept-Language": "en-US,en;q=0.9"
-        }
-      });
-
-      const items = parseLinkedinJobCards(res.data || "", query);
+      const html = await getWithRetry(url);
+      const items = parseLinkedinJobCards(html || "", query);
       allItems.push(...items);
       console.log(`LinkedIn jobs [${query}]: ${items.length} results`);
     } catch (err) {
       console.log(`LinkedIn jobs failed [${query}]: ${err.message}`);
     }
+    await sleep(gapMs);
   }
 
   return allItems;
@@ -365,11 +463,88 @@ async function fetchRssFeeds() {
 
 // --- Matching ---
 
-function matchesKeywords(item, keywords) {
-  const text = normalize(
-    [item.title, item.contentSnippet, item.content].filter(Boolean).join(" ")
+// Escape regex metacharacters so keywords like "apollo.io" match literally.
+function escapeRegex(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+// Word-boundary match. Prevents "clay" from matching "Clayton" and
+// "gtm" from matching "gtmsomething".
+function buildKeywordRegex(keyword) {
+  return new RegExp(`\\b${escapeRegex(keyword)}\\b`, "i");
+}
+
+// Cache compiled regexes — keywords are re-used every cycle.
+const KEYWORD_REGEX_CACHE = new Map();
+function keywordRegex(keyword) {
+  let re = KEYWORD_REGEX_CACHE.get(keyword);
+  if (!re) {
+    re = buildKeywordRegex(keyword);
+    KEYWORD_REGEX_CACHE.set(keyword, re);
+  }
+  return re;
+}
+
+// Standalone Clay roles are valid on their own (Alert 3) — they are exempt
+// from the tool AND gate.
+const CLAY_ROLE_KEYWORDS = [
+  "clay", "clay gtm", "clay automation", "clay workflows",
+  "clay operator", "clay specialist", "clay consultant",
+  "clay expert", "clay builder"
+];
+
+// "instantly" is a common English word — only count it as a tool when it
+// appears in the job title. The others are specific enough to match anywhere.
+const TOOL_TERMS_TITLE_ONLY = ["instantly"];
+
+// Full searchable text of a job (title + company + location + body).
+function jobText(item) {
+  return normalize(
+    [item.title, item.contentSnippet, item.content, item.description]
+      .filter(Boolean)
+      .join(" ")
   );
-  return keywords.filter((k) => text.includes(k));
+}
+
+// Tool names live in the job body ("We use Smartlead / Apollo.io daily"),
+// so they are matched against the full text.
+const TOOL_KEYWORDS = ["smartlead", "instantly", "apollo.io", "clay.com"];
+
+// Role keywords ("gtm engineer", "revops", "outbound specialist", …) must
+// appear in the JOB TITLE. Matching them against the body is far too loose —
+// every software-company description contains phrases like "go to market",
+// which let unrelated engineering roles through.
+function matchesKeywords(item, keywords) {
+  const title = normalize(item.title || "");
+  const text = jobText(item);
+  return keywords.filter((k) => {
+    const re = keywordRegex(k);
+    if (TOOL_KEYWORDS.includes(k)) return re.test(text);
+    return re.test(title);
+  });
+}
+
+// Tool-based searches need BOTH a tool term and a function term:
+//   (Smartlead OR Clay.com OR Instantly OR Apollo.io) AND (Outbound OR GTM OR Lead Generation)
+function matchesToolGroup(item, matchedKeywords) {
+  // Standalone Clay roles are valid on their own (Alert 3).
+  if (matchedKeywords.some((k) => CLAY_ROLE_KEYWORDS.includes(k))) return true;
+
+  const text = jobText(item);
+  const title = normalize(item.title || "");
+
+  const hasTool = TOOL_TERMS.some((term) => {
+    if (TOOL_TERMS_TITLE_ONLY.includes(term)) {
+      return keywordRegex(term).test(title);
+    }
+    return keywordRegex(term).test(text);
+  });
+  if (!hasTool) return true;
+
+  // Function term is matched against the full job text, not just the matched
+  // keywords — "we run outbound sequences" is a hit even if the title says
+  // something else entirely.
+  return TOOL_FUNCTION_TERMS.some((fn) => keywordRegex(fn).test(text));
 }
 
 function isWithinAge(item, maxAgeHours, source) {
@@ -395,31 +570,96 @@ function isExcludedTitle(item) {
   return EXCLUDED_TITLE_PATTERNS.some((pattern) => pattern.test(title));
 }
 
-// Check if a LinkedIn Jobs API job is truly remote
-function isRemoteJob(item) {
-  const location = normalize(item.contentSnippet || "");
+// Check if a LinkedIn Jobs API job is truly remote.
+// LinkedIn's own f_WT=2 filter is authoritative for "remote postings", but
+// the location string shows the employer's HQ city ("Chennai, Tamil Nadu,
+// India" on a fully remote role), so location alone cannot confirm remote.
+// These markers let us reject the ones that are explicitly NOT remote.
+const ONSITE_PATTERNS = [
+  /\bon[\s-]?site\b/i,
+  /\bon[\s-]?the[\s-]?ground\b/i,
+  /\bhybrid\b/i,
+  /\bin[\s-]?office\b/i,
+  /\bin[\s-]?person\b/i,
+  /\bdesk[\s-]?based\b/i,
+  /\bstore[\s-]?based\b/i,
+  /\bin[\s-]?building\b/i,
+  // Field/store/driver roles are never remote
+  /\bfield[\s-]?(sales|service|marketing|work|based|technician)\b/i,
+  /\bdriver\b/i,
+  /\bdelivery\b/i,
+  /\bwarehouse\b/i,
+  /\btechnician\b/i
+];
+
+// Explicit remote markers in the title or location.
+const REMOTE_PATTERNS = [
+  /\bremote\b/i,
+  /\bwork[\s-]?from[\s-]?home\b/i,
+  /\bwfh\b/i,
+  /\banywhere\b/i,
+  /\bworldwide\b/i,
+  /\bglobal\b/i,
+  /\bdistributed\b/i,
+  /\btelecommute\b/i,
+  /\bvirtual[\s-]?role\b/i,
+  /\bunlimited\b/i,
+  /\busa[\s-]?wide\b/i,
+  /\bunited states\b/i
+];
+
+// Strong, unambiguous remote statements. Checked against the job body.
+const BODY_REMOTE_PATTERNS = [
+  /\bremote[\s-]?first\b/i,
+  /\b100%\s+remote\b/i,
+  /\bfully\s+remote\b/i,
+  /\bwork\s+from\s+home\b/i,
+  /\bfully\s+remote\s+work\b/i,
+  /\bremote\s+work\s+environment\b/i,
+  /\blocation:\s*remote\b/i,
+  /\bremote\s+employee\b/i,
+  /\bwork\s+remotely\b/i,
+  /\banywhere\s+in\s+(the\s+)?(us|usa|world|worldwide|countries)\b/i,
+  /\bvirtual\s+first\b/i
+];
+
+// Strong, unambiguous onsite statements. Checked against the job body.
+const BODY_ONSITE_PATTERNS = [
+  /\bon[\s-]?site\b/i,
+  /\bhybrid\b/i,
+  /\bin[\s-]?office\b/i,
+  /\bin[\s-]?person\b/i,
+  /\brelocation\s+(required|offered|assistance)\b/i,
+  /\bcommute\s+to\s+(our|the)\s+(office|hub|site)\b/i,
+  /\bvisiting\s+(our|the)\s+office\b/i,
+  /\b\d+\s+days?\s+(per\s+week\s+)?in\s+(the\s+)?office\b/i
+];
+
+// Verdict on whether a job is remote:
+//   "remote"  — confirmed remote
+//   "onsite"  — confirmed NOT remote
+//   "unknown" — no signal yet; needs the job body to decide
+function remoteVerdict(item) {
+  const requireRemote = (process.env.REQUIRE_REMOTE || "1") !== "0";
+  if (!requireRemote) return "remote";
+
   const title = normalize(item.title || "");
+  const location = normalize(item.contentSnippet || "");
+  const head = `${title} | ${location}`;
 
-  // If title explicitly says remote, treat as remote
-  if (/\bremote\b/.test(title)) return true;
+  // Explicitly onsite / hybrid / in-office → not remote.
+  if (ONSITE_PATTERNS.some((p) => p.test(head))) return "onsite";
+  // Explicitly remote → remote.
+  if (REMOTE_PATTERNS.some((p) => p.test(head))) return "remote";
 
-  // If location explicitly indicates remote, treat as remote
-  const remoteLocationIndicators = [
-    /\bremote\b/i,
-    /\bworldwide\b/i,
-    /\banywhere\b/i,
-    /\bglobal\b/i,
-    /\bEU\b/i,
-    /\beurope\b/i,
-    /\bUK\b/i,
-    /\bUnited Kingdom\b/i,
-    /\bUSA?\s*wide\b/i,
-    /\bnationwide\b/i
-  ];
-  if (remoteLocationIndicators.some(ind => ind.test(location))) return true;
+  const body = normalize(item.description || "");
+  if (body) {
+    if (BODY_ONSITE_PATTERNS.some((p) => p.test(body))) return "onsite";
+    if (BODY_REMOTE_PATTERNS.some((p) => p.test(body))) return "remote";
+  }
 
-  // Trust LinkedIn's f_WT=2 filter — if it came through, accept it
-  return true;
+  // No signal — the job body has not been fetched yet, or says nothing.
+  return "unknown";
 }
 
 // --- Telegram ---
@@ -558,6 +798,12 @@ async function runCycle() {
   let skippedCountry = 0;
   let skippedTitlePattern = 0;
   let skippedTitle = 0;
+  let skippedRemote = 0;
+  // Cap on job-detail fetches per cycle — each one is an extra HTTP request
+  // against LinkedIn's rate limiter. Separate budgets so the tool-based
+  // searches (which REQUIRE the body) are not starved by remote checks.
+  let detailBudget = Number(process.env.LINKEDIN_DETAIL_BUDGET || 12) || 12;
+  let toolBudget = Number(process.env.LINKEDIN_TOOL_DETAIL_BUDGET || 12) || 12;
 
   for (const [uk, item] of uniqueByUrl) {
     if (sent >= maxAlertsPerCycle) break;
@@ -596,16 +842,24 @@ async function runCycle() {
       continue;
     }
 
-    // Remote check - skip onsite/hybrid jobs from LinkedIn Jobs API
-    if (!itemIsRss && !isRemoteJob(item)) {
-      skippedCountry++;
-      state.seen[uk] = 1;
-      continue;
-    }
-
     // Keyword match - RSS items skip this since query already has keywords
     let matched = [];
     if (!itemIsRss) {
+      // For tool-based searches the tool name usually lives in the job body,
+      // not the title — pull the full description before matching.
+      if (TOOL_QUERIES.includes(item.query) && !item.description) {
+        if (toolBudget > 0) {
+          toolBudget--;
+          item.description = await fetchJobDescription(item.link);
+          item.descriptionChecked = true;
+        } else {
+          // No budget left to verify the tool mention — skip rather than alert
+          // on an unverified match.
+          skippedKeyword++;
+          state.seen[uk] = 1;
+          continue;
+        }
+      }
       // Only filter Jobs by keywords, not RSS posts
       matched = matchesKeywords(item, keywords);
       if (matched.length === 0) {
@@ -613,9 +867,36 @@ async function runCycle() {
         state.seen[uk] = 1;
         continue;
       }
+      // Tool searches (Smartlead / Instantly / Apollo.io) need a matching
+      // function term too — tool mention alone is not enough.
+      if (!matchesToolGroup(item, matched)) {
+        skippedKeyword++;
+        state.seen[uk] = 1;
+        continue;
+      }
     } else {
       // For RSS posts, use a default matched keyword since query already has keywords
       matched = ['RSS hiring post'];
+    }
+
+    // Remote check - the authoritative signal ("Location: Remote US",
+    // "100% remote work environment") lives in the job body, so fetch it
+    // only for jobs whose title/location gives no clear answer.
+    if (!itemIsRss) {
+      let verdict = remoteVerdict(item);
+      if (verdict === "unknown" && !item.descriptionChecked) {
+        if (detailBudget > 0) {
+          detailBudget--;
+          item.description = await fetchJobDescription(item.link);
+        }
+        item.descriptionChecked = true;
+        verdict = remoteVerdict(item);
+      }
+      if (verdict === "onsite") {
+        skippedRemote++;
+        state.seen[uk] = 1;
+        continue;
+      }
     }
 
     // Title+company dedup (catches Sr./Senior/Lead variants)
@@ -651,7 +932,7 @@ async function runCycle() {
   state.stats.matchedToday = (state.stats.matchedToday || 0) + sent;
   writeState(state);
 
-  console.log(`Done: sent=${sent}, skipped(seen=${skippedSeen}, keyword=${skippedKeyword}, age=${skippedAge}, country=${skippedCountry}, titlePattern=${skippedTitlePattern}, titleDup=${skippedTitle})`);
+  console.log(`Done: sent=${sent}, skipped(seen=${skippedSeen}, keyword=${skippedKeyword}, age=${skippedAge}, country=${skippedCountry}, titlePattern=${skippedTitlePattern}, remote=${skippedRemote}, titleDup=${skippedTitle})`);
 
   await maybeSendDailySummary(state);
 }

@@ -15,16 +15,24 @@ Copy `.env.example` to `.env` and fill:
 - `LINKEDIN_POLL_SECONDS` = check interval (default 60)
 - `MAX_ALERTS_PER_CYCLE` = max sends per check (default 5)
 - `MAX_POST_AGE_HOURS` = max age filter in hours (default 24)
-- `REQUIRE_REMOTE` = `1` for remote-only filtering
+- `REQUIRE_REMOTE` = `1` for remote-only filtering (default `1`)
 
 ## 2) Edit keywords
 
 Update `linkedin-keywords.json` with your target roles.
 
+Role keywords must appear in the **job title**. Tool names
+(`smartlead`, `apollo.io`, `instantly`, `clay.com`) are matched against the
+full job text, since those live in the description.
+
 ## 3) Run
 
+The bot runs under **pm2** (every 10 minutes):
+
 ```bash
-npm start
+npm start                 # run directly in foreground
+npx pm2 restart linkedin-notifier    # restart the managed instance
+npx pm2 logs linkedin-notifier       # view output
 ```
 
 Test mode (no Telegram send):
@@ -38,21 +46,30 @@ npm test
 - First run only bootstraps old entries and sends nothing.
 - From next cycle onward, only new matching posts are sent.
 - Delete `seenLinkedin.json` if you want to reset memory.
+- Only **remote** roles are alerted on. Onsite/hybrid jobs are rejected.
+- See `NOTES.md` for the full filter and query breakdown.
 
-## Free 24/7 (GitHub Actions)
+## Windows startup
 
-This repo includes `.github/workflows/linkedin-notifier.yml` to run every 5 minutes.
+pm2 auto-starts on boot via `pm2-windows-startup` (registry `Run` key ->
+`pm2 resurrect`). The process list lives in `~/.pm2/dump.pm2`.
 
-Setup:
+If you add or rename a pm2 app, run `npx pm2 save` so it is restored on boot.
 
-1. Push this project to GitHub.
-2. In GitHub repo: `Settings -> Secrets and variables -> Actions`, add:
-   - `BOT_TOKEN`
-   - `GROUP_ID`
-3. In repo `Actions` tab, run workflow `LinkedIn Notifier (Free 24/7)` once manually.
-4. After that, schedule runs every 5 minutes automatically.
+## Log rotation
 
-Important:
+`pm2-logrotate` is installed — logs rotate at 20MB, keeping 5 compressed files.
 
-- Workflow persists dedupe state in `seenLinkedin.json` by auto-commit.
-- For long-term free usage with 5-minute schedule, a public repo is usually safest.
+```bash
+npx pm2 conf    # show current rotation settings
+```
+
+## GitHub Actions (disabled)
+
+`.github/workflows/linkedin-notifier.yml` is kept for **manual runs only**.
+The 10-minute schedule was turned off on Dec 22, 2026 because running both
+GitHub Actions and the local pm2 instance caused duplicate scans and two
+processes racing on `seenLinkedin.json`.
+
+To run it manually: GitHub repo -> Actions -> "LinkedIn Notifier (Manual
+Only)" -> Run workflow.

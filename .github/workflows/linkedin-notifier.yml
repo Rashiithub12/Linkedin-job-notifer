@@ -1,8 +1,10 @@
-name: LinkedIn Notifier (Free 24/7)
+name: LinkedIn Notifier (Manual Only)
 
+# The scheduled run was disabled on Dec 22, 2026 — the notifier now runs
+# locally under pm2 every 10 minutes. Running both caused duplicate scans
+# and two processes racing on seenLinkedin.json.
+# This workflow is kept for manual runs only (Actions tab -> Run workflow).
 on:
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -34,12 +36,14 @@ jobs:
           GROUP_ID: ${{ secrets.GROUP_ID }}
           MAX_ALERTS_PER_CYCLE: "5"
           MAX_POST_AGE_HOURS: "24"
-          REQUIRE_REMOTE: "0"
+          REQUIRE_REMOTE: "1"
+          LINKEDIN_LOCATION: "Worldwide"
+          LINKEDIN_REMOTE_ONLY: "1"
           STARTUP_PING: "0"
           DAILY_SUMMARY: "0"
           RUN_ONCE: "1"
         run: node linkedin-notifier.js
-        timeout-minutes: 8
+        timeout-minutes: 12
 
       - name: Persist seen state
         if: always()
