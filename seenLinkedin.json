@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-vulncheck-4504183244": 1,
-    "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e5%8d%8e%e5%8d%97%e5%a4%a7%e5%8c%ba%ef%bc%89-at-%e5%9c%a3%e6%88%88%e7%8f%ad%e7%9f%b3%e8%86%8f%e5%bb%ba%e6%9d%90-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503327383": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-flavoures-4504194965": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-sehat-jobs-4503318986": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-curd-rice-4502925928": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-social-at-live-nation-entertainment-4504126067": 1,
     "https://www.linkedin.com/jobs/view/executive-marketing-at-frasers-property-limited-4502091096": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/campaigns-manager-at-tanium-4504614310": 1,
     "https://www.linkedin.com/jobs/view/campaigns-manager-at-tanium-4504619139": 1,
     "https://www.linkedin.com/jobs/view/l%c3%adder-de-calidad-capacitaci%c3%b3n-detalles-del-puesto-compaiadom-at-claro-rd-4505476161": 1,
-    "https://www.linkedin.com/jobs/view/batch-plant-mixer-operator-at-tindall-corporation-4504611330": 1
+    "https://www.linkedin.com/jobs/view/batch-plant-mixer-operator-at-tindall-corporation-4504611330": 1,
+    "https://www.linkedin.com/jobs/view/director-revenue-operations-at-movable-ink-4504607673": 1,
+    "https://www.linkedin.com/jobs/view/bdr-legal-partnerships-german-market-berlin-at-lexroom-4505410907": 1,
+    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505473648": 1,
+    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505486093": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,7 +8721,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 115,
+    "cyclesToday": 116,
     "matchedToday": 37,
     "sentToday": 37,
     "lastSummaryDate": ""
