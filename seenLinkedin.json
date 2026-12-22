@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-specialist-at-trayd-construction-payroll-accounting-4504302595": 1,
-    "https://www.linkedin.com/jobs/view/sr-epic-beaker-analyst-at-deloitte-4487704909": 1,
     "https://www.linkedin.com/jobs/view/muestreador-a-de-concreto-at-holcim-m%c3%a9xico-4495590355": 1,
     "https://www.linkedin.com/jobs/view/analista-de-asuntos-corporativos-at-holcim-costa-rica-4503947478": 1,
     "https://www.linkedin.com/jobs/view/geotechnical-engineer-senior-level-at-kleinschmidt-associates-4503334788": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/analista-j%c3%banior-de-rela%c3%a7%c3%a3o-com-investidores-xp-asset-at-xp-inc-4496547108": 1,
     "https://www.linkedin.com/jobs/view/construction-laborer-installer-morristown-tn-at-clayton-home-building-group-4505446758": 1,
     "https://www.linkedin.com/jobs/view/auxiliar-ped-i-at-klabin-4504175174": 1,
-    "https://www.linkedin.com/jobs/view/go-to-market-gtm-engineer-at-farmer-s-fridge-4490845142": 1
+    "https://www.linkedin.com/jobs/view/go-to-market-gtm-engineer-at-farmer-s-fridge-4490845142": 1,
+    "https://www.linkedin.com/jobs/view/service-dispatcher-at-slash-staffing-4503528716": 1,
+    "https://www.linkedin.com/jobs/view/senior-information-technology-engineer-at-stealth-startup-4504491987": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,7 +8721,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 95,
+    "cyclesToday": 96,
     "matchedToday": 37,
     "sentToday": 37,
     "lastSummaryDate": ""
