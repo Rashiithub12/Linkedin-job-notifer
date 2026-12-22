@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/market-development-representative-1-at-red-hat-4503304292": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-pr%c3%a9-vendas-sdr-marketing-hibrido-bh-at-onfly-4502953854": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-radar-4502972220": 1,
     "https://www.linkedin.com/jobs/view/jr-marketing-development-representative-mdr-dutch-speaking-at-trengo-4504128966": 1,
     "https://www.linkedin.com/jobs/view/ambassador-at-dar-e-insaniyat-4502583074": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-doordash-4503559037": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-new-initiatives-at-verse-medical-4505477576": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-rj-young-4505483388": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-future-openings-at-scalepad-4498659983": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-future-openings-at-scalepad-4498659983": 1,
+    "https://www.linkedin.com/jobs/view/director-of-international-markets-at-clever-inc-4505479573": 1,
+    "https://www.linkedin.com/jobs/view/community-impact-specialist-northeast-oh-at-unitedhealthcare-4505496097": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8722,7 +8722,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 124,
+    "cyclesToday": 125,
     "matchedToday": 38,
     "sentToday": 38,
     "lastSummaryDate": ""
