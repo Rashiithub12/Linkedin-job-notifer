@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/community-engagement-specialist-bilingual-english-spanish-at-wider-circle-4503753751": 1,
     "https://www.linkedin.com/jobs/view/operadora-or-de-produ%c3%a7%c3%a3o-b-massa-at-dexco-4504126895": 1,
     "https://www.linkedin.com/jobs/view/machine-operator-at-crh-4504181954": 1,
     "https://www.linkedin.com/jobs/view/operadora-or-de-produ%c3%a7%c3%a3o-b-setor-de-esmaltes-e-tintas-at-dexco-4504142170": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/automation-engineer-sales-revops-at-lapieza-4503536421": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-at-propstar-technologies-4503110836": 1,
     "https://www.linkedin.com/jobs/view/international-lead-generation-executive-at-propstar-technologies-4503121383": 1,
-    "https://www.linkedin.com/jobs/view/marketing-representative-at-centimark-corporation-4505455129": 1
+    "https://www.linkedin.com/jobs/view/marketing-representative-at-centimark-corporation-4505455129": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-strava-4503527784": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,7 +8721,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 72,
+    "cyclesToday": 73,
     "matchedToday": 37,
     "sentToday": 37,
     "lastSummaryDate": ""
