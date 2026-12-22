@@ -11,11 +11,37 @@ npm install
 Copy `.env.example` to `.env` and fill:
 
 - `BOT_TOKEN` = Telegram bot token
-- `GROUP_ID` = your Telegram chat/group/channel id
+- `CHANNEL_ID` = your Telegram **channel** id (starts with `-100`), or
+  `CHANNEL_USERNAME` = your channel's `@username`
+- `GROUP_ID` = your Telegram chat/group id (used if no channel is set)
+- `TELEGRAM_FORMAT` = `channel` for a bold, button-style post (optional)
 - `LINKEDIN_POLL_SECONDS` = check interval (default 60)
 - `MAX_ALERTS_PER_CYCLE` = max sends per check (default 5)
 - `MAX_POST_AGE_HOURS` = max age filter in hours (default 24)
 - `REQUIRE_REMOTE` = `1` for remote-only filtering (default `1`)
+
+## Posting to a Telegram channel
+
+A channel needs two things:
+
+1. **The bot must be an admin of the channel**, with the "Post Messages"
+   permission. Channel settings → Administrators → Add the bot.
+2. **The channel's address** — either `@username` or the numeric id
+   (channels always start with `-100`).
+
+Run the setup helper to check both and send a test message:
+
+```bash
+node setup-channel.js @yourchannel        # or the -100... id
+```
+
+It prints the channel id and tells you what to put in `.env`.
+
+To find a private channel's id, forward any post from it to `@userinfobot` —
+it replies with the id.
+
+Both a channel and a group can be set at once; alerts go to every target
+listed.
 
 ## 2) Edit keywords
 

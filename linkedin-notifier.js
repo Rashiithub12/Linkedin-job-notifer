@@ -666,6 +666,25 @@ function remoteVerdict(item) {
 
 // --- Telegram ---
 
+// Where to send. A channel is addressed by @username or by its numeric id
+// (channels always start with -100). Groups and DMs use the plain chat id.
+// Accepts several targets separated by commas — the message goes to all of them.
+function telegramTargets() {
+  const raw = [
+    process.env.CHANNEL_ID,
+    process.env.CHANNEL_USERNAME,
+    process.env.GROUP_ID
+  ]
+    .map((v) => (v || "").trim())
+    .filter(Boolean)
+    .join(",");
+
+  return raw
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+}
+
 async function sendTelegram(message) {
   if (process.env.DRY_RUN === "1") {
     console.log("DRY_RUN:", message.slice(0, 100));
@@ -673,29 +692,57 @@ async function sendTelegram(message) {
   }
 
   const token = (process.env.BOT_TOKEN || "").trim();
-  const groupId = (process.env.GROUP_ID || "").trim();
+  const targets = telegramTargets();
 
-  if (!token || !groupId) throw new Error("BOT_TOKEN or GROUP_ID missing");
+  if (!token || targets.length === 0) {
+    throw new Error("BOT_TOKEN or CHANNEL_ID/GROUP_ID missing");
+  }
 
   const url = `https://api.telegram.org/bot${token}/sendMessage`;
+  let sentAny = false;
 
-  for (let attempt = 1; attempt <= 3; attempt++) {
-    try {
-      await axios.post(url, { chat_id: groupId, text: message, disable_web_page_preview: true }, { timeout: 15000 });
-      return true;
-    } catch (err) {
-      const retryAfter = err.response?.data?.parameters?.retry_after;
-      if (err.response?.status === 429 && retryAfter) {
-        await new Promise((r) => setTimeout(r, (retryAfter + 1) * 1000));
-      } else if (attempt === 3) {
-        console.log("Telegram failed:", err.response?.data || err.message);
-        return false;
-      } else {
-        await new Promise((r) => setTimeout(r, 2000));
+  for (const chatId of targets) {
+    let ok = false;
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const payload = {
+          chat_id: chatId,
+          text: message,
+          // disable_web_page_preview is the legacy flag; link_preview_options
+          // is the current one. Sending both covers old and new API versions.
+          disable_web_page_preview: true,
+          link_preview_options: { is_disabled: true }
+        };
+        // Only the channel format contains HTML markup.
+        if (process.env.TELEGRAM_FORMAT === "channel" && /<[a-z]/i.test(message)) {
+          payload.parse_mode = "HTML";
+        }
+        await axios.post(url, payload, { timeout: 15000 });
+        ok = true;
+        break;
+      } catch (err) {
+        const retryAfter = err.response?.data?.parameters?.retry_after;
+        if (err.response?.status === 429 && retryAfter) {
+          await new Promise((r) => setTimeout(r, (retryAfter + 1) * 1000));
+        } else if (attempt === 3) {
+          const detail = err.response?.data?.description || err.message;
+          console.log(`Telegram failed [${chatId}]:`, detail);
+          // "chat not found" almost always means the bot is not in the chat —
+          // for a channel it must be added as an admin with post rights.
+          if (/not found|chat not found/i.test(String(detail))) {
+            console.log(
+              `  -> Bot cannot post to ${chatId}. For a channel, add the bot as an admin with "Post Messages" permission.`
+            );
+          }
+        } else {
+          await new Promise((r) => setTimeout(r, 2000));
+        }
       }
     }
+    if (ok) sentAny = true;
   }
-  return false;
+
+  return sentAny;
 }
 
 function formatMessage(item, matchedKeywords) {
@@ -705,6 +752,19 @@ function formatMessage(item, matchedKeywords) {
   const type = (item.link || "").includes("/jobs/") ? "Job" : "Post";
   // Always use clean URL (no tracking params, normalised to www.linkedin.com)
   const cleanLink = urlKey(item.link);
+
+  // Channels are read by many people, so use a scannable format with the role
+  // as the headline and the link as a button.
+  if (telegramTargets().length > 0 && process.env.TELEGRAM_FORMAT === "channel") {
+    const lines = [];
+    lines.push(`<b>${escapeHtml(title)}</b>`);
+    if (company) lines.push(`🏢 ${escapeHtml(company)}`);
+    if (summary) lines.push(`📍 ${escapeHtml(summary)}`);
+    lines.push("");
+    lines.push(`🔎 ${matchedKeywords.map(escapeHtml).join(", ")}`);
+    lines.push(`🔗 <a href="${escapeHtml(cleanLink)}">View on LinkedIn</a>`);
+    return lines.join("\n");
+  }
 
   return [
     "LinkedIn Hiring Alert",
@@ -716,6 +776,11 @@ function formatMessage(item, matchedKeywords) {
     `Keywords: ${matchedKeywords.join(", ")}`,
     `Link: ${cleanLink}`
   ].filter(Boolean).join("\n");
+}
+
+// Escape HTML special chars for Telegram's HTML parse mode.
+function escapeHtml(str) {
+  return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
 
 // --- Daily Summary ---
