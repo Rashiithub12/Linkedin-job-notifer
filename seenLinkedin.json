@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/account-executive-martech-at-creator-co-4503311529": 1,
-    "https://www.linkedin.com/jobs/view/account-executive-u-s-skilled-market-at-alayacare-4488981916": 1,
-    "https://www.linkedin.com/jobs/view/account-executive-f-h-at-callimedia-4502544174": 1,
     "https://www.linkedin.com/jobs/view/enterprise-account-executive-at-qualtrics-4503343554": 1,
     "https://www.linkedin.com/jobs/view/account-executive-sales-at-nexstar-media-group-inc-4459587564": 1,
     "https://www.linkedin.com/jobs/view/enterprise-account-executive-at-happyrobot-4504165818": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-jobber-4503553432": 1,
     "https://www.linkedin.com/jobs/view/senior-agentic-consultant-at-ciklum-4505489303": 1,
     "https://www.linkedin.com/jobs/view/assistant-builder-landscaper-at-kibble-4505483695": 1,
-    "https://www.linkedin.com/jobs/view/gl-manager-at-keyloop-4505475878": 1
+    "https://www.linkedin.com/jobs/view/gl-manager-at-keyloop-4505475878": 1,
+    "https://www.linkedin.com/jobs/view/associate-hubspot-engineer-at-helion-b2b-4505461972": 1,
+    "https://www.linkedin.com/jobs/view/crm-marketing-automation-manager-w-m-d-vollzeit-saas-wien-hybrid-at-swat-io-4505467512": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-thales-4505497263": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8723,7 +8723,7 @@
   },
   "stats": {
     "date": "2026-12-22",
-    "cyclesToday": 131,
+    "cyclesToday": 132,
     "matchedToday": 39,
     "sentToday": 39,
     "lastSummaryDate": ""
