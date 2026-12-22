@@ -7,6 +7,10 @@ on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
+  # Triggered by an external timer so alerts do not wait on GitHub's own
+  # scheduler, which can delay runs by many hours.
+  repository_dispatch:
+    types: [notifier-trigger]
 
 permissions:
   contents: write
