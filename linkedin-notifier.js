@@ -296,6 +296,9 @@ function parseRelativeAgeHours(text) {
 function parseLinkedinJobCards(html, query) {
   const cards = html.split(/<li(?=\s|>)/i).slice(1);
   const items = [];
+  let ageParsed = 0;
+  let ageFallbacks = 0;
+  const ageSamples = [];
 
   for (const card of cards) {
     let href = extractFirst(card, /href="([^"]*\/jobs\/view\/[^"]+)"/i);
@@ -310,6 +313,9 @@ function parseLinkedinJobCards(html, query) {
 
     // Prefer the relative age ("15 hours ago") over the date-only value.
     const ageHours = parseRelativeAgeHours(timeText);
+    if (ageHours === null) ageFallbacks++;
+    else ageParsed++;
+    if (ageSamples.length < 5 && timeText) ageSamples.push(timeText);
     const postedAt =
       ageHours !== null
         ? new Date(Date.now() - ageHours * 3600 * 1000).toISOString()
@@ -329,6 +335,9 @@ function parseLinkedinJobCards(html, query) {
     });
   }
 
+  if (ageFallbacks > 0) {
+    console.log(`  [age] ${query}: ${ageParsed} relative, ${ageFallbacks} fallback | samples: ${JSON.stringify(ageSamples)}`);
+  }
   return items;
 }
 
