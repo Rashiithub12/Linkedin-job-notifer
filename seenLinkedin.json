@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/account-executive-at-jet-hr-4504350024": 1,
     "https://www.linkedin.com/jobs/view/ready-mix-batch-plant-operator-at-vulcan-materials-company-4502974814": 1,
     "https://www.linkedin.com/jobs/view/security-engineer-at-clay-4460989916": 1,
     "https://www.linkedin.com/jobs/view/security-engineer-at-clay-4460992792": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/ai-automation-lead-at-civica-4505410062": 1,
     "https://www.linkedin.com/jobs/view/junior-sea-performance-marketing-w-m-x-at-overlap-gmbh-co-kg-4503515035": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-ai-accelerators-b2b-enterprise-software-product-at-simform-4503565916": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-pharmaceutical-academy-for-global-excellence-4503581242": 1
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-pharmaceutical-academy-for-global-excellence-4503581242": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-olive-infraresorts-pvt-ltd-4503573725": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8725,7 +8725,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 79,
+    "cyclesToday": 80,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
