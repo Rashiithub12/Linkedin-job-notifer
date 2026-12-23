@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-black-duck-4494722552": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-yoma-land-real-estate-developer-4503362387": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-uk-at-cohesity-4465696023": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-zuora-4495818776": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/demand-generation-events-manager-at-volt-4504650156": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-b2b-marketing-technology-associate-manager-growth-marketing-at-doordash-4503568628": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-engineer-at-lattice-4504636639": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-b2b-marketing-technology-associate-manager-growth-marketing-at-doordash-4503565676": 1
+    "https://www.linkedin.com/jobs/view/gtm-engineer-b2b-marketing-technology-associate-manager-growth-marketing-at-doordash-4503565676": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4503569564": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8725,7 +8725,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 62,
+    "cyclesToday": 63,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
