@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-community-engagement-liaison-at-family-care-center-4504126958": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-1-at-linkedin-4480159373": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-linkedin-4495801010": 1,
     "https://www.linkedin.com/jobs/view/manager-marketing-technology-operations-at-icertis-4488054853": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/%e7%9b%92%e9%a9%ac%e8%b6%85%e7%9b%92%e7%ae%97nb-%e7%94%a8%e6%88%b7%e4%ba%a7%e5%93%81%e8%bf%90%e8%90%a5-%e6%80%bb%e9%83%a8-at-%e4%b8%8a%e6%b5%b7%e7%9b%92%e9%a9%ac%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8%e6%99%ae%e9%99%80%e5%88%86%e5%85%ac%e5%8f%b8-4503566352": 1,
     "https://www.linkedin.com/jobs/view/operador-classificador-iii-alta-floresta-mt-at-bunge-4505607891": 1,
     "https://www.linkedin.com/jobs/view/concrete-finisher-4504610400": 1,
-    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-%e5%8f%b0%e8%be%be%e7%94%b5%e5%ad%90%e4%bc%81%e4%b8%9a%e7%ae%a1%e7%90%86-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503558730": 1
+    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-%e5%8f%b0%e8%be%be%e7%94%b5%e5%ad%90%e4%bc%81%e4%b8%9a%e7%ae%a1%e7%90%86-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503558730": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-events-manager-at-volt-4504650156": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8724,7 +8724,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 55,
+    "cyclesToday": 56,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
