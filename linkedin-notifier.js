@@ -872,6 +872,16 @@ async function runCycle() {
   const state = readState();
   state.stats = rollStatsDate(state.stats);
 
+  // The "seen" list permanently suppresses any job that was ever rejected by
+  // a filter. When a filter was wrong (the date-based age check rejected
+  // ~293 jobs per cycle that were actually hours old), those jobs could never
+  // come back. Clearing the list lets the corrected filters re-evaluate
+  // everything. Jobs already alerted on stay protected by sentTitles.
+  if (process.env.RESET_SEEN === "1") {
+    console.log(`Resetting seen list (${Object.keys(state.seen || {}).length} entries)`);
+    state.seen = {};
+  }
+
   console.log(`\n=== Cycle at ${new Date().toISOString()} ===`);
 
   // Fetch LinkedIn Jobs API only (RSS disabled for cleaner remote filtering)
@@ -963,6 +973,19 @@ async function runCycle() {
       continue;
     }
 
+    // Title+company dedup (catches Sr./Senior/Lead variants). Checked before
+    // the remote check so jobs we already alerted on never consume a job-detail
+    // fetch - that budget is small and should go to real candidates.
+    const tk = titleKey(item);
+    if (state.sentTitles[tk]) {
+      if (itemIsRss) {
+        console.log(`RSS title dup skip: "${item.title}"`);
+      }
+      skippedTitle++;
+      state.seen[uk] = 1;
+      continue;
+    }
+
     // Keyword match - RSS items skip this since query already has keywords
     let matched = [];
     if (!itemIsRss) {
@@ -1020,16 +1043,6 @@ async function runCycle() {
       }
     }
 
-    // Title+company dedup (catches Sr./Senior/Lead variants)
-    const tk = titleKey(item);
-    if (state.sentTitles[tk]) {
-      if (itemIsRss) {
-        console.log(`RSS title dup skip: "${item.title}"`);
-      }
-      skippedTitle++;
-      state.seen[uk] = 1;
-      continue;
-    }
 
     // Send alert
     const message = formatMessage(item, matched);
