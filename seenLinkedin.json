@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/monteur-at-plaveka-projectafbouw-4294364600": 1,
     "https://www.linkedin.com/jobs/view/quarry-operative-at-breedon-group-plc-4488133449": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-vc-backed-b2b-saas-startup-%c2%a335-40k-at-jumpstart-4504114264": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-%e2%80%93-school-partnerships-at-kidoralearn-4502573139": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/customer-service-rep-8609-1967-old-moultrie-rd-at-domino-s-4503562238": 1,
     "https://www.linkedin.com/jobs/view/%e5%ae%a0%e7%89%a9%e7%be%8e%e5%ae%b9%e5%8a%a9%e7%90%86-at-%e8%b5%b7%e7%82%b9-4503558876": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-fde-enterprise-team-a256287-at-%e8%b5%9b%e8%88%b5%e6%99%ba%e8%83%bd-4503556739": 1,
-    "https://www.linkedin.com/jobs/view/ai-agent-workflow-%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e7%a6%8f%e5%b7%9e%e5%91%88%e5%85%83%e7%bd%91%e7%bb%9c%e6%8a%80%e6%9c%af%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503565315": 1
+    "https://www.linkedin.com/jobs/view/ai-agent-workflow-%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e7%a6%8f%e5%b7%9e%e5%91%88%e5%85%83%e7%bd%91%e7%bb%9c%e6%8a%80%e6%9c%af%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503565315": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-corporate-connections-llc-4098519044": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8724,7 +8724,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 46,
+    "cyclesToday": 47,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
