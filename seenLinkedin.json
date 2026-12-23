@@ -1486,7 +1486,9 @@
     "https://www.linkedin.com/jobs/view/especialista-de-processos-at-kimberly-clark-4494891823": 1,
     "https://www.linkedin.com/jobs/view/content-creative-associate-at-cassidy-4505992841": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-dutch-fluency-at-stripe-4506100384": 1,
-    "https://www.linkedin.com/jobs/view/community-outreach-specialist-at-upward-health-4506100683": 1
+    "https://www.linkedin.com/jobs/view/community-outreach-specialist-at-upward-health-4506100683": 1,
+    "https://www.linkedin.com/jobs/view/general-labor-at-dowbuilt-4503843494": 1,
+    "https://www.linkedin.com/jobs/view/business-development-associate-at-unnati-peeth-4503832804": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8231,7 +8233,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 184,
+    "cyclesToday": 185,
     "matchedToday": 21,
     "sentToday": 21,
     "lastSummaryDate": ""
