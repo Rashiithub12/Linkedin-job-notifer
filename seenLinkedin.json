@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/laboratory-technician-i-ii-iii-at-raba-kistner-inc-4443980974": 1,
-    "https://www.linkedin.com/jobs/view/trainee-de-qu%c3%admica-o-ingenier%c3%ada-qu%c3%admica-at-ecolab-4504121856": 1,
-    "https://www.linkedin.com/jobs/view/director-product-marketing-management-united-states-at-jumpcloud-4459976144": 1,
-    "https://www.linkedin.com/jobs/view/director-product-marketing-management-united-states-at-jumpcloud-4459956916": 1,
     "https://www.linkedin.com/jobs/view/paid-media-manager-%233702115-at-herd-digital-4504117241": 1,
     "https://www.linkedin.com/jobs/view/paid-media-manager-rsa-at-flight-centre-travel-group-4484953227": 1,
     "https://www.linkedin.com/jobs/view/omnichannel-marketing-manager-retail-at-elanco-4502567858": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/growth-analyst-at-cheffelo-4494121843": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-director-japac-market-strategy-at-workiva-4496279806": 1,
     "https://www.linkedin.com/jobs/view/solutions-product-marketing-manager-at-hitachi-vantara-4496729077": 1,
-    "https://www.linkedin.com/jobs/view/marketing-development-representative-at-zenhr-4504673085": 1
+    "https://www.linkedin.com/jobs/view/marketing-development-representative-at-zenhr-4504673085": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-director-japac-market-strategy-at-workiva-4496286555": 1,
+    "https://www.linkedin.com/jobs/view/junior-market-intelligence-executive-at-marcus-evans-group-4503986229": 1,
+    "https://www.linkedin.com/jobs/view/head-of-growth-at-cblindspot-4505919095": 1,
+    "https://www.linkedin.com/jobs/view/founding-head-of-sales-admissions-k12-at-signal-labs-4503587385": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8726,7 +8726,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 112,
+    "cyclesToday": 113,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
