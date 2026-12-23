@@ -46,6 +46,9 @@ const EXCLUDED_TITLE_PATTERNS = [
   /^\s*chief/i,
   /^\s*sVP\s+/i,
   /^\s*evp\s+/i,
+  // Exclude social/charity outreach - not sales outreach
+  /\bstreet\s+outreach\b/i,
+  /\bcommunity\s+outreach\b/i,
   // Exclude RevOps / Sales Ops roles entirely
   /\brevops\b/i,
   /\brevenue\s+operations?\b/i,
@@ -377,21 +380,31 @@ async function fetchLinkedinJobs() {
   // Pause between requests to avoid tripping LinkedIn's rate limiter.
   const gapMs = Number(process.env.LINKEDIN_REQUEST_GAP_MS || 900) || 900;
 
-  for (const query of JOB_SEARCH_QUERIES) {
-    try {
-      const url =
-        `${LINKEDIN_JOB_SEARCH_BASE}?keywords=${encodeURIComponent(query)}` +
-        `&location=${encodeURIComponent(location)}` +
-        `&${remoteOnly ? "f_WT=2" : ""}&f_TPR=${encodeURIComponent(timePosted)}&sortBy=DD&start=0`;
+  // Each query returns only ~10 results per page. Without paging we keep
+  // re-reading the same top results and miss everything just below the fold.
+  const pages = Math.max(1, Number(process.env.LINKEDIN_PAGES || 3) || 3);
 
-      const html = await getWithRetry(url);
-      const items = parseLinkedinJobCards(html || "", query);
-      allItems.push(...items);
-      console.log(`LinkedIn jobs [${query}]: ${items.length} results`);
-    } catch (err) {
-      console.log(`LinkedIn jobs failed [${query}]: ${err.message}`);
+  for (const query of JOB_SEARCH_QUERIES) {
+    let found = 0;
+    for (let page = 0; page < pages; page++) {
+      try {
+        const url =
+          `${LINKEDIN_JOB_SEARCH_BASE}?keywords=${encodeURIComponent(query)}` +
+          `&location=${encodeURIComponent(location)}` +
+          `&${remoteOnly ? "f_WT=2" : ""}&f_TPR=${encodeURIComponent(timePosted)}` +
+          `&sortBy=DD&start=${page * 10}`;
+
+        const html = await getWithRetry(url);
+        const items = parseLinkedinJobCards(html || "", query);
+        allItems.push(...items);
+        found += items.length;
+      } catch (err) {
+        console.log(`LinkedIn jobs failed [${query} page ${page}]: ${err.message}`);
+        break;
+      }
+      await sleep(gapMs);
     }
-    await sleep(gapMs);
+    console.log(`LinkedIn jobs [${query}]: ${found} results over ${pages} page(s)`);
   }
 
   return allItems;
@@ -516,12 +529,20 @@ const TOOL_KEYWORDS = ["smartlead", "instantly", "apollo.io", "clay.com"];
 // appear in the JOB TITLE. Matching them against the body is far too loose —
 // every software-company description contains phrases like "go to market",
 // which let unrelated engineering roles through.
+// Text used for tool terms. Deliberately excludes company and location, so a
+// job posted BY Apollo.io is not treated as a job ABOUT using Apollo.io.
+function toolText(item) {
+  return normalize(
+    [item.title, item.description, item.content].filter(Boolean).join(" ")
+  );
+}
+
 function matchesKeywords(item, keywords) {
   const title = normalize(item.title || "");
-  const text = jobText(item);
+  const tools = toolText(item);
   return keywords.filter((k) => {
     const re = keywordRegex(k);
-    if (TOOL_KEYWORDS.includes(k)) return re.test(text);
+    if (TOOL_KEYWORDS.includes(k)) return re.test(tools);
     return re.test(title);
   });
 }
@@ -532,21 +553,21 @@ function matchesToolGroup(item, matchedKeywords) {
   // Standalone Clay roles are valid on their own (Alert 3).
   if (matchedKeywords.some((k) => CLAY_ROLE_KEYWORDS.includes(k))) return true;
 
-  const text = jobText(item);
+  const tools = toolText(item);
   const title = normalize(item.title || "");
 
   const hasTool = TOOL_TERMS.some((term) => {
     if (TOOL_TERMS_TITLE_ONLY.includes(term)) {
       return keywordRegex(term).test(title);
     }
-    return keywordRegex(term).test(text);
+    return keywordRegex(term).test(tools);
   });
   if (!hasTool) return true;
 
-  // Function term is matched against the full job text, not just the matched
-  // keywords — "we run outbound sequences" is a hit even if the title says
-  // something else entirely.
-  return TOOL_FUNCTION_TERMS.some((fn) => keywordRegex(fn).test(text));
+  // Function term is matched against the job itself (title + body), not the
+  // company name — "we run outbound sequences" is a hit even if the title
+  // says something else entirely.
+  return TOOL_FUNCTION_TERMS.some((fn) => keywordRegex(fn).test(tools));
 }
 
 function isWithinAge(item, maxAgeHours, source) {
