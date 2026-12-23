@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-emea-at-pebl-4502959571": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-h-f-at-septeo-4504129715": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-rustenburg-at-blacksmith-agency-4504139513": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-m-w-d-at-funke-4502570143": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/truck-dispatcher-at-ig-team-dispatch-services-4503535516": 1,
     "https://www.linkedin.com/jobs/view/compensation-manager-at-apollo-io-4504632418": 1,
     "https://www.linkedin.com/jobs/view/assistant-manager-marketing-singapore-at-link-4492472979": 1,
-    "https://www.linkedin.com/jobs/view/director-of-marketing-operations-analytics-at-intermountain-home-services-4505601668": 1
+    "https://www.linkedin.com/jobs/view/director-of-marketing-operations-analytics-at-intermountain-home-services-4505601668": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-analyst-at-roo-4505608432": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8724,7 +8724,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 18,
+    "cyclesToday": 19,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
