@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-1-at-linkedin-4480159373": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-linkedin-4495801010": 1,
     "https://www.linkedin.com/jobs/view/manager-marketing-technology-operations-at-icertis-4488054853": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-black-duck-4494722552": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/operador-classificador-iii-alta-floresta-mt-at-bunge-4505607891": 1,
     "https://www.linkedin.com/jobs/view/concrete-finisher-4504610400": 1,
     "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-%e5%8f%b0%e8%be%be%e7%94%b5%e5%ad%90%e4%bc%81%e4%b8%9a%e7%ae%a1%e7%90%86-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503558730": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-events-manager-at-volt-4504650156": 1
+    "https://www.linkedin.com/jobs/view/demand-generation-events-manager-at-volt-4504650156": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-b2b-marketing-technology-associate-manager-growth-marketing-at-doordash-4503568628": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8720,13 +8720,14 @@
     "gtm engineer|||riverside": "2026-12-22T16:54:45.356Z",
     "gtm marketing manager - nordics|||withsecure": "2026-12-22T22:36:54.460Z",
     "gtm engineer, customer success|||nooks": "2026-12-22T23:19:34.203Z",
-    "compensation manager|||apollo.io": "2026-12-23T01:06:26.810Z"
+    "compensation manager|||apollo.io": "2026-12-23T01:06:26.810Z",
+    "gtm engineer, b2b marketing technology (associate manager, growth marketing)|||doordash": "2026-12-23T04:46:44.139Z"
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 57,
-    "matchedToday": 1,
-    "sentToday": 1,
+    "cyclesToday": 58,
+    "matchedToday": 2,
+    "sentToday": 2,
     "lastSummaryDate": ""
   }
 }
