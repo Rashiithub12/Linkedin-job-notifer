@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/brand-marketing-executive-at-gmg-4502575944": 1,
-    "https://www.linkedin.com/jobs/view/spronet-network-ambassador-program-snap-at-spronet-4503947874": 1,
-    "https://www.linkedin.com/jobs/view/campus-ambassador-at-vantrel-4504352169": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-ucaas-usa-remote-at-wildix-4504115573": 1,
     "https://www.linkedin.com/jobs/view/laboratory-technician-i-ii-iii-at-raba-kistner-inc-4443980974": 1,
     "https://www.linkedin.com/jobs/view/trainee-de-qu%c3%admica-o-ingenier%c3%ada-qu%c3%admica-at-ecolab-4504121856": 1,
     "https://www.linkedin.com/jobs/view/director-product-marketing-management-united-states-at-jumpcloud-4459976144": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-developer-platform-at-alpaca-4490145049": 1,
     "https://www.linkedin.com/jobs/view/executive-assistant-at-apple-4504643243": 1,
     "https://www.linkedin.com/jobs/view/director-solutions-engineering-emea-at-parloa-4488892123": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a%c2%a0de%c2%a0calidad%c2%a0y%c2%a0medio%c2%a0ambiente-at-clece-s-a-4503801010": 1
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a%c2%a0de%c2%a0calidad%c2%a0y%c2%a0medio%c2%a0ambiente-at-clece-s-a-4503801010": 1,
+    "https://www.linkedin.com/jobs/view/growth-analyst-at-cheffelo-4494121843": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-director-japac-market-strategy-at-workiva-4496279806": 1,
+    "https://www.linkedin.com/jobs/view/solutions-product-marketing-manager-at-hitachi-vantara-4496729077": 1,
+    "https://www.linkedin.com/jobs/view/marketing-development-representative-at-zenhr-4504673085": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8726,7 +8726,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 111,
+    "cyclesToday": 112,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
