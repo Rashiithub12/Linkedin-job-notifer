@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-insurtech-startups-%c2%a335-40k-at-jumpstart-4504113294": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-duetto-4504123321": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-m-w-d-at-funke-4502561437": 1,
     "https://www.linkedin.com/jobs/view/erfaren-geolog-og-pr%c3%b8vebed%c3%b8mmer-til-swecos-nye-laboratorium-i-kolding-at-sweco-4495820830": 1,
     "https://www.linkedin.com/jobs/view/consultant-bodem-at-arcadis-4502589096": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/sales-manager-at-isprout-managed-office-space-4504637998": 1,
     "https://www.linkedin.com/jobs/view/senior-growth-strategy-operations-greater-china-at-binance-4504665052": 1,
     "https://www.linkedin.com/jobs/view/m%c5%82odszy-specjalista-m%c5%82odsza-specjalistka-at-top-100-kancelarii-4504621875": 1,
-    "https://www.linkedin.com/jobs/view/construction-worker-4505906500": 1
+    "https://www.linkedin.com/jobs/view/construction-worker-4505906500": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4504664178": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-csi-4496526645": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8725,7 +8725,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 100,
+    "cyclesToday": 101,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
