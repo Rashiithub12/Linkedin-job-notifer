@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-uk-at-cohesity-4465696023": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-zuora-4495818776": 1,
     "https://www.linkedin.com/jobs/view/operador-a-cuarto-de-control-planta-arizona-at-holcim-guatemala-4488023625": 1,
     "https://www.linkedin.com/jobs/view/creative-operations-lead-at-deloitte-4494639141": 1,
     "https://www.linkedin.com/jobs/view/creative-operations-lead-at-deloitte-4494634322": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/senior-marketing-engineer-at-lattice-4504636639": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-b2b-marketing-technology-associate-manager-growth-marketing-at-doordash-4503565676": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4503569564": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-ss-c-technologies-4505617854": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-ss-c-technologies-4505617854": 1,
+    "https://www.linkedin.com/jobs/view/campaign-executive-omnichannel-at-lnvs-fintech-4504648410": 1,
+    "https://www.linkedin.com/jobs/view/campaign-executive-%e2%80%93-activation-ad-operations-at-mpr-talent-4505623372": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8725,7 +8725,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 66,
+    "cyclesToday": 67,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
