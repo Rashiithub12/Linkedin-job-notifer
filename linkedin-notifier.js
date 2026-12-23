@@ -939,6 +939,7 @@ async function runCycle() {
   let skippedTitlePattern = 0;
   let skippedTitle = 0;
   let skippedRemote = 0;
+  const ageRejectSamples = [];
   // Cap on job-detail fetches per cycle — each one is an extra HTTP request
   // against LinkedIn's rate limiter. Separate budgets so the tool-based
   // searches (which REQUIRE the body) are not starved by remote checks.
@@ -960,6 +961,8 @@ async function runCycle() {
       // Debug: log RSS items that fail age check
       if (itemIsRss) {
         console.log(`RSS age skip: ${(item.title || "").slice(0, 50)} | date: ${item.isoDate || item.pubDate || 'none'}`);
+      } else if (ageRejectSamples.length < 8) {
+        ageRejectSamples.push(`"${item.timeText || 'no-time'}" -> ${item.postedAt || '?'} | ${(item.title || "").slice(0, 34)}`);
       }
       skippedAge++;
       state.seen[uk] = 1;
@@ -1075,6 +1078,9 @@ async function runCycle() {
   state.stats.matchedToday = (state.stats.matchedToday || 0) + sent;
   writeState(state);
 
+  if (ageRejectSamples.length) {
+    console.log(`[age-rejects] ${ageRejectSamples.join(" ;; ")}`);
+  }
   console.log(`Done: sent=${sent}, skipped(seen=${skippedSeen}, keyword=${skippedKeyword}, age=${skippedAge}, country=${skippedCountry}, titlePattern=${skippedTitlePattern}, remote=${skippedRemote}, titleDup=${skippedTitle})`);
 
   await maybeSendDailySummary(state);
