@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-nextenti-tech-private-limited-4502504475": 1,
-    "https://www.linkedin.com/jobs/view/account-executive-at-health-tech-startups-%c2%a360-80k-%2b-commission-at-jumpstart-4503998752": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-carenet-health-4504320786": 1,
     "https://www.linkedin.com/jobs/view/lease-abstraction-analyst-1-day-per-week-in-the-office-at-cushman-wakefield-4461098114": 1,
     "https://www.linkedin.com/jobs/view/senior-scientist-brita-water-filter-r-d-product-development-at-the-clorox-company-4471115695": 1,
     "https://www.linkedin.com/jobs/view/monteur-at-plaveka-projectafbouw-4294364600": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/product-sales-specialist%ef%bc%88%e5%8c%bb%e7%96%97%e6%9c%ba%e5%99%a8%e4%ba%ba%ef%bc%89-at-%e9%83%91%e5%b7%9e%e8%89%be%e5%8a%9b%e6%96%af%e5%ae%b6%e5%ba%ad%e6%9c%8d%e5%8a%a1%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503574198": 1,
     "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98%ef%bc%88%e9%87%8d%e5%ba%86%ef%bc%89-mj003546-at-%e5%b9%bf%e5%b7%9e%e4%b8%87%e5%ad%9a%e5%81%a5%e5%ba%b7%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503559545": 1,
     "https://www.linkedin.com/jobs/view/%e5%8c%ba%e5%9f%9f%e4%ba%a7%e5%93%81%e4%b8%93%e5%91%98-at-%e7%a7%91%e7%9d%bf%e9%a9%b0-%e5%8c%97%e4%ba%ac-%e5%8c%bb%e7%96%97%e7%a7%91%e6%8a%80%e5%8f%91%e5%b1%95%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503564352": 1,
-    "https://www.linkedin.com/jobs/view/packaging%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-%e4%b8%8a%e6%b5%b7-at-%e6%b4%81%e5%88%9b%e8%b4%b8%e6%98%93-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503567443": 1
+    "https://www.linkedin.com/jobs/view/packaging%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-%e4%b8%8a%e6%b5%b7-at-%e6%b4%81%e5%88%9b%e8%b4%b8%e6%98%93-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503567443": 1,
+    "https://www.linkedin.com/jobs/view/%e5%8c%85%e5%90%83%e5%ae%a2%e6%9c%8d%e8%bd%bb%e6%9d%be-at-%e6%b1%9f%e8%8b%8f%e8%bf%88%e6%b3%89%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503572226": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-rep-8609-1967-old-moultrie-rd-at-domino-s-4503562238": 1,
+    "https://www.linkedin.com/jobs/view/%e5%ae%a0%e7%89%a9%e7%be%8e%e5%ae%b9%e5%8a%a9%e7%90%86-at-%e8%b5%b7%e7%82%b9-4503558876": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8724,7 +8724,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 38,
+    "cyclesToday": 39,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
