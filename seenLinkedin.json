@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-swedish-fluency-at-stripe-4495560228": 1,
-    "https://www.linkedin.com/jobs/view/06-business-development-representative-fully-remote-usd-payments-at-voxidea-4504151608": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-international-sales-at-buildesk-4504310571": 1,
     "https://www.linkedin.com/jobs/view/sdr-b2b-outbound-us-market-at-atica-global-4502937296": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-apac-at-pebl-4502968247": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-emea-at-pebl-4502959571": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/community-relations-advisor-at-applied-abc-4504616866": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-in-noida-at-traviyo-4505601213": 1,
     "https://www.linkedin.com/jobs/view/business-analyst-operations-manager-e-commerce-at-peacock-wholesale-io-4503559199": 1,
-    "https://www.linkedin.com/jobs/view/hydrogeologist-at-klohn-crippen-berger-4505493853": 1
+    "https://www.linkedin.com/jobs/view/hydrogeologist-at-klohn-crippen-berger-4505493853": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-produ%c3%a7%c3%a3o-i-jornada-12x36-at-cooperativa-santa-clara-4504617634": 1,
+    "https://www.linkedin.com/jobs/view/truck-dispatcher-at-ig-team-dispatch-services-4503535516": 1,
+    "https://www.linkedin.com/jobs/view/compensation-manager-at-apollo-io-4504632418": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8719,13 +8719,14 @@
     "gtm systems manager|||ironclad": "2026-12-22T16:43:33.703Z",
     "gtm engineer|||riverside": "2026-12-22T16:54:45.356Z",
     "gtm marketing manager - nordics|||withsecure": "2026-12-22T22:36:54.460Z",
-    "gtm engineer, customer success|||nooks": "2026-12-22T23:19:34.203Z"
+    "gtm engineer, customer success|||nooks": "2026-12-22T23:19:34.203Z",
+    "compensation manager|||apollo.io": "2026-12-23T01:06:26.810Z"
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 13,
-    "matchedToday": 0,
-    "sentToday": 0,
+    "cyclesToday": 14,
+    "matchedToday": 1,
+    "sentToday": 1,
     "lastSummaryDate": ""
   }
 }
