@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/analista-de-performance-e-automa%c3%a7%c3%a3o-pleno-franco-da-rocha-sp-at-shopee-4504309255": 1,
-    "https://www.linkedin.com/jobs/view/principal-marketing-operations-ai-agent-systems-at-avalara-4503321394": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-%e2%80%93-gtm-sales-h-f-at-letsignit-4502930825": 1,
     "https://www.linkedin.com/jobs/view/tottus-especialista-crm-automation-y-journeys-at-tottus-4484438710": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-dilitrust-4487796675": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-geograph-consulting-design-4504642816": 1,
     "https://www.linkedin.com/jobs/view/multichannel-marketing-officer-at-save-the-children-international-4505685361": 1,
     "https://www.linkedin.com/jobs/view/campaign-manager-at-lxme-4503573780": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-marketing-engineer-automotive-gan-and-drivers-at-renesas-electronics-4505698272": 1
+    "https://www.linkedin.com/jobs/view/staff-product-marketing-engineer-automotive-gan-and-drivers-at-renesas-electronics-4505698272": 1,
+    "https://www.linkedin.com/jobs/view/paint-at-clayton-4505909056": 1,
+    "https://www.linkedin.com/jobs/view/exteriors-at-clayton-4505908042": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8725,7 +8725,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 90,
+    "cyclesToday": 91,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
