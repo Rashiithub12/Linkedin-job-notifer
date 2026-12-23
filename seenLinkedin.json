@@ -1500,7 +1500,9 @@
     "https://www.linkedin.com/jobs/view/seo-content-executive-at-stark-building-materials-uk-4505968220": 1,
     "https://www.linkedin.com/jobs/view/director-of-enterprise-sales-americas-at-port-io-4487909383": 1,
     "https://www.linkedin.com/jobs/view/laborer-at-dowbuilt-4503850321": 1,
-    "https://www.linkedin.com/jobs/view/ouvrier-du-b%c3%a2timent-at-plaquiste-4506102691": 1
+    "https://www.linkedin.com/jobs/view/ouvrier-du-b%c3%a2timent-at-plaquiste-4506102691": 1,
+    "https://www.linkedin.com/jobs/view/utility-laborer-at-ash-grove-cement-company-4503826536": 1,
+    "https://www.linkedin.com/jobs/view/staff-software-engineer-new-markets-singapore-sea-at-alpaca-4489410572": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8245,7 +8247,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 190,
+    "cyclesToday": 191,
     "matchedToday": 21,
     "sentToday": 21,
     "lastSummaryDate": ""
