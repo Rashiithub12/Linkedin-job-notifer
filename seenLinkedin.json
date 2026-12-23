@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-technology-manager-at-husch-blackwell-4469407019": 1,
     "https://www.linkedin.com/jobs/view/hubspot-and-crm-marketing-specialist-at-comarch-4488171676": 1,
     "https://www.linkedin.com/jobs/view/business-development-rep-bdr-uki-market-at-aircall-4480133752": 1,
     "https://www.linkedin.com/jobs/view/sales-engineer-lombardia-at-endress%2bhauser-group-4487521360": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/floors-at-clayton-4505906782": 1,
     "https://www.linkedin.com/jobs/view/partner-specialist-at-spiagge-it-4503599068": 1,
     "https://www.linkedin.com/jobs/view/go-to-market-engineer-go-to-market-operations-at-acclaim-ai-4504672093": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-at-sierra-4493682020": 1
+    "https://www.linkedin.com/jobs/view/revenue-operations-at-sierra-4493682020": 1,
+    "https://www.linkedin.com/jobs/view/plant-operator-grader-at-jobs-in-council-4503581749": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8726,7 +8726,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 107,
+    "cyclesToday": 108,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
