@@ -275,6 +275,24 @@ function getKeywords() {
 
 // --- LinkedIn Jobs API ---
 
+// LinkedIn's job card gives a DATE (e.g. "2026-12-22") plus a relative age
+// ("15 hours ago"). Parsing the date as midnight made every job from the
+// previous day look up to 48 hours old, so most of them were thrown away by
+// the age filter. The relative text is far more accurate - use it.
+function parseRelativeAgeHours(text) {
+  if (!text) return null;
+  const t = text.toLowerCase();
+  let m;
+  if ((m = t.match(/(\d+)\s*min/))) return parseInt(m[1]) / 60;
+  if ((m = t.match(/(\d+)\s*h(our|rs|r)?\b/))) return parseInt(m[1]);
+  if ((m = t.match(/(\d+)\s*day/))) return parseInt(m[1]) * 24;
+  if ((m = t.match(/(\d+)\s*week/))) return parseInt(m[1]) * 168;
+  if ((m = t.match(/(\d+)\s*month/))) return parseInt(m[1]) * 720;
+  if (/just now|moments? ago|today/.test(t)) return 0;
+  if (/yesterday/.test(t)) return 24;
+  return null;
+}
+
 function parseLinkedinJobCards(html, query) {
   const cards = html.split(/<li(?=\s|>)/i).slice(1);
   const items = [];
@@ -290,13 +308,22 @@ function parseLinkedinJobCards(html, query) {
     const datetime = extractFirst(card, /<time[^>]*datetime="([^"]+)"/i);
     const timeText = extractFirst(card, /<time[^>]*>([\s\S]*?)<\/time>/i);
 
+    // Prefer the relative age ("15 hours ago") over the date-only value.
+    const ageHours = parseRelativeAgeHours(timeText);
+    const postedAt =
+      ageHours !== null
+        ? new Date(Date.now() - ageHours * 3600 * 1000).toISOString()
+        : datetime || new Date().toISOString();
+
     items.push({
       title: title || "LinkedIn Job",
       company: company || "",
       link: href,
       contentSnippet: [company, location, timeText].filter(Boolean).join(" | "),
-      pubDate: datetime || new Date().toISOString(),
-      isoDate: datetime || new Date().toISOString(),
+      pubDate: postedAt,
+      isoDate: postedAt,
+      timeText,
+      postedAt,
       sourceFeed: `linkedin-jobs:${query}`,
       query
     });
@@ -575,7 +602,7 @@ function isWithinAge(item, maxAgeHours, source) {
   const isRss = source && source.startsWith('http');
   if (isRss) return true;
 
-  const raw = item.isoDate || item.pubDate;
+  const raw = item.postedAt || item.isoDate || item.pubDate;
   if (!raw) return true; // allow if no date
   const d = new Date(raw);
   if (isNaN(d.getTime())) return true; // allow if unparseable
