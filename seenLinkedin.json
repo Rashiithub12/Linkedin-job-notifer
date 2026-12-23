@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-bold-brew-coffee-4503375140": 1,
     "https://www.linkedin.com/jobs/view/brand-marketing-executive-at-gmg-4502575944": 1,
     "https://www.linkedin.com/jobs/view/spronet-network-ambassador-program-snap-at-spronet-4503947874": 1,
     "https://www.linkedin.com/jobs/view/campus-ambassador-at-vantrel-4504352169": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/senior-site-reliability-engineer-at-alpaca-4505427259": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-developer-platform-at-alpaca-4490145049": 1,
     "https://www.linkedin.com/jobs/view/executive-assistant-at-apple-4504643243": 1,
-    "https://www.linkedin.com/jobs/view/director-solutions-engineering-emea-at-parloa-4488892123": 1
+    "https://www.linkedin.com/jobs/view/director-solutions-engineering-emea-at-parloa-4488892123": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a%c2%a0de%c2%a0calidad%c2%a0y%c2%a0medio%c2%a0ambiente-at-clece-s-a-4503801010": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8726,7 +8726,7 @@
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 109,
+    "cyclesToday": 110,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
