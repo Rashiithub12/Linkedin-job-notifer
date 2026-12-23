@@ -1448,7 +1448,14 @@
     "https://www.linkedin.com/jobs/view/director-solutions-engineering-emea-at-parloa-4488881746": 1,
     "https://www.linkedin.com/jobs/view/director-of-enterprise-sales-americas-at-port-io-4487904469": 1,
     "https://www.linkedin.com/jobs/view/recruiting-coordinator-dublin-at-openai-4496674836": 1,
-    "https://www.linkedin.com/jobs/view/strategic-alliances-director-france-at-anaplan-4445919852": 1
+    "https://www.linkedin.com/jobs/view/strategic-alliances-director-france-at-anaplan-4445919852": 1,
+    "https://www.linkedin.com/jobs/view/gtm-ops-business-partner-at-mydigitalwork-4506101277": 1,
+    "https://www.linkedin.com/jobs/view/sales-strategy-operations-business-partner-apac-at-stripe-4505996454": 1,
+    "https://www.linkedin.com/jobs/view/technical-operations-engineer-revenue-at-stripe-4506105249": 1,
+    "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-state-street-4491563107": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-southeast-asia-at-stripe-4505986968": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-polish-fluency-at-stripe-4506108119": 1,
+    "https://www.linkedin.com/jobs/view/outbound-lead-senior-sdr-at-amura-marketing-technologies-4505992492": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8187,13 +8194,14 @@
     "strategy & operations - gtm|||savvy": "2026-12-23T16:23:37.033Z",
     "gtm operations specialist|||qdrant": "2026-12-23T16:53:23.463Z",
     "growth operations manager|||genflow": "2026-12-23T16:53:27.075Z",
-    "go-to-market manager, tech & transformation - global tax & legal|||deloitte": "2026-12-23T17:53:02.054Z"
+    "go-to-market manager, tech & transformation - global tax & legal|||deloitte": "2026-12-23T17:53:02.054Z",
+    "gtm ops business partner|||mydigitalwork": "2026-12-23T19:33:56.121Z"
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 175,
-    "matchedToday": 19,
-    "sentToday": 19,
+    "cyclesToday": 176,
+    "matchedToday": 20,
+    "sentToday": 20,
     "lastSummaryDate": ""
   }
 }
