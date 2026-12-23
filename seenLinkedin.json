@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-n8n-4494527925": 1,
-    "https://www.linkedin.com/jobs/view/marketing-engineer-gtm-at-rubrik-4505107943": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-brazil-at-orca-security-4499051735": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4504402369": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-corti-4443576066": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-metroscope-4504067993": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4503160388": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-legal-ai-at-ironclad-4488810029": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-at-aiven-4495024547": 1,
-    "https://www.linkedin.com/jobs/view/campaign-manager-at-searchability%c2%ae-4494474191": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-dentsu-4504084691": 1,
-    "https://www.linkedin.com/jobs/view/campaign-manager-at-bytes-software-services-4494311962": 1,
     "https://www.linkedin.com/jobs/view/paid-marketing-manager-%e2%80%93-automotive-at-facile-it-4496347202": 1,
     "https://www.linkedin.com/jobs/view/media-and-campaigns-manager-at-wagamama-4504038607": 1,
     "https://www.linkedin.com/jobs/view/manager-ignite-marketing-at-ihg-hotels-resorts-4503143180": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/director-de-desarrollo-juvenil-alpha-%24150-000-year-usd-at-alpha-school-4504621209": 1,
     "https://www.linkedin.com/jobs/view/medical-manager-italy-at-aop-health-italia-4505412371": 1,
     "https://www.linkedin.com/jobs/view/engineering-operations-manager-at-iceye-4402248889": 1,
-    "https://www.linkedin.com/jobs/view/account-manager-at-snappy-angle-lda-4504455610": 1
+    "https://www.linkedin.com/jobs/view/account-manager-at-snappy-angle-lda-4504455610": 1,
+    "https://www.linkedin.com/jobs/view/shingles-at-clayton-home-building-group-4505444998": 1,
+    "https://www.linkedin.com/jobs/view/future-opening-helper-drywall-apprentice-at-hole-in-the-wall-drywall-repair-4503564079": 1,
+    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-cast-ai-4505914605": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-specialist-events-at-oracle-4495142738": 1,
+    "https://www.linkedin.com/jobs/view/specialist-sales-taiwan-at-astellas-pharma-4478249296": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-sophos-4504662517": 1,
+    "https://www.linkedin.com/jobs/view/online-growth-marketing-manager-all-genders-at-hellofresh-4497035574": 1,
+    "https://www.linkedin.com/jobs/view/manager-retail-media-performance-marketing-at-kiko-milano-4503522062": 1,
+    "https://www.linkedin.com/jobs/view/b2b-sales-development-representative-at-huzzle-com-4505159845": 1,
+    "https://www.linkedin.com/jobs/view/backend-engineer-junior-mid-level-at-clearscore-4505183659": 1,
+    "https://www.linkedin.com/jobs/view/%e3%80%90%e3%83%aa%e3%83%a2%e3%83%bc%e3%83%88%e5%8f%af%e3%80%91%e9%85%8d%e4%bf%a1%e3%83%90%e3%83%83%e3%82%af%e3%82%a8%e3%83%b3%e3%83%89%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2%ef%bc%88%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e3%83%97%e3%83%a9%e3%83%83%e3%83%88%e3%83%95%e3%82%a9%e3%83%bc%e3%83%a0%ef%bc%89%e2%97%86kddi%e3%82%b0%e3%83%ab%e3%83%bc%e3%83%97-at-doda-%e3%83%87%e3%83%a5%e3%83%bc%e3%83%80-4504566236": 1,
+    "https://www.linkedin.com/jobs/view/gerente-an%c3%a1lisis-de-datos-crm-at-universia-m%c3%a9xico-4501422292": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8725,13 +8725,14 @@
     "go-to-market engineer / go-to-market operations|||acclaim ai": "2026-12-23T08:51:40.319Z",
     "gtm专员-校招|||zpmc": "2026-12-23T09:42:57.170Z",
     "marketing manager - gtm & field enablement|||mobility global": "2026-12-23T09:42:58.739Z",
-    "hiring: gtm engineer - growth & automation|||getsetresumes - india's best resume writers & job search service. 4.8/5 stars": "2026-12-23T09:43:00.364Z"
+    "hiring: gtm engineer - growth & automation|||getsetresumes - india's best resume writers & job search service. 4.8/5 stars": "2026-12-23T09:43:00.364Z",
+    "online growth marketing manager (all genders)|||hellofresh": "2026-12-23T10:03:59.063Z"
   },
   "stats": {
     "date": "2026-12-23",
-    "cyclesToday": 117,
-    "matchedToday": 6,
-    "sentToday": 6,
+    "cyclesToday": 118,
+    "matchedToday": 7,
+    "sentToday": 7,
     "lastSummaryDate": ""
   }
 }
