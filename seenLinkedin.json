@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-immediate-joiner-at-the-team-c-4503175402": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-fresh-graduates-at-hashmicro-4484791245": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-gu-group-galur-unggul-sdn-bhd-4504647647": 1,
-    "https://www.linkedin.com/jobs/view/audience-generation-campaign-execution-marketing-at-the-indian-express-4503193922": 1,
-    "https://www.linkedin.com/jobs/view/crm-executive-at-christchurchcasino-com-4503505651": 1,
     "https://www.linkedin.com/jobs/view/sr-executive-digital-marketing-at-urban-layout-4504647327": 1,
     "https://www.linkedin.com/jobs/view/senior-executive-programmatic-at-dentsu-india-4504444819": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-galaxy-play-4504439677": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-gmi-cloud-4506193301": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-f-m-d-at-fides-by-legalon-4504221138": 1,
     "https://www.linkedin.com/jobs/view/salesforce-system-administrator-at-opengov-inc-4505219010": 1,
-    "https://www.linkedin.com/jobs/view/encargado-a-faena-minera-%e2%80%93-centinela-at-air-products-4506197394": 1
+    "https://www.linkedin.com/jobs/view/encargado-a-faena-minera-%e2%80%93-centinela-at-air-products-4506197394": 1,
+    "https://www.linkedin.com/jobs/view/operario-de-desalacion-at-acciona-4496935419": 1,
+    "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4506196467": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-insperity-4496948715": 1,
+    "https://www.linkedin.com/jobs/view/manager-marketing-operations-strategic-projects-at-manulife-4505217200": 1,
+    "https://www.linkedin.com/jobs/view/head-of-commercial-planning-analytics-at-moveo-source-4505205299": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8766,7 +8766,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 111,
+    "cyclesToday": 112,
     "matchedToday": 21,
     "sentToday": 21,
     "lastSummaryDate": ""
