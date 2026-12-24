@@ -1703,7 +1703,11 @@
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4503852237": 1,
     "https://www.linkedin.com/jobs/view/revops-lead-at-hudu-4506133396": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-bright-light-films-4504956611": 1,
-    "https://www.linkedin.com/jobs/view/online-campaign-executive-at-con-cung-corporation-concung-com-4504964236": 1
+    "https://www.linkedin.com/jobs/view/online-campaign-executive-at-con-cung-corporation-concung-com-4504964236": 1,
+    "https://www.linkedin.com/jobs/view/sales-director-majors-mm-west-at-givecampus-4506127587": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-civil-design-at-boredm-4506129656": 1,
+    "https://www.linkedin.com/jobs/view/growth-operations-senior-analyst-at-didi-4489527585": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-analyst-at-ambient-ai-4506133285": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8445,13 +8449,14 @@
     "go-to-market manager, tech & transformation - global tax & legal|||deloitte": "2026-12-23T17:53:02.054Z",
     "gtm ops business partner|||mydigitalwork": "2026-12-23T19:33:56.121Z",
     "marketing & sales automation specialist|||yuki": "2026-12-23T19:53:38.929Z",
-    "gtm engineer|||sigma": "2026-12-23T22:44:27.366Z"
+    "gtm engineer|||sigma": "2026-12-23T22:44:27.366Z",
+    "growth operations senior analyst|||didi": "2026-12-24T04:53:03.856Z"
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 29,
-    "matchedToday": 0,
-    "sentToday": 0,
+    "cyclesToday": 30,
+    "matchedToday": 1,
+    "sentToday": 1,
     "lastSummaryDate": ""
   }
 }
