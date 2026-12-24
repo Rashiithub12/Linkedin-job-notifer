@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-path-robotics-4505401628": 1,
-    "https://www.linkedin.com/jobs/view/responsable-marketing-acquisition-conversion-at-assurances-mutuelles-de-picardie-amp-4499233472": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-manager-at-infotelecom-4503519842": 1,
-    "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-newforma-4503543498": 1,
-    "https://www.linkedin.com/jobs/view/campaigns-manager-at-tanium-4504619139": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-manager-at-milliporesigma-4487966643": 1,
     "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-student-visionaries-of-the-year-south-bay-at-blood-cancer-united-4505437303": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-at-cfa-institute-4480962383": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-starlife-assurance-4504215617": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-manager-at-haystack-4505207966": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-sunny-cars-4504217117": 1,
-    "https://www.linkedin.com/jobs/view/digital-operations-coordinator-at-air-liquide-4506312447": 1
+    "https://www.linkedin.com/jobs/view/digital-operations-coordinator-at-air-liquide-4506312447": 1,
+    "https://www.linkedin.com/jobs/view/go-to-market-gtm-growth-manager-at-trsb-inc-4485118250": 1,
+    "https://www.linkedin.com/jobs/view/community-relations-specialist-hybrid-at-wm-4506101737": 1,
+    "https://www.linkedin.com/jobs/view/field-sales-community-liaison-at-everly-talent-4506179801": 1,
+    "https://www.linkedin.com/jobs/view/community-health-worker-san-antonio-heart-and-mind-study-sahms-at-ut-health-san-antonio-4487491808": 1,
+    "https://www.linkedin.com/jobs/view/cu-sales%e3%82%b3%e3%83%b3%e3%82%b5%e3%83%ab%e3%82%bf%e3%83%b3%e3%83%88%ef%bc%88sfa%e9%a0%98%e5%9f%9f%e3%80%81%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e5%8c%96%e8%b6%85%e4%b8%8a%e6%b5%81%e5%b7%a5%e7%a8%8b%e9%a0%98%e5%9f%9f%ef%bc%8fsc%e3%82%af%e3%83%a9%e3%82%b9%ef%bc%89-at-kpmg%e3%82%b8%e3%83%a3%e3%83%91%e3%83%b3%ef%bc%8fkpmg-japan-4498147227": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 144,
+    "cyclesToday": 145,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
