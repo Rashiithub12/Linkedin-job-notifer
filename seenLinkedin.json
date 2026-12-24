@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-kimchi-4505914549": 1,
-    "https://www.linkedin.com/jobs/view/senior-solutions-architect-deployment-readiness-engineering-dsx-os-at-nvidia-4504651432": 1,
-    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-cast-ai-4505902939": 1,
-    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-kimchi-4505910856": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-application-engineer-automotive-mosfet-f-m-div-at-infineon-technologies-4505189199": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-specialist-at-sis-pitches-4504439637": 1,
-    "https://www.linkedin.com/jobs/view/applications-engineer-fpga-prototyping-at-siemens-eda-siemens-digital-industries-software-4504643629": 1,
-    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-cast-ai-4505914606": 1,
-    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-kimchi-4505912853": 1,
-    "https://www.linkedin.com/jobs/view/principal-engineer-marketing-at-microchip-technology-inc-4489183435": 1,
-    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-cast-ai-4505914605": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-growth-plg-at-lemlist-4489133862": 1,
     "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-kimchi-4505924078": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-tessera-labs-4416186909": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/enterprise-product-gtm-specialist-at-celcomdigi-4481525699": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489636347": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-intrepid-asia-4489920638": 1,
-    "https://www.linkedin.com/jobs/view/associate-sales-development-specialist-at-zscaler-4506153898": 1
+    "https://www.linkedin.com/jobs/view/associate-sales-development-specialist-at-zscaler-4506153898": 1,
+    "https://www.linkedin.com/jobs/view/bim-specialist-at-mckim-creed-inc-4489672178": 1,
+    "https://www.linkedin.com/jobs/view/waterbouwkundig-expert-natte-kunstwerken-at-haskoning-4478684206": 1,
+    "https://www.linkedin.com/jobs/view/senior-engineering-technologist-at-ducks-unlimited-canada-4497666899": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-mid-market-at-vanta-4488624475": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-commercial-enterprise-sydney-aus-at-1password-4490054300": 1,
+    "https://www.linkedin.com/jobs/view/marketing-events-specialist-at-yuja-4506188150": 1,
+    "https://www.linkedin.com/jobs/view/automated-marketing-orchestrator-at-indegene-4504992894": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-lead-generation-executive-at-curingbusy-4506191126": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-%e2%80%93-grands-comptes-f-h-x-at-kbrw-4489606310": 1,
+    "https://www.linkedin.com/jobs/view/ai-ops-at-introw-4503844345": 1,
+    "https://www.linkedin.com/jobs/view/customer-support-executive-1%2b-yrs-hyderabad-at-innova-esi-4506149107": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8761,7 +8761,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 94,
+    "cyclesToday": 95,
     "matchedToday": 16,
     "sentToday": 16,
     "lastSummaryDate": ""
