@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gtm-engineer-london-at-granola-4504481636": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-vega-4504456873": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-greenway-health-4444974339": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-n8n-4494549069": 1,
-    "https://www.linkedin.com/jobs/view/go-to-market-engineer-go-to-market-operations-at-acclaim-ai-4504672093": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-n8n-4494539402": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-product-marketer-at-dawlat-4503538319": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-engineer-at-lattice-4504636639": 1,
     "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-marketing-at-wrike-4505917511": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-gtm-engineering-at-mattermost-4503184977": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-at-hadean-4491319062": 1,
     "https://www.linkedin.com/jobs/view/professional-services-engineer-at-allot-4470813852": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-event-at-crimson-education-4471328676": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2b-ai-remote-latin-america-at-fullstack-4482184415": 1
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2b-ai-remote-latin-america-at-fullstack-4482184415": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-engineer-at-hitachi-energy-4445390873": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-manager-automation-all-genders-at-gamma-4471761144": 1,
+    "https://www.linkedin.com/jobs/view/revenue-marketing-manager-base44-at-base44-4506171962": 1,
+    "https://www.linkedin.com/jobs/view/manager-marketing-operations-strategy-systems-at-clear-channel-outdoor-4504936643": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-operations-manager-at-crane-1-services-4506122434": 1,
+    "https://www.linkedin.com/jobs/view/senior-demand-campaign-manager-at-risk-ledger-4496951313": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-lawvu-4496690510": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8760,7 +8760,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 90,
+    "cyclesToday": 91,
     "matchedToday": 15,
     "sentToday": 15,
     "lastSummaryDate": ""
