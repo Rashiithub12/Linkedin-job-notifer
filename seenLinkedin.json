@@ -1847,7 +1847,15 @@
     "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-apac-kimchi-at-cast-ai-4505960254": 1,
     "https://www.linkedin.com/jobs/view/senior-gtm-specialist-philippines-at-ecloudvalley-digital-technology-4504980576": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504988142": 1,
-    "https://www.linkedin.com/jobs/view/growth-specialist-at-hevo-data-4504209003": 1
+    "https://www.linkedin.com/jobs/view/growth-specialist-at-hevo-data-4504209003": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4505959900": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-field-nation-4506155627": 1,
+    "https://www.linkedin.com/jobs/view/sales-enablement-operations-manager-at-impetus-executive-4504988223": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-digital-portfolio-at-intuitive-4497872796": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-multi-channel-at-marsh-4489993295": 1,
+    "https://www.linkedin.com/jobs/view/domestic-marketing-executive-at-universal-music-group-4489925518": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-yonyou-singapore-4504976749": 1,
+    "https://www.linkedin.com/jobs/view/marketing-transformation-and-operations-manager-at-geico-4496964508": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8600,7 +8608,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 60,
+    "cyclesToday": 61,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
