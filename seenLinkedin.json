@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sp%c3%a9cialiste-marketing-b2b-%e2%80%93-r%c3%a9seau-d%e2%80%99installateurs-chauffage-at-daikin-belux-4503503953": 1,
-    "https://www.linkedin.com/jobs/view/brand-specialist-data-center-at-allnet-italia-4505197717": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-specialist-events-at-oracle-4495142738": 1,
-    "https://www.linkedin.com/jobs/view/b2b-marketing-specialist-%e2%80%93-installateursnetwerk-verwarming-at-daikin-belux-4503518489": 1,
-    "https://www.linkedin.com/jobs/view/specialist-sales-taiwan-at-astellas-pharma-4478249296": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504645112": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-specialist-biopharma-at-jove-4504660447": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-abb-4501371907": 1,
     "https://www.linkedin.com/jobs/view/marketing-lead-visionedge-at-wipro-4505408261": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-shopback-4466911011": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-digital-performance-lottery-at-the-princess-margaret-cancer-foundation-4506182636": 1,
     "https://www.linkedin.com/jobs/view/technical-staff-member-%e2%80%93-quality-engineering-remote-at-crewlia-4504982099": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-onchain-architect-multimodal-clearing-at-alpaca-4497826551": 1
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-onchain-architect-multimodal-clearing-at-alpaca-4497826551": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-de-mixer-guayaquil-at-holcim-ecuador-4455923337": 1,
+    "https://www.linkedin.com/jobs/view/it-security-operations-manager-at-clearstory-4423951585": 1,
+    "https://www.linkedin.com/jobs/view/senior-program-manager-cx-trust-at-preply-4497132561": 1,
+    "https://www.linkedin.com/jobs/view/engineering-manager-at-preply-4435471775": 1,
+    "https://www.linkedin.com/jobs/view/cto-operations-engineer-at-wiz-a-google-company-4406757501": 1,
+    "https://www.linkedin.com/jobs/view/director-marketing-operations-at-diversified-4497855313": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8762,7 +8762,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 97,
+    "cyclesToday": 98,
     "matchedToday": 17,
     "sentToday": 17,
     "lastSummaryDate": ""
