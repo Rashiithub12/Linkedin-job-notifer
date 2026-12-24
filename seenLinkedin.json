@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/scientist-at-kleinschmidt-associates-4505452392": 1,
-    "https://www.linkedin.com/jobs/view/geotechnical-engineer-senior-level-at-kleinschmidt-associates-4503341494": 1,
-    "https://www.linkedin.com/jobs/view/senior-environmental-consultant-at-slr-consulting-4504635496": 1,
-    "https://www.linkedin.com/jobs/view/executive-senior-executive-%e2%80%93-industrial-engineering-4505911825": 1,
-    "https://www.linkedin.com/jobs/view/erfaren-specialist-eller-projektleder-inden-for-vand-og-klimatilpasning-at-cowi-4496248016": 1,
-    "https://www.linkedin.com/jobs/view/intermediate-hydrologist-at-slr-consulting-4496224353": 1,
-    "https://www.linkedin.com/jobs/view/consultor-t%c3%a9cnico-at-cl%c3%adnica-celebramente-4503506399": 1,
-    "https://www.linkedin.com/jobs/view/property-specialist-at-collas-crill-4498604123": 1,
     "https://www.linkedin.com/jobs/view/enterprise-operations-analyst-remote-at-crewlia-4505656366": 1,
     "https://www.linkedin.com/jobs/view/lead-digital-construction-coordinator-at-collen-construction-4505424419": 1,
     "https://www.linkedin.com/jobs/view/research-innovation-engineer-at-crosslinked-4504617823": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-from-hospitality-industry-at-beyond-border-consultants-4504984873": 1,
     "https://www.linkedin.com/jobs/view/digital-performance-executive-at-re-act-4506167245": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-and-ai-automation-executive-at-ocl-services-4503898675": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-ii-at-uber-4489927355": 1
+    "https://www.linkedin.com/jobs/view/software-engineer-ii-at-uber-4489927355": 1,
+    "https://www.linkedin.com/jobs/view/experienced-devops-specialist-at-dalux-4346787624": 1,
+    "https://www.linkedin.com/jobs/view/senior-terrain-soils-specialist-%e2%80%93-terrestrial-ecosystem-mapping-tem-at-slr-consulting-4480721045": 1,
+    "https://www.linkedin.com/jobs/view/construction-laborer-at-lehmann-pools-spas-4506173398": 1,
+    "https://www.linkedin.com/jobs/view/director-of-engineering-internal-platforms-remote-at-crewlia-4506178135": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-quick-commerce-at-id-fresh-food-4504999122": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-digital-health-m-w-x-at-opta-data-4488210262": 1,
+    "https://www.linkedin.com/jobs/view/lead-data-analyst-banking-finance-at-smartedge-solutions-4504994467": 1,
+    "https://www.linkedin.com/jobs/view/manager-country-operations-narrow-at-apl-logistics-4506180213": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8759,7 +8759,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 80,
+    "cyclesToday": 81,
     "matchedToday": 14,
     "sentToday": 14,
     "lastSummaryDate": ""
