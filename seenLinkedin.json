@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/solutions-engineer-delivery-at-hightouch-4480851884": 1,
-    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-%e2%80%93-automotive-electrification-at-onsemi-4424809967": 1,
-    "https://www.linkedin.com/jobs/view/alliances-field-engineer-at-canonical-4286645585": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-%e2%80%93-quantum-applications-%e2%80%93-bio-life-sciences-at-archer-materials-limited-4503566546": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-new-amsterdam-technology-business-ventures-4505436560": 1,
     "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-kimchi-4505914549": 1,
     "https://www.linkedin.com/jobs/view/senior-solutions-architect-deployment-readiness-engineering-dsx-os-at-nvidia-4504651432": 1,
     "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-europe-kimchi-at-cast-ai-4505902939": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-panache-immigration-and-education-consultant-pvt-ltd-4504996639": 1,
     "https://www.linkedin.com/jobs/view/brand-marketing-executive-at-pentagon-group-4506183519": 1,
     "https://www.linkedin.com/jobs/view/marketing-associate-for-offline-campaigns-english-speaker-at-fever-4462521687": 1,
-    "https://www.linkedin.com/jobs/view/repr%c3%a9sentant-e-en-d%c3%a9veloppement-des-ventes-prospection-entrantes-at-maintainx-4444396989": 1
+    "https://www.linkedin.com/jobs/view/repr%c3%a9sentant-e-en-d%c3%a9veloppement-des-ventes-prospection-entrantes-at-maintainx-4444396989": 1,
+    "https://www.linkedin.com/jobs/view/director-of-sem-at-preply-4407397323": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-product-gtm-specialist-at-celcomdigi-4481525699": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489636347": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-intrepid-asia-4489920638": 1,
+    "https://www.linkedin.com/jobs/view/associate-sales-development-specialist-at-zscaler-4506153898": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8756,13 +8756,14 @@
     "especialista gtm|||sankhya": "2026-12-24T12:22:48.174Z",
     "manager, finance & strategy - go-to-market|||apollo.io": "2026-12-24T12:22:49.842Z",
     "growth marketing manager|||pine labs": "2026-12-24T12:53:43.806Z",
-    "gtm strategy & ops, senior manager|||vertice": "2026-12-24T14:34:26.031Z"
+    "gtm strategy & ops, senior manager|||vertice": "2026-12-24T14:34:26.031Z",
+    "enterprise product gtm specialist|||celcomdigi": "2026-12-24T15:33:57.580Z"
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 93,
-    "matchedToday": 15,
-    "sentToday": 15,
+    "cyclesToday": 94,
+    "matchedToday": 16,
+    "sentToday": 16,
     "lastSummaryDate": ""
   }
 }
