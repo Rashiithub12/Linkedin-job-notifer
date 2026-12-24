@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-automation-digital-specialist-b2b-at-fi-group-4492625296": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-anaplan-4496716038": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-anaplan-4496597768": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-openprise-4496367428": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-n8n-4494536681": 1,
-    "https://www.linkedin.com/jobs/view/ai-automation-engineer-revenue-operations-at-motus-4496537166": 1,
-    "https://www.linkedin.com/jobs/view/gtm-systems-senior-manager-at-tenzai-4504460270": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-at-sierra-4493682020": 1,
     "https://www.linkedin.com/jobs/view/revenue-strategy-and-operations-anz-at-anthropic-4487931090": 1,
     "https://www.linkedin.com/jobs/view/revops-manager-at-ryft-4486862118": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/inside-sales-representative-at-openspace-4489013490": 1,
     "https://www.linkedin.com/jobs/view/forward-deployment-engineer-at-applaudo-4505970140": 1,
     "https://www.linkedin.com/jobs/view/service-manager-at-118-118-money-4505205366": 1,
-    "https://www.linkedin.com/jobs/view/marketing-go-to-market-manager-m-w-d-%e2%80%93-agentic-ai-saas-software-at-coduct-solutions-gmbh-4504211730": 1
+    "https://www.linkedin.com/jobs/view/marketing-go-to-market-manager-m-w-d-%e2%80%93-agentic-ai-saas-software-at-coduct-solutions-gmbh-4504211730": 1,
+    "https://www.linkedin.com/jobs/view/process-specialist-lab-at-city-of-calgary-4505205456": 1,
+    "https://www.linkedin.com/jobs/view/model-training-infrastructure-engineer-remote-at-crewlia-4506168559": 1,
+    "https://www.linkedin.com/jobs/view/sr-technical-marketing-engineer-cdss-at-palo-alto-networks-4487837975": 1,
+    "https://www.linkedin.com/jobs/view/sr-manager-gtm-software-firewalls-at-palo-alto-networks-4486209047": 1,
+    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4506180931": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-wiz-a-google-company-4495452586": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-austin-tx-at-elastic-4473029444": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8763,7 +8763,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 100,
+    "cyclesToday": 101,
     "matchedToday": 18,
     "sentToday": 18,
     "lastSummaryDate": ""
