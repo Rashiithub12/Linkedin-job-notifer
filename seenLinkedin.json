@@ -1944,7 +1944,14 @@
     "https://www.linkedin.com/jobs/view/head-of-gtm-enablement-at-pendo-io-4497859878": 1,
     "https://www.linkedin.com/jobs/view/executive-cards-marketing-strategy-at-maybank-4506156852": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-doctify-4395432842": 1,
-    "https://www.linkedin.com/jobs/view/go-engineer-at-muzz-4504976920": 1
+    "https://www.linkedin.com/jobs/view/go-engineer-at-muzz-4504976920": 1,
+    "https://www.linkedin.com/jobs/view/principal-technical-marketing-engineer-at-zscaler-4473010141": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-just-appraised-4495427683": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representatives-sdr-%e2%80%93-t%c3%a9l%c3%a9vendeurs-seniors-btoc-at-eurocrm-mauritius-4502088073": 1,
+    "https://www.linkedin.com/jobs/view/community-health-worker-outreach-recruitment-and-engagement-core-orec-at-ut-health-san-antonio-4487490906": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-just-appraised-4495444028": 1,
+    "https://www.linkedin.com/jobs/view/lead-sdet-ai-at-highlevel-4487473521": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-onchain-architect-multimodal-clearing-at-alpaca-4497817683": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8693,13 +8700,15 @@
     "ai & growth automation engineer|||logicspice consultancy private ltd.": "2026-12-24T07:23:07.055Z",
     "growth marketing manager|||plancare": "2026-12-24T08:34:11.832Z",
     "program manager, cloud ai gtm programs|||google": "2026-12-24T08:53:58.231Z",
-    "gtm specialist (philippines)|||ecloudvalley digital technology": "2026-12-24T09:53:34.008Z"
+    "gtm specialist (philippines)|||ecloudvalley digital technology": "2026-12-24T09:53:34.008Z",
+    "gtm engineer|||just appraised": "2026-12-24T11:33:35.913Z",
+    "software engineer (onchain architect) - multimodal clearing|||alpaca": "2026-12-24T11:33:37.874Z"
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 69,
-    "matchedToday": 7,
-    "sentToday": 7,
+    "cyclesToday": 70,
+    "matchedToday": 9,
+    "sentToday": 9,
     "lastSummaryDate": ""
   }
 }
