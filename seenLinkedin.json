@@ -1,20 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-marketing-specialist-biopharma-at-jove-4504660447": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-abb-4501371907": 1,
-    "https://www.linkedin.com/jobs/view/marketing-lead-visionedge-at-wipro-4505408261": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-specialist-biopharma-at-jove-4504670145": 1,
-    "https://www.linkedin.com/jobs/view/preconstruction-sales-specialist-at-autodesk-4497285801": 1,
-    "https://www.linkedin.com/jobs/view/el-product-marketing-specialist-at-abb-4505614822": 1,
-    "https://www.linkedin.com/jobs/view/business-development-specialist-w-m-d-service-at-atlas-copco-group-4504476575": 1,
-    "https://www.linkedin.com/jobs/view/specialist-sales-taiwan-at-astellas-pharma-4487889487": 1,
-    "https://www.linkedin.com/jobs/view/business-development-specialist-w-m-d-service-at-atlas-copco-group-4504491149": 1,
-    "https://www.linkedin.com/jobs/view/business-development-specialist-4504605211": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-revenue-operations-ai-gtm-at-bolt-4495981853": 1,
-    "https://www.linkedin.com/jobs/view/manager-marketing-operations-at-aiven-4484956400": 1,
-    "https://www.linkedin.com/jobs/view/growth-ops-marketer-at-pennylane-4496517012": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-revenue-operations-ai-gtm-at-bolt-4495994292": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-automation-specialist-at-digitanimal-4503523391": 1,
     "https://www.linkedin.com/jobs/view/associate-hubspot-engineer-at-helion-b2b-4505461972": 1,
     "https://www.linkedin.com/jobs/view/crm-marketing-automation-manager-w-m-d-vollzeit-saas-wien-hybrid-at-swat-io-4505467512": 1,
     "https://www.linkedin.com/jobs/view/ai-automation-lead-at-civica-4505410062": 1,
@@ -1999,7 +1984,22 @@
     "https://www.linkedin.com/jobs/view/senior-program-manager-cx-trust-at-preply-4497132561": 1,
     "https://www.linkedin.com/jobs/view/engineering-manager-at-preply-4435471775": 1,
     "https://www.linkedin.com/jobs/view/cto-operations-engineer-at-wiz-a-google-company-4406757501": 1,
-    "https://www.linkedin.com/jobs/view/director-marketing-operations-at-diversified-4497855313": 1
+    "https://www.linkedin.com/jobs/view/director-marketing-operations-at-diversified-4497855313": 1,
+    "https://www.linkedin.com/jobs/view/field-application-scientist-netherlands-at-picarro-4482024561": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-manager-data-products-at-preply-4489005618": 1,
+    "https://www.linkedin.com/jobs/view/senior-data-analyst-b2b-at-preply-4387132001": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-manager-data-products-at-preply-4489000995": 1,
+    "https://www.linkedin.com/jobs/view/engineering-manager-at-preply-4454761476": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504220448": 1,
+    "https://www.linkedin.com/jobs/view/senior-data-engineer-at-destination-pet-llc-4506173434": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-at-overstory-4503875959": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-bdr-u-s-market-at-imagino-4504996100": 1,
+    "https://www.linkedin.com/jobs/view/regional-marketing-manager-at-workato-4489950337": 1,
+    "https://www.linkedin.com/jobs/view/manager-revenue-operations-new-business-emea-at-lightspeed-commerce-4495429610": 1,
+    "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-finance-at-smartedge-solutions-4504985292": 1,
+    "https://www.linkedin.com/jobs/view/responsable-d-%c3%a9quipe-centre-d-appels-h-f-at-cloudheight-solutions-4504928338": 1,
+    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4503892744": 1,
+    "https://www.linkedin.com/jobs/view/sales-assistant-at-inditex-4504911089": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8762,7 +8762,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 98,
+    "cyclesToday": 99,
     "matchedToday": 17,
     "sentToday": 17,
     "lastSummaryDate": ""
