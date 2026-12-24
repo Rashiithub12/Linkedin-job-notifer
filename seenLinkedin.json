@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/t%c3%b8mrer-4503527239": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-i-at-jobbol-4505482234": 1,
     "https://www.linkedin.com/jobs/view/paint-at-clayton-home-building-group-4504635220": 1,
     "https://www.linkedin.com/jobs/view/exteriors-at-clayton-home-building-group-4505441967": 1,
     "https://www.linkedin.com/jobs/view/exteriors-at-clayton-home-building-group-4505439966": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-commercial-at-ramp-4481769774": 1,
     "https://www.linkedin.com/jobs/view/lead-gtm-engineer-at-salescaptain-4506180596": 1,
     "https://www.linkedin.com/jobs/view/associate-director-%e2%80%93-technical-business-analyst-at-apollo-global-management-inc-4471721062": 1,
-    "https://www.linkedin.com/jobs/view/technical-solutions-engineer-%e2%80%93-korea-region-based-in-taipei-at-appier-4498145378": 1
+    "https://www.linkedin.com/jobs/view/technical-solutions-engineer-%e2%80%93-korea-region-based-in-taipei-at-appier-4498145378": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-at-pinecone-4488066606": 1,
+    "https://www.linkedin.com/jobs/view/lead-%e2%80%93-business-operations-global-oncology-at-glenmark-pharmaceuticals-4406166916": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8759,7 +8759,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 85,
+    "cyclesToday": 86,
     "matchedToday": 14,
     "sentToday": 14,
     "lastSummaryDate": ""
