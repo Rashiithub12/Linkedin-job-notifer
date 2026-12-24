@@ -1970,7 +1970,11 @@
     "https://www.linkedin.com/jobs/view/lead-qualification-representative-at-royal-york-property-management-4478932806": 1,
     "https://www.linkedin.com/jobs/view/electronics-business-unit-director-at-leader-investment-group-lig-4504983647": 1,
     "https://www.linkedin.com/jobs/view/front-office-medewerk-st-er-at-stayokay-4504688670": 1,
-    "https://www.linkedin.com/jobs/view/project-manager-india-at-alpaca-4497817301": 1
+    "https://www.linkedin.com/jobs/view/project-manager-india-at-alpaca-4497817301": 1,
+    "https://www.linkedin.com/jobs/view/member-of-technical-staff-infrastructure-remote-at-crewlia-4504973329": 1,
+    "https://www.linkedin.com/jobs/view/director-of-engineering-internal-platforms-remote-at-crewlia-4506173217": 1,
+    "https://www.linkedin.com/jobs/view/%e4%ba%a7%e5%93%81gtm%e4%b8%93%e5%91%98-at-tcl-online-services-incorporated-4506171128": 1,
+    "https://www.linkedin.com/jobs/view/programmatic-manager-at-zealous-agency-4486890210": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8721,13 +8725,14 @@
     "program manager, cloud ai gtm programs|||google": "2026-12-24T08:53:58.231Z",
     "gtm specialist (philippines)|||ecloudvalley digital technology": "2026-12-24T09:53:34.008Z",
     "gtm engineer|||just appraised": "2026-12-24T11:33:35.913Z",
-    "software engineer (onchain architect) - multimodal clearing|||alpaca": "2026-12-24T11:33:37.874Z"
+    "software engineer (onchain architect) - multimodal clearing|||alpaca": "2026-12-24T11:33:37.874Z",
+    "产品gtm专员|||tcl.online services incorporated": "2026-12-24T11:53:33.657Z"
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 71,
-    "matchedToday": 9,
-    "sentToday": 9,
+    "cyclesToday": 72,
+    "matchedToday": 10,
+    "sentToday": 10,
     "lastSummaryDate": ""
   }
 }
