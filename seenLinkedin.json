@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-trabajo-remoto-ref%23313575-at-bairesdev-4505491643": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-fde-enterprise-team-a256287-at-%e8%b5%9b%e8%88%b5%e6%99%ba%e8%83%bd-4503556739": 1,
-    "https://www.linkedin.com/jobs/view/backend-engineer-go-remote-work-at-bairesdev-4504475088": 1,
-    "https://www.linkedin.com/jobs/view/ai-agent-workflow-%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e7%a6%8f%e5%b7%9e%e5%91%88%e5%85%83%e7%bd%91%e7%bb%9c%e6%8a%80%e6%9c%af%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503565315": 1,
     "https://www.linkedin.com/jobs/view/graduate-engineer-telecommunications-at-downer-4505475598": 1,
     "https://www.linkedin.com/jobs/view/ai-agent-engineer-remote-quito-at-blacksmith-agency-4505438578": 1,
     "https://www.linkedin.com/jobs/view/ai-engineer-remote-cusco-at-blacksmith-agency-4505449199": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-london-at-solace-4490004863": 1,
     "https://www.linkedin.com/jobs/view/%e3%80%90%e3%83%a1%e3%83%87%e3%82%a3%e3%82%a2%ef%bc%86ip%e4%ba%8b%e6%a5%ad%e9%83%a8%e3%80%91%e3%83%90%e3%83%83%e3%82%af%e3%82%a8%e3%83%b3%e3%83%89%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2-0%e2%86%921%e3%81%ae%e6%96%b0%e8%a6%8ffintech%e4%ba%8b%e6%a5%ad%e3%82%92%e8%a8%ad%e8%a8%88%e3%81%8b%e3%82%89%e6%94%af%e3%81%88%e3%82%8b-at-cyberagent-inc-4506171633": 1,
     "https://www.linkedin.com/jobs/view/senior-demand-generation-manager-at-modulr-4487817189": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-gera%c3%a7%c3%a3o-de-leads-pleno-2-vagas-at-jobgether-4504947721": 1
+    "https://www.linkedin.com/jobs/view/analista-de-gera%c3%a7%c3%a3o-de-leads-pleno-2-vagas-at-jobgether-4504947721": 1,
+    "https://www.linkedin.com/jobs/view/ai-revenue-operations-manager-m-w-d-at-vamo-4504238077": 1,
+    "https://www.linkedin.com/jobs/view/director-marketing-operations-at-avetta-4504238083": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-haystack-4505209822": 1,
+    "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-qad-4506313264": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 134,
+    "cyclesToday": 135,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
