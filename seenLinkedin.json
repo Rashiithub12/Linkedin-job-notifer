@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/materials-domain-specialist-%e2%80%93-specialty-chemical-synthesis-knowledge-architect-at-patsnap-4494338399": 1,
-    "https://www.linkedin.com/jobs/view/junior-chemist-%e2%80%93-polymer-resinous-flooring-systems-at-crosslinked-4504619818": 1,
-    "https://www.linkedin.com/jobs/view/ingenieros-as-de-aplicaci%c3%b3n-at-nalco-water-an-ecolab-company-4398325537": 1,
-    "https://www.linkedin.com/jobs/view/%e6%8a%80%e6%9c%af%e6%9c%8d%e5%8a%a1%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e7%89%9b%e7%9a%ae%e9%9d%a9%e6%96%b9%e5%90%91%ef%bc%89-at-%e7%a7%91%e5%87%af%e7%b2%be%e7%bb%86%e5%8c%96%e5%b7%a5-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503555973": 1,
-    "https://www.linkedin.com/jobs/view/expression-of-interest-environmental-scientists-engineers-contaminated-land-at-stantec-4505487203": 1,
-    "https://www.linkedin.com/jobs/view/medior-senior-adviseur-geohydrologie-at-stantec-4505426167": 1,
-    "https://www.linkedin.com/jobs/view/construction-laborer-installer-morristown-tn-at-clayton-4505439742": 1,
-    "https://www.linkedin.com/jobs/view/construction-laborer-installer-morristown-tn-at-clayton-home-building-group-4505446758": 1,
-    "https://www.linkedin.com/jobs/view/concrete-finisher-4504610400": 1,
-    "https://www.linkedin.com/jobs/view/paint-at-clayton-4505909056": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4505416611": 1,
     "https://www.linkedin.com/jobs/view/exteriors-at-clayton-4505920089": 1,
     "https://www.linkedin.com/jobs/view/exteriors-at-clayton-4505908042": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/gtm-engineer-revenue-operations-at-fullstory-4495450561": 1,
     "https://www.linkedin.com/jobs/view/solutions-architect-at-gitlab-4497878421": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-quickstor-4506175732": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-executive-at-ethoscorp-4504215214": 1
+    "https://www.linkedin.com/jobs/view/lead-generation-executive-at-ethoscorp-4504215214": 1,
+    "https://www.linkedin.com/jobs/view/customer-success-consultant-r-d-experience-preferred-at-clarivate-4490094668": 1,
+    "https://www.linkedin.com/jobs/view/consultor-de-inteligencia-artificial-at-cambra-de-comer%c3%a7-de-barcelona-4505207007": 1,
+    "https://www.linkedin.com/jobs/view/staff-solutions-engineer-hashicorp-at-ibm-4488231694": 1,
+    "https://www.linkedin.com/jobs/view/lead-gtm-engineer-at-salescaptain-4506184393": 1,
+    "https://www.linkedin.com/jobs/view/lead-gtm-engineer-at-salescaptain-4506171851": 1,
+    "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-community-first-credit-union-4504993632": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-prophix-4496919392": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-consultant-at-microsourcing-4490087377": 1,
+    "https://www.linkedin.com/jobs/view/senior-applications-engineer-gtm-systems-at-hackerone-4480783997": 1,
+    "https://www.linkedin.com/jobs/view/gestor-de-cobranza-at-startup1-4504206623": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8759,7 +8759,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 83,
+    "cyclesToday": 84,
     "matchedToday": 14,
     "sentToday": 14,
     "lastSummaryDate": ""
