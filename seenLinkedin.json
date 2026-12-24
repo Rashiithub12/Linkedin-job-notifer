@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-deeper-uab-4494495453": 1,
-    "https://www.linkedin.com/jobs/view/campaign-manager-latam-at-binance-4496275176": 1,
-    "https://www.linkedin.com/jobs/view/paid-social-manager-at-dentsu-4504496134": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-bmo-u-s-4505489331": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-flowaccount-4504648736": 1,
-    "https://www.linkedin.com/jobs/view/campaign-manager-at-gut-mexico-city-4503541363": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-multifamily-remote-lima-at-blacksmith-agency-4505447279": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-bmo-4505485517": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-titan-4505486319": 1,
     "https://www.linkedin.com/jobs/view/manager-media-strategy-performance-marketing-media-solutions-at-sph-media-4497608894": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/outbound-specialist-at-mention-x-4506179668": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-singapore-at-censys-4505214327": 1,
     "https://www.linkedin.com/jobs/view/sofa-cleaner-at-800cleanup-%e2%80%93-a-residenzio-holding-group-company-4504213922": 1,
-    "https://www.linkedin.com/jobs/view/production-coordinator-live-sports-production-at-prime-video-amazon-mgm-studios-4506303534": 1
+    "https://www.linkedin.com/jobs/view/production-coordinator-live-sports-production-at-prime-video-amazon-mgm-studios-4506303534": 1,
+    "https://www.linkedin.com/jobs/view/laborer-lexington-ky-at-messer-construction-co-4504230094": 1,
+    "https://www.linkedin.com/jobs/view/carpenter-helper-at-pc-construction-company-4496982514": 1,
+    "https://www.linkedin.com/jobs/view/asistente-de-procesamiento-de-datos-pry-at-craft-4505215388": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-user-acquisition-manager-mobile-apps-at-mediatiser-4503894891": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-1password-4481284497": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-infobip-4459408645": 1,
+    "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-student-visionaries-of-the-year-ventura-county-at-blood-cancer-united-4482132279": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8768,7 +8768,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 113,
+    "cyclesToday": 114,
     "matchedToday": 23,
     "sentToday": 23,
     "lastSummaryDate": ""
