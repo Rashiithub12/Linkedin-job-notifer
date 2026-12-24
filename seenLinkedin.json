@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/manager-credit-card-acquisition-at-aeon-credit-service-m-berhad-4504632697": 1,
-    "https://www.linkedin.com/jobs/view/go-to-market-gtm-growth-manager-at-trsb-inc-4485118250": 1,
-    "https://www.linkedin.com/jobs/view/responsabile-contact-center-id13877-at-wehunt-4504449160": 1,
-    "https://www.linkedin.com/jobs/view/franchise-development-marketing-manager-at-iicrc-4505617194": 1,
-    "https://www.linkedin.com/jobs/view/regular-giving-manager-at-six-degrees-executive-4505492615": 1,
     "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-path-robotics-4505401628": 1,
     "https://www.linkedin.com/jobs/view/responsable-marketing-acquisition-conversion-at-assurances-mutuelles-de-picardie-amp-4499233472": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-manager-at-infotelecom-4503519842": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/tax-manager-or-director-at-cla-cliftonlarsonallen-4444637385": 1,
     "https://www.linkedin.com/jobs/view/ausbildung-zum-beton-und-stahlbetonbauer-m-w-d-2027-at-josef-r%c3%a4dlinger-unternehmensgruppe-4505223304": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-systems-engineer-at-veeam-software-4505230081": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-outbound-at-maintainx-4435484668": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-outbound-at-maintainx-4435484668": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-web-hosting-canada-whc-4506162750": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-starlife-assurance-4504215617": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-manager-at-haystack-4505207966": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-sunny-cars-4504217117": 1,
+    "https://www.linkedin.com/jobs/view/digital-operations-coordinator-at-air-liquide-4506312447": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 143,
+    "cyclesToday": 144,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
