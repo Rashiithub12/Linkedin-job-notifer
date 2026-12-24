@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-engineer-at-upcloud-4505160777": 1,
-    "https://www.linkedin.com/jobs/view/user-growth-operations-coloros-egypt-at-oppo-4504434757": 1,
-    "https://www.linkedin.com/jobs/view/senior-martech-performance-marketing-analyst-at-groupe-seloger-4505437500": 1,
-    "https://www.linkedin.com/jobs/view/campaign-operations-associate-at-broadsign-4495274815": 1,
-    "https://www.linkedin.com/jobs/view/ua-automation-specialist-growth-engineer-%e2%80%93-ua-at-amobear-vietnam-4504649747": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-strava-4503527784": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-growth-marketing-at-whatnot-4426139568": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-growth-marketing-at-whatnot-4426145631": 1,
-    "https://www.linkedin.com/jobs/view/director-of-marketing-operations-analytics-at-intermountain-home-services-4505601668": 1,
-    "https://www.linkedin.com/jobs/view/senior-growth-strategy-operations-greater-china-at-binance-4504665052": 1,
-    "https://www.linkedin.com/jobs/view/%e7%9b%92%e9%a9%ac%e8%b6%85%e7%9b%92%e7%ae%97nb-%e7%94%a8%e6%88%b7%e4%ba%a7%e5%93%81%e8%bf%90%e8%90%a5-%e6%80%bb%e9%83%a8-at-%e4%b8%8a%e6%b5%b7%e7%9b%92%e9%a9%ac%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8%e6%99%ae%e9%99%80%e5%88%86%e5%85%ac%e5%8f%b8-4503566352": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-at-conduct-4505182720": 1,
     "https://www.linkedin.com/jobs/view/senior-growth-strategy-operations-greater-china-at-binance-4504659289": 1,
     "https://www.linkedin.com/jobs/view/senior-promotions-loyalty-operations-manager-at-fanatics-momentum-4496362304": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/workforce-software-marketing-manager-alliances-at-adp-4503568985": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-golang-sde-1-at-kredivo-group-4376059178": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-mdvip-4488623699": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-administrator-at-payhawk-4489628180": 1
+    "https://www.linkedin.com/jobs/view/salesforce-administrator-at-payhawk-4489628180": 1,
+    "https://www.linkedin.com/jobs/view/consultant-carbone-senior-german-speaker-nooco-cdi-f-h-x-at-deepki-4480464977": 1,
+    "https://www.linkedin.com/jobs/view/graduate-engineering-geologist-at-concept-4504995246": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-at-ecolab-4473007891": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-zum-beton-und-stahlbetonbauer-m-w-d-2027-at-josef-r%c3%a4dlinger-unternehmensgruppe-4504979439": 1,
+    "https://www.linkedin.com/jobs/view/laborer-at-mcgough-4473018588": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-zum-maurer-m-w-d-2027-at-josef-r%c3%a4dlinger-unternehmensgruppe-4504974514": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-zum-hochbaufacharbeiter-m-w-d-2027-at-josef-r%c3%a4dlinger-unternehmensgruppe-4504977488": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-engineer-spatial-systems-at-l-acoustics-4506187651": 1,
+    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-altin%c3%b6zek-yapi-malzemeleri%cc%87-ltd-%c5%9fti%cc%87-4504230027": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-payhawk-4489625380": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-neros-technologies-4505208467": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8763,7 +8763,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 104,
+    "cyclesToday": 105,
     "matchedToday": 18,
     "sentToday": 18,
     "lastSummaryDate": ""
