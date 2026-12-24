@@ -1839,7 +1839,15 @@
     "https://www.linkedin.com/jobs/view/personal-business-assistant-at-mission-ai-hire-4470160881": 1,
     "https://www.linkedin.com/jobs/view/book-sales-officer-at-clasier-publishing-4506141865": 1,
     "https://www.linkedin.com/jobs/view/business-operations-analyst-at-applovin-4481761885": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-talenthop-4504204131": 1
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-talenthop-4504204131": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-belo-horizonte-mg-at-mrv-co-4506155480": 1,
+    "https://www.linkedin.com/jobs/view/loodgieter-rotterdam-at-breijer-4481547306": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-f-m-d-at-uxcam-4503899441": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-us-remote-at-cplace-4495190228": 1,
+    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-apac-kimchi-at-cast-ai-4505960254": 1,
+    "https://www.linkedin.com/jobs/view/senior-gtm-specialist-philippines-at-ecloudvalley-digital-technology-4504980576": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504988142": 1,
+    "https://www.linkedin.com/jobs/view/growth-specialist-at-hevo-data-4504209003": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8587,13 +8595,14 @@
     "analyst, user growth operations (country pic)|||lazada": "2026-12-24T06:24:07.009Z",
     "ai & growth automation engineer|||logicspice consultancy private ltd.": "2026-12-24T07:23:07.055Z",
     "growth marketing manager|||plancare": "2026-12-24T08:34:11.832Z",
-    "program manager, cloud ai gtm programs|||google": "2026-12-24T08:53:58.231Z"
+    "program manager, cloud ai gtm programs|||google": "2026-12-24T08:53:58.231Z",
+    "gtm specialist (philippines)|||ecloudvalley digital technology": "2026-12-24T09:53:34.008Z"
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 59,
-    "matchedToday": 6,
-    "sentToday": 6,
+    "cyclesToday": 60,
+    "matchedToday": 7,
+    "sentToday": 7,
     "lastSummaryDate": ""
   }
 }
