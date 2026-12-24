@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/production-operative-foundry-at-grainger-worrall-4503528133": 1,
-    "https://www.linkedin.com/jobs/view/batch-plant-mixer-operator-at-tindall-corporation-4504611330": 1,
-    "https://www.linkedin.com/jobs/view/operador-classificador-iii-alta-floresta-mt-at-bunge-4505607891": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-produ%c3%a7%c3%a3o-i-jornada-12x36-at-cooperativa-santa-clara-4504617634": 1,
-    "https://www.linkedin.com/jobs/view/machine-operator-1st-shift-at-crh-4505428686": 1,
-    "https://www.linkedin.com/jobs/view/production-operator-at-the-lubrizol-corporation-4504477466": 1,
-    "https://www.linkedin.com/jobs/view/production-operative-at-marshalls-plc-4499173386": 1,
-    "https://www.linkedin.com/jobs/view/batcher-at-heidelberg-materials-australia-4488815912": 1,
-    "https://www.linkedin.com/jobs/view/plant-operator-at-fraser-coast-regional-council-4494585309": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-produ%c3%a7%c3%a3o-i-at-cibra-4503196162": 1,
-    "https://www.linkedin.com/jobs/view/machine-operator-at-oldcastle-infrastructure-4503520418": 1,
-    "https://www.linkedin.com/jobs/view/ccr-operator-4505909587": 1,
-    "https://www.linkedin.com/jobs/view/plant-operator-at-vulcan-materials-company-4496219137": 1,
-    "https://www.linkedin.com/jobs/view/operario-at-inse-fundici%c3%b3n-sl-4505400367": 1,
     "https://www.linkedin.com/jobs/view/operador-de-equipamentos-pesados-at-jobbol-4505467991": 1,
     "https://www.linkedin.com/jobs/view/batching-plant-operator-at-halmann-vella-group-4505917240": 1,
     "https://www.linkedin.com/jobs/view/excavator-operator-at-baker-construction-4505442350": 1,
@@ -1999,7 +1985,21 @@
     "https://www.linkedin.com/jobs/view/product-engineer-agents-harnesses-at-engram-4487888476": 1,
     "https://www.linkedin.com/jobs/view/associate-forward-deployed-engineer-afde-at-crewlia-4506172390": 1,
     "https://www.linkedin.com/jobs/view/cashier-hiring-now-jonathan-at-lv-petroleum-llc-4497836106": 1,
-    "https://www.linkedin.com/jobs/view/%e6%96%b0%e4%ba%ba%e5%9f%b9%e8%ae%adalias%e6%b1%bd%e8%bd%a6%e6%95%b0%e6%a8%a1%e5%b8%88-at-%e4%b8%8a%e6%b5%b7%e4%b9%be%e6%98%93%e6%b1%bd%e8%bd%a6%e6%8a%80%e6%9c%af%e6%9c%8d%e5%8a%a1%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503864959": 1
+    "https://www.linkedin.com/jobs/view/%e6%96%b0%e4%ba%ba%e5%9f%b9%e8%ae%adalias%e6%b1%bd%e8%bd%a6%e6%95%b0%e6%a8%a1%e5%b8%88-at-%e4%b8%8a%e6%b5%b7%e4%b9%be%e6%98%93%e6%b1%bd%e8%bd%a6%e6%8a%80%e6%9c%af%e6%9c%8d%e5%8a%a1%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503864959": 1,
+    "https://www.linkedin.com/jobs/view/project-scientist-tan-lab-at-crosslinked-4504996313": 1,
+    "https://www.linkedin.com/jobs/view/research-associate-root-and-zhu-laboratories-macromolecular-science-and-engineering-at-crosslinked-4505206002": 1,
+    "https://www.linkedin.com/jobs/view/career-opportunities-in-geotechnical-uk-water-sector-expression-of-interest-at-stantec-4504998205": 1,
+    "https://www.linkedin.com/jobs/view/marketing-engineer-at-4valency-4504983897": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-priority-software-4499592604": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4506168372": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-ss-c-technologies-4490081841": 1,
+    "https://www.linkedin.com/jobs/view/global-business-development-representative-at-easygenerator-4372758134": 1,
+    "https://www.linkedin.com/jobs/view/lead-qualification-representative-at-royal-york-property-management-4478931822": 1,
+    "https://www.linkedin.com/jobs/view/lead-qualification-representative-at-royal-york-property-management-4478934753": 1,
+    "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4478932156": 1,
+    "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4478928288": 1,
+    "https://www.linkedin.com/jobs/view/lead-sales-operations-specialist-at-talenthop-4504220024": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-cpq-specialist-at-microsourcing-4498140300": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8758,7 +8758,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 76,
+    "cyclesToday": 77,
     "matchedToday": 13,
     "sentToday": 13,
     "lastSummaryDate": ""
