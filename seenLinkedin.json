@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-felfel-switzerland-4503501864": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-us-global-mail-4504496115": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-doordash-4503555226": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-doordash-4503559037": 1,
     "https://www.linkedin.com/jobs/view/representative-business-development-at-checkout-com-4503189331": 1,
     "https://www.linkedin.com/jobs/view/representative-business-development-talent-programme-at-checkout-com-4503177908": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/business-manager-design-at-livspace-4504985167": 1,
     "https://www.linkedin.com/jobs/view/senior-content-writer-b2b-saas-at-leapswitch-networks-4504214368": 1,
     "https://www.linkedin.com/jobs/view/principal-machine-learning-engineer-at-level-ai-4481736981": 1,
-    "https://www.linkedin.com/jobs/view/team-lead-%e2%80%93-us-payroll-at-infinity-bridge-solutions-4506169715": 1
+    "https://www.linkedin.com/jobs/view/team-lead-%e2%80%93-us-payroll-at-infinity-bridge-solutions-4506169715": 1,
+    "https://www.linkedin.com/jobs/view/ajudante-de-obras-at-jobbol-4506123741": 1,
+    "https://www.linkedin.com/jobs/view/senior-business-development-representative-apac-at-branch-4470883192": 1,
+    "https://www.linkedin.com/jobs/view/cofounder-chief-commercial-officer-cco-at-seekcars-international-4506189895": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 127,
+    "cyclesToday": 128,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
