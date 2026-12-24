@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-english-speaker-at-undelucram-ro-4504498872": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-blue-zebra-company-4502882608": 1,
-    "https://www.linkedin.com/jobs/view/business-developer-representataive-saas-at-ilaan-com-4503596118": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-cresta-4503524986": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-clevertap-4503538055": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-strategic-accounts-english-speaker-at-veeam-software-4504617278": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-remote-argentina-english-c1-at-solvo-global-careers-4503524375": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/senior-growth-manager-lifecycle-at-fast-cover-travel-insurance-4504957405": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-manager-at-emburse-chrome-river-4489459778": 1,
     "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4506304633": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-all-genders-at-avelios-medical-4409017913": 1
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-all-genders-at-avelios-medical-4409017913": 1,
+    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4505210659": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-platforms-at-global-payments-inc-4502638419": 1,
+    "https://www.linkedin.com/jobs/view/sdr-smb-us-market-%e2%80%93-multichannel-at-reo-dev-4506158545": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-crm-jr-at-credits-brasil-4506122336": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8765,13 +8765,14 @@
     "gtm engineer|||censys": "2026-12-24T18:04:11.334Z",
     "gtm engineer|||corepark": "2026-12-24T18:33:37.167Z",
     "outbound specialist|||mention x": "2026-12-24T18:33:38.812Z",
-    "sales and marketing specialist - gtm, ai , fintech|||axe ai": "2026-12-24T19:03:42.454Z"
+    "sales and marketing specialist - gtm, ai , fintech|||axe ai": "2026-12-24T19:03:42.454Z",
+    "gtm manager - remote work|||bairesdev": "2026-12-24T20:23:18.418Z"
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 123,
-    "matchedToday": 24,
-    "sentToday": 24,
+    "cyclesToday": 124,
+    "matchedToday": 25,
+    "sentToday": 25,
     "lastSummaryDate": ""
   }
 }
