@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-insurance-sevices-at-huzzle-com-4505409237": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4504469101": 1,
-    "https://www.linkedin.com/jobs/view/outbound-sales-specialist-b2b-at-bpo-bay-pvt-ltd-4503199722": 1,
-    "https://www.linkedin.com/jobs/view/b2b-sales-development-representative-at-huzzle-com-4505402558": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-leadrat-real-estate-crm-dubai-india-4504649681": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-%e2%80%93-corporate-gifting-at-virtustant-4503515790": 1,
-    "https://www.linkedin.com/jobs/view/inside-sales-specialist-at-ltm-4494918321": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-at-classic-group-4505911887": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-cloud-people-4503508228": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-mid-market-nordics-at-deel-4487176795": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-felfel-switzerland-4503501864": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-us-global-mail-4504496115": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-doordash-4503555226": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/analista-de-crm-jr-at-credits-brasil-4506122336": 1,
     "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4505224111": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-pepsico-4495464282": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-1password-4481291262": 1
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-1password-4481291262": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-optum-4506154974": 1,
+    "https://www.linkedin.com/jobs/view/general-manager-at-equipmentshare-4445969420": 1,
+    "https://www.linkedin.com/jobs/view/sr-mes-smart-manufacturing-director-at-bizlink-group-4473746637": 1,
+    "https://www.linkedin.com/jobs/view/insurance-technical-lead-application-manager-system-analyst-analyst-developer-at-one-arrow-consulting-group-4505210241": 1,
+    "https://www.linkedin.com/jobs/view/automation-and-robotics-engineer-at-blinq-mobility-4504914617": 1,
+    "https://www.linkedin.com/jobs/view/test-engineering-team-lead-at-safe-fleet-4506188980": 1,
+    "https://www.linkedin.com/jobs/view/business-manager-design-at-livspace-4504985167": 1,
+    "https://www.linkedin.com/jobs/view/senior-content-writer-b2b-saas-at-leapswitch-networks-4504214368": 1,
+    "https://www.linkedin.com/jobs/view/principal-machine-learning-engineer-at-level-ai-4481736981": 1,
+    "https://www.linkedin.com/jobs/view/team-lead-%e2%80%93-us-payroll-at-infinity-bridge-solutions-4506169715": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 126,
+    "cyclesToday": 127,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
