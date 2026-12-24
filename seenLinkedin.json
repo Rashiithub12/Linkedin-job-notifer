@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/corporate-account-executive-nyc-at-datacamp-4504452943": 1,
-    "https://www.linkedin.com/jobs/view/remote-sales-office-operations-assistant-%e2%80%93-english-at-1-clean-air-4505400459": 1,
-    "https://www.linkedin.com/jobs/view/soporte-helpdesk-at-cloe-4504440613": 1,
-    "https://www.linkedin.com/jobs/view/senior-paid-display-marketing-manager-at-preply-4496226467": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-london-at-granola-4504481636": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-vega-4504456873": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-greenway-health-4444974339": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/campaign-operations-manager-at-docusign-4489660894": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-4504222112": 1,
     "https://www.linkedin.com/jobs/view/digital-activation-manager-at-ubs-4496948101": 1,
-    "https://www.linkedin.com/jobs/view/manager-marketing-automation-campaign-operations-at-sallie-mae-4487843859": 1
+    "https://www.linkedin.com/jobs/view/manager-marketing-automation-campaign-operations-at-sallie-mae-4487843859": 1,
+    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-at-hadean-4491319062": 1,
+    "https://www.linkedin.com/jobs/view/professional-services-engineer-at-allot-4470813852": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-event-at-crimson-education-4471328676": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2b-ai-remote-latin-america-at-fullstack-4482184415": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8760,7 +8760,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 89,
+    "cyclesToday": 90,
     "matchedToday": 15,
     "sentToday": 15,
     "lastSummaryDate": ""
