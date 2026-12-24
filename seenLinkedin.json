@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-germiston-at-blacksmith-agency-4505443499": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-acceleronix-at-acceleronix-4504440975": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-george-at-blacksmith-agency-4505433849": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-remote-at-scholarshipowl-4505198791": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-french-speaking-at-cloudbees-4505428313": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-english-speaker-at-undelucram-ro-4504498872": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-blue-zebra-company-4502882608": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/pedreiro-contagem-mg-at-mrv-co-4506148621": 1,
     "https://www.linkedin.com/jobs/view/revops-engineer-at-roundtable-4505202943": 1,
     "https://www.linkedin.com/jobs/view/business-development-marketing-manager-at-legacy-search-advisors-4506189252": 1,
-    "https://www.linkedin.com/jobs/view/community-engagement-specialist-at-greenville-water-4506303662": 1
+    "https://www.linkedin.com/jobs/view/community-engagement-specialist-at-greenville-water-4506303662": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-sales-enablement-ai-research-at-prolific-4489906842": 1,
+    "https://www.linkedin.com/jobs/view/senior-growth-manager-lifecycle-at-fast-cover-travel-insurance-4504957405": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-manager-at-emburse-chrome-river-4489459778": 1,
+    "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4506304633": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8769,7 +8769,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 121,
+    "cyclesToday": 122,
     "matchedToday": 24,
     "sentToday": 24,
     "lastSummaryDate": ""
