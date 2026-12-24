@@ -1987,7 +1987,17 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-puppiezo-4504991504": 1,
     "https://www.linkedin.com/jobs/view/manager-business-development-austin-at-apollo-io-4496995444": 1,
     "https://www.linkedin.com/jobs/view/director-assistant-controller-at-apollo-io-4497101206": 1,
-    "https://www.linkedin.com/jobs/view/government-relations-sr-manager-at-air-products-4506158631": 1
+    "https://www.linkedin.com/jobs/view/government-relations-sr-manager-at-air-products-4506158631": 1,
+    "https://www.linkedin.com/jobs/view/recruiting-coordinator-at-clay-4496988214": 1,
+    "https://www.linkedin.com/jobs/view/director-customer-success-at-culture-amp-4478963865": 1,
+    "https://www.linkedin.com/jobs/view/head-of-communications-remote-at-crewlia-4506164452": 1,
+    "https://www.linkedin.com/jobs/view/associate-data-partnerships-manager-remote-at-crewlia-4506180148": 1,
+    "https://www.linkedin.com/jobs/view/head-of-communications-remote-at-crewlia-4506167380": 1,
+    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4506166504": 1,
+    "https://www.linkedin.com/jobs/view/especialista-gtm-at-sankhya-4506175304": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-agora-4489928281": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-uk-at-attentive-4446177682": 1,
+    "https://www.linkedin.com/jobs/view/senior-manager-finance-strategy-go-to-market-at-apollo-io-4496986860": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8740,13 +8750,15 @@
     "gtm engineer|||just appraised": "2026-12-24T11:33:35.913Z",
     "software engineer (onchain architect) - multimodal clearing|||alpaca": "2026-12-24T11:33:37.874Z",
     "产品gtm专员|||tcl.online services incorporated": "2026-12-24T11:53:33.657Z",
-    "manager, business development (austin)|||apollo.io": "2026-12-24T12:13:03.113Z"
+    "manager, business development (austin)|||apollo.io": "2026-12-24T12:13:03.113Z",
+    "especialista gtm|||sankhya": "2026-12-24T12:22:48.174Z",
+    "manager, finance & strategy - go-to-market|||apollo.io": "2026-12-24T12:22:49.842Z"
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 74,
-    "matchedToday": 11,
-    "sentToday": 11,
+    "cyclesToday": 75,
+    "matchedToday": 13,
+    "sentToday": 13,
     "lastSummaryDate": ""
   }
 }
