@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/ai-agent-engineer-remote-quito-at-blacksmith-agency-4505438578": 1,
-    "https://www.linkedin.com/jobs/view/ai-engineer-remote-cusco-at-blacksmith-agency-4505449199": 1,
-    "https://www.linkedin.com/jobs/view/staff-engineer-onboarding-team-at-ebury-4488851528": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-german-speaking-m-f-d-at-bluerails-4498750089": 1,
     "https://www.linkedin.com/jobs/view/sr-software-engineer-at-meltwater-4495995828": 1,
     "https://www.linkedin.com/jobs/view/foundation-engineer-ii-at-nextpower-4487940504": 1,
     "https://www.linkedin.com/jobs/view/ai-engineer-claims-ai-nordic-ai-hub-at-tryg-4505175550": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/director-marketing-operations-at-avetta-4504238083": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-haystack-4505209822": 1,
     "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-qad-4506313264": 1,
-    "https://www.linkedin.com/jobs/view/ai-product-operations-at-garena-4506307670": 1
+    "https://www.linkedin.com/jobs/view/ai-product-operations-at-garena-4506307670": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-escavadeira-hidr%c3%a1ulica-at-jobbol-4506314305": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-iceye-4497623777": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-prediction-markets-at-albert-bow-4495195426": 1,
+    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504227647": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 136,
+    "cyclesToday": 137,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
