@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/junior-market-intelligence-executive-at-marcus-evans-group-4503986229": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-bennetts-company-4505418417": 1,
-    "https://www.linkedin.com/jobs/view/multichannel-marketing-officer-at-save-the-children-international-4505685361": 1,
-    "https://www.linkedin.com/jobs/view/gtm-marketing-manager-at-lolly-com-4505416287": 1,
-    "https://www.linkedin.com/jobs/view/growth-development-representative-at-access-information-management-4505471455": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-associate-outreach-at-mayahold-4504646693": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-thales-4505497263": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-chargeafter-4505451118": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-sme-growth-business-at-airwallex-4462531906": 1,
     "https://www.linkedin.com/jobs/view/clinical-research-support-specialist-at-tekton-research-4491472334": 1,
     "https://www.linkedin.com/jobs/view/business-operations-analyst-at-haystack-4505223287": 1,
-    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504235231": 1
+    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504235231": 1,
+    "https://www.linkedin.com/jobs/view/senior-materials-technician-whitehorse-yt-at-wsp-in-canada-4505208887": 1,
+    "https://www.linkedin.com/jobs/view/marketing-and-events-specialist-at-yuja-4506315319": 1,
+    "https://www.linkedin.com/jobs/view/outbound-sales-at-codekarma-4504989765": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-primis-4504982456": 1,
+    "https://www.linkedin.com/jobs/view/club-ambassador-%e2%80%93-tampere-finland-at-westfield-fc-4499351332": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 140,
+    "cyclesToday": 141,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
