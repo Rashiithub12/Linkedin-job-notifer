@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/junior-executive-at-grapes-worldwide-4496596215": 1,
-    "https://www.linkedin.com/jobs/view/campaign-executive-%e2%80%93-activation-ad-operations-at-mpr-talent-4505623372": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-wgsn-4503527823": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-executive-at-poltronesof%c3%a0-uk-4503197138": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-pharmaceutical-academy-for-global-excellence-4503581242": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-olive-infraresorts-pvt-ltd-4503573725": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-%e2%80%94-licensed-venues-at-eatx-4503163999": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-food-drink-startup-%c2%a330-40k-at-jumpstart-4505196926": 1,
     "https://www.linkedin.com/jobs/view/digital-performance-marketing-executive-at-smarkital-strategist-llp-4504672129": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-bechtle-uk-4505158789": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-manvish-hr-solutions-4503586219": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/outbound-sdr-at-virtustant-4504224409": 1,
     "https://www.linkedin.com/jobs/view/mortgage-leads-texting-platform-manager-at-united-mortgage-lending-llc-4504909982": 1,
     "https://www.linkedin.com/jobs/view/remote-igaming-affiliate-specialist-lead-at-undercurrent-technologies-pte-ltd-4504974547": 1,
-    "https://www.linkedin.com/jobs/view/global-complaint-handling-and-product-safety-manager-at-arjo-4495489428": 1
+    "https://www.linkedin.com/jobs/view/global-complaint-handling-and-product-safety-manager-at-arjo-4495489428": 1,
+    "https://www.linkedin.com/jobs/view/compound-engineer-at-crocs-inc-4495410415": 1,
+    "https://www.linkedin.com/jobs/view/open-talent-pool-all-dhi-locations-at-dhi-4389099710": 1,
+    "https://www.linkedin.com/jobs/view/consultant-en-assurance-qualit%c3%a9-op%c3%a9rationnelle-h-f-at-cophaclean-4506195495": 1,
+    "https://www.linkedin.com/jobs/view/domain-researcher-legal-remote-at-crewlia-4506162690": 1,
+    "https://www.linkedin.com/jobs/view/founding-engineer-at-camley-4504230061": 1,
+    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-g%c3%bcrsa-ambalaj-4504221595": 1,
+    "https://www.linkedin.com/jobs/view/demand-specialist-at-qlik-4488223170": 1,
+    "https://www.linkedin.com/jobs/view/sales-enablement-revenue-operations-manager-f-m-x-at-liveeo-4489214092": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8765,7 +8765,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 108,
+    "cyclesToday": 109,
     "matchedToday": 20,
     "sentToday": 20,
     "lastSummaryDate": ""
