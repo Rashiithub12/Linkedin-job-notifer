@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-certco-inc-4505609885": 1,
-    "https://www.linkedin.com/jobs/view/director-of-marketing-operations-delivery-at-equifax-4496212399": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-senior-manager-at-augury-4496550989": 1,
     "https://www.linkedin.com/jobs/view/business-operations-associate-marketing-at-roche-4505442043": 1,
     "https://www.linkedin.com/jobs/view/crm-marketing-automation-coe-lead-united-kingdom-at-dexcom-4505426220": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-justbacked-4504231255": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-mandarin-speaking-at-stripe-4505992595": 1,
     "https://www.linkedin.com/jobs/view/gtm-associate-at-rilla-4427285604": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-cassidy-4506101564": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-cassidy-4506101564": 1,
+    "https://www.linkedin.com/jobs/view/founding-sales-development-representative%c2%a0-at-syntheticfi-4504988789": 1,
+    "https://www.linkedin.com/jobs/view/community-specialist-mayfair-at-lululemon-4495454567": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8769,7 +8769,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 117,
+    "cyclesToday": 118,
     "matchedToday": 24,
     "sentToday": 24,
     "lastSummaryDate": ""
