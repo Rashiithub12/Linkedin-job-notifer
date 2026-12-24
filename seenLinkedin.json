@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/quality-analyst-customer-support-at-curefit-4503185995": 1,
-    "https://www.linkedin.com/jobs/view/regional-sales-director-southeast-at-cleerly-4505440873": 1,
-    "https://www.linkedin.com/jobs/view/director-of-international-markets-at-clever-inc-4505479573": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-tutor-brand-at-preply-4461980134": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-commerce-at-clearer-4498298589": 1,
-    "https://www.linkedin.com/jobs/view/program-director-at-plug-and-play-4487916050": 1,
-    "https://www.linkedin.com/jobs/view/scaled-expansion-account-manager-district-success-at-clever-inc-4505616891": 1,
-    "https://www.linkedin.com/jobs/view/territory-manager-mo-columbia-at-charlie-health-4426184054": 1,
-    "https://www.linkedin.com/jobs/view/business-developer-cdi-lyon-h-f-at-club-employ%c3%a9s-4504457754": 1,
-    "https://www.linkedin.com/jobs/view/sdr-manager-north-america-corporate-at-datacamp-4504485444": 1,
-    "https://www.linkedin.com/jobs/view/senior-business-development-associate-at-codingal-4503183882": 1,
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4505623325": 1,
-    "https://www.linkedin.com/jobs/view/technical-recruiter-at-clay-4495987755": 1,
     "https://www.linkedin.com/jobs/view/site-reliability-engineer-sre-at-claroty-4503517480": 1,
     "https://www.linkedin.com/jobs/view/regional-sales-director-central-at-cleerly-4505442789": 1,
     "https://www.linkedin.com/jobs/view/territory-manager-wy-cheyenne-at-charlie-health-4426160983": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/global-growth-manager-channel-at-rippling-4498140651": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-1-2-years-experience-only-at-veesham-printing-press-4504213435": 1,
     "https://www.linkedin.com/jobs/view/director-marketing-operations-and-planning-at-sectigo-4497667721": 1,
-    "https://www.linkedin.com/jobs/view/community-outreach-coordinator-at-crawford-thomas-recruiting-4471926784": 1
+    "https://www.linkedin.com/jobs/view/community-outreach-coordinator-at-crawford-thomas-recruiting-4471926784": 1,
+    "https://www.linkedin.com/jobs/view/specialist-launch-management-engineer-paint-shop-at-scout-motors-inc-4489663013": 1,
+    "https://www.linkedin.com/jobs/view/efl-process-technician-at-hill-s-pet-nutrition-4496977489": 1,
+    "https://www.linkedin.com/jobs/view/market-development-and-partnership-specialist-%e2%80%94-mena-at-ebanx-4489615406": 1,
+    "https://www.linkedin.com/jobs/view/uluslararas%c4%b1-b2b-i%cc%87%c5%9f-geli%c5%9ftirme-ve-dijital-pazarlama-uzman%c4%b1-at-neoplant-4504205809": 1,
+    "https://www.linkedin.com/jobs/view/gtm-strategy-ops-senior-manager-at-vertice-4480799331": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-uk-at-sigma-4481587516": 1,
+    "https://www.linkedin.com/jobs/view/dijital-pazarlama-y%c3%b6neticisi-at-ankara-guven-hospital-4504212601": 1,
+    "https://www.linkedin.com/jobs/view/staff-applied-ai-engineer-sales-agents-at-ifood-4489152743": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-centric-software-4497885001": 1,
+    "https://www.linkedin.com/jobs/view/junior-forward-deployed-engineer-fde-at-algoleap-4503899841": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-at-arnifi-4504208688": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-january-2027-at-creyos-4506179702": 1,
+    "https://www.linkedin.com/jobs/view/senior-salesforce-administrator-at-wise-4489027021": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8755,13 +8755,14 @@
     "manager, business development (austin)|||apollo.io": "2026-12-24T12:13:03.113Z",
     "especialista gtm|||sankhya": "2026-12-24T12:22:48.174Z",
     "manager, finance & strategy - go-to-market|||apollo.io": "2026-12-24T12:22:49.842Z",
-    "growth marketing manager|||pine labs": "2026-12-24T12:53:43.806Z"
+    "growth marketing manager|||pine labs": "2026-12-24T12:53:43.806Z",
+    "gtm strategy & ops, senior manager|||vertice": "2026-12-24T14:34:26.031Z"
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 87,
-    "matchedToday": 14,
-    "sentToday": 14,
+    "cyclesToday": 88,
+    "matchedToday": 15,
+    "sentToday": 15,
     "lastSummaryDate": ""
   }
 }
