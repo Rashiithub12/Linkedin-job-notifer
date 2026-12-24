@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/associate-hubspot-engineer-at-helion-b2b-4505461972": 1,
-    "https://www.linkedin.com/jobs/view/crm-marketing-automation-manager-w-m-d-vollzeit-saas-wien-hybrid-at-swat-io-4505467512": 1,
-    "https://www.linkedin.com/jobs/view/ai-automation-lead-at-civica-4505410062": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-truss-4505470483": 1,
-    "https://www.linkedin.com/jobs/view/revops-manager-hubspot-expert-m-w-d-at-leafworks-your-customer-service-can-do-better%21-4503192568": 1,
-    "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-weheat-4505187631": 1,
-    "https://www.linkedin.com/jobs/view/director-revenue-operations-at-movable-ink-4504607673": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-events-manager-at-volt-4504650156": 1,
-    "https://www.linkedin.com/jobs/view/crm-operations-manager-at-emil-frey-digital-ag-4505424239": 1,
-    "https://www.linkedin.com/jobs/view/marketo-developer-remote-work-ref%23310219-at-bairesdev-4491719244": 1,
-    "https://www.linkedin.com/jobs/view/senior-gtm-systems-manager-at-ironclad-4496560327": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-analyst-at-haystack-4504441562": 1,
-    "https://www.linkedin.com/jobs/view/senior-gtm-systems-manager-at-ironclad-4496551987": 1,
-    "https://www.linkedin.com/jobs/view/revenue-growth-manager-at-ha-technology-4505614830": 1,
     "https://www.linkedin.com/jobs/view/marketing-automation-digital-specialist-b2b-at-fi-group-4492625296": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-anaplan-4496716038": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-anaplan-4496597768": 1,
@@ -1999,7 +1985,21 @@
     "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-finance-at-smartedge-solutions-4504985292": 1,
     "https://www.linkedin.com/jobs/view/responsable-d-%c3%a9quipe-centre-d-appels-h-f-at-cloudheight-solutions-4504928338": 1,
     "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4503892744": 1,
-    "https://www.linkedin.com/jobs/view/sales-assistant-at-inditex-4504911089": 1
+    "https://www.linkedin.com/jobs/view/sales-assistant-at-inditex-4504911089": 1,
+    "https://www.linkedin.com/jobs/view/ingeniero-civil-de-asistencia-t%c3%a9cnica-y-comercial-at-geopolimeros-sas-4506197168": 1,
+    "https://www.linkedin.com/jobs/view/ingenieur-technico-commercial-e-h-f-secteur-r%c3%a9gion-paca-et-corse-at-hach-4489612877": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-associate-at-birdie-4504209953": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-variacode-4506186498": 1,
+    "https://www.linkedin.com/jobs/view/customer-experience-cx-engineer-at-quavo-fraud-disputes-4495426939": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-canonical-4489629873": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-manager-at-k3-advisory-group-4497824932": 1,
+    "https://www.linkedin.com/jobs/view/manager-programmatic-at-real-chemistry-4497202287": 1,
+    "https://www.linkedin.com/jobs/view/senior-manager-digital-marketing-operations-technology-at-mini-circuits-4506189211": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-unifocus-4506187463": 1,
+    "https://www.linkedin.com/jobs/view/inside-sales-representative-at-openspace-4489013490": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployment-engineer-at-applaudo-4505970140": 1,
+    "https://www.linkedin.com/jobs/view/service-manager-at-118-118-money-4505205366": 1,
+    "https://www.linkedin.com/jobs/view/marketing-go-to-market-manager-m-w-d-%e2%80%93-agentic-ai-saas-software-at-coduct-solutions-gmbh-4504211730": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8758,13 +8758,14 @@
     "growth marketing manager|||pine labs": "2026-12-24T12:53:43.806Z",
     "gtm strategy & ops, senior manager|||vertice": "2026-12-24T14:34:26.031Z",
     "enterprise product gtm specialist|||celcomdigi": "2026-12-24T15:33:57.580Z",
-    "director, gtm engineering|||deepgram": "2026-12-24T15:48:27.231Z"
+    "director, gtm engineering|||deepgram": "2026-12-24T15:48:27.231Z",
+    "gtm engineer|||variacode": "2026-12-24T16:23:39.416Z"
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 99,
-    "matchedToday": 17,
-    "sentToday": 17,
+    "cyclesToday": 100,
+    "matchedToday": 18,
+    "sentToday": 18,
     "lastSummaryDate": ""
   }
 }
