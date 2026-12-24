@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/data-scientist-at-clay-4453794269": 1,
-    "https://www.linkedin.com/jobs/view/medior-senior-adviseur-geotechniek-at-fugro-4504446489": 1,
-    "https://www.linkedin.com/jobs/view/general-manager-landscape-construction-at-clevanoo-llc-4504486637": 1,
-    "https://www.linkedin.com/jobs/view/support-consultant-md365-customer-journeys-at-reply-4503184471": 1,
-    "https://www.linkedin.com/jobs/view/digital-construction-coordinator-at-collen-construction-4505408909": 1,
-    "https://www.linkedin.com/jobs/view/packaging%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-%e4%b8%8a%e6%b5%b7-at-%e6%b4%81%e5%88%9b%e8%b4%b8%e6%98%93-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503567443": 1,
-    "https://www.linkedin.com/jobs/view/senior-consultant-strategy-operations-circulaire-economie-at-kpmg-nederland-4487686815": 1,
     "https://www.linkedin.com/jobs/view/scientist-at-kleinschmidt-associates-4505452392": 1,
     "https://www.linkedin.com/jobs/view/geotechnical-engineer-senior-level-at-kleinschmidt-associates-4503341494": 1,
     "https://www.linkedin.com/jobs/view/senior-environmental-consultant-at-slr-consulting-4504635496": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/sdr-pr%c3%a9-vendas-b2b-4503548435": 1,
     "https://www.linkedin.com/jobs/view/sales-operation-analyst-senior-at-qualcomm-4471907467": 1,
     "https://www.linkedin.com/jobs/view/crm-engineer-zoho-crm-at-gaab-parts-4506140956": 1,
-    "https://www.linkedin.com/jobs/view/video-actor-at-scale-to-unicorn-4504215179": 1
+    "https://www.linkedin.com/jobs/view/video-actor-at-scale-to-unicorn-4504215179": 1,
+    "https://www.linkedin.com/jobs/view/senior-terrain-soils-specialist-%e2%80%93-terrestrial-ecosystem-mapping-tem-at-slr-consulting-4480701770": 1,
+    "https://www.linkedin.com/jobs/view/lead-product-manager-higher-education-at-clarivate-4497863587": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-lifesight-4504999297": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-from-hospitality-industry-at-beyond-border-consultants-4504984873": 1,
+    "https://www.linkedin.com/jobs/view/digital-performance-executive-at-re-act-4506167245": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-and-ai-automation-executive-at-ocl-services-4503898675": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-ii-at-uber-4489927355": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8759,7 +8759,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 79,
+    "cyclesToday": 80,
     "matchedToday": 14,
     "sentToday": 14,
     "lastSummaryDate": ""
