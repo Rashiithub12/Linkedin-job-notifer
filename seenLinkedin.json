@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-telesign-4478820344": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-superoffice-4492450840": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-sales-hero-4505489554": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-thatch-4459270932": 1,
-    "https://www.linkedin.com/jobs/view/brandwatch-sales-development-representative-melbourne-at-cision-4444924676": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-shipbob-4477918573": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-sitecore-4488303879": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-new-initiatives-at-verse-medical-4505477576": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-uber-for-business-new-verticals-at-uber-4496590035": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-servicenow-4505474298": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/account-manager-telecom-at-uspio-4504224613": 1,
     "https://www.linkedin.com/jobs/view/environmental-coordinator-cb-at-clark-builders-4506308589": 1,
     "https://www.linkedin.com/jobs/view/devenir-constructeur-en-b%c3%a2timent-et-g%c3%a9nie-civil-h-f-cdi-at-etchart-4505217498": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-analyst-at-haystack-4505216555": 1
+    "https://www.linkedin.com/jobs/view/sales-operations-analyst-at-haystack-4505216555": 1,
+    "https://www.linkedin.com/jobs/view/fliesen-platten-und-mosaikleger-m-w-d-in-neubauten-s%c3%bcddeutschland-at-fingerhaus-4506180036": 1,
+    "https://www.linkedin.com/jobs/view/skilled-laborer-at-traylor-bros-inc-4481778016": 1,
+    "https://www.linkedin.com/jobs/view/technischer-leiter-holz-lehm-fertigteile-m-w-d-at-leipfinger-bader-4506143501": 1,
+    "https://www.linkedin.com/jobs/view/assistant-grower-nursery-at-jobply-4505201937": 1,
+    "https://www.linkedin.com/jobs/view/tiefbaufacharbeiter-m-w-d-at-schwalbe-baugesellschaft-4503897517": 1,
+    "https://www.linkedin.com/jobs/view/production-team-member-at-oldcastle-infrastructure-4503844633": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-leads-generation-sme-growth-cn-at-airwallex-4503879555": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-24",
-    "cyclesToday": 132,
+    "cyclesToday": 133,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
