@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/head-of-gtm-enablement-at-nooks-4471544708": 1,
     "https://www.linkedin.com/jobs/view/centre-of-excellence-team-lead-%e2%80%93-apac-at-global-payments-inc-4496773112": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-from-hospitality-industry-at-beyond-border-consultants-4504660389": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-hong-kong-at-global-payments-inc-4491484523": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-tech-alliances-at-obsidian-security-4455524097": 1,
     "https://www.linkedin.com/jobs/view/associate-manager-paid-marketing-ddfb-at-doordash-4478921420": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-dealls-%e2%80%93-jobs-cv-mentoring-4505251073": 1,
-    "https://www.linkedin.com/jobs/view/consultant-qualification-validation-de-nettoyage-h-f-at-cophaclean-4506308979": 1
+    "https://www.linkedin.com/jobs/view/consultant-qualification-validation-de-nettoyage-h-f-at-cophaclean-4506308979": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-365-migration-specialist-%e2%80%93-sharepoint-exchange-m-f-d-at-skaylink-4504968060": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8771,7 +8771,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 54,
+    "cyclesToday": 55,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
