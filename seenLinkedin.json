@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/scientific-applications-software-engineer-i-at-nasa-jet-propulsion-laboratory-4503063619": 1,
-    "https://www.linkedin.com/jobs/view/director-de-desarrollo-juvenil-alpha-%24150-000-year-usd-at-alpha-school-4504617307": 1,
-    "https://www.linkedin.com/jobs/view/accounting-assistant-polish-at-michael-page-4503502510": 1,
-    "https://www.linkedin.com/jobs/view/asset-management-data-analyst-private-markets-data-products-vice-president-at-archer-4504662062": 1,
-    "https://www.linkedin.com/jobs/view/security-specialist-lead-counterintelligence-analyst-at-american-electric-power-4503535066": 1,
     "https://www.linkedin.com/jobs/view/director-de-desarrollo-juvenil-alpha-%24150-000-year-usd-at-alpha-school-4504621209": 1,
     "https://www.linkedin.com/jobs/view/executive-assistant-at-apple-4504643243": 1,
     "https://www.linkedin.com/jobs/view/senior-site-reliability-engineer-at-alpaca-4505427259": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/campaign-manager-at-mark43-4504238852": 1,
     "https://www.linkedin.com/jobs/view/founding-sales-development-representative%c2%a0-at-syntheticfi-4504997374": 1,
     "https://www.linkedin.com/jobs/view/livestream-producer-admin-1-year-contract-at-intrepid-asia-4455258538": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-securities-finance-at-alpaca-4490001209": 1
+    "https://www.linkedin.com/jobs/view/software-engineer-securities-finance-at-alpaca-4490001209": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-with-english-at-brandwatch-4481573044": 1,
+    "https://www.linkedin.com/jobs/view/%e6%8b%9b%e7%94%9f%e8%80%81%e5%b8%88%ef%bc%88%e5%8f%af%e5%ae%9e%e4%b9%a0%ef%bc%8c%e6%8f%90%e4%be%9b%e4%bd%8f%e5%ae%bf%ef%bc%89-at-%e6%98%93%e5%8d%87%e8%ae%be%e5%a4%87-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504245341": 1,
+    "https://www.linkedin.com/jobs/view/player-protection-executive-night-shifts-at-rank-interactive-4498137544": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-developer-platform-at-alpaca-4490145049": 1,
+    "https://www.linkedin.com/jobs/view/japan-broker-dealer-compliance-associate-at-alpaca-4490167895": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 33,
+    "cyclesToday": 34,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
