@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/geologist-%e2%80%93-mid-level-%e2%80%93-remediation-focus-hybrid-at-barr-engineering-co-4478282989": 1,
-    "https://www.linkedin.com/jobs/view/claydr-manager-sdr-manager-at-clay-4496637430": 1,
-    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-data-analytics-ai-at-siemens-4496691039": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-at-qiz-security-4503584989": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-specialist-non-video-chinese-speaker-at-hikvision-iberia-4496781233": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-operations-manager-at-midwest-express-clinic-4491881636": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-global-payments-inc-4500675810": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-data-security-at-proofpoint-4482413785": 1,
     "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-hedge-funds-at-clearwater-analytics-4488251411": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-director-veeam-intelligent-resops-at-veeam-software-4454909523": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-viaveda-4505228949": 1
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-viaveda-4505228949": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-pentair-4473907409": 1,
+    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-z%c3%bclal-u%c3%a7ar-reklam-ajans%c4%b1-4503889678": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-mri-software-4463630064": 1,
+    "https://www.linkedin.com/jobs/view/cu-sales%e3%82%b3%e3%83%b3%e3%82%b5%e3%83%ab%e3%82%bf%e3%83%b3%e3%83%88%ef%bc%88sfa%e9%a0%98%e5%9f%9f%e3%80%81%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e5%8c%96%e8%b6%85%e4%b8%8a%e6%b5%81%e5%b7%a5%e7%a8%8b%e9%a0%98%e5%9f%9f%ef%bc%8fm%e3%82%af%e3%83%a9%e3%82%b9%ef%bc%89-at-kpmg%e3%82%b8%e3%83%a3%e3%83%91%e3%83%b3%ef%bc%8fkpmg-japan-4498152076": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8772,7 +8772,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 57,
+    "cyclesToday": 58,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
