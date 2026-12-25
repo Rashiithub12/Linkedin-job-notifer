@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/manager-programmatic-at-real-chemistry-4497092814": 1,
-    "https://www.linkedin.com/jobs/view/real-estate-cold-caller-remote-full-time-at-mpower-sourcing-4504917186": 1,
-    "https://www.linkedin.com/jobs/view/merchant-success-associate-copenhagen-at-instabee-4504904892": 1,
-    "https://www.linkedin.com/jobs/view/medior-adviseur-bodem-industrie-at-haskoning-4478689001": 1,
-    "https://www.linkedin.com/jobs/view/medior-adviseur-bodem-industrie-at-haskoning-4478670800": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-allplan-4497674058": 1,
-    "https://www.linkedin.com/jobs/view/martech-cdp-operations-lead-bloomreach-at-air-canada-vacations-4504919285": 1,
-    "https://www.linkedin.com/jobs/view/responsable-des-op%c3%a9rations-martech-et-cdp-bloomreach-fr-at-air-canada-vacations-4503829792": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-coordinator-at-true-religion-4505975757": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-vertex-education-4504054642": 1,
     "https://www.linkedin.com/jobs/view/coordena%c3%a7%c3%a3o-de-crm-at-nestl%c3%a9-4505985445": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-knysna-at-blacksmith-agency-4505995072": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/marketing-manager-b2b-kampagnen-m-w-d-100-%25-remote-at-jmvision-gmbh-4504266414": 1,
     "https://www.linkedin.com/jobs/view/responsable-des-admissions-et-du-d%c3%a9veloppement-commercia-f-h-at-ionis-education-group-4462011853": 1,
     "https://www.linkedin.com/jobs/view/%ef%bc%9c%e6%a1%88%e4%bb%b6no-2146%ef%bc%9e%e3%80%90%ef%bd%9e1100%e4%b8%87%e5%86%86%e3%80%91%e4%b8%8d%e5%8b%95%e7%94%a3%e3%83%89%e3%83%a1%e3%82%a4%e3%83%b3%e3%82%a8%e3%82%ad%e3%82%b9%e3%83%91%e3%83%bc%e3%83%88%ef%bd%9c%e4%b8%8d%e5%8b%95%e7%94%a3%e3%83%bb%e4%b8%8d%e5%8b%95%e7%94%a3%e3%83%86%e3%83%83%e3%82%af%e3%81%ae%e7%b5%8c%e9%a8%93%e3%82%92%e6%b4%bb%e3%81%8b%e3%81%97%e5%a4%a7%e6%89%8b%e9%a1%a7%e5%ae%a2%e3%81%aedx%e3%82%92%e3%83%aa%e3%83%bc%e3%83%89%ef%bd%9c%e6%96%b0%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%ae%e7%ab%8b%e3%81%a1%e4%b8%8a%e3%81%92%e3%81%ab%e3%82%82%e9%96%a2%e3%82%8f%e3%82%8b-at-linkard-inc-4506365129": 1,
-    "https://www.linkedin.com/jobs/view/%ef%bc%9c%e6%a1%88%e4%bb%b6no-2145%ef%bc%9e%e3%80%90%ef%bd%9e1100%e4%b8%87%e5%86%86%e3%80%91dx%e3%82%b3%e3%83%b3%e3%82%b5%e3%83%ab%e3%82%bf%e3%83%b3%e3%83%88%ef%bd%9c%e3%83%87%e3%83%bc%e3%82%bf%e3%81%a8ai%e3%81%a7%e5%a4%a7%e6%89%8b%e4%b8%8d%e5%8b%95%e7%94%a3%e3%83%bb%e9%87%91%e8%9e%8d%e6%a9%9f%e9%96%a2%e3%81%ae%e6%a5%ad%e5%8b%99%e5%a4%89%e9%9d%a9%e3%82%92%e3%83%aa%e3%83%bc%e3%83%89%ef%bd%9c%e6%96%b0%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%ae%e4%ba%8b%e6%a5%ad%e9%96%8b%e7%99%ba%e3%81%ab%e3%82%82%e9%96%a2%e3%82%8f%e3%82%8b-at-linkard-inc-4506367118": 1
+    "https://www.linkedin.com/jobs/view/%ef%bc%9c%e6%a1%88%e4%bb%b6no-2145%ef%bc%9e%e3%80%90%ef%bd%9e1100%e4%b8%87%e5%86%86%e3%80%91dx%e3%82%b3%e3%83%b3%e3%82%b5%e3%83%ab%e3%82%bf%e3%83%b3%e3%83%88%ef%bd%9c%e3%83%87%e3%83%bc%e3%82%bf%e3%81%a8ai%e3%81%a7%e5%a4%a7%e6%89%8b%e4%b8%8d%e5%8b%95%e7%94%a3%e3%83%bb%e9%87%91%e8%9e%8d%e6%a9%9f%e9%96%a2%e3%81%ae%e6%a5%ad%e5%8b%99%e5%a4%89%e9%9d%a9%e3%82%92%e3%83%aa%e3%83%bc%e3%83%89%ef%bd%9c%e6%96%b0%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%81%ae%e4%ba%8b%e6%a5%ad%e9%96%8b%e7%99%ba%e3%81%ab%e3%82%82%e9%96%a2%e3%82%8f%e3%82%8b-at-linkard-inc-4506367118": 1,
+    "https://www.linkedin.com/jobs/view/redakteur-chemie-w-m-d-at-ernst-klett-verlag-4496111137": 1,
+    "https://www.linkedin.com/jobs/view/senior-research-scientist-magnets-at-sandboxaq-4468175805": 1,
+    "https://www.linkedin.com/jobs/view/staff-product-manager-ai-platform-at-preply-4489002736": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-oil-free-air-at-atlas-copco-group-4497525132": 1,
+    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4480055240": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-federal-at-horizon3-ai-4497197940": 1,
+    "https://www.linkedin.com/jobs/view/group-product-marketing-manager-at-affirm-4471936723": 1,
+    "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-solarwinds-4498204432": 1,
+    "https://www.linkedin.com/jobs/view/head-of-pre-sales-solutions-at-nshift-4489975140": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 96,
+    "cyclesToday": 97,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
