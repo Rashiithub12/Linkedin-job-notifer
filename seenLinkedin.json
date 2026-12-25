@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/graduate-geo-environmental-engineer-at-pick-everard-4505411948": 1,
-    "https://www.linkedin.com/jobs/view/channel-systems-engineer-dubai-at-veeam-software-4504909132": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-velocity-accounts-at-amplitude-4505969123": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-canonical-4489642248": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-token-factory-at-nebius-4454698600": 1,
-    "https://www.linkedin.com/jobs/view/specialist-marketing-monday-com-operations-at-wesco-4497247446": 1,
-    "https://www.linkedin.com/jobs/view/integration-engineer-node-js-shopify-remote-work-ref%23312981-at-bairesdev-4505492648": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployment-engineer-at-applaudo-4505949951": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployment-engineer-at-applaudo-4505954894": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-ii-net-at-m-kopa-4505967436": 1,
-    "https://www.linkedin.com/jobs/view/gtm-associate-at-topsdrs-4505435463": 1,
-    "https://www.linkedin.com/jobs/view/responsabile-call-center-team-leader-outbound-at-ipoh-srl-4503825371": 1,
-    "https://www.linkedin.com/jobs/view/senior-gtm-systems-developer-at-euna-solutions-4497246450": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-coordinator-at-beacon-4504665856": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-manager-at-qcells-north-america-4504681585": 1,
     "https://www.linkedin.com/jobs/view/senior-associate-salesforce-rca-cpq-at-riveron-india-4504907019": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/ai-workforce-specialist-at-heartland-business-systems-4462530739": 1,
     "https://www.linkedin.com/jobs/view/strategic-partnerships-manager-korea-at-openai-4481190718": 1,
     "https://www.linkedin.com/jobs/view/junior-corporate-partnerships-associate-at-plug-and-play-4489279324": 1,
-    "https://www.linkedin.com/jobs/view/global-benefits-professional-at-apollo-global-management-inc-4464173801": 1
+    "https://www.linkedin.com/jobs/view/global-benefits-professional-at-apollo-global-management-inc-4464173801": 1,
+    "https://www.linkedin.com/jobs/view/technician-specialist-at-w-r-grace-4498233894": 1,
+    "https://www.linkedin.com/jobs/view/psychologist-gulf-breeze-32346-at-clay-consulting-llc-4440377104": 1,
+    "https://www.linkedin.com/jobs/view/montador-de-formas-met%c3%a1licas-campos-dos-goytacazes-at-mrv-co-4506339389": 1,
+    "https://www.linkedin.com/jobs/view/influencer-marketing-executive-creator-marketing-executive-at-lume-4504255864": 1,
+    "https://www.linkedin.com/jobs/view/%f0%9f%9a%80-we-re-hiring-digital-marketing-executive-at-swift-tech-solution-4505208196": 1,
+    "https://www.linkedin.com/jobs/view/manager-affiliate-media-performance-marketing-at-scotiabank-4497315228": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-fever-4495436346": 1,
+    "https://www.linkedin.com/jobs/view/manager-paid-social-at-dentsu-4489047885": 1,
+    "https://www.linkedin.com/jobs/view/marketing-go-to-market-manager-m-w-d-%e2%80%93-agentic-ai-saas-software-at-ainavio-4504206851": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-mid-market-at-ramp-4481771686": 1,
+    "https://www.linkedin.com/jobs/view/market-development-representative-east-at-prolific-4498207972": 1,
+    "https://www.linkedin.com/jobs/view/university-outreach-specialist-remote-new-england-region-at-risepoint-4479458118": 1,
+    "https://www.linkedin.com/jobs/view/senior-technical-consultant-at-appian-4465079928": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8773,13 +8773,14 @@
     "go to market manager|||archer": "2026-12-25T11:13:45.819Z",
     "gtm engineer|||biorce": "2026-12-25T11:53:43.276Z",
     "gtm, ai engineer|||hoxhunt": "2026-12-25T13:43:38.090Z",
-    "healthcare outreach specialist|||as white global": "2026-12-25T14:04:06.589Z"
+    "healthcare outreach specialist|||as white global": "2026-12-25T14:04:06.589Z",
+    "university outreach specialist (remote - new england region)|||risepoint": "2026-12-25T14:42:47.223Z"
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 88,
-    "matchedToday": 7,
-    "sentToday": 7,
+    "cyclesToday": 89,
+    "matchedToday": 8,
+    "sentToday": 8,
     "lastSummaryDate": ""
   }
 }
