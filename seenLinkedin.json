@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/ai-optimization-and-governance-lead-at-trackunit-4504473591": 1,
-    "https://www.linkedin.com/jobs/view/lead-security-engineer-penetration-testing-ai-security-at-highlevel-4494545841": 1,
-    "https://www.linkedin.com/jobs/view/data-analyst-banking-at-smartedge-solutions-4504651928": 1,
-    "https://www.linkedin.com/jobs/view/head-of-engineering-at-stretchline-holdings-ltd-4504663067": 1,
     "https://www.linkedin.com/jobs/view/remote-patient-engagement-specialist-coach-at-guidehealth-4503527970": 1,
     "https://www.linkedin.com/jobs/view/manager-it-security-at-globalstep-4504458216": 1,
     "https://www.linkedin.com/jobs/view/head-of-product-d-w-m-at-hello-again-4503594139": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/recruitment-consultant-associate-or-full-cycle-at-career-scout-japan-k-k-4505238107": 1,
     "https://www.linkedin.com/jobs/view/%e7%94%b5%e8%af%9d%e9%94%80%e5%94%ae%e4%b8%93%e5%91%98-at-%e8%b5%b7%e7%82%b9-4504245363": 1,
     "https://www.linkedin.com/jobs/view/massive-recruitment-bim-operator-at-the-ir-project-site-on-the-former-expo-site-%e2%99%aa-at-rise-for-career-jobs-in-japan-for-foreign-engineers-4504241579": 1,
-    "https://www.linkedin.com/jobs/view/%e4%b8%bb%e6%92%ad-at-%e5%b1%b1%e4%b8%9c%e6%96%b0%e6%98%9f%e6%9c%88%e6%96%87%e5%8c%96%e4%bc%a0%e5%aa%92%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504252019": 1
+    "https://www.linkedin.com/jobs/view/%e4%b8%bb%e6%92%ad-at-%e5%b1%b1%e4%b8%9c%e6%96%b0%e6%98%9f%e6%9c%88%e6%96%87%e5%8c%96%e4%bc%a0%e5%aa%92%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504252019": 1,
+    "https://www.linkedin.com/jobs/view/%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5-%e6%94%b6%e5%85%a5%e4%be%a7-at-%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504248106": 1,
+    "https://www.linkedin.com/jobs/view/market-development-representative-at-docusign-4480226133": 1,
+    "https://www.linkedin.com/jobs/view/student-recruitment-outreach-officer-at-gbs-4504989269": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-at-leap2fly-4504252073": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 21,
+    "cyclesToday": 22,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
