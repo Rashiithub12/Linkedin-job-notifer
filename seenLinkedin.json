@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-warp-4487172453": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-levelx-micro-4505936317": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-mondel%c4%93z-international-4505930466": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-sariyahost-4505934449": 1,
-    "https://www.linkedin.com/jobs/view/manager-campaign-planning-and-activation-at-thomson-reuters-4496629510": 1,
-    "https://www.linkedin.com/jobs/view/repr%c3%a9sentant-d%c3%a9veloppement-des-affaires-at-global-payments-inc-4501985577": 1,
-    "https://www.linkedin.com/jobs/view/repr%c3%a9sentant-d%c3%a9veloppement-des-affaires-at-global-payments-inc-4499218134": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-optum-4505937115": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-avetta-4495104218": 1,
     "https://www.linkedin.com/jobs/view/campaign-manager-remote-work-at-bairesdev-4504454238": 1,
     "https://www.linkedin.com/jobs/view/outreach-associate-at-myfinbee-4503599588": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/social-influence-lead-at-parloa-4488883695": 1,
     "https://www.linkedin.com/jobs/view/ciso-head-of-cyber-risk-for-paypal-eu-at-paypal-4489448655": 1,
     "https://www.linkedin.com/jobs/view/propulsion-test-engineering-manager-amazon-leo-at-amazon-4506176326": 1,
-    "https://www.linkedin.com/jobs/view/business-development-associate-analyst-at-applovin-4487854020": 1
+    "https://www.linkedin.com/jobs/view/business-development-associate-analyst-at-applovin-4487854020": 1,
+    "https://www.linkedin.com/jobs/view/collections-specialist-with-estonian-at-deloitte-4495486481": 1,
+    "https://www.linkedin.com/jobs/view/collections-specialist-with-estonian-at-deloitte-4495481715": 1,
+    "https://www.linkedin.com/jobs/view/specjalista-laboratoryjny-specjalistka-laboratoryjna-w-dziale-bada%c5%84-i-rozwoju-at-reckitt-4498181756": 1,
+    "https://www.linkedin.com/jobs/view/crm-campaign-manager-m-w-d-at-rabot-energy-4506166471": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-dormakaba-4417135726": 1,
+    "https://www.linkedin.com/jobs/view/senior-backend-engineer-golang-business-account-at-sumup-4462247294": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-associate-manager-manager-at-veeva-systems-4405301530": 1,
+    "https://www.linkedin.com/jobs/view/principal-data-scientist-at-siteminder-4495496171": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8773,7 +8773,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 60,
+    "cyclesToday": 61,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
