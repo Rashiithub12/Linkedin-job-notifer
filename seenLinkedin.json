@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-officer-at-masha-allah-group-4503500261": 1,
-    "https://www.linkedin.com/jobs/view/senior-strategy-operations-%e2%80%93-fintech-at-jobber-4503530488": 1,
-    "https://www.linkedin.com/jobs/view/channel-development-agilent-crosslab-group-at-agilent-technologies-4505478503": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-expert-at-aikido-security-4502133890": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-french-speaker-at-parent-4505923365": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-french-speaker-at-parent-4505935143": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/director-of-business-development-at-earthcam-4506305483": 1,
     "https://www.linkedin.com/jobs/view/marketplace-ads-growth-executive-4504256302": 1,
     "https://www.linkedin.com/jobs/view/trainee-hr-executive-at-shift-solutions-ltd-4505244121": 1,
-    "https://www.linkedin.com/jobs/view/aws-support-l2-at-infospeed-services-inc-4506162512": 1
+    "https://www.linkedin.com/jobs/view/aws-support-l2-at-infospeed-services-inc-4506162512": 1,
+    "https://www.linkedin.com/jobs/view/geowissenschaftler-grundwasser-umweltingenieur-hydrogeologie-at-luxsearch%c2%ae-4506348238": 1,
+    "https://www.linkedin.com/jobs/view/member-experience-manager-chicago-at-industrious-4480484940": 1,
+    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-j%c3%banior-angra-dos-reis-rio-de-janero-at-cielo-4495409578": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8771,7 +8771,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 47,
+    "cyclesToday": 48,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
