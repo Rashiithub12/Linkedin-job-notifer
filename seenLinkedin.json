@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-data-products-at-stripe-4506102279": 1,
-    "https://www.linkedin.com/jobs/view/manager-programmatic-at-covista-4503834767": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-jdk-business-hub-4504886182": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-operto-4504487450": 1,
-    "https://www.linkedin.com/jobs/view/sdr-cold-call-specialist-miami-fl-at-vendelux-4506103186": 1,
-    "https://www.linkedin.com/jobs/view/community-engagement-specialist-at-wider-circle-4505992497": 1,
-    "https://www.linkedin.com/jobs/view/product-sales-development-representative-china-market-at-stripe-4505986984": 1,
-    "https://www.linkedin.com/jobs/view/staff-systems-architect-crm-systems-at-10x-genomics-4506102184": 1,
-    "https://www.linkedin.com/jobs/view/demo-engineer-at-stripe-4505991670": 1,
     "https://www.linkedin.com/jobs/view/trade-marketing-specialist-at-geberit-schweiz-4504922162": 1,
     "https://www.linkedin.com/jobs/view/procurement-team-leader-at-abb-4498567167": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-xe-com-4504604363": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-msp-mssp-at-horizon3-ai-4497331966": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505260230": 1,
     "https://www.linkedin.com/jobs/view/account-manager-at-arrow-electronics-4498516786": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-comunica%c3%a7%c3%a3o-interna-iii-at-axia-energia-4497862160": 1
+    "https://www.linkedin.com/jobs/view/analista-de-comunica%c3%a7%c3%a3o-interna-iii-at-axia-energia-4497862160": 1,
+    "https://www.linkedin.com/jobs/view/water-industry-plant-operator-labourer-at-fraser-coast-regional-council-4505255459": 1,
+    "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-glasgow-2027-at-stantec-4472530828": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-laboratorio-at-molins-4495789998": 1,
+    "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-leeds-2027-at-stantec-4472534646": 1,
+    "https://www.linkedin.com/jobs/view/solution-engineer-at-snowflake-4465896020": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-data-centres-at-grundfos-4497808348": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-nothing-4505263074": 1,
+    "https://www.linkedin.com/jobs/view/regional-revenue-operations-manager-at-siteminder-4479430591": 1,
+    "https://www.linkedin.com/jobs/view/commercial-excellence-manager-at-gsk-4504260002": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 103,
+    "cyclesToday": 104,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
