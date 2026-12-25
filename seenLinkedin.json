@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-dragonpass-4505953896": 1,
-    "https://www.linkedin.com/jobs/view/digital-operations-manager-at-the-coca-cola-company-4496639111": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4505953662": 1,
-    "https://www.linkedin.com/jobs/view/regional-marketing-manager-at-nearmap-4504695572": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-majors-at-vercel-4489421187": 1,
-    "https://www.linkedin.com/jobs/view/head-of-ai-security-red-teaming-at-inlogic-4504675860": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-at-leadingit-4504694288": 1,
     "https://www.linkedin.com/jobs/view/microsoft-solutions-specialist-at-leadingit-4504681900": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-manger-australia-at-whatnot-4462905241": 1,
     "https://www.linkedin.com/jobs/view/strategy-operations-gtm-at-savvy-4488618930": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/moniteur-d-rsquo-atelier-2%c3%a8me-classe-espaces-verts-h-f-at-apajh-09-4504226250": 1,
     "https://www.linkedin.com/jobs/view/workplace-ai-enablement-collaboration-engineer-at-arrow-electronics-4464320159": 1,
     "https://www.linkedin.com/jobs/view/general-ledger-accountant-with-spanish-mid-senior-at-arrow-electronics-4497680841": 1,
-    "https://www.linkedin.com/jobs/view/full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505244398": 1
+    "https://www.linkedin.com/jobs/view/full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505244398": 1,
+    "https://www.linkedin.com/jobs/view/charg%c3%a9-de-performance-web-h-f-at-swapn-4488921512": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-hf1385863-at-apprentify-4505243687": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-ringcentral-4414725546": 1,
+    "https://www.linkedin.com/jobs/view/specialist-salesforce-crm-m-w-d-at-ifm-4488252351": 1,
+    "https://www.linkedin.com/jobs/view/lead-revenue-operations-analyst-alma-at-spring-health-4472987214": 1,
+    "https://www.linkedin.com/jobs/view/business-development-manager-missions-portugal-at-iceye-4474730158": 1,
+    "https://www.linkedin.com/jobs/view/digital-content-manager-at-euroapi-4490380198": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8777,7 +8777,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 86,
+    "cyclesToday": 87,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
