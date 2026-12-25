@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/technical-account-manager-at-docebo-4464907381": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-check-point-software-4505961011": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-zendesk-4411195702": 1,
     "https://www.linkedin.com/jobs/view/commercial-excellence-manager-at-schrack-seconet-ag-4503582653": 1,
     "https://www.linkedin.com/jobs/view/%e6%a0%91%e8%84%82%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e7%ab%8b%e9%82%a6%e4%b8%ad%e5%9b%bd-4503880148": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/boden-und-wandbelagsfachkraft-m-w-d-at-fingerhaus-4506353328": 1,
     "https://www.linkedin.com/jobs/view/laborer-greenville-sc-at-messer-construction-co-4504244752": 1,
     "https://www.linkedin.com/jobs/view/superintendent-%e2%80%93-luxury-residential-at-jobot-4495490929": 1,
-    "https://www.linkedin.com/jobs/view/%e5%b9%bf%e5%91%8a%e5%ae%a2%e6%88%b7%e6%80%bb%e7%9b%91-at-social-touch-beijing-co-ltd-4504228774": 1
+    "https://www.linkedin.com/jobs/view/%e5%b9%bf%e5%91%8a%e5%ae%a2%e6%88%b7%e6%80%bb%e7%9b%91-at-social-touch-beijing-co-ltd-4504228774": 1,
+    "https://www.linkedin.com/jobs/view/fib-sem-applications-specialist-at-cfib-core-facility-for-integrated-bioimaging-at-k%c3%b8benhavns-universitet-university-of-copenhagen-4504280255": 1,
+    "https://www.linkedin.com/jobs/view/museum-exhibition-designer-and-preparator-grinnell-ia-at-grinnell-college-4506369639": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 142,
+    "cyclesToday": 143,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
