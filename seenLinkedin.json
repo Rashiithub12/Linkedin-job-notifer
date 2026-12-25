@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/commercial-strategy-operations-manager-amer-field-operations-at-talenthop-4503818171": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-ai-automation-strategy-at-meta-4495185370": 1,
-    "https://www.linkedin.com/jobs/view/senior-terrain-soils-specialist-%e2%80%93-terrestrial-ecosystem-mapping-tem-at-slr-consulting-4480708466": 1,
-    "https://www.linkedin.com/jobs/view/senior-engineering-manager-at-preply-4496659681": 1,
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4505939692": 1,
-    "https://www.linkedin.com/jobs/view/especialista-en-ventas-y-marketing-4505926879": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-planejamento-jr-at-grupo-viggo-4505437185": 1,
-    "https://www.linkedin.com/jobs/view/campaign-manager-remote-work-at-indi-staffing-services-4505953157": 1,
     "https://www.linkedin.com/jobs/view/paid-media-manager-at-bolder-e-commerce-partner-4505921864": 1,
     "https://www.linkedin.com/jobs/view/lottery-digital-marketing-manager-at-commonwealth-of-pennsylvania-4504559712": 1,
     "https://www.linkedin.com/jobs/view/business-development-specialist-association-sales-outreach-at-farther-4481592642": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/manager-sales-operations-at-crown-equipment-corporation-4497693660": 1,
     "https://www.linkedin.com/jobs/view/head-of-revenue-operations-4dc0f2c-at-referment-4506315634": 1,
     "https://www.linkedin.com/jobs/view/field-canvassing-team-lead-at-leaf-home-4498208575": 1,
-    "https://www.linkedin.com/jobs/view/solutions-architect-at-skillhouse-staffing-solutions-k-k-4505217721": 1
+    "https://www.linkedin.com/jobs/view/solutions-architect-at-skillhouse-staffing-solutions-k-k-4505217721": 1,
+    "https://www.linkedin.com/jobs/view/program-manager-at-cisco-4506356134": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-manychat-4496978577": 1,
+    "https://www.linkedin.com/jobs/view/marketing-campaign-analyst-hybrid-at-mayo-clinic-4506318487": 1,
+    "https://www.linkedin.com/jobs/view/coordinator-metrology-at-aecon-group-inc-4471520208": 1,
+    "https://www.linkedin.com/jobs/view/it-site-manager-at-alphaeus-pte-ltd-4504234413": 1,
+    "https://www.linkedin.com/jobs/view/executive-operations-data-analyst-at-axiom-4489528938": 1,
+    "https://www.linkedin.com/jobs/view/people-analyst-2pm-10pm-at-aon-4489665791": 1,
+    "https://www.linkedin.com/jobs/view/aes-oracle-fdi-developer-associate-at-pwc-acceleration-center-india-4488222126": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8774,7 +8774,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 70,
+    "cyclesToday": 71,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
