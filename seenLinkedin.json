@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-remarcable-4502030959": 1,
-    "https://www.linkedin.com/jobs/view/cso-services-supervisor-volta-redonda-customer-center-ct-at-atlas-copco-4503863411": 1,
-    "https://www.linkedin.com/jobs/view/clinical-specialist-dental-vietnam-at-shining-3d-4495015552": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-bizpay-4501122710": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-ai-engineer-at-oberon-4504658067": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-the-access-group-4503857770": 1,
     "https://www.linkedin.com/jobs/view/immediate-hire%21%21%21-male-caregiver-needed-at-right-at-home-indiannapolis-west-4504943689": 1,
     "https://www.linkedin.com/jobs/view/consultant-qualification-validation-h-f-at-cophaclean-4504950195": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/senior-sales-development-representative-hf1386353-at-flourish-4506359399": 1,
     "https://www.linkedin.com/jobs/view/ai-integration-engineer-remote-concepcion-at-blacksmith-agency-4506357801": 1,
     "https://www.linkedin.com/jobs/view/llm-applications-engineer-remote-lima-at-blacksmith-agency-4506359625": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-3-atlas-agent-engine-at-mongodb-4490312120": 1
+    "https://www.linkedin.com/jobs/view/software-engineer-3-atlas-agent-engine-at-mongodb-4490312120": 1,
+    "https://www.linkedin.com/jobs/view/water-resources-scientist-%e2%80%93-senior-level-hybrid-at-barr-engineering-co-4495774555": 1,
+    "https://www.linkedin.com/jobs/view/senior-officer-conserving-the-pantanal-and-gran-chaco-wildlands-at-the-pew-charitable-trusts-4489048570": 1,
+    "https://www.linkedin.com/jobs/view/application-engineer-architect-at-cadence-4497526178": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-zara-globe-solution-pvt-ltd-4506357930": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-brand-executive-at-medikno-4504278162": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 114,
+    "cyclesToday": 115,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
