@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-lead-generation-executive-at-green-orange-limited-4505939853": 1,
-    "https://www.linkedin.com/jobs/view/sdr-ii-opa%21-suite-chapec%c3%b3-sc-at-ixc-soft-4504948357": 1,
-    "https://www.linkedin.com/jobs/view/market-development-specialist-alberta-at-eastlink-4503871066": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-sonatype-4504954046": 1,
     "https://www.linkedin.com/jobs/view/crm-revops-manager-at-aarika-real-estate-4503815694": 1,
     "https://www.linkedin.com/jobs/view/team-lead-at-activate-games-4506116223": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-officer-penempatan-kota-makassar-at-universitas-ciputra-surabaya-4505270171": 1,
     "https://www.linkedin.com/jobs/view/construction-superintendent-lead-exterior-at-florida-construction-connection-inc-4504267760": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-staff-senior-at-evolene-indonesia-4505270174": 1,
-    "https://www.linkedin.com/jobs/view/ops-manager-impl%c3%a9mentation-data-at-leonar-4505239993": 1
+    "https://www.linkedin.com/jobs/view/ops-manager-impl%c3%a9mentation-data-at-leonar-4505239993": 1,
+    "https://www.linkedin.com/jobs/view/pre-sales-technical-specialist-bim-italy-at-autodesk-4489007807": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-cloud-at-pt-metrodata-electronics-tbk-4505275028": 1,
+    "https://www.linkedin.com/jobs/view/business-development-specialist-at-propinsights-india-4506366543": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 123,
+    "cyclesToday": 124,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
