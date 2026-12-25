@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-apac-kimchi-at-kimchi-4505945656": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-skydio-4497269675": 1,
-    "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-fever-4494884082": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-immediate-joiner-upto-20k-at-xper8-4503826200": 1,
-    "https://www.linkedin.com/jobs/view/performance-and-growth-manager-at-fitpass-serbia-4503812687": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-ciberseguridad-de-datos-e-ia-at-ypf-4503823284": 1,
-    "https://www.linkedin.com/jobs/view/concrete-finisher-journeyperson-fish-creek-water-treatment-plant-at-jardeg-4386537472": 1,
-    "https://www.linkedin.com/jobs/view/project-superintendent-at-baker-construction-4497028545": 1,
-    "https://www.linkedin.com/jobs/view/foreman-at-bcr-buckeye-construction-restoration-4504532658": 1,
-    "https://www.linkedin.com/jobs/view/betonbauer-in-4505923000": 1,
-    "https://www.linkedin.com/jobs/view/equipment-operator-i-and-ii-eq1-eq2-at-boulder-county-4503513723": 1,
-    "https://www.linkedin.com/jobs/view/member-of-technical-staff-cortex-lab-applied-ai-research-at-crewlia-4505947347": 1,
-    "https://www.linkedin.com/jobs/view/video-editor-at-codeyoung-4505918474": 1,
     "https://www.linkedin.com/jobs/view/director-at-plug-and-play-4488310824": 1,
     "https://www.linkedin.com/jobs/view/%e9%a1%b9%e7%9b%ae%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88weber%e5%9c%b0%e5%9d%aa%ef%bc%89-at-%e5%9c%a3%e6%88%88%e7%8f%ad%e7%9f%b3%e8%86%8f%e5%bb%ba%e6%9d%90-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503572057": 1,
     "https://www.linkedin.com/jobs/view/solutions-engineer-dach-german-speaking-at-gravitee-4503823208": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/systems-manager-salesforce-ai-driven-gtm-engineering-at-sophia-genetics-4489975353": 1,
     "https://www.linkedin.com/jobs/view/sales-performance-management-functional-transformation-manager-at-deloitte-4482195371": 1,
     "https://www.linkedin.com/jobs/view/%ef%bc%882027%e7%a7%8b%e6%8b%9b%ef%bc%89%e9%94%80%e5%94%ae%e7%ae%a1%e5%9f%b9%e7%94%9f-at-%e8%bf%9b%e8%bf%ad%e6%97%b6%e7%a9%ba%ef%bc%88%e6%9d%ad%e5%b7%9e%ef%bc%89%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504245202": 1,
-    "https://www.linkedin.com/jobs/view/livestream-assistant-team-lead-at-intrepid-asia-4498281199": 1
+    "https://www.linkedin.com/jobs/view/livestream-assistant-team-lead-at-intrepid-asia-4498281199": 1,
+    "https://www.linkedin.com/jobs/view/operator-mengen-at-artiflex-4505243605": 1,
+    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4506355429": 1,
+    "https://www.linkedin.com/jobs/view/senior-staff-technical-go-to-market-gtm-product-marketing-manager-portfolio-and-expansion-at-1password-4482422686": 1,
+    "https://www.linkedin.com/jobs/view/alliances-field-engineer-at-canonical-4286649020": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-jfrog-4497504805": 1,
+    "https://www.linkedin.com/jobs/view/senior-analytics-engineer-marketing-at-mercury-4495731656": 1,
+    "https://www.linkedin.com/jobs/view/activations-marketing-executive-at-jd-sports-fashion-4481140303": 1,
+    "https://www.linkedin.com/jobs/view/applied-ai-engineering-lead-at-apollo-global-management-inc-4489016782": 1,
+    "https://www.linkedin.com/jobs/view/assistente-administrativo-intelig%c3%aancia-de-dados-e-opera%c3%a7%c3%b5es-at-grupo-piracanjuba-4497873031": 1,
+    "https://www.linkedin.com/jobs/view/manager-international-engagement-at-the-hong-kong-jockey-club-4498150770": 1,
+    "https://www.linkedin.com/jobs/view/vice-president-investor-relations-direct-lending-at-apogem-capital-4462568114": 1,
+    "https://www.linkedin.com/jobs/view/technical-support-solution-engineer-enterprise-solutions-tw-or-jp-or-kr-at-appier-4445902421": 1,
+    "https://www.linkedin.com/jobs/view/production-team-lead-at-iceye-4498225020": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8775,7 +8775,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 79,
+    "cyclesToday": 80,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
