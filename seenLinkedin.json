@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/r-d-scientist-ii-at-crosslinked-4504956193": 1,
-    "https://www.linkedin.com/jobs/view/ready-mix-quality-control-manager-phoenix-4504912965": 1,
-    "https://www.linkedin.com/jobs/view/268052-pedreiro-ouro-branco-mg-at-opus-construtech-4504937743": 1,
     "https://www.linkedin.com/jobs/view/laborer-at-dowbuilt-4503876069": 1,
     "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479730008": 1,
     "https://www.linkedin.com/jobs/view/clm-executive-at-haven-4503822941": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-brand-executive-at-medikno-4504278162": 1,
     "https://www.linkedin.com/jobs/view/tiktok-shop-platform-campaign-manager-shoptab-operations-at-tiktok-4505254889": 1,
     "https://www.linkedin.com/jobs/view/senior-manager-product-marketing-at-kantata-4474324993": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-latam-at-bytedance-4505270132": 1
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-latam-at-bytedance-4505270132": 1,
+    "https://www.linkedin.com/jobs/view/industry-operations-manager-gbs-at-tiktok-4505255875": 1,
+    "https://www.linkedin.com/jobs/view/director-salesforce-systems-sales-service-marketing-coe-hybrid-in-office-on-a-regular-basis-at-covetrus-4472645489": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-ciberseguridad-cyberark-pam-full-remote-spain-at-joppy-4505252138": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 118,
+    "cyclesToday": 119,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
