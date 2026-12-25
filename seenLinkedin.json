@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/environmental-consultant-%e2%80%93-mid-level-%e2%80%93-sediment-remediation-focus-hybrid-at-barr-engineering-co-4487419564": 1,
-    "https://www.linkedin.com/jobs/view/cell-therapy-processing-specialist-ii-human-applications-lab-at-st-jude-children-s-research-hospital-4480280714": 1,
-    "https://www.linkedin.com/jobs/view/construction-technology-analyst-at-cleveland-construction-inc-4505977022": 1,
-    "https://www.linkedin.com/jobs/view/sap-consultant-at-closer-consulting-4503833369": 1,
-    "https://www.linkedin.com/jobs/view/ing%c3%a9nieur-g%c3%a9otechnicien-%e2%80%93-charg%c3%a9-d-affaires-h-f-at-proesa-cabinet-de-conseil-recrutement-et-formation-4504913037": 1,
-    "https://www.linkedin.com/jobs/view/customer-success-manager-%e2%80%93-legaltech-at-chamelio-4504914132": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-allplan-4497662590": 1,
-    "https://www.linkedin.com/jobs/view/senior-gtm-manager-payments-at-jobber-4503537007": 1,
     "https://www.linkedin.com/jobs/view/senior-gtm-manager-payments-at-jobber-4503534287": 1,
     "https://www.linkedin.com/jobs/view/sr-manager-gtm-software-firewalls-at-palo-alto-networks-4486209048": 1,
     "https://www.linkedin.com/jobs/view/senior-gtm-manager-payments-at-jobber-4503522658": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/outbound-sales-specialist-m-w-d-remote-in-teilzeit-oder-vollzeit-at-salesmania-4504255470": 1,
     "https://www.linkedin.com/jobs/view/print-digital-press-operator-at-imagine-4472049581": 1,
     "https://www.linkedin.com/jobs/view/associate-manager-aml-surveillance-stockbroking-at-phonepe-4496102437": 1,
-    "https://www.linkedin.com/jobs/view/security-incident-response-team-manager-at-openai-4489267993": 1
+    "https://www.linkedin.com/jobs/view/security-incident-response-team-manager-at-openai-4489267993": 1,
+    "https://www.linkedin.com/jobs/view/betoninstandsetzer-in-m-w-d-mit-sivv-schein-oder-qfk-at-archiaktion-gmbh-4504263613": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-fl-ocala-at-charlie-health-4445173148": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-me-portland-at-charlie-health-4464127048": 1,
+    "https://www.linkedin.com/jobs/view/remote-client-sales-admin-coordinator-%e2%80%93-english-at-1-clean-air-4506364114": 1,
+    "https://www.linkedin.com/jobs/view/club-ambassador-%e2%80%93-tallinn-estonia-at-chicago-house-athletic-club-4499099753": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-thredd-4490310057": 1,
+    "https://www.linkedin.com/jobs/view/site-reliability-engineer-oracledb-4-to-8-years-at-phonepe-4479481985": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineering-lead-at-aircall-4497507378": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 93,
+    "cyclesToday": 94,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
