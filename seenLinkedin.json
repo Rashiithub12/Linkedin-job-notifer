@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/laborer-at-dowbuilt-4503876069": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479730008": 1,
-    "https://www.linkedin.com/jobs/view/clm-executive-at-haven-4503822941": 1,
     "https://www.linkedin.com/jobs/view/app-user-acquisition-manager-at-excelsior-works-4505966006": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-china-market-at-stripe-4505992587": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-ontario-at-gosecure-4504941634": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/field-marketing-manager-latam-at-bytedance-4505270132": 1,
     "https://www.linkedin.com/jobs/view/industry-operations-manager-gbs-at-tiktok-4505255875": 1,
     "https://www.linkedin.com/jobs/view/director-salesforce-systems-sales-service-marketing-coe-hybrid-in-office-on-a-regular-basis-at-covetrus-4472645489": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-ciberseguridad-cyberark-pam-full-remote-spain-at-joppy-4505252138": 1
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-ciberseguridad-cyberark-pam-full-remote-spain-at-joppy-4505252138": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-4506366444": 1,
+    "https://www.linkedin.com/jobs/view/data-product-lead-at-datashift-4503463266": 1,
+    "https://www.linkedin.com/jobs/view/data-product-lead-at-datashift-4503448903": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8774,13 +8774,14 @@
     "gtm engineer|||biorce": "2026-12-25T11:53:43.276Z",
     "gtm, ai engineer|||hoxhunt": "2026-12-25T13:43:38.090Z",
     "healthcare outreach specialist|||as white global": "2026-12-25T14:04:06.589Z",
-    "university outreach specialist (remote - new england region)|||risepoint": "2026-12-25T14:42:47.223Z"
+    "university outreach specialist (remote - new england region)|||risepoint": "2026-12-25T14:42:47.223Z",
+    "gtm engineer|||denologica": "2026-12-25T19:53:15.353Z"
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 119,
-    "matchedToday": 8,
-    "sentToday": 8,
+    "cyclesToday": 120,
+    "matchedToday": 9,
+    "sentToday": 9,
     "lastSummaryDate": ""
   }
 }
