@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/head-of-product-prediction-markets-event-based-trading-at-salve-lab-4504615257": 1,
-    "https://www.linkedin.com/jobs/view/technical-lead-sailpoint-gia-at-chrome-technologies-4504619371": 1,
     "https://www.linkedin.com/jobs/view/sdr-senior-at-linkener-4494317990": 1,
     "https://www.linkedin.com/jobs/view/document-supervisor-at-legacy-project-services-group-4501271663": 1,
     "https://www.linkedin.com/jobs/view/head-of-marketing-at-spot-your-leaders-consulting-4496339262": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/marketing-manager-at-leap2fly-4504252073": 1,
     "https://www.linkedin.com/jobs/view/customer-quality-engineer-at-%e5%85%8b%e6%9c%97%e6%96%af%e6%9c%ba%e6%a2%b0%ef%bc%88%e5%a4%aa%e4%bb%93%ef%bc%89%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504228996": 1,
     "https://www.linkedin.com/jobs/view/%e9%a1%b9%e7%9b%ae%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88weber%e5%9c%b0%e5%9d%aa%ef%bc%89-at-%e5%9c%a3%e6%88%88%e7%8f%ad%e7%9f%b3%e8%86%8f%e5%bb%ba%e6%9d%90-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504247271": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505232266": 1
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505232266": 1,
+    "https://www.linkedin.com/jobs/view/laborer-at-structural-restoration-inc-4505224609": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-uk-market-at-adlook-4489621401": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 23,
+    "cyclesToday": 24,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
