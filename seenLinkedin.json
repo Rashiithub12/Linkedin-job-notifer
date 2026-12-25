@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/analista-de-crm-martech-tech-ops-at-inter-4374276606": 1,
-    "https://www.linkedin.com/jobs/view/member-of-technical-staff-analytics-engineer-marketing-at-profound-4503550364": 1,
-    "https://www.linkedin.com/jobs/view/%e8%bf%90%e8%90%a5%e4%b8%bb%e7%ae%a1-at-%e5%8f%b0%e8%be%be%e7%94%b5%e5%ad%90%e4%bc%81%e4%b8%9a%e7%ae%a1%e7%90%86-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503549941": 1,
     "https://www.linkedin.com/jobs/view/growth-engineer-lifecycle-marketing-at-upcloud-4505161758": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-duetto-4505927265": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-duetto-4505927267": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4506335299": 1,
     "https://www.linkedin.com/jobs/view/especialista-de-monitoreo-y-operaci%c3%b3n-de-plataformas-cloud-y-datos-at-xpertgroup-4506302583": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4504259065": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-spain-at-embat-4504201765": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-spain-at-embat-4504201765": 1,
+    "https://www.linkedin.com/jobs/view/laborer-dayton-oh-at-messer-construction-co-4504261051": 1,
+    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-catering-network-t%c3%bcrkiye-4504213887": 1,
+    "https://www.linkedin.com/jobs/view/sr-sales-specialist-collaboration-protection-at-proofpoint-4427026851": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 37,
+    "cyclesToday": 38,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
