@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/fraud-payments-executive-at-rank-interactive-4496790090": 1,
-    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4505940758": 1,
-    "https://www.linkedin.com/jobs/view/service-desk-lead-at-clearcourse-4505955251": 1,
-    "https://www.linkedin.com/jobs/view/director-customer-success-at-culture-amp-4478965825": 1,
-    "https://www.linkedin.com/jobs/view/sales-enablement-gtm-engineer-at-ge-healthcare-4495123716": 1,
-    "https://www.linkedin.com/jobs/view/presales-engineer-at-eagles-for-computers-media-hassan-mohamed-hassan-4504804791": 1,
-    "https://www.linkedin.com/jobs/view/senior-commercialization-specialist-at-bake-n-joy-foods-inc-4502438020": 1,
-    "https://www.linkedin.com/jobs/view/content-marketing-executive-at-crimson-education-4488666971": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-jdb-infotech-digital-marketing-and-web-development-course-in-jaipur-4504643466": 1,
     "https://www.linkedin.com/jobs/view/social-media-marketing-executive-at-trendzhub-4504646820": 1,
     "https://www.linkedin.com/jobs/view/head-of-technology-ai-solutions-cto-track-at-glitch-ai-solutions-4503822156": 1,
     "https://www.linkedin.com/jobs/view/associate-acs-credit-capital-markets-at-apollo-global-management-inc-4496692093": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/liveops-feature-economy-manager-all-genders-at-justplay-4503131464": 1,
     "https://www.linkedin.com/jobs/view/account-manager-mid-market-at-apollo-io-4495762301": 1,
     "https://www.linkedin.com/jobs/view/supervisor-pcp-i-goi%c3%a2nia-go-at-grupo-piracanjuba-4498262863": 1,
-    "https://www.linkedin.com/jobs/view/gbs-hr-services-manager-at-air-liquide-4498216108": 1
+    "https://www.linkedin.com/jobs/view/gbs-hr-services-manager-at-air-liquide-4498216108": 1,
+    "https://www.linkedin.com/jobs/view/munkahelyi-technikus-at-crh-4498168861": 1,
+    "https://www.linkedin.com/jobs/view/garden-specialist-at-california-state-university-los-angeles-4436047523": 1,
+    "https://www.linkedin.com/jobs/view/civil-structural-engineering-technologist-at-cbcl-limited-4502153726": 1,
+    "https://www.linkedin.com/jobs/view/utredningskonsult-at-sustera-sweden-4439844134": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-engenharia-de-processos-s%c3%aanior-at-dexco-4506357154": 1,
+    "https://www.linkedin.com/jobs/view/production-worker-exterior-siding-roofing-at-champion-homes-4506195862": 1,
+    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4506345707": 1,
+    "https://www.linkedin.com/jobs/view/e-commerce-marketing-manager-my-sg-th-at-mondel%c4%93z-international-4490585169": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-aws-at-the-hartford-india-4494202812": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8775,7 +8775,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 73,
+    "cyclesToday": 74,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
