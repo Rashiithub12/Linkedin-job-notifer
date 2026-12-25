@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/medical-manager-italy-at-aop-health-italia-4505412371": 1,
-    "https://www.linkedin.com/jobs/view/engineering-operations-manager-at-iceye-4402248889": 1,
     "https://www.linkedin.com/jobs/view/account-manager-at-snappy-angle-lda-4504455610": 1,
     "https://www.linkedin.com/jobs/view/body-prep-operator-a-shift-days-at-mohawk-industries-4496670341": 1,
     "https://www.linkedin.com/jobs/view/engineer-sr-engineer-product-marketing-at-emerson-4496726453": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/japan-broker-dealer-compliance-associate-at-alpaca-4490167895": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-specialist-at-mitel-4426403388": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-associate-executive-at-healthy-master-4506338227": 1,
-    "https://www.linkedin.com/jobs/view/japan-broker-dealer-compliance-associate-at-alpaca-4490173586": 1
+    "https://www.linkedin.com/jobs/view/japan-broker-dealer-compliance-associate-at-alpaca-4490173586": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-aufbereitungsmechaniker-m-w-d-at-holcim-germany-4472781565": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-dach-market-at-sensorfact-4332409208": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 35,
+    "cyclesToday": 36,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
