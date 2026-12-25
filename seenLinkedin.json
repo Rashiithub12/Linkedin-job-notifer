@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/trade-marketing-specialist-at-geberit-schweiz-4504922162": 1,
-    "https://www.linkedin.com/jobs/view/procurement-team-leader-at-abb-4498567167": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-xe-com-4504604363": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-caller-at-spout-plumbing-4506103533": 1,
-    "https://www.linkedin.com/jobs/view/linkedin-outreach-email-marketing-specialist-at-spout-plumbing-4505999611": 1,
-    "https://www.linkedin.com/jobs/view/specjalista-specjalistka-ds-diagnostyki-laboratoryjnej-at-praca-pl-4506110091": 1,
-    "https://www.linkedin.com/jobs/view/especialista-de-processos-at-kimberly-clark-4494891823": 1,
-    "https://www.linkedin.com/jobs/view/content-creative-associate-at-cassidy-4505992841": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-dutch-fluency-at-stripe-4506100384": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-specialist-at-upward-health-4506100683": 1,
     "https://www.linkedin.com/jobs/view/general-labor-at-dowbuilt-4503843494": 1,
     "https://www.linkedin.com/jobs/view/business-development-associate-at-unnati-peeth-4503832804": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/sales-engineer-data-centres-at-grundfos-4497808348": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-nothing-4505263074": 1,
     "https://www.linkedin.com/jobs/view/regional-revenue-operations-manager-at-siteminder-4479430591": 1,
-    "https://www.linkedin.com/jobs/view/commercial-excellence-manager-at-gsk-4504260002": 1
+    "https://www.linkedin.com/jobs/view/commercial-excellence-manager-at-gsk-4504260002": 1,
+    "https://www.linkedin.com/jobs/view/production-operator-staff-at-umicore-4495720209": 1,
+    "https://www.linkedin.com/jobs/view/senior-r-d-process-engineer-at-carlisle-construction-materials-4489275105": 1,
+    "https://www.linkedin.com/jobs/view/industrial-wastewater-site-operations-lead-at-ecolab-4490375420": 1,
+    "https://www.linkedin.com/jobs/view/operations-engineer-production-at-spacex-4497804066": 1,
+    "https://www.linkedin.com/jobs/view/junior-digital-marketing-executive-at-group-welkin-4504251655": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-native-teams-4506375019": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505255465": 1,
+    "https://www.linkedin.com/jobs/view/business-specialist-sr-business-specialist-at-colgate-palmolive-4497316301": 1,
+    "https://www.linkedin.com/jobs/view/us-accountant-cpa-clients-at-sourcein-4505247153": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 104,
+    "cyclesToday": 105,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
