@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/leerling-dakdekker-apeldoorn-tot-%e2%82%ac3-300-attract-at-jobster-4504955198": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-executive-at-vilas-transcore-limited-4503867526": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-technology-specialist-at-domino-s-4503862819": 1,
     "https://www.linkedin.com/jobs/view/operador-a-produ%c3%a7%c3%a3o-iii-ete-vaga-afirmativa-pcd-pessoa-com-defici%c3%aancia-porto-nacional-to-at-cargill-4487818363": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/ausbildung-zum-tiefbaufacharbeiter-m-w-d-2027-at-josef-r%c3%a4dlinger-unternehmensgruppe-4505255172": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-manager-at-haystack-4505217884": 1,
     "https://www.linkedin.com/jobs/view/engineer-omt-prod-strategy-delivery-at-micron-technology-4497176957": 1,
-    "https://www.linkedin.com/jobs/view/ai-powered-bi-manager-at-airr-labs-4504261251": 1
+    "https://www.linkedin.com/jobs/view/ai-powered-bi-manager-at-airr-labs-4504261251": 1,
+    "https://www.linkedin.com/jobs/view/reconciliation-accountant-at-paysafe-4497551308": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 140,
+    "cyclesToday": 141,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
