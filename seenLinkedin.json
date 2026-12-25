@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-bdr-dach-market-at-aircall-4496619336": 1,
-    "https://www.linkedin.com/jobs/view/shi-cte-specialist-at-sealaska-4504615278": 1,
-    "https://www.linkedin.com/jobs/view/group-sales-operations-lead-at-triumph-group-of-companies-4492986886": 1,
-    "https://www.linkedin.com/jobs/view/marketing-project-manager-team-lead-at-afl-4504941576": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-a-de-servi%c3%a7os-cso-volta-redonda-rj-divis%c3%a3o-compressores-at-atlas-copco-4503851993": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-securities-finance-at-alpaca-4490005099": 1,
-    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4505969297": 1,
-    "https://www.linkedin.com/jobs/view/concrete-batch-plant-operator-at-colas-canada-inc-4502081042": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-rolo-compactador-at-jobbol-4503843814": 1,
-    "https://www.linkedin.com/jobs/view/operador-pa-carregadeira-i-at-louis-dreyfus-company-4503845075": 1,
-    "https://www.linkedin.com/jobs/view/granulation-operator-at-husqvarna-group-4490887127": 1,
-    "https://www.linkedin.com/jobs/view/agricultural-research-technician-at-csiro-4504945493": 1,
-    "https://www.linkedin.com/jobs/view/lead-gtm-engineer-at-sigma-4503842794": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-remarcable-4502030959": 1,
     "https://www.linkedin.com/jobs/view/cso-services-supervisor-volta-redonda-customer-center-ct-at-atlas-copco-4503863411": 1,
     "https://www.linkedin.com/jobs/view/clinical-specialist-dental-vietnam-at-shining-3d-4495015552": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/account-development-representative-english-speaking-sdr-bdr-at-mongodb-4482484010": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-sophos-4497340387": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-nelspruit-at-blacksmith-agency-4506374204": 1,
-    "https://www.linkedin.com/jobs/view/community-business-development-argent-4504280118": 1
+    "https://www.linkedin.com/jobs/view/community-business-development-argent-4504280118": 1,
+    "https://www.linkedin.com/jobs/view/base-de-talento-futuras-vacantes-de-auxiliar-de-laboratorio-planta-at-holcim-ecuador-4498217985": 1,
+    "https://www.linkedin.com/jobs/view/diamond-granulate-production-specialist-at-husqvarna-construction-4506358796": 1,
+    "https://www.linkedin.com/jobs/view/ai-strategy-director-at-cla-cliftonlarsonallen-4497318959": 1,
+    "https://www.linkedin.com/jobs/view/caas-assistant-controller-healthcare-at-cla-cliftonlarsonallen-4497328585": 1,
+    "https://www.linkedin.com/jobs/view/tile-apprentice-at-sutton-country-carpets-inc-4506357928": 1,
+    "https://www.linkedin.com/jobs/view/contract-marketing-operations-analyst-at-branch-4488574630": 1,
+    "https://www.linkedin.com/jobs/view/appops-senior-specialist-at-interac-corp-4464118098": 1,
+    "https://www.linkedin.com/jobs/view/revops-sales-engineer-at-flexiple-4506346265": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-ballito-at-blacksmith-agency-4506354896": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-development-representative-hf1386353-at-flourish-4506359399": 1,
+    "https://www.linkedin.com/jobs/view/ai-integration-engineer-remote-concepcion-at-blacksmith-agency-4506357801": 1,
+    "https://www.linkedin.com/jobs/view/llm-applications-engineer-remote-lima-at-blacksmith-agency-4506359625": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-3-atlas-agent-engine-at-mongodb-4490312120": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 113,
+    "cyclesToday": 114,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
