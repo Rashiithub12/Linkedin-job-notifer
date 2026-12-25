@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-kota-4489553637": 1,
-    "https://www.linkedin.com/jobs/view/backend-engineer-go-primitives-workflow-engine-at-gitlab-4496743212": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-m-w-d-b2b-softwarevertrieb-at-softproject-4505942144": 1,
-    "https://www.linkedin.com/jobs/view/manager-banca-engagement-execution-at-manulife-4504686064": 1,
-    "https://www.linkedin.com/jobs/view/manager-outbound-member-engagement-campaign-operations-at-caresource-4504691099": 1,
-    "https://www.linkedin.com/jobs/view/regional-marketing-manager-strategy-transformation-at-intuit-4505936471": 1,
-    "https://www.linkedin.com/jobs/view/lead-qualification-representative-at-royal-york-property-management-4478932807": 1,
-    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-data-analytics-ai-at-siemens-4496644393": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-anaplan-4496712082": 1,
     "https://www.linkedin.com/jobs/view/manager-revenue-strategy-operations-canada-at-airwallex-4494894775": 1,
     "https://www.linkedin.com/jobs/view/senior-go-to-market-manager-at-jobgether-4504688101": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-numeo-4503803628": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/campaign-manager-at-kobie-4472159422": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-at-flow-engineering-4407235181": 1,
     "https://www.linkedin.com/jobs/view/abm-marketing-manager-at-thomson-reuters-4497380710": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-german-speaking-at-checkout-com-4488534812": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-german-speaking-at-checkout-com-4488534812": 1,
+    "https://www.linkedin.com/jobs/view/financial-operations-at-clay-4480725559": 1,
+    "https://www.linkedin.com/jobs/view/storm-water-specialist-at-city-of-shreveport-4504259461": 1,
+    "https://www.linkedin.com/jobs/view/senior-lab-officer-laser-metal-deposition-at-a-star-agency-for-science-technology-and-research-4419126586": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-baustoffpr%c3%bcfer-m-w-d-2027-at-dyckerhoff-4452205678": 1,
+    "https://www.linkedin.com/jobs/view/go-to-market-manager-at-archer-4496298782": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revops-at-clay-4497349537": 1,
+    "https://www.linkedin.com/jobs/view/manager-performance-marketing-education-stationery-products-at-itc-limited-4504250868": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-data-engineer-%e2%80%93-ts-sci-full-scope-poly-at-twenty-4471773211": 1,
+    "https://www.linkedin.com/jobs/view/team-lead-sales-dach-f-m-d-at-thinkcell-4454263824": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8769,13 +8769,14 @@
     "gtm manager - remote work|||bairesdev": "2026-12-24T20:23:18.418Z",
     "growth marketing manager|||property finder": "2026-12-25T06:53:41.955Z",
     "go to market manager at & ch (w/m/d)|||hero software": "2026-12-25T09:23:41.238Z",
-    "gtm ops business partner|||talenthop": "2026-12-25T09:44:04.151Z"
+    "gtm ops business partner|||talenthop": "2026-12-25T09:44:04.151Z",
+    "go to market manager|||archer": "2026-12-25T11:13:45.819Z"
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 67,
-    "matchedToday": 3,
-    "sentToday": 3,
+    "cyclesToday": 68,
+    "matchedToday": 4,
+    "sentToday": 4,
     "lastSummaryDate": ""
   }
 }
