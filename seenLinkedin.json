@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-ops-analyst-at-talana-4503864194": 1,
-    "https://www.linkedin.com/jobs/view/business-development-associate-at-rival-technologies-4503857366": 1,
-    "https://www.linkedin.com/jobs/view/drainage-stormwater-quality-engineer-ii-at-bowman-consulting-4506111316": 1,
-    "https://www.linkedin.com/jobs/view/team-leader-water-wastewater-engineering-services-at-cedar-corporation-4504920958": 1,
-    "https://www.linkedin.com/jobs/view/staff-environmental-engineer-or-geologist-2-at-haley-aldrich-4427987303": 1,
-    "https://www.linkedin.com/jobs/view/ing%c3%a9nieur-r-d-chimie-des-mat%c3%a9riaux-%e2%80%94-formulation-prototypage-industrialisation-at-elite-real-estate-4497968132": 1,
-    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504948158": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4503867113": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-%e2%82%ac65-75k-package-%2b-bspce-at-vocca-4503843857": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-at-propstar-technologies-4503854543": 1,
     "https://www.linkedin.com/jobs/view/teleprospecteur-sdr-at-hdn-consulting-4503852672": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505265088": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505260265": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505245770": 1,
-    "https://www.linkedin.com/jobs/view/%e7%ba%bf%e4%b8%8a%e8%bf%90%e8%90%a5%e6%80%bb%e7%9b%91-at-%e4%b8%8a%e6%b5%b7%e5%ad%a6%e7%8f%8d%e4%bc%81%e4%b8%9a%e7%ae%a1%e7%90%86%e5%92%a8%e8%af%a2%e4%ba%8b%e5%8a%a1%e6%89%80-4504234752": 1
+    "https://www.linkedin.com/jobs/view/%e7%ba%bf%e4%b8%8a%e8%bf%90%e8%90%a5%e6%80%bb%e7%9b%91-at-%e4%b8%8a%e6%b5%b7%e5%ad%a6%e7%8f%8d%e4%bc%81%e4%b8%9a%e7%ae%a1%e7%90%86%e5%92%a8%e8%af%a2%e4%ba%8b%e5%8a%a1%e6%89%80-4504234752": 1,
+    "https://www.linkedin.com/jobs/view/solution-engineer-associate-german-speaker-at-infobip-4475959546": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-hen-technologies-4506371353": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-newcastle-at-blacksmith-agency-4506354963": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-welkom-at-blacksmith-agency-4506353994": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-block-4488590337": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505267085": 1,
+    "https://www.linkedin.com/jobs/view/gestionnaire-g%c3%a9n%c3%a9ration-de-la-demande-at-tmx-group-4464666739": 1,
+    "https://www.linkedin.com/jobs/view/director-crm-gtm-ncp-at-servicenow-4498171631": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 110,
+    "cyclesToday": 111,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
