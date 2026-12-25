@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/account-manager-at-snappy-angle-lda-4504455610": 1,
-    "https://www.linkedin.com/jobs/view/body-prep-operator-a-shift-days-at-mohawk-industries-4496670341": 1,
-    "https://www.linkedin.com/jobs/view/engineer-sr-engineer-product-marketing-at-emerson-4496726453": 1,
-    "https://www.linkedin.com/jobs/view/edge-services-gtm-specialist-edge-services-gtms-at-abilitylinks-4504610779": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-revenue-operations-at-slang-ai-4505179833": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-sales-enablement-qualified-at-salesforce-4479086221": 1,
-    "https://www.linkedin.com/jobs/view/growth-engineer-at-dataworks-4498567425": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-web-development-specialist-at-connext-4504468903": 1,
     "https://www.linkedin.com/jobs/view/analista-de-crm-martech-tech-ops-at-inter-4374276606": 1,
     "https://www.linkedin.com/jobs/view/member-of-technical-staff-analytics-engineer-marketing-at-profound-4503550364": 1,
     "https://www.linkedin.com/jobs/view/%e8%bf%90%e8%90%a5%e4%b8%bb%e7%ae%a1-at-%e5%8f%b0%e8%be%be%e7%94%b5%e5%ad%90%e4%bc%81%e4%b8%9a%e7%ae%a1%e7%90%86-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503549941": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/performance-marketing-associate-executive-at-healthy-master-4506338227": 1,
     "https://www.linkedin.com/jobs/view/japan-broker-dealer-compliance-associate-at-alpaca-4490173586": 1,
     "https://www.linkedin.com/jobs/view/ausbildung-aufbereitungsmechaniker-m-w-d-at-holcim-germany-4472781565": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-dach-market-at-sensorfact-4332409208": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-dach-market-at-sensorfact-4332409208": 1,
+    "https://www.linkedin.com/jobs/view/civil-engineer-at-cresta-4504216486": 1,
+    "https://www.linkedin.com/jobs/view/laborer-louisville-ky-at-messer-construction-co-4504252359": 1,
+    "https://www.linkedin.com/jobs/view/architectural-drafter-at-cresta-4503884555": 1,
+    "https://www.linkedin.com/jobs/view/beton-und-stahlbetonbauer-m-w-d-at-heinrich-schmid-4504993843": 1,
+    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4506335299": 1,
+    "https://www.linkedin.com/jobs/view/especialista-de-monitoreo-y-operaci%c3%b3n-de-plataformas-cloud-y-datos-at-xpertgroup-4506302583": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4504259065": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-spain-at-embat-4504201765": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 36,
+    "cyclesToday": 37,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
