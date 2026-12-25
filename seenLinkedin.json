@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/user-operations-lead-at-bybit-4504906012": 1,
-    "https://www.linkedin.com/jobs/view/manager-programmatic-at-real-chemistry-4497088971": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-b2b-ai-payments-card-experience-start-up-london-hybrid-2-days-up-to-%c2%a3130-000-%2bbenefits-equity-at-owen-thomas-b-corp%e2%84%a2-4505944949": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-aba-centers-of-virginia-4496783399": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-specialist-at-hirekayana-4504491369": 1,
     "https://www.linkedin.com/jobs/view/medior-adviseur-bodem-industrie-at-haskoning-4478678328": 1,
     "https://www.linkedin.com/jobs/view/senior-engineering-manager-at-preply-4496653948": 1,
     "https://www.linkedin.com/jobs/view/senior-engineering-manager-at-preply-4496667423": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489640294": 1,
     "https://www.linkedin.com/jobs/view/equipment-operator-%e2%80%93-level-2-at-brandon-university-4506335495": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-vertuoza-4497310091": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-anaplan-4498216023": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-anaplan-4498216023": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-calidad-y-medio-ambiente-las-matas-madrid-at-aldesa-4482162640": 1,
+    "https://www.linkedin.com/jobs/view/director-revenue-strategy-enablement-americas-at-airwallex-4480079453": 1,
+    "https://www.linkedin.com/jobs/view/healthcare-outreach-specialist-at-as-white-global-4474127753": 1,
+    "https://www.linkedin.com/jobs/view/marketing-head-at-leveraged-growth-4504254796": 1,
+    "https://www.linkedin.com/jobs/view/responsable-d-%c3%a9quipe-centre-d-appels-porto-at-cloudheight-solutions-4505259009": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8772,13 +8772,14 @@
     "gtm ops business partner|||talenthop": "2026-12-25T09:44:04.151Z",
     "go to market manager|||archer": "2026-12-25T11:13:45.819Z",
     "gtm engineer|||biorce": "2026-12-25T11:53:43.276Z",
-    "gtm, ai engineer|||hoxhunt": "2026-12-25T13:43:38.090Z"
+    "gtm, ai engineer|||hoxhunt": "2026-12-25T13:43:38.090Z",
+    "healthcare outreach specialist|||as white global": "2026-12-25T14:04:06.589Z"
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 84,
-    "matchedToday": 6,
-    "sentToday": 6,
+    "cyclesToday": 85,
+    "matchedToday": 7,
+    "sentToday": 7,
     "lastSummaryDate": ""
   }
 }
