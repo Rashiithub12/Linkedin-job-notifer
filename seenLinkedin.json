@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-process-specialist-sales-area-south-west-europe-at-sandvik-coromant-4503524767": 1,
-    "https://www.linkedin.com/jobs/view/revenue-systems-and-integrations-engineer-at-reachdesk-4504465568": 1,
-    "https://www.linkedin.com/jobs/view/sales-process-specialist-sales-area-south-west-europe-at-sandvik-coromant-4503534482": 1,
-    "https://www.linkedin.com/jobs/view/sales-systems-revenue-enablement-administrator-at-mandarin-oriental-4505484500": 1,
     "https://www.linkedin.com/jobs/view/salesforce-cpq-revenue-cloud-manager-at-pwc-4505689707": 1,
     "https://www.linkedin.com/jobs/view/sales-process-specialist-sales-area-south-west-europe-at-sandvik-4503522853": 1,
     "https://www.linkedin.com/jobs/view/salesforce-cpq-revenue-cloud-manager-at-pwc-4505901206": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/ai%e5%a2%9e%e9%95%bf%e5%b8%82%e5%9c%ba%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88ai-growth-engineer%ef%bc%89-at-%e5%8c%97%e4%ba%ac%e6%8e%8c%e4%b8%8a%e5%85%88%e6%9c%ba%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504235480": 1,
     "https://www.linkedin.com/jobs/view/%e4%ba%a7%e5%93%81%e8%bf%90%e7%bb%b4%e5%b7%a5%e7%a8%8b%e5%b8%88-at-chinanetcenter-the-leading-cdn-idc-provider-in-china-4504225906": 1,
     "https://www.linkedin.com/jobs/view/2027%e5%b1%8a%e7%ae%a1%e5%9f%b9%e7%94%9f%e2%80%94%e4%ba%92%e8%81%94%e7%bd%91%e5%8c%bb%e9%99%a2%e8%bf%90%e8%90%a5%e7%ae%a1%e7%90%86%e5%b2%97-at-%e6%b7%b1%e5%9c%b3%e6%b3%b0%e5%ba%b7%e5%8c%bb%e7%96%97%e8%ae%be%e5%a4%87%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504230709": 1,
-    "https://www.linkedin.com/jobs/view/ai-fde%ef%bc%88%e5%89%8d%e6%b2%bf%e9%83%a8%e7%bd%b2%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%89-at-%e4%b8%9c%e8%bd%af%e7%9d%bf%e9%a9%b0%e6%b1%bd%e8%bd%a6%e6%8a%80%e6%9c%af-%e6%b2%88%e9%98%b3-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504248114": 1
+    "https://www.linkedin.com/jobs/view/ai-fde%ef%bc%88%e5%89%8d%e6%b2%bf%e9%83%a8%e7%bd%b2%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%89-at-%e4%b8%9c%e8%bd%af%e7%9d%bf%e9%a9%b0%e6%b1%bd%e8%bd%a6%e6%8a%80%e6%9c%af-%e6%b2%88%e9%98%b3-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504248114": 1,
+    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e5%8f%8a%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-%e5%b7%a5%e4%b8%9a%e7%9c%9f%e7%a9%ba-at-shenzhen-laibao-hi-tech-co-ltd-4504240381": 1,
+    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e5%8f%8a%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-%e5%b7%a5%e4%b8%9a%e7%9c%9f%e7%a9%ba-at-shenzhen-laibao-hi-tech-co-ltd-4504225941": 1,
+    "https://www.linkedin.com/jobs/view/officer-executive-marketing-event-management-at-chip-mong-insee-cement-corporation-4505216986": 1,
+    "https://www.linkedin.com/jobs/view/ai-agent-bd-at-%e8%bf%9b%e8%bf%ad%e6%97%b6%e7%a9%ba%ef%bc%88%e6%9d%ad%e5%b7%9e%ef%bc%89%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504240410": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8770,7 +8770,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 17,
+    "cyclesToday": 18,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
