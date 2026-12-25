@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-vertex-education-4504054642": 1,
-    "https://www.linkedin.com/jobs/view/coordena%c3%a7%c3%a3o-de-crm-at-nestl%c3%a9-4505985445": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-knysna-at-blacksmith-agency-4505995072": 1,
-    "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-newcastle-at-blacksmith-agency-4505981852": 1,
-    "https://www.linkedin.com/jobs/view/legal-engineer-at-chamelio-4504699857": 1,
     "https://www.linkedin.com/jobs/view/ingeniero-continuidad-operacional-senior-gerencia-walmart-digital-at-walmart-chile-4506100022": 1,
     "https://www.linkedin.com/jobs/view/business-marketing-analyst-m-f-d-at-social-sweethearts-gmbh-4505952627": 1,
     "https://www.linkedin.com/jobs/view/content-marketing-team-manager-at-cloudtalk-4503844175": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-federal-at-horizon3-ai-4497197940": 1,
     "https://www.linkedin.com/jobs/view/group-product-marketing-manager-at-affirm-4471936723": 1,
     "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-solarwinds-4498204432": 1,
-    "https://www.linkedin.com/jobs/view/head-of-pre-sales-solutions-at-nshift-4489975140": 1
+    "https://www.linkedin.com/jobs/view/head-of-pre-sales-solutions-at-nshift-4489975140": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504259782": 1,
+    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4480040796": 1,
+    "https://www.linkedin.com/jobs/view/influencer-campaign-manager-at-influur-4505231784": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505244732": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505263029": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 97,
+    "cyclesToday": 98,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
