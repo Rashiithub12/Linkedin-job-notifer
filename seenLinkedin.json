@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/test-engineering-team-lead-at-safe-fleet-4505991445": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4503841860": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4503844763": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4503856207": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4503844776": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4503844780": 1,
-    "https://www.linkedin.com/jobs/view/online-marketing-product-marketing-specialist-at-abb-4501045609": 1,
-    "https://www.linkedin.com/jobs/view/director-of-revenue-operations-at-eh-energy-4503863062": 1,
-    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504937254": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-marketing-operations-at-antithesis-4503864049": 1,
     "https://www.linkedin.com/jobs/view/manager-revenue-operations-at-thomson-reuters-4504943107": 1,
     "https://www.linkedin.com/jobs/view/manager-revenue-operations-at-thomson-reuters-4504931605": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-vocca-4503842911": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/%ef%bc%9c%e6%a1%88%e4%bb%b6no-2147%ef%bc%9e%e3%80%90%ef%bd%9e1800%e4%b8%87%e5%86%86%e3%80%91cfo%e5%ae%a4%ef%bc%88ir%e3%83%bbsr%e8%b2%ac%e4%bb%bb%e8%80%85%e5%80%99%e8%a3%9c%ef%bc%89%ef%bd%9c%e4%b8%8a%e5%a0%b4%e7%9b%b4%e5%be%8c%e3%81%aeir%e3%83%bbsr%e4%bd%93%e5%88%b6%e3%81%a8%e3%82%a8%e3%82%af%e3%82%a4%e3%83%86%e3%82%a3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%aa%e3%83%bc%e3%82%92cfo%e7%9b%b4%e4%b8%8b%e3%81%a7%e6%a7%8b%e7%af%89%ef%bd%9cm-%23038-a%e3%83%bb%e8%b3%87%e9%87%91%e8%aa%bf%e9%81%94%e3%81%ab%e3%82%82%e9%96%a2%e4%b8%8e-at-linkard-inc-4506356614": 1,
     "https://www.linkedin.com/jobs/view/expression-of-interest-allied-health-professionals-ballarat-at-integratedliving-australia-4495080070": 1,
     "https://www.linkedin.com/jobs/view/expression-of-interest-allied-health-professionals-act-at-integratedliving-australia-4494979906": 1,
-    "https://www.linkedin.com/jobs/view/procurement-team-leader-at-abb-4498567167": 1
+    "https://www.linkedin.com/jobs/view/procurement-team-leader-at-abb-4498567167": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-at-ecolab-4473016596": 1,
+    "https://www.linkedin.com/jobs/view/senior-estimator-panelized-wall-systems-mega-panel-at-eda-contractors-inc-4495739703": 1,
+    "https://www.linkedin.com/jobs/view/application-engineer-at-atlas-copco-group-4489201714": 1,
+    "https://www.linkedin.com/jobs/view/sales-enablement-and-partner-marketing-manager-at-blue-light-card-4471948466": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-native-teams-4506364262": 1,
+    "https://www.linkedin.com/jobs/view/outbound-sdr-at-virtustant-4504273321": 1,
+    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4504277109": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-infobip-4455403665": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4504276185": 1,
+    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-virtustant-4504267663": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 106,
+    "cyclesToday": 107,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
