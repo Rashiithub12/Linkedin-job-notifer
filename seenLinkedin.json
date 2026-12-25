@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-%e2%82%ac65-75k-package-%2b-bspce-at-vocca-4503843857": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-representative-at-propstar-technologies-4503854543": 1,
-    "https://www.linkedin.com/jobs/view/teleprospecteur-sdr-at-hdn-consulting-4503852672": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-executive-at-propstar-technologies-4503850908": 1,
-    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-virtustant-4503822813": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-representative-co-tx-at-alpine-physician-partners-4503853634": 1,
     "https://www.linkedin.com/jobs/view/social-media-and-sales-coordinator-at-virtustant-4503859418": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-representative-co-tx-at-alpine-physician-partners-4503851764": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/business-development-representative-at-block-4488590337": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505267085": 1,
     "https://www.linkedin.com/jobs/view/gestionnaire-g%c3%a9n%c3%a9ration-de-la-demande-at-tmx-group-4464666739": 1,
-    "https://www.linkedin.com/jobs/view/director-crm-gtm-ncp-at-servicenow-4498171631": 1
+    "https://www.linkedin.com/jobs/view/director-crm-gtm-ncp-at-servicenow-4498171631": 1,
+    "https://www.linkedin.com/jobs/view/senior-applications-developer-workato-at-curriculum-associates-4488598578": 1,
+    "https://www.linkedin.com/jobs/view/application-engineer-architect-at-cadence-4497511843": 1,
+    "https://www.linkedin.com/jobs/view/sales-programs-manager-at-wolters-kluwer-4489030924": 1,
+    "https://www.linkedin.com/jobs/view/data-ai-solution-architect-irc309755-at-globallogic-4497325184": 1,
+    "https://www.linkedin.com/jobs/view/digital-technical-engineer-at-atlas-copco-group-4497538784": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8778,7 +8778,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 111,
+    "cyclesToday": 112,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
