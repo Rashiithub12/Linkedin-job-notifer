@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-manager-oncology-marketing-operations-at-corcept-therapeutics-4487989544": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-specialist-at-zenia-mobile-4503586968": 1,
-    "https://www.linkedin.com/jobs/view/%f0%9d%90%84%f0%9d%90%b1%f0%9d%90%9e%f0%9d%90%9c%f0%9d%90%ae%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%af%f0%9d%90%9e-%f0%9d%90%83%f0%9d%90%a8%f0%9d%90%a7%f0%9d%90%a8%f0%9d%90%ab-%f0%9d%90%8e%f0%9d%90%ae%f0%9d%90%ad%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%9a%f0%9d%90%9c%f0%9d%90%a1-at-computer-shiksha-4504668220": 1,
-    "https://www.linkedin.com/jobs/view/senior-field-operations-specialist-i-robotics-at-persona-ai-4496637994": 1,
-    "https://www.linkedin.com/jobs/view/social-media-content-creator-at-alpha-papa-ltd-4505933358": 1,
-    "https://www.linkedin.com/jobs/view/produktionsmitarbeiter-steinfertigungsanlage-m-w-d-at-ehl-ag-a-crh-company-4505931664": 1,
-    "https://www.linkedin.com/jobs/view/produktionsmitarbeiter-m-w-d-betonfertigteile-at-ehl-ag-a-crh-company-4505927764": 1,
-    "https://www.linkedin.com/jobs/view/diamond-driller-concrete-cutter-brokk-operator-4505941087": 1,
-    "https://www.linkedin.com/jobs/view/security-analyst-at-clayton-utz-4503551664": 1,
-    "https://www.linkedin.com/jobs/view/residential-remodeling-laborer-at-the-cleary-company-4505467994": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-chirohd-4490924267": 1,
     "https://www.linkedin.com/jobs/view/senior-program-manager-growth-marketing-conversion-at-mdvip-4481241670": 1,
     "https://www.linkedin.com/jobs/view/real-time-crm-executive-at-evoke-4504678317": 1,
     "https://www.linkedin.com/jobs/view/crm-marketing-campaign-operations-specialist-at-kpmg-alg%c3%a9rie-4503807497": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/business-development-representative-at-clearwater-analytics-4488571561": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-navan-4498171166": 1,
     "https://www.linkedin.com/jobs/view/commercial-strategy-operations-analyst-at-property-finder-4484003942": 1,
-    "https://www.linkedin.com/jobs/view/engineering-lead-laravel-php-java-at-globelance-4505251172": 1
+    "https://www.linkedin.com/jobs/view/engineering-lead-laravel-php-java-at-globelance-4505251172": 1,
+    "https://www.linkedin.com/jobs/view/journeyperson-concrete-finisher-mason-at-ledcor-4506198491": 1,
+    "https://www.linkedin.com/jobs/view/assistant-crew-leader-at-majc%e2%9c%a8-4506332895": 1,
+    "https://www.linkedin.com/jobs/view/product-specialist-dokki-manial-at-inova-pharmaceuticals-4481155682": 1,
+    "https://www.linkedin.com/jobs/view/marketing-specialist-at-abb-4506344585": 1,
+    "https://www.linkedin.com/jobs/view/deputy-manager-at-pine-labs-4504251825": 1,
+    "https://www.linkedin.com/jobs/view/gtm-manager-japan-at-legora-4462252040": 1,
+    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-hedge-funds-at-clearwater-analytics-4488253304": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4504956975": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-b2b-saas-outbound-sales-at-houseful-4471744129": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-m%c3%b8tebooker-norge-at-abax-4497855623": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-adyen-4489020089": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8773,7 +8773,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 63,
+    "cyclesToday": 64,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
