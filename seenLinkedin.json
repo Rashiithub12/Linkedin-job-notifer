@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/it-service-desk-lead-at-nova-leap-health-corp-4503525398": 1,
-    "https://www.linkedin.com/jobs/view/lead-business-analyst-at-buzzclan-4503540478": 1,
-    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4503806063": 1,
-    "https://www.linkedin.com/jobs/view/corporate-business-manager-stragegist-at-incessant-rain-studios-4504647217": 1,
     "https://www.linkedin.com/jobs/view/sales-group-account-manager-indonesia-at-apple-4471318158": 1,
     "https://www.linkedin.com/jobs/view/%e6%8a%80%e6%9c%af%e9%94%80%e5%94%ae%e4%b8%8e%e5%b8%82%e5%9c%ba%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e5%ba%94%e5%b1%8a%ef%bc%89-10074-at-%e6%b5%b7%e5%88%9b%e9%9b%86%e5%9b%a2-4503559657": 1,
     "https://www.linkedin.com/jobs/view/field-sales-engineer-capital-equipment-at-atlas-copco-group-4504623284": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/regional-sales-engineer-at-varonis-4490048211": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-chatterease-4504252459": 1,
     "https://www.linkedin.com/jobs/view/digital-operations-systems-manager-m-w-d-%e2%80%93-tech-stack-ai-at-maschinenraum-4506330794": 1,
-    "https://www.linkedin.com/jobs/view/brand-growth-executive-at-nynii-4505241126": 1
+    "https://www.linkedin.com/jobs/view/brand-growth-executive-at-nynii-4505241126": 1,
+    "https://www.linkedin.com/jobs/view/construction-field-worker-at-moalej-builders-4506309757": 1,
+    "https://www.linkedin.com/jobs/view/helfer-dachdeckerhandwerk-m-w-d-at-vdk-groep-deutschland-4488214580": 1,
+    "https://www.linkedin.com/jobs/view/partnerships-community-coordinator-h-f-at-koala-interactive-4504265023": 1,
+    "https://www.linkedin.com/jobs/view/director-of-business-development-at-earthcam-4506305483": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8771,7 +8771,7 @@
   },
   "stats": {
     "date": "2026-12-25",
-    "cyclesToday": 45,
+    "cyclesToday": 46,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
