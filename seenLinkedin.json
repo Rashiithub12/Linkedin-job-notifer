@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4504971361": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-pitchworx-4504990314": 1,
-    "https://www.linkedin.com/jobs/view/gtm%e4%b8%93%e5%91%98-at-tcl-online-services-incorporated-4506154934": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-avetta-4495455347": 1,
-    "https://www.linkedin.com/jobs/view/caseworker-lawyer-at-sunrise-it-ltd-4503899682": 1,
-    "https://www.linkedin.com/jobs/view/regrind-operator-days-at-covestro-4473566064": 1,
-    "https://www.linkedin.com/jobs/view/ehs-coordinator-at-caterpillar-inc-4506156742": 1,
     "https://www.linkedin.com/jobs/view/medior-seo-geo-specialist-dutch-speaking-at-captain-cruise-4506157712": 1,
     "https://www.linkedin.com/jobs/view/senior-field-operations-specialist-at-armorock-polymer-concrete-4506158520": 1,
     "https://www.linkedin.com/jobs/view/geo-executive-seo-at-krayr-media-branding-marketing-agency-4504207230": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/lead-development-representative-pacific-at-aveva-4497198039": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-cdata-4463389610": 1,
     "https://www.linkedin.com/jobs/view/cybersecurity-infrastructure-security-operations-manager-%e2%82%ac64k-%e2%82%ac78k-at-joppy-4505277803": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-ciberseguridad-cyberark-pam-full-remote-spain-at-joppy-4505272866": 1
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-ciberseguridad-cyberark-pam-full-remote-spain-at-joppy-4505272866": 1,
+    "https://www.linkedin.com/jobs/view/backend-engineer-partnerships-at-xsolla-4462293836": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-distributed-systems-networking-at-toast-4490506094": 1,
+    "https://www.linkedin.com/jobs/view/software-development-engineer-at-clearwater-analytics-4480622368": 1,
+    "https://www.linkedin.com/jobs/view/jefe-de-ingenier%c3%ada-y-proyectos-el%c3%a9ctricos-at-helplearte-consultores-4504232333": 1,
+    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497582821": 1,
+    "https://www.linkedin.com/jobs/view/distribution-supervisor-at-air-products-4498558824": 1,
+    "https://www.linkedin.com/jobs/view/manager-incident-operations-at-paypal-4498559798": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 60,
+    "cyclesToday": 61,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
