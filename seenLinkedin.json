@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/laborer-dayton-oh-at-messer-construction-co-4504261051": 1,
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-catering-network-t%c3%bcrkiye-4504213887": 1,
     "https://www.linkedin.com/jobs/view/sr-sales-specialist-collaboration-protection-at-proofpoint-4427026851": 1,
     "https://www.linkedin.com/jobs/view/technical-engineer-at-geberit-north-south-east-asia-4505240253": 1,
     "https://www.linkedin.com/jobs/view/business-development-engineer-technical-marketing-at-acetech-group-4506344238": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-tcl-online-services-incorporated-4506617609": 1,
     "https://www.linkedin.com/jobs/view/install-assistant-learn-a-new-trade%21-at-floform-countertops-4506608881": 1,
     "https://www.linkedin.com/jobs/view/maler-verputzer-m-w-d-at-laumer-bautechnik-4504722167": 1,
-    "https://www.linkedin.com/jobs/view/campus-representative-4504722159": 1
+    "https://www.linkedin.com/jobs/view/campus-representative-4504722159": 1,
+    "https://www.linkedin.com/jobs/view/betonwerker-m-w-d-at-laumer-bautechnik-4504711566": 1,
+    "https://www.linkedin.com/jobs/view/device-platform-engineering-manager-at-apple-4489588264": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 143,
+    "cyclesToday": 144,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
