@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/campaign-manager-dai-dm-gwb-gc-tb-campaign-management-my-at-cimb-4504999064": 1,
-    "https://www.linkedin.com/jobs/view/manager-fundraising-campaigns-volunteer-engagement-at-crohn-s-colitis-foundation-4495428970": 1,
-    "https://www.linkedin.com/jobs/view/lead-qualification-representative-at-royal-york-property-management-4478948063": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-assesshub-4503897851": 1,
-    "https://www.linkedin.com/jobs/view/lead-qualification-representative-at-royal-york-property-management-4478932806": 1,
-    "https://www.linkedin.com/jobs/view/electronics-business-unit-director-at-leader-investment-group-lig-4504983647": 1,
-    "https://www.linkedin.com/jobs/view/front-office-medewerk-st-er-at-stayokay-4504688670": 1,
-    "https://www.linkedin.com/jobs/view/project-manager-india-at-alpaca-4497817301": 1,
-    "https://www.linkedin.com/jobs/view/member-of-technical-staff-infrastructure-remote-at-crewlia-4504973329": 1,
-    "https://www.linkedin.com/jobs/view/director-of-engineering-internal-platforms-remote-at-crewlia-4506173217": 1,
-    "https://www.linkedin.com/jobs/view/%e4%ba%a7%e5%93%81gtm%e4%b8%93%e5%91%98-at-tcl-online-services-incorporated-4506171128": 1,
     "https://www.linkedin.com/jobs/view/programmatic-manager-at-zealous-agency-4486890210": 1,
     "https://www.linkedin.com/jobs/view/waste-water-operator-1-at-darling-ingredients-4497834965": 1,
     "https://www.linkedin.com/jobs/view/waste-water-operator-at-darling-ingredients-4497850339": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/lead-generation-representative-%e2%80%94-outbound-calling-at-royal-york-property-management-4488593653": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-dach-remote-from-germany-at-sendcloud-4497193901": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-sydecar-4479444985": 1,
-    "https://www.linkedin.com/jobs/view/sales-performance-management-spm-transformation-senior-consultant-at-deloitte-4491050646": 1
+    "https://www.linkedin.com/jobs/view/sales-performance-management-spm-transformation-senior-consultant-at-deloitte-4491050646": 1,
+    "https://www.linkedin.com/jobs/view/crm-abm-database-segmentation-strategist-analyst-at-randstad-4494818977": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-groundiq-at-fugro-4441307378": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-us-at-scaleops-4489292358": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-ripple-4489069325": 1,
+    "https://www.linkedin.com/jobs/view/partner-marketer-at-cognition-4487815352": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-flowgen-labs-4506605031": 1,
+    "https://www.linkedin.com/jobs/view/manager-smb-sales-at-istyle-slovakia-4496132675": 1,
+    "https://www.linkedin.com/jobs/view/director-of-supplier-quality-at-apex-4482037178": 1,
+    "https://www.linkedin.com/jobs/view/senior-analyst-communications-at-paypal-4498572355": 1,
+    "https://www.linkedin.com/jobs/view/accounts-receivable-accountant-junior-to-senior-level-f-m-at-air-liquide-4498523438": 1,
+    "https://www.linkedin.com/jobs/view/business-operations-analyst-at-applovin-4482194874": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 64,
+    "cyclesToday": 65,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
