@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-bright-light-films-4504956611": 1,
-    "https://www.linkedin.com/jobs/view/online-campaign-executive-at-con-cung-corporation-concung-com-4504964236": 1,
-    "https://www.linkedin.com/jobs/view/sales-director-majors-mm-west-at-givecampus-4506127587": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-civil-design-at-boredm-4506129656": 1,
-    "https://www.linkedin.com/jobs/view/growth-operations-senior-analyst-at-didi-4489527585": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-analyst-at-ambient-ai-4506133285": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-esports-gaming-experience-required-at-funtap-games-4504968225": 1,
     "https://www.linkedin.com/jobs/view/gestor-de-tr%c3%a1fego-pago-at-jobbol-4506138140": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-atlantic-lining-company-inc-4506372828": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-at-cresilon-4506372817": 1,
     "https://www.linkedin.com/jobs/view/customer-service-rep-03314-1785-victory-blvd-at-domino-s-4504288026": 1,
-    "https://www.linkedin.com/jobs/view/work-at-home-data-entry-clerk-at-atlantic-lining-company-inc-4506383189": 1
+    "https://www.linkedin.com/jobs/view/work-at-home-data-entry-clerk-at-atlantic-lining-company-inc-4506383189": 1,
+    "https://www.linkedin.com/jobs/view/technician-ceramics-casting-at-the-new-school-4493037676": 1,
+    "https://www.linkedin.com/jobs/view/%e5%82%a8%e5%a4%87%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88-%e4%ba%a7%e5%93%81%e5%b7%a5%e7%a8%8b%e5%b8%88-fae%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e7%99%be%e6%b3%b0%e7%94%9f%e7%89%a9%e8%8d%af%e4%b8%9a%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504287261": 1,
+    "https://www.linkedin.com/jobs/view/retention-strategy-analytics-manager-at-consensus-cloud-solutions-4482173864": 1,
+    "https://www.linkedin.com/jobs/view/%e6%b4%bb%e5%8a%a8%e6%89%a7%e8%a1%8c%e5%b2%97-mj002269-at-cigna-cmb-life-insurance-company-limited-4504281304": 1,
+    "https://www.linkedin.com/jobs/view/%e4%bc%9a%e5%91%98%e6%b4%bb%e5%8a%a8%e7%bb%8f%e7%90%86-at-%e5%8d%8e%e8%b4%b8%e4%b8%ad%e5%bf%83-4504283422": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 17,
+    "cyclesToday": 18,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
