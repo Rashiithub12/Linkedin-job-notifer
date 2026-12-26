@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-kairos-energy-systems-pvt-ltd-4503843125": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-airfin-technologies-4503576466": 1,
     "https://www.linkedin.com/jobs/view/%e8%b5%84%e6%b7%b1%e8%bf%90%e8%90%a5%e4%b8%93%e5%91%98-at-%e5%8f%b0%e8%be%be%e7%94%b5%e5%ad%90%e4%bc%81%e4%b8%9a%e7%ae%a1%e7%90%86-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503870616": 1,
     "https://www.linkedin.com/jobs/view/%0a-jobtitle-biomedical-engineer-%0a-locationname-nepal-%0a-jobtype-%21none%21-%0a-workplacetype-%21none%21-%0a-companyname-%21none%21-%0a-4504906202": 1,
     "https://www.linkedin.com/jobs/view/field-product-specialist-tech-pre-sales-semi-test-san-jose-ca-or-chandler-az-at-teradyne-4503886026": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/community-specialist-carrefour-laval-at-lululemon-4495709440": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-jobsphere-4505265145": 1,
     "https://www.linkedin.com/jobs/view/executive-marketing-digital-and-communications-at-minor-lifestyle-4504237995": 1,
-    "https://www.linkedin.com/jobs/view/marketing-enablement-coe-lead-at-erm-4504270468": 1
+    "https://www.linkedin.com/jobs/view/marketing-enablement-coe-lead-at-erm-4504270468": 1,
+    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479728084": 1,
+    "https://www.linkedin.com/jobs/view/senior-forward-deployed-solution-engineer-at-spectro-cloud-4506377372": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 5,
+    "cyclesToday": 6,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
