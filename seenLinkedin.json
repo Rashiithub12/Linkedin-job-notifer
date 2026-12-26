@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-hiteshi-infotech-pvt-ltd-4503893155": 1,
-    "https://www.linkedin.com/jobs/view/campaign-manager-justwatch-the-entertainment-guide-at-justwatch-4505956889": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-analyst-at-perkspot-4496916927": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4506173386": 1,
-    "https://www.linkedin.com/jobs/view/b2b-outreach-executive-linkedin-email-at-the-smart-nexus-4504216248": 1,
-    "https://www.linkedin.com/jobs/view/abm-manager-at-doubletick-4504200921": 1,
-    "https://www.linkedin.com/jobs/view/telemarketing-assistant-manager-at-chubb-4489932725": 1,
-    "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-better-business-bureau-greater-missouri-s-illinois-4506172381": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-acquisition-campaigns-at-direct-energy-business-4503842407": 1,
     "https://www.linkedin.com/jobs/view/lifecycle-social-marketing-manager-at-intermountain-home-services-4506128195": 1,
     "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-fieldwire-by-hilti-4489639835": 1,
     "https://www.linkedin.com/jobs/view/salesforce-cpq-administrator-at-microsourcing-4498144170": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/mission-manager-%e2%80%93-international-government-south-america-at-spacex-super-intelligence-4388512244": 1,
     "https://www.linkedin.com/jobs/view/coordenador-de-product-control-at-xp-inc-4490793899": 1,
     "https://www.linkedin.com/jobs/view/customer-operations-supervisor-at-air-products-4474322825": 1,
-    "https://www.linkedin.com/jobs/view/customer-operations-supervisor-at-air-products-4474325707": 1
+    "https://www.linkedin.com/jobs/view/customer-operations-supervisor-at-air-products-4474325707": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-hidrojateamento-at-jobbol-4506373006": 1,
+    "https://www.linkedin.com/jobs/view/machine-operator-at-dal-tile-llc-4482190048": 1,
+    "https://www.linkedin.com/jobs/view/gtm-enablement-manager-at-lambda-4496135218": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-and-enablement-lead-at-fora-travel-4472959850": 1,
+    "https://www.linkedin.com/jobs/view/director-operations-at-clarity-formerly-hiive-4488996404": 1,
+    "https://www.linkedin.com/jobs/view/ppc-executive-at-sib-infotech-digital-marketing-services-agency-4501449862": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-sensitive-technologies-software-engineering-partner-4504295603": 1,
+    "https://www.linkedin.com/jobs/view/it%e6%9c%8d%e5%8a%a1%e5%8a%a9%e7%90%86%e7%bb%8f%e7%90%86-at-%e5%b9%bf%e5%b7%9e%e5%8d%97%e9%a1%ba%e6%b8%85%e6%b4%81%e7%94%a8%e5%93%81%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504277559": 1,
+    "https://www.linkedin.com/jobs/view/si-op-coordinator-at-apollo-fire-detectors-4482492519": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8775,13 +8775,14 @@
     "gtm, ai engineer|||hoxhunt": "2026-12-25T13:43:38.090Z",
     "healthcare outreach specialist|||as white global": "2026-12-25T14:04:06.589Z",
     "university outreach specialist (remote - new england region)|||risepoint": "2026-12-25T14:42:47.223Z",
-    "gtm engineer|||denologica": "2026-12-25T19:53:15.353Z"
+    "gtm engineer|||denologica": "2026-12-25T19:53:15.353Z",
+    "gtm enablement manager|||lambda": "2026-12-26T11:13:34.998Z"
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 67,
-    "matchedToday": 0,
-    "sentToday": 0,
+    "cyclesToday": 68,
+    "matchedToday": 1,
+    "sentToday": 1,
     "lastSummaryDate": ""
   }
 }
