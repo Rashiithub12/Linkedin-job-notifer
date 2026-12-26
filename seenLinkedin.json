@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/%e3%80%90%e3%83%a1%e3%83%87%e3%82%a3%e3%82%a2%ef%bc%86ip%e4%ba%8b%e6%a5%ad%e9%83%a8%e3%80%91%e3%83%90%e3%83%83%e3%82%af%e3%82%a8%e3%83%b3%e3%83%89%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2-0%e2%86%921%e3%81%ae%e6%96%b0%e8%a6%8ffintech%e4%ba%8b%e6%a5%ad%e3%82%92%e8%a8%ad%e8%a8%88%e3%81%8b%e3%82%89%e6%94%af%e3%81%88%e3%82%8b-at-cyberagent-inc-4506171633": 1,
-    "https://www.linkedin.com/jobs/view/senior-demand-generation-manager-at-modulr-4487817189": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-gera%c3%a7%c3%a3o-de-leads-pleno-2-vagas-at-jobgether-4504947721": 1,
-    "https://www.linkedin.com/jobs/view/ai-revenue-operations-manager-m-w-d-at-vamo-4504238077": 1,
-    "https://www.linkedin.com/jobs/view/director-marketing-operations-at-avetta-4504238083": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-haystack-4505209822": 1,
-    "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-qad-4506313264": 1,
-    "https://www.linkedin.com/jobs/view/ai-product-operations-at-garena-4506307670": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-escavadeira-hidr%c3%a1ulica-at-jobbol-4506314305": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-iceye-4497623777": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-prediction-markets-at-albert-bow-4495195426": 1,
     "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504227647": 1,
     "https://www.linkedin.com/jobs/view/senior-martech-project-analyst-at-cla-cliftonlarsonallen-4505207705": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/construction-team-lead-finisher-at-blox-4401993032": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-cloud-security-at-palo-alto-networks-4480071948": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-networking-dataplane-at-tailscale-4463929377": 1,
-    "https://www.linkedin.com/jobs/view/community-liaison-burlington-county-nj-at-ennoble-care-4474778341": 1
+    "https://www.linkedin.com/jobs/view/community-liaison-burlington-county-nj-at-ennoble-care-4474778341": 1,
+    "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-cardiff-2027-at-stantec-4472530827": 1,
+    "https://www.linkedin.com/jobs/view/finisher-at-the-christman-company-4479449142": 1,
+    "https://www.linkedin.com/jobs/view/servente-de-pedreiro-at-jobbol-4506605547": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-ops-specialist-mom-at-govtech-singapore-4472852968": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-royal-park-hotel-%40-uniten-4505292568": 1,
+    "https://www.linkedin.com/jobs/view/marketing-specialist-4504299854": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-coordinator-at-bonobos-4489829541": 1,
+    "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-operations-specialist-at-zillow-4446314822": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-vocantas-4498593459": 1,
+    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497580825": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8789,7 +8789,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 101,
+    "cyclesToday": 102,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
