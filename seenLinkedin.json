@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-lawvu-4496690510": 1,
-    "https://www.linkedin.com/jobs/view/oper-retroescavadeira-i-palho%c3%a7a-sc-at-aegea-saneamento-4489023593": 1,
-    "https://www.linkedin.com/jobs/view/lead-enterprise-sales-at-sendcloud-4504989686": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-nov-4487809695": 1,
-    "https://www.linkedin.com/jobs/view/application-engineer-malaysia-at-bac-asia-4495314229": 1,
-    "https://www.linkedin.com/jobs/view/engenheiro-a-de-suporte-a-vendas-banco-de-talentos-at-hitachi-energy-4427920230": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-acuity-analytics-4506177630": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketer-at-board-4504994670": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketer-at-board-4505212024": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-ecosystem-at-sentry-4497880228": 1,
     "https://www.linkedin.com/jobs/view/digital-activation-manager-at-ubs-4496943373": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-media-technology-at-the-clorox-company-4490088519": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506601423": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-%e2%80%94-outbound-calling-at-langford-staffing-4489839113": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-ii-identity-and-access-management-at-brex-4474530572": 1,
-    "https://www.linkedin.com/jobs/view/lead-customer-service-representative-at-holiday-stationstores-4504266559": 1
+    "https://www.linkedin.com/jobs/view/lead-customer-service-representative-at-holiday-stationstores-4504266559": 1,
+    "https://www.linkedin.com/jobs/view/graduate-hydrologist-at-slr-consulting-4497563856": 1,
+    "https://www.linkedin.com/jobs/view/laborers-for-concrete-construction-albuquerque-nm-at-concrete-frame-associates-llc-4481609138": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-oh-mansfield-at-charlie-health-4498593484": 1,
+    "https://www.linkedin.com/jobs/view/program-manager-digital-and-scaled-outcomes-customer-success-at-notion-4497710739": 1,
+    "https://www.linkedin.com/jobs/view/media-manager-at-beiersdorf-4473114058": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506395745": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sme-growth-at-airwallex-4496118809": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-resultant-4497708742": 1,
+    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497590426": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8783,7 +8783,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 76,
+    "cyclesToday": 77,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
