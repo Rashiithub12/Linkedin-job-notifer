@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/betontimmerman-industrie-at-jaro-4506145774": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-mrv-co-4506141747": 1,
-    "https://www.linkedin.com/jobs/view/senior-partner-solutions-engineer-bangalore-at-akamai-technologies-4473087875": 1,
-    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-apac-kimchi-at-kimchi-4505952476": 1,
-    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-apac-kimchi-at-cast-ai-4505958262": 1,
     "https://www.linkedin.com/jobs/view/automation-engineer-at-bridgegold-4506157413": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-leader-energy-optimization-at-trane-technologies-4497127095": 1,
     "https://www.linkedin.com/jobs/view/ce%e4%bc%98%e5%8c%96%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e6%95%b0%e5%ad%97%e5%8c%96%e6%96%b9%e5%90%91%ef%bc%89-at-%e6%9d%ad%e5%b7%9e%e8%82%af%e5%be%b7%e5%9f%ba%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503874413": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/senior-software-engineer-platform-at-wp-engine-4506376947": 1,
     "https://www.linkedin.com/jobs/view/field-technicial-ref-gidk7-at-rsight%c2%ae-4493388181": 1,
     "https://www.linkedin.com/jobs/view/telemarketing-specialist-4505269668": 1,
-    "https://www.linkedin.com/jobs/view/senior-living-outreach-coordinator-at-the-vios-clinic-4505252797": 1
+    "https://www.linkedin.com/jobs/view/senior-living-outreach-coordinator-at-the-vios-clinic-4505252797": 1,
+    "https://www.linkedin.com/jobs/view/murare-at-gz-bygg-ab-4506381838": 1,
+    "https://www.linkedin.com/jobs/view/foreman-at-bcr-buckeye-construction-restoration-4506363207": 1,
+    "https://www.linkedin.com/jobs/view/landscaper-at-apprentice-recruit-4505268544": 1,
+    "https://www.linkedin.com/jobs/view/%e3%80%90%e6%a8%aa%e6%b5%9c%e5%b8%82%e3%80%91%e6%8a%80%e8%a1%93%e5%96%b6%e6%a5%ad%e3%83%bb%e3%83%86%e3%82%af%e3%83%8b%e3%82%ab%e3%83%ab%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e2%97%872026%e5%b9%b4%e3%81%ab%e5%89%b5%e6%a5%ad100%e5%91%a8%e5%b9%b4%e3%82%92%e8%bf%8e%e3%81%88%e3%82%8b%e7%94%a3%e6%a5%ad%e6%a9%9f%e5%99%a8%e3%83%a1%e3%83%bc%e3%82%ab%e3%83%bc-at-doda-%e3%83%87%e3%83%a5%e3%83%bc%e3%83%80-4506387348": 1,
+    "https://www.linkedin.com/jobs/view/associate-forward-deployed-engineer-afde-remote-at-crewlia-4504979298": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 41,
+    "cyclesToday": 42,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
