@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-terrain-soils-specialist-%e2%80%93-terrestrial-ecosystem-mapping-tem-at-slr-consulting-4480701770": 1,
-    "https://www.linkedin.com/jobs/view/lead-product-manager-higher-education-at-clarivate-4497863587": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-lifesight-4504999297": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-from-hospitality-industry-at-beyond-border-consultants-4504984873": 1,
-    "https://www.linkedin.com/jobs/view/digital-performance-executive-at-re-act-4506167245": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-and-ai-automation-executive-at-ocl-services-4503898675": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-ii-at-uber-4489927355": 1,
-    "https://www.linkedin.com/jobs/view/experienced-devops-specialist-at-dalux-4346787624": 1,
-    "https://www.linkedin.com/jobs/view/senior-terrain-soils-specialist-%e2%80%93-terrestrial-ecosystem-mapping-tem-at-slr-consulting-4480721045": 1,
     "https://www.linkedin.com/jobs/view/construction-laborer-at-lehmann-pools-spas-4506173398": 1,
     "https://www.linkedin.com/jobs/view/director-of-engineering-internal-platforms-remote-at-crewlia-4506178135": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-quick-commerce-at-id-fresh-food-4504999122": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/technical-marketing-engineer-at-cylake-4465371396": 1,
     "https://www.linkedin.com/jobs/view/digital-growth-optimization-specialist-at-microsourcing-4489519994": 1,
     "https://www.linkedin.com/jobs/view/integrated-campaign-program-manager-at-atos-4497707672": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-outset-4426865549": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-outset-4426865549": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-s%c3%a9nior-de-marketing-e-vendas-at-sdo-mo%c3%a7ambique-4506397481": 1,
+    "https://www.linkedin.com/jobs/view/marketing-communications-specialist-senior-data-center-at-qualcomm-4472312239": 1,
+    "https://www.linkedin.com/jobs/view/gtm-product-marketing-manager-at-iris-grupo-tecnol%c3%b3gico-4498506782": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-platform-gtm-at-workday-4496143408": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-solution-marketing-manager-at-lightning-ai-4472820780": 1,
+    "https://www.linkedin.com/jobs/view/head-of-product-marketing-at-lambda-4495702763": 1,
+    "https://www.linkedin.com/jobs/view/business-systems-analyst-sales-and-marketing-at-langchain-4497596174": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-legalist-4497820265": 1,
+    "https://www.linkedin.com/jobs/view/manager-%e2%80%93-revenue-operations-digital-transformation-at-jiostar-4457247958": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8780,7 +8780,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 70,
+    "cyclesToday": 71,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
