@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/manager-customer-engineering-at-aircall-4473075785": 1,
-    "https://www.linkedin.com/jobs/view/lead-customer-operations-emea-at-pelico-4504997867": 1,
-    "https://www.linkedin.com/jobs/view/operador-a-iii-secagem-ponta-grossa-pr-at-cargill-4495469153": 1,
-    "https://www.linkedin.com/jobs/view/chemical-operator-3-at-albemarle-corporation-4473736875": 1,
-    "https://www.linkedin.com/jobs/view/trainee-de-ingenier%c3%ada-qu%c3%admica-at-ecolab-4497695112": 1,
-    "https://www.linkedin.com/jobs/view/staff-gtm-planning-and-operations-manager-at-intuit-4506307066": 1,
     "https://www.linkedin.com/jobs/view/staff-gtm-planning-and-operations-manager-at-intuit-4506302331": 1,
     "https://www.linkedin.com/jobs/view/operations-engineer-at-spacex-4497688622": 1,
     "https://www.linkedin.com/jobs/view/growth-engineer-at-milan-laser-hair-removal-4504927311": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/senior-specialist-salesforce-techno-functional-at-avient-corporation-4488534718": 1,
     "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4505257207": 1,
     "https://www.linkedin.com/jobs/view/sales-coordinator-at-dematic-4451253379": 1,
-    "https://www.linkedin.com/jobs/view/commercial-excellence-consultant-salesforce-at-tata-consultancy-services-4453703552": 1
+    "https://www.linkedin.com/jobs/view/commercial-excellence-consultant-salesforce-at-tata-consultancy-services-4453703552": 1,
+    "https://www.linkedin.com/jobs/view/mischmeister-m-w-d-at-dyckerhoff-4463911803": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-classificador-a-iii-sorriso-barreiro-mt-at-bunge-4491001124": 1,
+    "https://www.linkedin.com/jobs/view/production-technician-i-at-ecolab-4498509915": 1,
+    "https://www.linkedin.com/jobs/view/senior-staff-technical-go-to-market-gtm-product-marketing-manager-access-security-at-1password-4482412917": 1,
+    "https://www.linkedin.com/jobs/view/strategic-sales-development-representative-at-opentext-4472615911": 1,
+    "https://www.linkedin.com/jobs/view/sales-specialist-at-premise-health-4498891621": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8786,7 +8786,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 91,
+    "cyclesToday": 92,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
