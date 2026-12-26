@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/software-engineer-prediction-markets-at-albert-bow-4495195426": 1,
-    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504227647": 1,
-    "https://www.linkedin.com/jobs/view/senior-martech-project-analyst-at-cla-cliftonlarsonallen-4505207705": 1,
-    "https://www.linkedin.com/jobs/view/gtm-operations-manager-at-docusign-4497101085": 1,
-    "https://www.linkedin.com/jobs/view/senior-martech-operations-manager-at-intralot-4497154049": 1,
-    "https://www.linkedin.com/jobs/view/associate-manager-dashmart-operational-analytics-at-doordash-4504229030": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-us-market-at-adlook-4489626298": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-coordinator-at-garibaldi-glass-industries-inc-4506314290": 1,
-    "https://www.linkedin.com/jobs/view/restaurant-manager-at-osmow-s-4506125318": 1,
-    "https://www.linkedin.com/jobs/view/urgent-male-caregiver-needed%21%21%21-at-right-at-home-indiannapolis-west-4504938830": 1,
-    "https://www.linkedin.com/jobs/view/regional-sales-engineer-cloud-hybrid-aus-at-crowdstrike-4503895154": 1,
-    "https://www.linkedin.com/jobs/view/international-lead-generation-executive-at-propstar-technologies-4503858446": 1,
     "https://www.linkedin.com/jobs/view/outbound-lead-generation-specialist-at-scale-army-careers-4505207216": 1,
     "https://www.linkedin.com/jobs/view/senior-business-development-representative-at-bearcroft-4504201491": 1,
     "https://www.linkedin.com/jobs/view/hanoi-head-of-growth-at-apero-technologies-group-4504973552": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/performance-marketing-coordinator-at-bonobos-4489829541": 1,
     "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-operations-specialist-at-zillow-4446314822": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-vocantas-4498593459": 1,
-    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497580825": 1
+    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497580825": 1,
+    "https://www.linkedin.com/jobs/view/block-plant-operative-at-s1jobs-4506600762": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-de-granja-alajuela-at-cargill-4464968991": 1,
+    "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-brighton-2027-at-stantec-4472527943": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnica-ou-t%c3%a9cnico-de-servi%c3%a7o-de-campo-baixada-santista-s%c3%a3o-paulo-at-ecolab-4482777157": 1,
+    "https://www.linkedin.com/jobs/view/specjalista-ds-marketingu-at-edubite-matematyka-gryzie-i-nauka-gryzie-4504707483": 1,
+    "https://www.linkedin.com/jobs/view/scaffolder-form-nepal-4504298912": 1,
+    "https://www.linkedin.com/jobs/view/armador-at-jobbol-4504246533": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revops-h-f-x-at-kolecto-4491038971": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-all-levels-at-skyflow-4473043073": 1,
+    "https://www.linkedin.com/jobs/view/%e8%ae%be%e8%ae%a1%e6%80%bb%e7%9b%91-at-%e5%8c%97%e4%ba%ac%e6%8e%8c%e4%b8%8a%e5%85%88%e6%9c%ba%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504283430": 1,
+    "https://www.linkedin.com/jobs/view/power-bi-%e8%8b%b1%e8%af%ad%e5%8f%a3%e8%af%ad%ef%bc%89-at-%e6%9d%b0%e5%88%9b%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504283308": 1,
+    "https://www.linkedin.com/jobs/view/%e7%b2%be%e7%9b%8a%e7%94%9f%e4%ba%a7-at-%e6%99%9f%e9%80%9a%e7%a7%91%e6%8a%80%e9%9b%86%e5%9b%a2%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504283455": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8789,7 +8789,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 102,
+    "cyclesToday": 103,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
