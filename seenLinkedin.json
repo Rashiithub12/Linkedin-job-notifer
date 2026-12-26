@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/construction-laborer-at-lehmann-pools-spas-4506173398": 1,
-    "https://www.linkedin.com/jobs/view/director-of-engineering-internal-platforms-remote-at-crewlia-4506178135": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-quick-commerce-at-id-fresh-food-4504999122": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-digital-health-m-w-x-at-opta-data-4488210262": 1,
-    "https://www.linkedin.com/jobs/view/lead-data-analyst-banking-finance-at-smartedge-solutions-4504994467": 1,
-    "https://www.linkedin.com/jobs/view/manager-country-operations-narrow-at-apl-logistics-4506180213": 1,
-    "https://www.linkedin.com/jobs/view/chemline-operator-level-1-1st-shift-at-precision-castparts-4497817129": 1,
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-8-at-altay-yaz%c4%b1l%c4%b1m-savunma-end%c3%bcstriyel-sanayi-ve-ticaret-anonim-%c5%9firketi-4504216291": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-deliveroo-4495022327": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-skyrise-technologies-4504204760": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-coordinator-at-cp-group-4504991742": 1,
-    "https://www.linkedin.com/jobs/view/account-based-marketing-abm-manager-emea-at-sinch-4505956388": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-anz-at-anaplan-4482049581": 1,
     "https://www.linkedin.com/jobs/view/intermediate-geo-environmental-engineer-at-pick-everard-4505412897": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-revenue-operations-at-fullstory-4495450561": 1,
     "https://www.linkedin.com/jobs/view/solutions-architect-at-gitlab-4497878421": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/head-of-product-marketing-at-lambda-4495702763": 1,
     "https://www.linkedin.com/jobs/view/business-systems-analyst-sales-and-marketing-at-langchain-4497596174": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-legalist-4497820265": 1,
-    "https://www.linkedin.com/jobs/view/manager-%e2%80%93-revenue-operations-digital-transformation-at-jiostar-4457247958": 1
+    "https://www.linkedin.com/jobs/view/manager-%e2%80%93-revenue-operations-digital-transformation-at-jiostar-4457247958": 1,
+    "https://www.linkedin.com/jobs/view/tile-kiln-operator-d-shift-at-dal-tile-llc-4482179697": 1,
+    "https://www.linkedin.com/jobs/view/waste-water-treatment-operator-at-argonne-national-laboratory-4489254985": 1,
+    "https://www.linkedin.com/jobs/view/launch-excellence-commercial-enablement-manager-at-cytiva-4496135733": 1,
+    "https://www.linkedin.com/jobs/view/marketing-strategy-insights-lead-at-fivetran-4482805828": 1,
+    "https://www.linkedin.com/jobs/view/product-marketer-at-cognition-4403837367": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-navan-4490782117": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-german-or-polish-speaking-at-checkout-com-4488535719": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-oscilar-4498522699": 1,
+    "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4479449398": 1,
+    "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4479428174": 1,
+    "https://www.linkedin.com/jobs/view/academic-coordinator-gurugram-at-skillcircle%e2%84%a2-4505284499": 1,
+    "https://www.linkedin.com/jobs/view/%e8%bd%ac%e5%90%91%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e5%8c%97%e4%ba%ac%e6%8e%8c%e4%b8%8a%e5%85%88%e6%9c%ba%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504270976": 1,
+    "https://www.linkedin.com/jobs/view/strategic-sourcing-manager-at-pano-ai-4504299453": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8780,7 +8780,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 71,
+    "cyclesToday": 72,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
