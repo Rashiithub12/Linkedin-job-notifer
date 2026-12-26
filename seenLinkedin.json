@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-ecosystem-at-sentry-4497880228": 1,
-    "https://www.linkedin.com/jobs/view/digital-activation-manager-at-ubs-4496943373": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-media-technology-at-the-clorox-company-4490088519": 1,
-    "https://www.linkedin.com/jobs/view/manager-marketing-automation-campaign-operations-at-sallie-mae-4487850657": 1,
-    "https://www.linkedin.com/jobs/view/director-journey-automation-marketing-data-operations-ajo-preferred-at-universal-orlando-resort-4471959013": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-opswat-4481768156": 1,
-    "https://www.linkedin.com/jobs/view/mid-market-sales-development-representative-at-opentext-4495412073": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-commercial-at-ramp-4481766766": 1,
-    "https://www.linkedin.com/jobs/view/customer-engineer-apac-at-cresta-4455223957": 1,
-    "https://www.linkedin.com/jobs/view/corporate-solutions-manager-at-uob-4463243267": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-franklincovey-4496985446": 1,
-    "https://www.linkedin.com/jobs/view/business-development-specialist-association-sales-outreach-at-farther-4481706007": 1,
-    "https://www.linkedin.com/jobs/view/product-leader-at-lead-4471636658": 1,
     "https://www.linkedin.com/jobs/view/caseworker-lawyer-islamabad-onsite-at-sunrise-solicitors-4503898724": 1,
     "https://www.linkedin.com/jobs/view/housekeeper-full-and-part-time-at-touchpoint-support-services-4506101761": 1,
     "https://www.linkedin.com/jobs/view/account-manager-at-arrow-electronics-4498152220": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506395745": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sme-growth-at-airwallex-4496118809": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-resultant-4497708742": 1,
-    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497590426": 1
+    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497590426": 1,
+    "https://www.linkedin.com/jobs/view/senior-hydrogeologist-2-at-haley-aldrich-4465381144": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504705222": 1,
+    "https://www.linkedin.com/jobs/view/gtm-product-marketing-manager-emea-at-cato-networks-4463900297": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-darktrace-4497552284": 1,
+    "https://www.linkedin.com/jobs/view/media-executive-senior-media-executive-thailand-at-m%2bc-saatchi-performance-4473287007": 1,
+    "https://www.linkedin.com/jobs/view/sdr-growth-markets-cee-at-perk-4496102698": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506391733": 1,
+    "https://www.linkedin.com/jobs/view/ai-growth-marketing-manager-at-sovos-4490527259": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-us-at-archer-4497397518": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-future-opportunities-at-daloopa-4497551365": 1,
+    "https://www.linkedin.com/jobs/view/lead-qualification-representative-at-royal-york-property-management-4488991557": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-ii-at-sovos-4482758172": 1,
+    "https://www.linkedin.com/jobs/view/gtm-systems-lead-at-brex-4498838138": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,13 +8779,14 @@
     "gtm enablement manager|||lambda": "2026-12-26T11:13:34.998Z",
     "gtm strategy and operations analyst|||confido": "2026-12-26T12:03:53.647Z",
     "uk media outreach specialist|||qwoted": "2026-12-26T12:13:12.288Z",
-    "software engineer|||apollo.io": "2026-12-26T12:13:16.018Z"
+    "software engineer|||apollo.io": "2026-12-26T12:13:16.018Z",
+    "ai growth marketing manager|||sovos": "2026-12-26T12:53:33.081Z"
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 77,
-    "matchedToday": 4,
-    "sentToday": 4,
+    "cyclesToday": 78,
+    "matchedToday": 5,
+    "sentToday": 5,
     "lastSummaryDate": ""
   }
 }
