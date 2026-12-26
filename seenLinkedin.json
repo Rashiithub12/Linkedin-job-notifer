@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/retention-marketing-executive-at-future-4498734795": 1,
-    "https://www.linkedin.com/jobs/view/campaign-manager-at-mark43-4504238852": 1,
-    "https://www.linkedin.com/jobs/view/founding-sales-development-representative%c2%a0-at-syntheticfi-4504997374": 1,
-    "https://www.linkedin.com/jobs/view/livestream-producer-admin-1-year-contract-at-intrepid-asia-4455258538": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-securities-finance-at-alpaca-4490001209": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-with-english-at-brandwatch-4481573044": 1,
     "https://www.linkedin.com/jobs/view/%e6%8b%9b%e7%94%9f%e8%80%81%e5%b8%88%ef%bc%88%e5%8f%af%e5%ae%9e%e4%b9%a0%ef%bc%8c%e6%8f%90%e4%be%9b%e4%bd%8f%e5%ae%bf%ef%bc%89-at-%e6%98%93%e5%8d%87%e8%ae%be%e5%a4%87-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504245341": 1,
     "https://www.linkedin.com/jobs/view/player-protection-executive-night-shifts-at-rank-interactive-4498137544": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-developer-platform-at-alpaca-4490145049": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-tecr%c3%bcbeli-adaylar-at-ege-nisan-sigorta-4504721113": 1,
     "https://www.linkedin.com/jobs/view/senior-content-creator-at-leading-system-4506611585": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-cpl-4486183934": 1,
-    "https://www.linkedin.com/jobs/view/service-engineer-%e2%80%93-industrial-automation-at-zigsaw-4505299218": 1
+    "https://www.linkedin.com/jobs/view/service-engineer-%e2%80%93-industrial-automation-at-zigsaw-4505299218": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506627141": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506625260": 1,
+    "https://www.linkedin.com/jobs/view/auxiliar-de-marcenaria-at-jobbol-4506617563": 1,
+    "https://www.linkedin.com/jobs/view/skilled-labourer-4506619553": 1,
+    "https://www.linkedin.com/jobs/view/sr-sales-development-representative-lead-generation-at-egybell-facility-management-solutions-4504705755": 1,
+    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504709572": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 136,
+    "cyclesToday": 137,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
