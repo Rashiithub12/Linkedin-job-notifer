@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-shree-anantaa-inc-4503897464": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-%e2%80%93-ltv-at-rebloom-cosmedica-4503891244": 1,
     "https://www.linkedin.com/jobs/view/sdr-b2b-outbound-us-market-at-atica-global-4504984471": 1,
     "https://www.linkedin.com/jobs/view/data-engineer-ii-credit-reporting-at-sezzle-4487935807": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-manager-at-apilayer-4504941441": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/junior-pre-sales-business-development-specialist-at-themys-4506364623": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-helthcare-4505270853": 1,
     "https://www.linkedin.com/jobs/view/executive-bde-at-navigator-hr-consulting-solutions-4504291620": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-brand-acquisition-at-sourcingo-4505275085": 1
+    "https://www.linkedin.com/jobs/view/marketing-executive-brand-acquisition-at-sourcingo-4505275085": 1,
+    "https://www.linkedin.com/jobs/view/associate-sales-engineer-at-optiflow-engineering-private-limited-4504293549": 1,
+    "https://www.linkedin.com/jobs/view/technical-sales-engineer-guwahati-at-radix-4504292593": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 54,
+    "cyclesToday": 55,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
