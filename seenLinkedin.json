@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-j%c3%banior-uberl%c3%a2ndia-mg-at-cielo-4487855265": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-sixtifi-4503878619": 1,
     "https://www.linkedin.com/jobs/view/senior-manager-commercial-operations-france-at-revolution-medicines-4503859480": 1,
     "https://www.linkedin.com/jobs/view/kol-koc-marketing-executive-at-vivo-vietnam-career-4504955866": 1,
     "https://www.linkedin.com/jobs/view/founding-head-of-sales-admissions-k12-at-signal-labs-4503876711": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/%e7%a7%81%e5%9f%9f%e8%bf%90%e8%90%a5%e4%b8%bb%e7%ae%a1-at-china-medical-system-holdings-ltd-4504286219": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-keen-4505263753": 1,
     "https://www.linkedin.com/jobs/view/marketing-specialist-%e2%80%93-japan-at-erm-4504257893": 1,
-    "https://www.linkedin.com/jobs/view/customer-engagement-and-cultivation-specialist-at-blood-cancer-united-4481789576": 1
+    "https://www.linkedin.com/jobs/view/customer-engagement-and-cultivation-specialist-at-blood-cancer-united-4481789576": 1,
+    "https://www.linkedin.com/jobs/view/token%e7%94%9f%e4%ba%a7%e5%92%8c%e5%b9%b3%e5%8f%b0%e8%bf%90%e8%90%a5%e4%b8%93%e5%ae%b6-at-enflame-4504280378": 1,
+    "https://www.linkedin.com/jobs/view/mid-level-forward-deployed-engineer-at-sharkninja-4490323309": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 19,
+    "cyclesToday": 20,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
