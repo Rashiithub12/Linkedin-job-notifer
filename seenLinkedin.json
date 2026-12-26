@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operations-analyst-programmatic-ads-at-phonepe-4488299665": 1,
-    "https://www.linkedin.com/jobs/view/concrete-plant-operative-at-s1jobs-4504505003": 1,
-    "https://www.linkedin.com/jobs/view/research-specialist-at-chemanager-international-4504999880": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-systems-engineer-at-veeam-software-4504931594": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4504233091": 1,
-    "https://www.linkedin.com/jobs/view/employer-outreach-marketing-manager-at-sg-enable-4489067649": 1,
-    "https://www.linkedin.com/jobs/view/abx-manager-mid-market-and-experiences-at-officespace-software-4506187731": 1,
-    "https://www.linkedin.com/jobs/view/it-information-technology-manager-at-waypoint-llc-4503716937": 1,
-    "https://www.linkedin.com/jobs/view/manager-customer-engineering-at-aircall-4473087192": 1,
-    "https://www.linkedin.com/jobs/view/marketing-onboarding-manager-at-autoleap-4506172294": 1,
     "https://www.linkedin.com/jobs/view/manager-customer-engineering-at-aircall-4473075785": 1,
     "https://www.linkedin.com/jobs/view/lead-customer-operations-emea-at-pelico-4504997867": 1,
     "https://www.linkedin.com/jobs/view/operador-a-iii-secagem-ponta-grossa-pr-at-cargill-4495469153": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/site-supervisor-at-bloc-design-studio-4504712233": 1,
     "https://www.linkedin.com/jobs/view/advertising-manager-4506393910": 1,
     "https://www.linkedin.com/jobs/view/media-manager-based-in-melbourne-at-fever-4353554856": 1,
-    "https://www.linkedin.com/jobs/view/sdr-bdr-at-avalyst-garantia-digital-de-aluguel-4504296829": 1
+    "https://www.linkedin.com/jobs/view/sdr-bdr-at-avalyst-garantia-digital-de-aluguel-4504296829": 1,
+    "https://www.linkedin.com/jobs/view/hardwood-floor-installer-finisher-4505241983": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-hospitals-or-portland-at-charlie-health-4498590420": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-packaging-lines-at-nama-4506605455": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-growth-at-gorgias-4483104750": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-artera-4497594221": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-hyperexponential-4497556163": 1,
+    "https://www.linkedin.com/jobs/view/senior-specialist-salesforce-techno-functional-at-avient-corporation-4488534718": 1,
+    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4505257207": 1,
+    "https://www.linkedin.com/jobs/view/sales-coordinator-at-dematic-4451253379": 1,
+    "https://www.linkedin.com/jobs/view/commercial-excellence-consultant-salesforce-at-tata-consultancy-services-4453703552": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8781,13 +8781,14 @@
     "uk media outreach specialist|||qwoted": "2026-12-26T12:13:12.288Z",
     "software engineer|||apollo.io": "2026-12-26T12:13:16.018Z",
     "ai growth marketing manager|||sovos": "2026-12-26T12:53:33.081Z",
-    "b2b campaign manager, enterprise demand generation (all genders)|||gk software": "2026-12-26T14:03:48.533Z"
+    "b2b campaign manager, enterprise demand generation (all genders)|||gk software": "2026-12-26T14:03:48.533Z",
+    "gtm engineer|||artera": "2026-12-26T15:03:36.558Z"
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 90,
-    "matchedToday": 6,
-    "sentToday": 6,
+    "cyclesToday": 91,
+    "matchedToday": 7,
+    "sentToday": 7,
     "lastSummaryDate": ""
   }
 }
