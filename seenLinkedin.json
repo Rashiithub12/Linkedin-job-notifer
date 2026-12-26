@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/student-project-coordinator-at-bird-construction-4506181746": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-bobyard-4497861309": 1,
-    "https://www.linkedin.com/jobs/view/go-beyond-email-marketing-executive-full-time-remote-work-available-at-gobeyond-llc-4499088319": 1,
-    "https://www.linkedin.com/jobs/view/b2b-appointment-setter-remote-at-salesroads-4506186602": 1,
-    "https://www.linkedin.com/jobs/view/tire-technician-at-love-s-travel-stops-4506317896": 1,
-    "https://www.linkedin.com/jobs/view/%e7%bd%91%e7%bb%9c%e4%b8%bb%e6%92%ad-at-%e5%b1%b1%e4%b8%9c%e6%96%b0%e6%98%9f%e6%9c%88%e6%96%87%e5%8c%96%e4%bc%a0%e5%aa%92%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504243505": 1,
-    "https://www.linkedin.com/jobs/view/lead-enterprise-sales-at-sendcloud-4505213081": 1,
-    "https://www.linkedin.com/jobs/view/implementation-activation-executive-at-wpp-media-4495451460": 1,
-    "https://www.linkedin.com/jobs/view/director-sales-operations-corporate-at-emballages-mitchel-lincoln-packaging-4489616354": 1,
-    "https://www.linkedin.com/jobs/view/%e6%b5%81%e7%a8%8b%e7%ae%a1%e7%90%86%e6%80%bb%e7%9b%91-at-smartmore-corporation-4504229772": 1,
-    "https://www.linkedin.com/jobs/view/assistant-manager-creative-at-human-linked-4504240591": 1,
     "https://www.linkedin.com/jobs/view/%e5%8d%9a%e5%a3%ab%e7%ae%a1%e5%9f%b9%e7%94%9f-%e7%a1%95%e5%a3%ab%e7%ae%a1%e5%9f%b9%e7%94%9f-at-%e6%b5%b7%e4%ba%ae%e6%95%99%e8%82%b2%e9%9b%86%e5%9b%a2-4504237448": 1,
     "https://www.linkedin.com/jobs/view/marketing-go-to-market-manager-m-w-d-%e2%80%93-agentic-ai-saas-software-at-ainavio-4504217780": 1,
     "https://www.linkedin.com/jobs/view/data-ai-forward-deployed-engineer-at-roche-4506326268": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/service-worker-equipment-operator-i-at-polk-county-bocc-4481151515": 1,
     "https://www.linkedin.com/jobs/view/journeyman-concrete-at-dpr-construction-4481377929": 1,
     "https://www.linkedin.com/jobs/view/keyman-at-oldcastle-infrastructure-4504703596": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-potchefstroom-at-blacksmith-agency-4506609514": 1
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-potchefstroom-at-blacksmith-agency-4506609514": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-4505292730": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-and-sales-executive-at-shayan-hotel-and-resort-4505507126": 1,
+    "https://www.linkedin.com/jobs/view/commerce-operations-activation-lead-at-the-clorox-company-4497726081": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506388818": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-pinetown-at-blacksmith-agency-4506609518": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-phalaborwa-at-blacksmith-agency-4506613428": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506396701": 1,
+    "https://www.linkedin.com/jobs/view/corporate-account-executive-remote-centurion-at-blacksmith-agency-4506621219": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-thohoyandou-at-blacksmith-agency-4506605705": 1,
+    "https://www.linkedin.com/jobs/view/manager-fleet-sales-at-equipmentshare-4498557066": 1,
+    "https://www.linkedin.com/jobs/view/join-our-talent-network-outpatient-psychiatrist-ft-at-headlight-4390369798": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 116,
+    "cyclesToday": 117,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
