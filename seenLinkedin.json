@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/graduate-sales-engineer-at-%e4%b8%8a%e6%b5%b7%e6%81%a9%e8%89%be%e4%bb%aa%e5%99%a8%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504228872": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-rau-ma%cc%81-mix-4504243674": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-lobo-management-4504254139": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-malaysia-market-at-intrepid-asia-4489919360": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-f-m-dupont-personal-protection-dpp-tyvek%c2%ae-garments-m-f-d-at-dupont-4464799306": 1,
-    "https://www.linkedin.com/jobs/view/lehrling-betonfertigteiltechniker-m-w-d-at-eder-denkt-bauen-neu-4506332173": 1,
     "https://www.linkedin.com/jobs/view/student-project-coordinator-at-bird-construction-4506193122": 1,
     "https://www.linkedin.com/jobs/view/laborer-greenville-sc-at-messer-construction-co-4504244682": 1,
     "https://www.linkedin.com/jobs/view/construction-project-coordinator-at-cresta-4503888476": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-at-samsara-4506627053": 1,
     "https://www.linkedin.com/jobs/view/manager-lifecycle-marketing-automation-at-questrade-financial-group-4489575840": 1,
     "https://www.linkedin.com/jobs/view/founding-middle-school-maker-space-teacher-at-elm-community-charter-school-4505512007": 1,
-    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-ballito-at-blacksmith-agency-4506601917": 1
+    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-ballito-at-blacksmith-agency-4506601917": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-gpu-infrastructure-hpc-at-openai-4417171125": 1,
+    "https://www.linkedin.com/jobs/view/laboratory-engineer-at-atlas-copco-group-4481188542": 1,
+    "https://www.linkedin.com/jobs/view/avp-iam-ai-architect-cyber-security-at-lpl-financial-4475064487": 1,
+    "https://www.linkedin.com/jobs/view/technical-project-manager-3-5-years-at-phonepe-4496120415": 1,
+    "https://www.linkedin.com/jobs/view/finance-data-analyst-transfer-pricing-at-atlas-copco-group-4489500791": 1,
+    "https://www.linkedin.com/jobs/view/%e6%8b%89%e7%be%8e%e5%8c%ba%e5%9f%9f-%e5%a2%9e%e9%95%bf%e7%ad%96%e7%95%a5%e4%b8%93%e5%ae%b6-at-%e6%9d%ad%e5%b7%9e%e8%99%be%e7%9a%ae%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504275792": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 124,
+    "cyclesToday": 125,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
