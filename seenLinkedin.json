@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/tiefbaufacharbeiter-m-w-d-at-schwalbe-baugesellschaft-4503897517": 1,
-    "https://www.linkedin.com/jobs/view/production-team-member-at-oldcastle-infrastructure-4503844633": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-leads-generation-sme-growth-cn-at-airwallex-4503879555": 1,
-    "https://www.linkedin.com/jobs/view/bioprocess-scientist-engineer-anaerobic-mixed-culture-fermentation-at-catalium-4505922841": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-m-f-at-puregym-dk-4504994745": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-london-at-solace-4490004863": 1,
     "https://www.linkedin.com/jobs/view/%e3%80%90%e3%83%a1%e3%83%87%e3%82%a3%e3%82%a2%ef%bc%86ip%e4%ba%8b%e6%a5%ad%e9%83%a8%e3%80%91%e3%83%90%e3%83%83%e3%82%af%e3%82%a8%e3%83%b3%e3%83%89%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2-0%e2%86%921%e3%81%ae%e6%96%b0%e8%a6%8ffintech%e4%ba%8b%e6%a5%ad%e3%82%92%e8%a8%ad%e8%a8%88%e3%81%8b%e3%82%89%e6%94%af%e3%81%88%e3%82%8b-at-cyberagent-inc-4506171633": 1,
     "https://www.linkedin.com/jobs/view/senior-demand-generation-manager-at-modulr-4487817189": 1,
     "https://www.linkedin.com/jobs/view/analista-de-gera%c3%a7%c3%a3o-de-leads-pleno-2-vagas-at-jobgether-4504947721": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/assistant-site-manager-at-lazer-logistics-4498846534": 1,
     "https://www.linkedin.com/jobs/view/%e8%b3%87%e8%a8%8a%e8%aa%b2%e7%b4%9a%e4%b8%bb%e7%ae%a1-%e5%8f%b0%e5%8d%97-at-bizlink-group-4464524175": 1,
     "https://www.linkedin.com/jobs/view/finance-manager-head-of-controlling-at-ali-professional-4506606003": 1,
-    "https://www.linkedin.com/jobs/view/engineering-technician-actuators-at-openai-4472367464": 1
+    "https://www.linkedin.com/jobs/view/engineering-technician-actuators-at-openai-4472367464": 1,
+    "https://www.linkedin.com/jobs/view/esha-igsm-analyst-3-at-clariant-4506613151": 1,
+    "https://www.linkedin.com/jobs/view/aide-ma%c3%a7on-vrd-h-f-at-nge-btp-4474767367": 1,
+    "https://www.linkedin.com/jobs/view/construction-team-lead-finisher-at-blox-4401993032": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-cloud-security-at-palo-alto-networks-4480071948": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-networking-dataplane-at-tailscale-4463929377": 1,
+    "https://www.linkedin.com/jobs/view/community-liaison-burlington-county-nj-at-ennoble-care-4474778341": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8789,7 +8789,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 100,
+    "cyclesToday": 101,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
