@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sme-growth-business-at-airwallex-4462531906": 1,
-    "https://www.linkedin.com/jobs/view/clinical-research-support-specialist-at-tekton-research-4491472334": 1,
-    "https://www.linkedin.com/jobs/view/business-operations-analyst-at-haystack-4505223287": 1,
-    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504235231": 1,
-    "https://www.linkedin.com/jobs/view/senior-materials-technician-whitehorse-yt-at-wsp-in-canada-4505208887": 1,
-    "https://www.linkedin.com/jobs/view/marketing-and-events-specialist-at-yuja-4506315319": 1,
-    "https://www.linkedin.com/jobs/view/outbound-sales-at-codekarma-4504989765": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-primis-4504982456": 1,
     "https://www.linkedin.com/jobs/view/club-ambassador-%e2%80%93-tampere-finland-at-westfield-fc-4499351332": 1,
     "https://www.linkedin.com/jobs/view/intermediate-materials-technician-whitehorse-yt-at-wsp-in-canada-4505221371": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/business-specialist-sr-business-specialist-at-colgate-palmolive-4497302995": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-systems-manager-new-construction-at-zillow-4490756492": 1,
     "https://www.linkedin.com/jobs/view/director-of-revenue-operations-at-elucid-4483154553": 1,
-    "https://www.linkedin.com/jobs/view/engineering-manager-salesforce-oracle-cpq-at-f5-4482181688": 1
+    "https://www.linkedin.com/jobs/view/engineering-manager-salesforce-oracle-cpq-at-f5-4482181688": 1,
+    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504719020": 1,
+    "https://www.linkedin.com/jobs/view/member-of-technical-staff-web-access-engineer-search-crawler-at-perplexity-4489593917": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-software-engineer-usa-at-elevenlabs-4474359739": 1,
+    "https://www.linkedin.com/jobs/view/member-of-technical-staff-software-engineer-multimodal-at-perplexity-4481631333": 1,
+    "https://www.linkedin.com/jobs/view/b2b-lead-generation-specialist-at-para-ai-labs-4504700744": 1,
+    "https://www.linkedin.com/jobs/view/social-media-and-sales-coordinator-at-virtustant-4504711364": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386362-at-flourish-4506387631": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8785,13 +8785,14 @@
     "gtm engineer|||artera": "2026-12-26T15:03:36.558Z",
     "gtm systems manager (london)|||fresha": "2026-12-26T16:23:39.589Z",
     "revenue strategy & operations manager, gtm planning|||horizon3.ai": "2026-12-26T16:33:55.509Z",
-    "gtm product enablement manager|||harvey": "2026-12-26T16:33:57.276Z"
+    "gtm product enablement manager|||harvey": "2026-12-26T16:33:57.276Z",
+    "b2b lead generation specialist|||para ai labs": "2026-12-26T17:23:10.984Z"
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 104,
-    "matchedToday": 10,
-    "sentToday": 10,
+    "cyclesToday": 105,
+    "matchedToday": 11,
+    "sentToday": 11,
     "lastSummaryDate": ""
   }
 }
