@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/partnerships-specialist-hyperscaler-at-simplismart-4505229414": 1,
-    "https://www.linkedin.com/jobs/view/business-and-marketing-4506322319": 1,
-    "https://www.linkedin.com/jobs/view/facebook-ads-google-ads-account-manager-4504976954": 1,
-    "https://www.linkedin.com/jobs/view/lead-generator-and-outreach-4506311943": 1,
     "https://www.linkedin.com/jobs/view/crm-manager-at-allianz-direct-4506327368": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-impact-card-4506184771": 1,
     "https://www.linkedin.com/jobs/view/customer-service-rep-06303-486-n-spring-st-at-domino-s-4503870540": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/business-development-representative-at-block-4488591316": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-imo-health-4497585633": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-hybrid-at-enova-international-4429140329": 1,
-    "https://www.linkedin.com/jobs/view/operations-specialist-at-infobip-4467840301": 1
+    "https://www.linkedin.com/jobs/view/operations-specialist-at-infobip-4467840301": 1,
+    "https://www.linkedin.com/jobs/view/media-manager-consumer-products-division-at-l-or%c3%a9al-4496625922": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-sales-development-representative-at-mongodb-4318181539": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-specialist-ai-expertise-at-sap-4488947712": 1,
+    "https://www.linkedin.com/jobs/view/team-lead-security-operations-center-at-paysafe-4489583792": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8790,7 +8790,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 111,
+    "cyclesToday": 112,
     "matchedToday": 11,
     "sentToday": 11,
     "lastSummaryDate": ""
