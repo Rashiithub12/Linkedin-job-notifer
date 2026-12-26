@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/beton-und-stahlbetonbauer-m-w-d-at-heinrich-schmid-4504993843": 1,
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4506335299": 1,
     "https://www.linkedin.com/jobs/view/especialista-de-monitoreo-y-operaci%c3%b3n-de-plataformas-cloud-y-datos-at-xpertgroup-4506302583": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4504259065": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-spain-at-embat-4504201765": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-hf1386361-at-flourish-4506387607": 1,
     "https://www.linkedin.com/jobs/view/uv-operator-day-shift-at-ahf-4501151716": 1,
     "https://www.linkedin.com/jobs/view/regeneration-operator-at-kelly-science-engineering-technology-telecom-4501581318": 1,
-    "https://www.linkedin.com/jobs/view/account-payable-analyst-at-xylem-4455933100": 1
+    "https://www.linkedin.com/jobs/view/account-payable-analyst-at-xylem-4455933100": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-surgical-endoscopy-minimally-invasive-surgery-mis-4506617524": 1,
+    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-tcl-online-services-incorporated-4506617609": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 141,
+    "cyclesToday": 142,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
