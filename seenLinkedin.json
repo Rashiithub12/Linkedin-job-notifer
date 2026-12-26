@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operador-de-equipamentos-m%c3%b3veis-junior-facilities-at-supremo-secil-cimentos-4503841124": 1,
-    "https://www.linkedin.com/jobs/view/project-controls-specialist-iii-at-calista-brice-llc-4506123652": 1,
     "https://www.linkedin.com/jobs/view/fish-hatchery-specialist-2-in-training-marblemount-hatchery-permanent-2026-10441-at-state-of-washington-4503886098": 1,
     "https://www.linkedin.com/jobs/view/data-analytics-director-at-ok-cool-4504966192": 1,
     "https://www.linkedin.com/jobs/view/new-schools-executive-at-komodo-wellbeing-4504949860": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/car-wash-customer-service-associate-at-tsp-talent-4505276146": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-tsp-talent-4505274207": 1,
     "https://www.linkedin.com/jobs/view/technical-architect-revenue-systems-salesforce-dynamics-365-at-open-systems-4498218385": 1,
-    "https://www.linkedin.com/jobs/view/projekt-und-prozessmanager-w-m-d-f%c3%bcr-vertriebsprozesse-und-crm-software-at-sikora-4488216215": 1
+    "https://www.linkedin.com/jobs/view/projekt-und-prozessmanager-w-m-d-f%c3%bcr-vertriebsprozesse-und-crm-software-at-sikora-4488216215": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505267610": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-faria-education-group-4505274273": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 10,
+    "cyclesToday": 11,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
