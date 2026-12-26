@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-product-manager-data-products-at-preply-4489000995": 1,
-    "https://www.linkedin.com/jobs/view/engineering-manager-at-preply-4454761476": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504220448": 1,
-    "https://www.linkedin.com/jobs/view/senior-data-engineer-at-destination-pet-llc-4506173434": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-at-overstory-4503875959": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-bdr-u-s-market-at-imagino-4504996100": 1,
-    "https://www.linkedin.com/jobs/view/regional-marketing-manager-at-workato-4489950337": 1,
-    "https://www.linkedin.com/jobs/view/manager-revenue-operations-new-business-emea-at-lightspeed-commerce-4495429610": 1,
-    "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-finance-at-smartedge-solutions-4504985292": 1,
-    "https://www.linkedin.com/jobs/view/responsable-d-%c3%a9quipe-centre-d-appels-h-f-at-cloudheight-solutions-4504928338": 1,
     "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4503892744": 1,
     "https://www.linkedin.com/jobs/view/sales-assistant-at-inditex-4504911089": 1,
     "https://www.linkedin.com/jobs/view/ingeniero-civil-de-asistencia-t%c3%a9cnica-y-comercial-at-geopolimeros-sas-4506197168": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497590425": 1,
     "https://www.linkedin.com/jobs/view/growth-analyst-pleno-at-inter-4490735292": 1,
     "https://www.linkedin.com/jobs/view/senior-manager-marketing-data-analytics-at-clio-4489589223": 1,
-    "https://www.linkedin.com/jobs/view/business-operations-analyst-at-haystack-4505295330": 1
+    "https://www.linkedin.com/jobs/view/business-operations-analyst-at-haystack-4505295330": 1,
+    "https://www.linkedin.com/jobs/view/senior-technical-marketing-engineering-leader-at-cisco-4482771760": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-haystack-4505284799": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-security-at-jfrog-4497583653": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-forterra-4464150640": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-developer-platform-at-box-4498829067": 1,
+    "https://www.linkedin.com/jobs/view/amer-field-marketing-manager-workvivo-at-zoom-4490375860": 1,
+    "https://www.linkedin.com/jobs/view/partner-development-representative-accounting-at-ramp-4387483965": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-manufacturing-at-relex-solutions-4482865002": 1,
+    "https://www.linkedin.com/jobs/view/teamlead-payroll-m-w-d-at-instaffo-4482136026": 1,
+    "https://www.linkedin.com/jobs/view/coordenador-a-gente-dho-i-opera%c3%a7%c3%b5es-e-capacidades-t%c3%a9cnicas-at-grupo-piracanjuba-4498582056": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8784,7 +8784,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 83,
+    "cyclesToday": 84,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
