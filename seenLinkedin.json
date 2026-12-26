@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/field-application-scientist-netherlands-at-picarro-4482024561": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-manager-data-products-at-preply-4489005618": 1,
-    "https://www.linkedin.com/jobs/view/senior-data-analyst-b2b-at-preply-4387132001": 1,
     "https://www.linkedin.com/jobs/view/senior-product-manager-data-products-at-preply-4489000995": 1,
     "https://www.linkedin.com/jobs/view/engineering-manager-at-preply-4454761476": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504220448": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/senior-paid-search-senior-sea-manager-m-w-d-at-instaffo-4482843840": 1,
     "https://www.linkedin.com/jobs/view/ingreso-directo-capa-corta-2pm-a-8pm-comisiones-ilimitadas-%2b600-de-bono-par-time%2bbono-por-movilidad-at-partner-service-4506399691": 1,
     "https://www.linkedin.com/jobs/view/line-cook-at-original-joe-s-4489834699": 1,
-    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497590425": 1
+    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497590425": 1,
+    "https://www.linkedin.com/jobs/view/growth-analyst-pleno-at-inter-4490735292": 1,
+    "https://www.linkedin.com/jobs/view/senior-manager-marketing-data-analytics-at-clio-4489589223": 1,
+    "https://www.linkedin.com/jobs/view/business-operations-analyst-at-haystack-4505295330": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8784,7 +8784,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 82,
+    "cyclesToday": 83,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
