@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-krugersdorp-at-blacksmith-agency-4506300548": 1,
-    "https://www.linkedin.com/jobs/view/business-development-rep-healthcare-remote-at-optum-4504935706": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-vereeniging-at-blacksmith-agency-4506196646": 1,
-    "https://www.linkedin.com/jobs/view/outbound-specialist-at-mention-x-4506179668": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-singapore-at-censys-4505214327": 1,
-    "https://www.linkedin.com/jobs/view/sofa-cleaner-at-800cleanup-%e2%80%93-a-residenzio-holding-group-company-4504213922": 1,
-    "https://www.linkedin.com/jobs/view/production-coordinator-live-sports-production-at-prime-video-amazon-mgm-studios-4506303534": 1,
-    "https://www.linkedin.com/jobs/view/laborer-lexington-ky-at-messer-construction-co-4504230094": 1,
-    "https://www.linkedin.com/jobs/view/carpenter-helper-at-pc-construction-company-4496982514": 1,
-    "https://www.linkedin.com/jobs/view/asistente-de-procesamiento-de-datos-pry-at-craft-4505215388": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-user-acquisition-manager-mobile-apps-at-mediatiser-4503894891": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-1password-4481284497": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-infobip-4459408645": 1,
     "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-student-visionaries-of-the-year-ventura-county-at-blood-cancer-united-4482132279": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/studio-wellness-partnership-specialist-ii-at-vuori-4498854051": 1,
     "https://www.linkedin.com/jobs/view/assistant-client-onboarding-manager-at-apex-group-ltd-4452579555": 1,
     "https://www.linkedin.com/jobs/view/senior-specialist-production-engineer-at-aiq-4473745349": 1,
-    "https://www.linkedin.com/jobs/view/project-manager-planning-m-f-d-at-alpitronic-4385741399": 1
+    "https://www.linkedin.com/jobs/view/project-manager-planning-m-f-d-at-alpitronic-4385741399": 1,
+    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4506397791": 1,
+    "https://www.linkedin.com/jobs/view/verkaufsberater-in-f%c3%bcr-photovoltaik-w%c3%a4rmepumpen-und-batteriespeicher-at-krila-consultancy-recruitment-4506173857": 1,
+    "https://www.linkedin.com/jobs/view/senior-cmf-designer-at-eidra-4498564255": 1,
+    "https://www.linkedin.com/jobs/view/graduate-recruitment-analyst-at-canonical-4498800161": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-manager-data-products-at-preply-4489264460": 1,
+    "https://www.linkedin.com/jobs/view/qdc-support-team-lead-at-quick-dry-cleaning-software-4505502115": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-brainworks-4498578356": 1,
+    "https://www.linkedin.com/jobs/view/service-desk-lead-at-linedata-4472350468": 1,
+    "https://www.linkedin.com/jobs/view/%e5%ae%a2%e6%88%b7%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e6%9f%b3%e5%b7%9e%ef%bc%89-at-%e8%81%94%e5%88%9b%e7%a7%91%e6%8a%80%e9%9b%86%e5%9b%a2-4504268913": 1,
+    "https://www.linkedin.com/jobs/view/%e5%8d%9a%e5%a3%ab%e7%ae%a1%e5%9f%b9%e7%94%9f-%e7%a1%95%e5%a3%ab%e7%ae%a1%e5%9f%b9%e7%94%9f-at-%e6%b5%b7%e4%ba%ae%e6%95%99%e8%82%b2%e9%9b%86%e5%9b%a2-4504279427": 1,
+    "https://www.linkedin.com/jobs/view/junior-sportsbook-operations-executive-at-kwiff-4504296918": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8786,7 +8786,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 93,
+    "cyclesToday": 94,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
