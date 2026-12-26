@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/founding-bdr-italy-at-skillvue-4506132139": 1,
-    "https://www.linkedin.com/jobs/view/amazon-marketplace-lead-at-pixel-commerce-studio-4504942952": 1,
     "https://www.linkedin.com/jobs/view/chemielaborant-in-chemiewerker-in-chemisch-technischer-assistent-in-cta-baustoffpr%c3%bcfer-in-o-%c3%a4-m-w-d-forschung-und-entwicklung-f-e-im-bereich-bauchemie-at-lugato-gmbh-co-kg-4506124408": 1,
     "https://www.linkedin.com/jobs/view/%e4%ba%a7%e5%93%81%e5%b8%82%e5%9c%ba%e4%b8%93%e5%91%98-%e5%ba%94%e5%b1%8a%e7%94%9f-at-%e5%8c%97%e4%ba%ac%e6%9c%af%e9%94%90%e6%8a%80%e6%9c%af%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503884100": 1,
     "https://www.linkedin.com/jobs/view/%e4%b8%9a%e5%8a%a1%e6%8b%93%e5%b1%95%e4%b8%93%e5%91%98-at-%e6%b1%89%e8%90%a8%e7%a6%8f%e8%8e%b1%e6%9f%af%e6%80%9d%e6%b6%b2%e5%8e%8b%e6%8a%80%e6%9c%af-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4503878381": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505267476": 1,
     "https://www.linkedin.com/jobs/view/sales-force-administrator-salesforce-expert-crm-business-process-automation-at-winsearch-vlaanderen-4504264957": 1,
     "https://www.linkedin.com/jobs/view/productiemedewerker-beton-40-uur-regio-alphen-aan-den-rijn-olympia-at-jobster-4505223407": 1,
-    "https://www.linkedin.com/jobs/view/product-specialist-at-workday-4495760929": 1
+    "https://www.linkedin.com/jobs/view/product-specialist-at-workday-4495760929": 1,
+    "https://www.linkedin.com/jobs/view/sr-marketing-operations-coordinator-at-dla-piper-4482138228": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-quantumgenie-inc-4504277196": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 1,
+    "cyclesToday": 2,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
