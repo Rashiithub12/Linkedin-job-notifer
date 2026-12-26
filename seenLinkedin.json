@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lead-generation-executive-at-intent-amplify%c2%ae-4503873958": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-ntrust-4506307377": 1,
-    "https://www.linkedin.com/jobs/view/cards-payments-anti-fraud-consultant-at-outsized-4506143591": 1,
-    "https://www.linkedin.com/jobs/view/apple-servicetechniker-m-w-d-at-implement-it-gmbh-4506142658": 1,
-    "https://www.linkedin.com/jobs/view/tire-technician-at-love-s-travel-stops-4503871770": 1,
-    "https://www.linkedin.com/jobs/view/marceneiro-at-jobbol-4506135261": 1,
-    "https://www.linkedin.com/jobs/view/ausbildung-zum-hochbaufacharbeiter-m-w-d-2027-at-josef-r%c3%a4dlinger-unternehmensgruppe-4504978391": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-contagem-mg-at-mrv-co-4506148621": 1,
     "https://www.linkedin.com/jobs/view/revops-engineer-at-roundtable-4505202943": 1,
     "https://www.linkedin.com/jobs/view/business-development-marketing-manager-at-legacy-search-advisors-4506189252": 1,
     "https://www.linkedin.com/jobs/view/community-engagement-specialist-at-greenville-water-4506303662": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/senior-manager-event-marketing-operations-at-theguarantors-4480577161": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-ent-nordics-at-deel-4456954082": 1,
     "https://www.linkedin.com/jobs/view/business-system-engineer-at-coreweave-4480050814": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-representative-franchise-at-holiday-stationstores-4070147639": 1
+    "https://www.linkedin.com/jobs/view/customer-service-representative-franchise-at-holiday-stationstores-4070147639": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-formic-4445495313": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-engineer-at-vishay-intertechnology-inc-4490516774": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-ahmadzai-standard-l-ltd-4504700658": 1,
+    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4480046679": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-smb-i-china-at-deel-4454103283": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-ironclad-4491024478": 1,
+    "https://www.linkedin.com/jobs/view/enrollment-development-specialist-i-at-altamed-health-services-4465613353": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-life-science-cloud-sr-associate-at-pwc-acceleration-center-india-4454114447": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8786,7 +8786,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 97,
+    "cyclesToday": 98,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
