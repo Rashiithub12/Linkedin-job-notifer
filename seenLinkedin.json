@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/outbound-lead-generation-specialist-at-scale-army-careers-4505207216": 1,
-    "https://www.linkedin.com/jobs/view/senior-business-development-representative-at-bearcroft-4504201491": 1,
-    "https://www.linkedin.com/jobs/view/hanoi-head-of-growth-at-apero-technologies-group-4504973552": 1,
-    "https://www.linkedin.com/jobs/view/account-executive-apac-at-alpaca-4506173024": 1,
-    "https://www.linkedin.com/jobs/view/chef-de-projet-%c3%a9quipements-d-usinage-at-alpee-4496483817": 1,
-    "https://www.linkedin.com/jobs/view/senior-director-strategic-partnerships-business-development-at-planet-4444898225": 1,
-    "https://www.linkedin.com/jobs/view/technical-solution-engineer-at-appier-4482074358": 1,
-    "https://www.linkedin.com/jobs/view/events-marketing-executive-at-rosslin-media-4506319331": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-thomson-reuters-4505208892": 1,
-    "https://www.linkedin.com/jobs/view/bdr-bpo-sales-operations-management-at-99-4489603271": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-modjo-4505230057": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-fourways-at-blacksmith-agency-4506196674": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sme-growth-business-at-airwallex-4462531906": 1,
     "https://www.linkedin.com/jobs/view/clinical-research-support-specialist-at-tekton-research-4491472334": 1,
     "https://www.linkedin.com/jobs/view/business-operations-analyst-at-haystack-4505223287": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/product-marketing-manager-all-levels-at-skyflow-4473043073": 1,
     "https://www.linkedin.com/jobs/view/%e8%ae%be%e8%ae%a1%e6%80%bb%e7%9b%91-at-%e5%8c%97%e4%ba%ac%e6%8e%8c%e4%b8%8a%e5%85%88%e6%9c%ba%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504283430": 1,
     "https://www.linkedin.com/jobs/view/power-bi-%e8%8b%b1%e8%af%ad%e5%8f%a3%e8%af%ad%ef%bc%89-at-%e6%9d%b0%e5%88%9b%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504283308": 1,
-    "https://www.linkedin.com/jobs/view/%e7%b2%be%e7%9b%8a%e7%94%9f%e4%ba%a7-at-%e6%99%9f%e9%80%9a%e7%a7%91%e6%8a%80%e9%9b%86%e5%9b%a2%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504283455": 1
+    "https://www.linkedin.com/jobs/view/%e7%b2%be%e7%9b%8a%e7%94%9f%e4%ba%a7-at-%e6%99%9f%e9%80%9a%e7%a7%91%e6%8a%80%e9%9b%86%e5%9b%a2%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504283455": 1,
+    "https://www.linkedin.com/jobs/view/produktionsmitarbeiter-in-nanostrukturierung-lithografie-production-operator-%e2%80%93-nanostructuring-lithography-at-asml-4482865785": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-ii-de-armaz%c3%a9m-chapad%c3%a3o-do-sul-ms-at-cargill-4498892048": 1,
+    "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-edinburgh-2027-at-stantec-4472544317": 1,
+    "https://www.linkedin.com/jobs/view/site-supervisor-at-ecolab-4464356792": 1,
+    "https://www.linkedin.com/jobs/view/seo-geo-consultant-at-eidra-4498555420": 1,
+    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4505264470": 1,
+    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4504708439": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-analyst-at-dexcom-uk-4482765185": 1,
+    "https://www.linkedin.com/jobs/view/business-specialist-sr-business-specialist-at-colgate-palmolive-4497302995": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-systems-manager-new-construction-at-zillow-4490756492": 1,
+    "https://www.linkedin.com/jobs/view/director-of-revenue-operations-at-elucid-4483154553": 1,
+    "https://www.linkedin.com/jobs/view/engineering-manager-salesforce-oracle-cpq-at-f5-4482181688": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8789,7 +8789,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 103,
+    "cyclesToday": 104,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
