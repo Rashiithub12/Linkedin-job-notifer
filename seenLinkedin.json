@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/tile-press-operator-b-shift-at-mohawk-industries-4496960850": 1,
-    "https://www.linkedin.com/jobs/view/production-operator-at-mohawk-industries-4471532678": 1,
-    "https://www.linkedin.com/jobs/view/cdl-cement-equipment-operator-i-at-flying-a-pumping-services-llc-4400679208": 1,
-    "https://www.linkedin.com/jobs/view/assistant-director-at-learning-care-4497878448": 1,
-    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4503898523": 1,
     "https://www.linkedin.com/jobs/view/junior-operator-at-covestro-4489446895": 1,
     "https://www.linkedin.com/jobs/view/installatie-consultant-at-craftr-4506151714": 1,
     "https://www.linkedin.com/jobs/view/paid-search-executive-at-jellyfish-4506148805": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/specialist-marketing-and-advertising-at-sauh-inc-4504296307": 1,
     "https://www.linkedin.com/jobs/view/aufbereitungsmechaniker-m-w-d-k-a-f%c3%bcr-sand-und-kies-start-01-09-2027-at-max-wild-gmbh-4505241684": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-revalize-4496806074": 1,
-    "https://www.linkedin.com/jobs/view/operations-manager-large-workforce-at-mind-stream-4504286658": 1
+    "https://www.linkedin.com/jobs/view/operations-manager-large-workforce-at-mind-stream-4504286658": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-manager-data-products-at-preply-4489008422": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-innov8-workspaces-4505275774": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4355325401": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-gladful-4505276642": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-revalize-4500349080": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 52,
+    "cyclesToday": 53,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
