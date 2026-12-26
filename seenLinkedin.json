@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/%d1%81%d0%bf%d0%b5%d1%86%d0%b8%d0%b0%d0%bb%d0%b8%d1%81%d1%82-%d0%bf%d0%be-%d1%86%d0%b8%d1%84%d1%80%d0%be%d0%b2%d0%be%d0%bc%d1%83-%d0%bc%d0%b0%d1%80%d0%ba%d0%b5%d1%82%d0%b8%d0%bd%d0%b3%d1%83-at-okori-media-group-part-of-dentsu-4452288155": 1,
-    "https://www.linkedin.com/jobs/view/lead-sales-operations-specialist-at-jobgether-4504963913": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-east-land-and-home-career-4504969505": 1,
-    "https://www.linkedin.com/jobs/view/oracle-apex-developer-at-iot-solutions-world-4503585688": 1,
-    "https://www.linkedin.com/jobs/view/engineering-lead-laravel-php-java-at-globelance-4504965818": 1,
-    "https://www.linkedin.com/jobs/view/technical-analyst-data-science-engineering-at-oocl-4504980308": 1,
-    "https://www.linkedin.com/jobs/view/scientist-senior-scientist-%e2%80%93-r-d-at-scrubsy-4504983156": 1,
-    "https://www.linkedin.com/jobs/view/marketing-specialist-at-alphaess-4506157185": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-lead-at-brandstory-digital-4488847822": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-at-skillinabox-4504978001": 1,
     "https://www.linkedin.com/jobs/view/ai-growth-automation-engineer-at-logicspice-consultancy-private-ltd-4504961626": 1,
     "https://www.linkedin.com/jobs/view/social-media-team-lead-at-rhingle-4504949709": 1,
     "https://www.linkedin.com/jobs/view/vice-president-of-investment-at-goodspace-ai-4503508211": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/martech-tracking-engineer-%e2%80%93-igaming-affiliate-marketing-at-blexity-4505274377": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-technology-specialist-at-domino-s-4504958946": 1,
     "https://www.linkedin.com/jobs/view/digital-loyalty-journey-lead-at-taco-bell-4471778071": 1,
-    "https://www.linkedin.com/jobs/view/marketing-specialist-%e2%80%93-japan-at-erm-4504268535": 1
+    "https://www.linkedin.com/jobs/view/marketing-specialist-%e2%80%93-japan-at-erm-4504268535": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-sushita-ventures-4505263075": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-field-operations-at-legora-4504279638": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-jet-hr-4506390026": 1,
+    "https://www.linkedin.com/jobs/view/%e6%99%ba%e9%a9%beleader-at-%e5%8c%97%e4%ba%ac%e6%80%9d%e7%89%b9%e5%a5%87%e4%bf%a1%e6%81%af%e6%8a%80%e6%9c%af%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504282277": 1,
+    "https://www.linkedin.com/jobs/view/%e5%ae%a2%e6%88%b7%e6%80%bb%e7%9b%91-at-social-touch-beijing-co-ltd-4504285173": 1,
+    "https://www.linkedin.com/jobs/view/%e7%b3%bb%e7%bb%9f%e5%b7%a5%e7%a8%8b%e5%b8%88-at-skillzone-4504292109": 1,
+    "https://www.linkedin.com/jobs/view/cable-designer-at-boulder-connect-4505278090": 1,
+    "https://www.linkedin.com/jobs/view/assistente-de-suporte-por-e-mail-remoto-at-atlantic-lining-company-inc-4505271479": 1,
+    "https://www.linkedin.com/jobs/view/agente-de-suporte-por-chat-remoto-at-atlantic-lining-company-inc-4505281197": 1,
+    "https://www.linkedin.com/jobs/view/assistente-de-entrada-de-dados-remoto-at-atlantic-lining-company-inc-4505275367": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 24,
+    "cyclesToday": 25,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
