@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/data-engineer-ii-credit-reporting-at-sezzle-4487952101": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-at-overstory-4503879799": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-ii-net-at-m-kopa-4505972194": 1,
-    "https://www.linkedin.com/jobs/view/sdr-pr%c3%a9-vendas-b2b-4503548435": 1,
-    "https://www.linkedin.com/jobs/view/sales-operation-analyst-senior-at-qualcomm-4471907467": 1,
-    "https://www.linkedin.com/jobs/view/crm-engineer-zoho-crm-at-gaab-parts-4506140956": 1,
-    "https://www.linkedin.com/jobs/view/video-actor-at-scale-to-unicorn-4504215179": 1,
     "https://www.linkedin.com/jobs/view/senior-terrain-soils-specialist-%e2%80%93-terrestrial-ecosystem-mapping-tem-at-slr-consulting-4480701770": 1,
     "https://www.linkedin.com/jobs/view/lead-product-manager-higher-education-at-clarivate-4497863587": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-lifesight-4504999297": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/head-of-retention-marketing-at-arb-interactive-4488570834": 1,
     "https://www.linkedin.com/jobs/view/member-experience-manager-san-francisco-at-industrious-4489286025": 1,
     "https://www.linkedin.com/jobs/view/senior-manager-incident-response-coordination-at-paypal-4498572546": 1,
-    "https://www.linkedin.com/jobs/view/full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505274849": 1
+    "https://www.linkedin.com/jobs/view/full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505274849": 1,
+    "https://www.linkedin.com/jobs/view/junior-account-executive-at-scrapuncle-4501322469": 1,
+    "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4506395634": 1,
+    "https://www.linkedin.com/jobs/view/stavbyvedouc%c3%ad-at-zakl%c3%a1d%c3%a1n%c3%ad-staveb-a-s-4506387748": 1,
+    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-at-cylake-4465371396": 1,
+    "https://www.linkedin.com/jobs/view/digital-growth-optimization-specialist-at-microsourcing-4489519994": 1,
+    "https://www.linkedin.com/jobs/view/integrated-campaign-program-manager-at-atos-4497707672": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-outset-4426865549": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8780,7 +8780,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 69,
+    "cyclesToday": 70,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
