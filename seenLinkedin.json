@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4506129516": 1,
-    "https://www.linkedin.com/jobs/view/el-product-marketing-specialist-at-abb-4506127638": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-executive-at-artemis-digital-4504959427": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4503852237": 1,
     "https://www.linkedin.com/jobs/view/revops-lead-at-hudu-4506133396": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/marketing-executive-at-faria-education-group-4505274273": 1,
     "https://www.linkedin.com/jobs/view/ai-automation-engineer-m-w-d-%e2%80%93-content-marketing-at-orgatex-gmbh-4504270799": 1,
     "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-%e6%b9%96%e5%8d%97%e5%9b%9b%e5%ad%a3%e5%8d%97%e5%b1%b1%e8%90%a5%e5%85%bb%e9%a3%9f%e5%93%81%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504241554": 1,
-    "https://www.linkedin.com/jobs/view/ing%c3%a9nieur-e-senior-en-d%c3%a9veloppement-logiciel-sr-software-developer-at-goto-4474553153": 1
+    "https://www.linkedin.com/jobs/view/ing%c3%a9nieur-e-senior-en-d%c3%a9veloppement-logiciel-sr-software-developer-at-goto-4474553153": 1,
+    "https://www.linkedin.com/jobs/view/assistente-de-introdu%c3%a7%c3%a3o-de-dados-remoto-at-atlantic-lining-company-inc-4506381345": 1,
+    "https://www.linkedin.com/jobs/view/entry-level-data-entry-fully-remote-at-atlantic-lining-company-inc-4506372828": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8779,7 +8779,7 @@
   },
   "stats": {
     "date": "2026-12-26",
-    "cyclesToday": 13,
+    "cyclesToday": 14,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
