@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operator-utility-at-cemex-us-4488250287": 1,
-    "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-newcastle-2027-at-stantec-4472546268": 1,
-    "https://www.linkedin.com/jobs/view/construction-finisher-painter-at-blox-4411545310": 1,
-    "https://www.linkedin.com/jobs/view/field-application-engineer-cabinet-efficiency-at-phoenix-contact-usa-4471763586": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-solution-engineer-aus-at-sigma-4481583586": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-revenue-growth-at-monday-com-4482151421": 1,
     "https://www.linkedin.com/jobs/view/sales-development-manager-at-localplus-4505238937": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-glean-4474631907": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/senior-director-global-sales-strategy-and-operations-at-ironclad-4461251783": 1,
     "https://www.linkedin.com/jobs/view/merchant-service-specialist-at-ienergizer-4504745248": 1,
     "https://www.linkedin.com/jobs/view/account-manager-at-quick-4504203793": 1,
-    "https://www.linkedin.com/jobs/view/coordenador-produ%c3%a7%c3%a3o-leite-uht-bela-vista-de-goi%c3%a1s-go-at-grupo-piracanjuba-4490762349": 1
+    "https://www.linkedin.com/jobs/view/coordenador-produ%c3%a7%c3%a3o-leite-uht-bela-vista-de-goi%c3%a1s-go-at-grupo-piracanjuba-4490762349": 1,
+    "https://www.linkedin.com/jobs/view/marketing-proposal-specialist-at-dlz-corporation-4490764785": 1,
+    "https://www.linkedin.com/jobs/view/chemical-support-engineer-pulp-paper-oklahoma-at-solenis-4488993381": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-at-factory-4483147577": 1,
+    "https://www.linkedin.com/jobs/view/staff-engineer-client-ops-at-ebury-4456702674": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-networking-dataplane-at-tailscale-4463919442": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 87,
+    "cyclesToday": 88,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
