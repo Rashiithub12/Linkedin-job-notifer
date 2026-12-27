@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/staff-product-manager-ai-platform-at-preply-4489002736": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-oil-free-air-at-atlas-copco-group-4497525132": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4480055240": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-federal-at-horizon3-ai-4497197940": 1,
-    "https://www.linkedin.com/jobs/view/group-product-marketing-manager-at-affirm-4471936723": 1,
     "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-solarwinds-4498204432": 1,
     "https://www.linkedin.com/jobs/view/head-of-pre-sales-solutions-at-nshift-4489975140": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504259782": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/chief-storyteller-community-officer-at-introw-4504729839": 1,
     "https://www.linkedin.com/jobs/view/management-consultant-manager-director-level-fcc-aml-kyc-at-synpulse-4438589513": 1,
     "https://www.linkedin.com/jobs/view/senior-manager-technical-success-at-airlock-digital-4491055226": 1,
-    "https://www.linkedin.com/jobs/view/head-of-brand-creative-at-tradeline-stores-4506650172": 1
+    "https://www.linkedin.com/jobs/view/head-of-brand-creative-at-tradeline-stores-4506650172": 1,
+    "https://www.linkedin.com/jobs/view/tecnico-di-laboratorio-odontotecnico-%e2%80%93-customer-experience-milano-at-dandy-4490798435": 1,
+    "https://www.linkedin.com/jobs/view/strata-external-claims-adjuster-at-crawford-company-4483321242": 1,
+    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4480044741": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-comcast-4505524556": 1,
+    "https://www.linkedin.com/jobs/view/embedded-software-engineer-m-f-d-at-alpitronic-4385741400": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 100,
+    "cyclesToday": 101,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
