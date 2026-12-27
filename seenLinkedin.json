@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operations-engineer-production-at-spacex-4497804066": 1,
-    "https://www.linkedin.com/jobs/view/junior-digital-marketing-executive-at-group-welkin-4504251655": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-native-teams-4506375019": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505255465": 1,
-    "https://www.linkedin.com/jobs/view/business-specialist-sr-business-specialist-at-colgate-palmolive-4497316301": 1,
-    "https://www.linkedin.com/jobs/view/us-accountant-cpa-clients-at-sourcein-4505247153": 1,
-    "https://www.linkedin.com/jobs/view/operador-a-de-granja-alajuela-at-cargill-4464974889": 1,
-    "https://www.linkedin.com/jobs/view/i%cc%87%c3%a7erik-ve-operasyon-sorumlusu-3d-bask%c4%b1-at-robogpt-4504264731": 1,
-    "https://www.linkedin.com/jobs/view/proposal-coordinator-at-baldwin-shell-construction-company-4497390257": 1,
-    "https://www.linkedin.com/jobs/view/caulker-at-chamberlin-roofing-waterproofing-4453369267": 1,
-    "https://www.linkedin.com/jobs/view/stuckateur-in-4506350940": 1,
     "https://www.linkedin.com/jobs/view/field-product-specialist-sal-hsinchu-taiwan-at-teradyne-4340403056": 1,
     "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504275360": 1,
     "https://www.linkedin.com/jobs/view/head-of-pipeline-operations-at-perplexity-4489543450": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/sales-engineer-brazil-at-orca-security-4499051735": 1,
     "https://www.linkedin.com/jobs/view/senior-client-solutions-engineer-at-ahead-4409929966": 1,
     "https://www.linkedin.com/jobs/view/founding-forward-deployed-engineer-at-fonzi-ai-4506630461": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-coordinator-at-kla-4472928961": 1
+    "https://www.linkedin.com/jobs/view/product-marketing-coordinator-at-kla-4472928961": 1,
+    "https://www.linkedin.com/jobs/view/founding-sales-manager-m-w-d-%e2%80%93-full-cycle-b2b-sales-e-commerce-at-chatmarks-4504728590": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-minds-for-integrated-solutions-4504740611": 1,
+    "https://www.linkedin.com/jobs/view/business-operation-associate-in-marketing-german-speaking-at-roche-4465079920": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-backend-at-cape-4317483397": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-platform-at-wp-engine-4506642960": 1,
+    "https://www.linkedin.com/jobs/view/backend-engineer-at-taskverse-4506647707": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-at-aurinko-it-solutions-pvt-ltd-4504747338": 1,
+    "https://www.linkedin.com/jobs/view/field-canvassing-team-lead-at-leaf-home-4428875732": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-project-manager-at-arrow-electronics-4490740823": 1,
+    "https://www.linkedin.com/jobs/view/ams-cloud-oic-technical-consultant-at-peloton-consulting-group-4474535884": 1,
+    "https://www.linkedin.com/jobs/view/pg-schduling-and-distribution-ops-manager-at-air-products-4506644886": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 110,
+    "cyclesToday": 111,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
