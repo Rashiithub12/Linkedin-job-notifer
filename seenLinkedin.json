@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/account-manager-at-arrow-electronics-4498516786": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-comunica%c3%a7%c3%a3o-interna-iii-at-axia-energia-4497862160": 1,
-    "https://www.linkedin.com/jobs/view/water-industry-plant-operator-labourer-at-fraser-coast-regional-council-4505255459": 1,
     "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-glasgow-2027-at-stantec-4472530828": 1,
     "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-laboratorio-at-molins-4495789998": 1,
     "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-leeds-2027-at-stantec-4472534646": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e7%bb%a9%e6%95%88-at-hong-kong-huayi-design-consultants-s-z-ltd-4504723335": 1,
     "https://www.linkedin.com/jobs/view/builder-forward-deployed-revenue-operations-at-reevo-4453963439": 1,
     "https://www.linkedin.com/jobs/view/strategic-projects-lead-finance-superintelligence-at-landitfaster-4505510557": 1,
-    "https://www.linkedin.com/jobs/view/senior-user-acquisition-manager-at-realplay-4505516964": 1
+    "https://www.linkedin.com/jobs/view/senior-user-acquisition-manager-at-realplay-4505516964": 1,
+    "https://www.linkedin.com/jobs/view/machine-operator-i-at-westlake-royal-building-products-4408932477": 1,
+    "https://www.linkedin.com/jobs/view/construction-real-estate-consultant-at-blue-coral-staffing-corp-4506662013": 1,
+    "https://www.linkedin.com/jobs/view/senior-global-marketing-manager-digital-solutions-at-livanova-4504711398": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 108,
+    "cyclesToday": 109,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
