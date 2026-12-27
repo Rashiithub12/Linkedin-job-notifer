@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/deputy-manager-at-pine-labs-4504251825": 1,
-    "https://www.linkedin.com/jobs/view/gtm-manager-japan-at-legora-4462252040": 1,
-    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-hedge-funds-at-clearwater-analytics-4488253304": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4504956975": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-b2b-saas-outbound-sales-at-houseful-4471744129": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-m%c3%b8tebooker-norge-at-abax-4497855623": 1,
     "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-adyen-4489020089": 1,
     "https://www.linkedin.com/jobs/view/grc-program-manager-at-clay-4481186642": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/b2b-sales-engineer-outdoor-at-ibc-thermo-king-4504723808": 1,
     "https://www.linkedin.com/jobs/view/director-marketing-operations-and-performance-hybrid-reston-va-at-ellucian-4483188891": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4506634118": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386360-at-flourish-4506601202": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386360-at-flourish-4506601202": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-finance-operations-fixed-assets-implementation-lead-at-crowe-4475054088": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-american-express-global-business-travel-4498885803": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-ttec-4489855414": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-nominal-4478963129": 1,
+    "https://www.linkedin.com/jobs/view/account-executive-at-siteminder-4406087706": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 59,
+    "cyclesToday": 60,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
