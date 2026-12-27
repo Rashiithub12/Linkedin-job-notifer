@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/excavation-helper-at-hope-plumbing-4489993219": 1,
-    "https://www.linkedin.com/jobs/view/go-to-market-engineer-at-instaffo-4498151300": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-exeo-global-asset-holdings-4506350596": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-m-w-d-at-proalpha-4498531009": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-manufacturing-at-relex-solutions-4482859081": 1,
-    "https://www.linkedin.com/jobs/view/sales-specialist-at-too-good-to-go-4467884805": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-resilience-at-vinted-4490325344": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-typescript-%2b-ai-remote-latin-america-at-fullstack-4482187070": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-manager-at-lectrus-holding-corp-4504229192": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-crownpoint-advisory-4505246524": 1,
     "https://www.linkedin.com/jobs/view/executive-recruiting-coordinator-at-openai-4495742740": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/%e8%af%9a%e8%81%98%e9%93%b6%e8%a1%8c%e4%b8%9a%e5%8a%a1%e5%ae%a2%e6%9c%8d-at-%e6%b1%9f%e8%8b%8f%e8%bf%88%e6%b3%89%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504731058": 1,
     "https://www.linkedin.com/jobs/view/banco-de-talentos-para-pessoas-trans-e-travestis-at-alcoa-4474728921": 1,
     "https://www.linkedin.com/jobs/view/global-benefits-professional-at-apollo-global-management-inc-4464166866": 1,
-    "https://www.linkedin.com/jobs/view/consultor-a-grc-%e2%82%ac35k-%e2%82%ac45k-at-joppy-4505513592": 1
+    "https://www.linkedin.com/jobs/view/consultor-a-grc-%e2%82%ac35k-%e2%82%ac45k-at-joppy-4505513592": 1,
+    "https://www.linkedin.com/jobs/view/tile-glaze-line-operator-c-shift-at-dal-tile-llc-4490530983": 1,
+    "https://www.linkedin.com/jobs/view/manager-ecosystem-channels-at-exl-4446728200": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-uk-remote-at-grafana-labs-4483184790": 1,
+    "https://www.linkedin.com/jobs/view/lead-web-tag-operations-at-royal-caribbean-group-4475030314": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-automatizaci%c3%b3n-y-reporting-i-o-at-inetum-4492055400": 1,
+    "https://www.linkedin.com/jobs/view/backend-engineer-platform-core-at-fullenrich-4489588323": 1,
+    "https://www.linkedin.com/jobs/view/community-liaison-at-oceans-healthcare-4505511927": 1,
+    "https://www.linkedin.com/jobs/view/business-partner-at-apollo-global-management-inc-4427456040": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8792,7 +8792,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 80,
+    "cyclesToday": 81,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
