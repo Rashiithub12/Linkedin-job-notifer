@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-zara-globe-solution-pvt-ltd-4506357930": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-brand-executive-at-medikno-4504278162": 1,
     "https://www.linkedin.com/jobs/view/tiktok-shop-platform-campaign-manager-shoptab-operations-at-tiktok-4505254889": 1,
     "https://www.linkedin.com/jobs/view/senior-manager-product-marketing-at-kantata-4474324993": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-manager-latam-at-bytedance-4505270132": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/marketing-executive-at-woolworths-group-4493397325": 1,
     "https://www.linkedin.com/jobs/view/domestic-marketing-executive-at-universal-music-group-4506667160": 1,
     "https://www.linkedin.com/jobs/view/sdr-appointment-setter-b2b-cold-calling-at-f5-hiring-solutions-f5-global-talent-4505538042": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-pretoria-at-blacksmith-agency-4506666069": 1
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-pretoria-at-blacksmith-agency-4506666069": 1,
+    "https://www.linkedin.com/jobs/view/channel-solution-engineer-at-avepoint-4472822814": 1,
+    "https://www.linkedin.com/jobs/view/sr-sales-engineer-at-cohesity-4483181459": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 119,
+    "cyclesToday": 120,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
