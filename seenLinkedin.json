@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-go-to-market-manager-m-w-d-%e2%80%93-agentic-ai-saas-software-at-ainavio-4504206851": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-mid-market-at-ramp-4481771686": 1,
-    "https://www.linkedin.com/jobs/view/market-development-representative-east-at-prolific-4498207972": 1,
-    "https://www.linkedin.com/jobs/view/university-outreach-specialist-remote-new-england-region-at-risepoint-4479458118": 1,
-    "https://www.linkedin.com/jobs/view/senior-technical-consultant-at-appian-4465079928": 1,
-    "https://www.linkedin.com/jobs/view/demo-engineer-at-ashby-4481183592": 1,
-    "https://www.linkedin.com/jobs/view/technical-sales-enablement-specialist-at-fever-4495719055": 1,
-    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-data-analytics-ai-at-siemens-4497313762": 1,
-    "https://www.linkedin.com/jobs/view/marketing-specialist-for-central-europe-at-devoteam-4489004488": 1,
-    "https://www.linkedin.com/jobs/view/regional-mkt-specialist-%e5%8c%ba%e5%9f%9f%e5%b8%82%e5%9c%ba%e4%b8%93%e5%91%98-at-%e7%a7%91%e5%8b%92-%e4%b8%ad%e5%9b%bd-%e6%8a%95%e8%b5%84%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504240317": 1,
     "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-haystack-4505214610": 1,
     "https://www.linkedin.com/jobs/view/vp-revenue-operations-at-later-4455242835": 1,
     "https://www.linkedin.com/jobs/view/growth-engineer-startups-smbs-at-notion-4482172439": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-smb-dach-all-genders-at-shiftmove-4459140834": 1,
     "https://www.linkedin.com/jobs/view/staff-engineer-identity-team-at-ebury-4438267198": 1,
     "https://www.linkedin.com/jobs/view/segment-marketing-manager-at-umb-bank-4416419385": 1,
-    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-specialist-at-deloitte-4474360480": 1
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-specialist-at-deloitte-4474360480": 1,
+    "https://www.linkedin.com/jobs/view/machine-operator-evening-shift-at-carlisle-construction-materials-4481696907": 1,
+    "https://www.linkedin.com/jobs/view/batcher-henry-at-carlisle-construction-materials-4481396123": 1,
+    "https://www.linkedin.com/jobs/view/operador-classificador-i-novo-horizonte-mt-at-bunge-4483130802": 1,
+    "https://www.linkedin.com/jobs/view/director-of-sales-operations-at-convergence-networks-4506615413": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-specialist-at-aptisure-learning-4504740475": 1,
+    "https://www.linkedin.com/jobs/view/manager-crm-category-expansion-at-quince-4473386036": 1,
+    "https://www.linkedin.com/jobs/view/bilingual-business-development-representative-hf1386353-at-apprentify-4505525429": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386352-at-apprentify-4505517773": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-everlaw-4438247691": 1,
+    "https://www.linkedin.com/jobs/view/cyber-security-team-leader-at-log-on-software-4504728790": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 89,
+    "cyclesToday": 90,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
