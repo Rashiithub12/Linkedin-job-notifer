@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4504277109": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-infobip-4455403665": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4504276185": 1,
-    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-virtustant-4504267663": 1,
-    "https://www.linkedin.com/jobs/view/cement-mason-at-mcgough-4473025366": 1,
-    "https://www.linkedin.com/jobs/view/laborer-at-mcgough-4473025370": 1,
-    "https://www.linkedin.com/jobs/view/apprentice-remodeling-carpenter-at-hamtil-construction-llc-4504260839": 1,
-    "https://www.linkedin.com/jobs/view/ausbildung-beton-stahlbetonbauer-m-w-d-ab-01-08-2027-at-dre%c3%9fler-bau-gmbh-4457326072": 1,
-    "https://www.linkedin.com/jobs/view/product-sales-specialist-ott-at-infobip-4476896777": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-nexasoft-4504271533": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-martech-operations-at-questrade-financial-group-4497337487": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-design-content-strategy-at-sangini-group-4504267348": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-officer-at-trust-education-foundation-4505253264": 1,
     "https://www.linkedin.com/jobs/view/junior-campaign-officer-at-suvidha-holding-4505239546": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505248688": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/ejecutivo-de-prospecci%c3%b3n-b2b-sdr-at-crex-4505290906": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-medinsight-at-milliman-medinsight-4427873515": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-epicor-4490766066": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-installers-benelux-at-easee-4505255481": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-installers-benelux-at-easee-4505255481": 1,
+    "https://www.linkedin.com/jobs/view/construction-real-estate-consultant-at-blue-coral-staffing-corp-4506656211": 1,
+    "https://www.linkedin.com/jobs/view/senior-hydrogeologist-2-at-haley-aldrich-4465378193": 1,
+    "https://www.linkedin.com/jobs/view/senior-scientist-polymer-synthesis-at-cambium-4502206486": 1,
+    "https://www.linkedin.com/jobs/view/events-manager-at-clientearth-4506656088": 1,
+    "https://www.linkedin.com/jobs/view/director-apj-sales-operations-at-tanium-4489831187": 1,
+    "https://www.linkedin.com/jobs/view/german-speaking-performance-marketing-manager-meta-ads-hybrid-at-ignite-4505291950": 1,
+    "https://www.linkedin.com/jobs/view/manager-paid-acquisition-at-stepful-4446876635": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-installers-nordics-at-easee-4505251613": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-worcester-at-blacksmith-agency-4506649832": 1,
+    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-affinity-health-management-4505538085": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-developer-iii-at-mongodb-4465830708": 1,
+    "https://www.linkedin.com/jobs/view/procurement-team-leader-at-abb-4498567167": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 113,
+    "cyclesToday": 114,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
