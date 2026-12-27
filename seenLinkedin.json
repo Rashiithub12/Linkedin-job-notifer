@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/staff-product-manager-ai-platform-at-preply-4489007436": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504272357": 1,
-    "https://www.linkedin.com/jobs/view/senior-director-of-revenue-operations-at-acceldata-4498190288": 1,
-    "https://www.linkedin.com/jobs/view/strategy-operations-manager-rider-growth-at-uber-4482068327": 1,
-    "https://www.linkedin.com/jobs/view/marketing-campaign-operations-coordinator-at-waystar-4464643676": 1,
-    "https://www.linkedin.com/jobs/view/analista-senior-proyectos-crm-at-terpel-4506313120": 1,
-    "https://www.linkedin.com/jobs/view/campaign-management-manager-at-accenture-in-india-4498290310": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505248606": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-mid-market-enterprise-at-jet-hr-4506361298": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505258231": 1,
     "https://www.linkedin.com/jobs/view/hubspot-marketing-automation-manager-at-masa-4488244478": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-manager-at-ninjaone-4490345695": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/director-of-sales-technology-remote-at-onedigital-4453708694": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-infrastructure-traffic-at-whatnot-4456033353": 1,
     "https://www.linkedin.com/jobs/view/manager-crm-category-expansion-at-quince-4473375543": 1,
-    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4506652392": 1
+    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4506652392": 1,
+    "https://www.linkedin.com/jobs/view/business-development-manager-at-colab-e-commerce-4505537027": 1,
+    "https://www.linkedin.com/jobs/view/cloudops-engineer-ii-at-chegg-india-4494914038": 1,
+    "https://www.linkedin.com/jobs/view/monetization-growth-product-manager-at-classdojo-4318547435": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-us-remote-m-f-d-at-chaos-4490759483": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-small-giant-games-4488941858": 1,
+    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e7%bb%8f%e7%90%86field-marketing-manager-at-%e6%85%a7%e8%80%8c%e7%89%b9%ef%bc%88%e4%b8%ad%e5%9b%bd%ef%bc%89%e9%a4%90%e9%a5%ae%e8%ae%be%e5%a4%87%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504717394": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-payments-at-airwallex-4445062503": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-machinify-4410638295": 1,
+    "https://www.linkedin.com/jobs/view/director-software-engineer-prisma-access-at-palo-alto-networks-4480686899": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 103,
+    "cyclesToday": 104,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
