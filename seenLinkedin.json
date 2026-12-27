@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/graduate-engineer-civil-geotech-at-black-veatch-4464697354": 1,
-    "https://www.linkedin.com/jobs/view/cad-at-skillzone-4504232838": 1,
-    "https://www.linkedin.com/jobs/view/laminator-at-latham-the-pool-company-4481735388": 1,
-    "https://www.linkedin.com/jobs/view/dredge-operator-at-martin-marietta-4497372604": 1,
-    "https://www.linkedin.com/jobs/view/expression-of-interest-production-roles-chapleau-at-discovery-mining-ltd-4462110506": 1,
     "https://www.linkedin.com/jobs/view/environmental-scientist-at-boulder-connect-4505263681": 1,
     "https://www.linkedin.com/jobs/view/water-resources-engineer-at-suyash-consulting-llc-4506353700": 1,
     "https://www.linkedin.com/jobs/view/community-specialist-carrefour-laval-at-lululemon-4495709440": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/laser-operator-1st-shift-at-crenlo-engineered-cabs-4491230937": 1,
     "https://www.linkedin.com/jobs/view/remote-client-sales-admin-coordinator-%e2%80%93-english-at-1-clean-air-4506651898": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-keybank-4504044826": 1,
-    "https://www.linkedin.com/jobs/view/plant-healthcare-technician-oxford-mi-at-the-davey-tree-expert-company-4506668444": 1
+    "https://www.linkedin.com/jobs/view/plant-healthcare-technician-oxford-mi-at-the-davey-tree-expert-company-4506668444": 1,
+    "https://www.linkedin.com/jobs/view/ai-solution-specialist-at-source-ag-4504742710": 1,
+    "https://www.linkedin.com/jobs/view/environmental-technician-1-at-woodard-curran-4506670438": 1,
+    "https://www.linkedin.com/jobs/view/climbing-arborist-crew-lead-oxford-mi-at-the-davey-tree-expert-company-4506661612": 1,
+    "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4506662569": 1,
+    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4506665475": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 146,
+    "cyclesToday": 147,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
