@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/software-development-manager-at-lightspeed-commerce-4488244143": 1,
-    "https://www.linkedin.com/jobs/view/software-development-manager-at-lightspeed-commerce-4488231626": 1,
-    "https://www.linkedin.com/jobs/view/%e6%99%ba%e9%a9%be%e7%b3%bb%e7%bb%9fleader-at-%e5%8c%97%e4%ba%ac%e6%80%9d%e7%89%b9%e5%a5%87%e4%bf%a1%e6%81%af%e6%8a%80%e6%9c%af%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504232776": 1,
     "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504252676": 1,
     "https://www.linkedin.com/jobs/view/personal-assistant-4504252615": 1,
     "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504261450": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/social-media-and-performance-marketing-executive-immediate-etl-at-easetolearn-4505503965": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-astrovibes-4504726459": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-%e2%80%93-lead-generation-at-omega-nexora-private-limited-4504735231": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-work-from-home-at-cyberbacker-careers-4504724609": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-work-from-home-at-cyberbacker-careers-4504724609": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-belo-horizonte-mg-at-mrv-co-4506635410": 1,
+    "https://www.linkedin.com/jobs/view/productiemedewerker-afbouw-at-artiflex-4505515433": 1,
+    "https://www.linkedin.com/jobs/view/montador-formas-met%c3%a1licas-s%c3%a3o-gon%c3%a7alo-at-mrv-co-4506644267": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 52,
+    "cyclesToday": 53,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
