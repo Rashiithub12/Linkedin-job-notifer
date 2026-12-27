@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489649225": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489640293": 1,
-    "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-gainsight-4496100691": 1,
-    "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-raydar-4506301620": 1,
-    "https://www.linkedin.com/jobs/view/programmatic-trading-manager-at-procter-gamble-4490836748": 1,
-    "https://www.linkedin.com/jobs/view/process-innovation-professional-marketing-operations-at-ibm-4471798139": 1,
-    "https://www.linkedin.com/jobs/view/sr-associate-marketing-operations-at-amgen-4504512323": 1,
-    "https://www.linkedin.com/jobs/view/founding-backend-engineer-at-olumia-dev-4505256135": 1,
-    "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-light-the-night-portland-or-at-blood-cancer-united-4498267539": 1,
-    "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-light-the-night-northern-va-at-blood-cancer-united-4482180378": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-manager-at-apex-group-ltd-4462208796": 1,
     "https://www.linkedin.com/jobs/view/sales-coordinator-at-dematic-4451263319": 1,
     "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4505239944": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-manager-at-madhive-4497309873": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/business-development-representative-hf1386357-at-apprentify-4505530307": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-hf1386359-at-apprentify-4505523572": 1,
     "https://www.linkedin.com/jobs/view/crm-admin-analyst-at-al-rasikhoon-real-estate-%d8%a7%d9%84%d8%b1%d8%a7%d8%b3%d8%ae%d9%88%d9%86-%d9%84%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-4504739518": 1,
-    "https://www.linkedin.com/jobs/view/head-of-saas-at-leader-investment-group-lig-4504745296": 1
+    "https://www.linkedin.com/jobs/view/head-of-saas-at-leader-investment-group-lig-4504745296": 1,
+    "https://www.linkedin.com/jobs/view/civil-superintendent-at-baker-construction-4473965765": 1,
+    "https://www.linkedin.com/jobs/view/leerling-betontimmerman-omgeving-tiel-at-bam-nederland-4481365978": 1,
+    "https://www.linkedin.com/jobs/view/staff-software-engineer-%e2%80%93-marketplace-growth-at-zipline-4447212993": 1,
+    "https://www.linkedin.com/jobs/view/director-of-product-marketing-at-duplocloud-4488577753": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-workplace-at-verkada-4465832364": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-reliaquest-4482494415": 1,
+    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-tech-alliances-at-obsidian-security-4455534056": 1,
+    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-tech-alliances-at-obsidian-security-4455541004": 1,
+    "https://www.linkedin.com/jobs/view/product-sales-marketing-manager-at-computer-ease-limited-4505510579": 1,
+    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-sapezal-mt-at-cielo-4442876782": 1,
+    "https://www.linkedin.com/jobs/view/global-benefits-professional-at-apollo-global-management-inc-4464161925": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 92,
+    "cyclesToday": 93,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
