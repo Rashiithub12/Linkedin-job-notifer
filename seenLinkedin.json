@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/program-manager-at-cisco-4506356134": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-manychat-4496978577": 1,
-    "https://www.linkedin.com/jobs/view/marketing-campaign-analyst-hybrid-at-mayo-clinic-4506318487": 1,
-    "https://www.linkedin.com/jobs/view/coordinator-metrology-at-aecon-group-inc-4471520208": 1,
-    "https://www.linkedin.com/jobs/view/it-site-manager-at-alphaeus-pte-ltd-4504234413": 1,
-    "https://www.linkedin.com/jobs/view/executive-operations-data-analyst-at-axiom-4489528938": 1,
-    "https://www.linkedin.com/jobs/view/people-analyst-2pm-10pm-at-aon-4489665791": 1,
-    "https://www.linkedin.com/jobs/view/aes-oracle-fdi-developer-associate-at-pwc-acceleration-center-india-4488222126": 1,
-    "https://www.linkedin.com/jobs/view/staff-civil-engineer-or-geologist-2-at-haley-aldrich-4446101700": 1,
     "https://www.linkedin.com/jobs/view/solutions-engineer-ii-pre-sales-at-omni-4441160586": 1,
     "https://www.linkedin.com/jobs/view/devops-engineer-customer-experience-at-cleanstart-4506158978": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-biorce-4482443316": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-haystack-4505287616": 1,
     "https://www.linkedin.com/jobs/view/senior-sdr-aldgate-hf1339927-at-apprentify-4505501173": 1,
     "https://www.linkedin.com/jobs/view/chauff%c3%b6r-terminalmedarbetare-c-ce-at-instabee-4489567563": 1,
-    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504740172": 1
+    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504740172": 1,
+    "https://www.linkedin.com/jobs/view/ai-growth-leader-at-senior-helpers-4506650073": 1,
+    "https://www.linkedin.com/jobs/view/ai-operations-lead-at-rain-4464583837": 1,
+    "https://www.linkedin.com/jobs/view/partner-systems-operations-at-lovable-4481616640": 1,
+    "https://www.linkedin.com/jobs/view/ai-marketing-builder-at-base44-4506648086": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-netskope-4490759467": 1,
+    "https://www.linkedin.com/jobs/view/integrated-campaign-manager-at-sentinelone-4474501766": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-dualentry-4456452547": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-leader-ee-cz-sk-pl-at-adi-global-distribution-4463068953": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-specialist-at-deloitte-4474360481": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 68,
+    "cyclesToday": 69,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
