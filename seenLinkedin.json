@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/recruiting-coordinator-at-openai-4495757067": 1,
-    "https://www.linkedin.com/jobs/view/security-incident-response-team-manager-at-openai-4489278365": 1,
-    "https://www.linkedin.com/jobs/view/moniteur-d-rsquo-atelier-2%c3%a8me-classe-espaces-verts-h-f-at-apajh-09-4504226250": 1,
-    "https://www.linkedin.com/jobs/view/workplace-ai-enablement-collaboration-engineer-at-arrow-electronics-4464320159": 1,
     "https://www.linkedin.com/jobs/view/general-ledger-accountant-with-spanish-mid-senior-at-arrow-electronics-4497680841": 1,
     "https://www.linkedin.com/jobs/view/full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505244398": 1,
     "https://www.linkedin.com/jobs/view/charg%c3%a9-de-performance-web-h-f-at-swapn-4488921512": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/backend-engineer-at-virtustant-4504731153": 1,
     "https://www.linkedin.com/jobs/view/b2b-marketeer-f-m-d-at-autoscout24-4497533507": 1,
     "https://www.linkedin.com/jobs/view/senior-identity-platform-engineer-at-planet-4466083132": 1,
-    "https://www.linkedin.com/jobs/view/systems-and-software-team-lead-at-iceye-4465873490": 1
+    "https://www.linkedin.com/jobs/view/systems-and-software-team-lead-at-iceye-4465873490": 1,
+    "https://www.linkedin.com/jobs/view/%e3%83%93%e3%82%b8%e3%83%8d%e3%82%b9%e3%82%bd%e3%83%aa%e3%83%a5%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e3%82%b3%e3%83%b3%e3%82%b5%e3%83%ab%e3%82%bf%e3%83%b3%e3%83%88-business-solution-consultant-at-clarivate-4482829225": 1,
+    "https://www.linkedin.com/jobs/view/sr-lead-software-engineer-at-klaviyo-4479621776": 1,
+    "https://www.linkedin.com/jobs/view/partner-development-representative-private-equity-at-ramp-4404389224": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-dutch-speaking-at-sumup-4488987340": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 85,
+    "cyclesToday": 86,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
