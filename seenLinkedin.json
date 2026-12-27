@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/superintendent-%e2%80%93-luxury-residential-at-jobot-4495490929": 1,
-    "https://www.linkedin.com/jobs/view/%e5%b9%bf%e5%91%8a%e5%ae%a2%e6%88%b7%e6%80%bb%e7%9b%91-at-social-touch-beijing-co-ltd-4504228774": 1,
-    "https://www.linkedin.com/jobs/view/fib-sem-applications-specialist-at-cfib-core-facility-for-integrated-bioimaging-at-k%c3%b8benhavns-universitet-university-of-copenhagen-4504280255": 1,
-    "https://www.linkedin.com/jobs/view/museum-exhibition-designer-and-preparator-grinnell-ia-at-grinnell-college-4506369639": 1,
-    "https://www.linkedin.com/jobs/view/werkstudent-in-app-prozess-at-clariant-4490370340": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505267476": 1,
     "https://www.linkedin.com/jobs/view/sales-force-administrator-salesforce-expert-crm-business-process-automation-at-winsearch-vlaanderen-4504264957": 1,
     "https://www.linkedin.com/jobs/view/productiemedewerker-beton-40-uur-regio-alphen-aan-den-rijn-olympia-at-jobster-4505223407": 1,
     "https://www.linkedin.com/jobs/view/product-specialist-at-workday-4495760929": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-maalexi-4505519939": 1,
     "https://www.linkedin.com/jobs/view/crm-campaign-manager-samsung-at-cheil-usa-4499434955": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-zipie-4504742661": 1,
-    "https://www.linkedin.com/jobs/view/bathroom-remodeling-apprentice-at-pj-fitzpatrick-4506662338": 1
+    "https://www.linkedin.com/jobs/view/bathroom-remodeling-apprentice-at-pj-fitzpatrick-4506662338": 1,
+    "https://www.linkedin.com/jobs/view/applications-engineer-at-freemelt-ab-4505543087": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-pesa-4506667403": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-minchi-hq-4505537234": 1,
+    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504746590": 1,
+    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504748395": 1,
+    "https://www.linkedin.com/jobs/view/application-specialist-payroll-at-jet-hr-4506660513": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 140,
+    "cyclesToday": 141,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
