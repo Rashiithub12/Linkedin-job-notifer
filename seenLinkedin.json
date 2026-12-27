@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/life-science-sales-engineer-at-whitecrow-research-4506187158": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-apex-fintech-solutions-4482484665": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-protrainy-4504274052": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-immediate-chennai-at-gadgetshieldz-4505236968": 1,
     "https://www.linkedin.com/jobs/view/associate-media-lebanon-at-wpp-media-4504222356": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/lead-software-engineer-%e2%80%94-product-reliability-engineering-%e2%82%ac50k-%e2%82%ac70k-at-joppy-4505526054": 1,
     "https://www.linkedin.com/jobs/view/partner-manager-nordics-at-aircall-4497544384": 1,
     "https://www.linkedin.com/jobs/view/manager-third-party-risk-at-paypal-4491006387": 1,
-    "https://www.linkedin.com/jobs/view/learning-management-coordinator-at-axiom-space-4482182497": 1
+    "https://www.linkedin.com/jobs/view/learning-management-coordinator-at-axiom-space-4482182497": 1,
+    "https://www.linkedin.com/jobs/view/otc-sales-development-representative-crypto-experience-at-btse-4369463092": 1,
+    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-langford-staffing-4489838117": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8792,7 +8792,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 78,
+    "cyclesToday": 79,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
