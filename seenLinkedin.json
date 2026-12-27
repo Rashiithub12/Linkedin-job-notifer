@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-4504257262": 1,
-    "https://www.linkedin.com/jobs/view/marketing-technology-specialist-at-our-daily-bread-ministries-4481778688": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-at-property-finder-4448167718": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-property-finder-4490715240": 1,
     "https://www.linkedin.com/jobs/view/club-ambassador-%e2%80%93-riga-latvia-at-westfield-fc-4499377048": 1,
     "https://www.linkedin.com/jobs/view/senior-windows-infrastructure-design-engineer-l3-l3-5-at-keyloop-4489990201": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/customer-service-rep-03800-1301-25-monument-road-at-domino-s-4504715445": 1,
     "https://www.linkedin.com/jobs/view/customer-service-rep-03228-3611-102-st-johns-bluff-rd-s-at-domino-s-4504723167": 1,
     "https://www.linkedin.com/jobs/view/%e8%90%a5%e9%94%80%e8%bf%90%e8%90%a5%e7%bb%8f%e7%90%86-at-beijing-tongrentang-co-ltd-4504271868": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-midrand-at-blacksmith-agency-4506605864": 1
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-midrand-at-blacksmith-agency-4506605864": 1,
+    "https://www.linkedin.com/jobs/view/%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5%e4%b8%93%e5%91%98%ef%bc%88%e6%a0%a1%e6%8b%9b-%e5%85%a8%e9%a2%9d%e4%ba%94%e9%99%a9%e4%b8%80%e9%87%91-%e5%8c%85%e9%a5%ad%ef%bc%89-at-%e9%87%8d%e5%ba%86%e8%a7%89%e6%99%93%e6%95%99%e8%82%b2%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504720383": 1,
+    "https://www.linkedin.com/jobs/view/%e6%b5%b7%e5%a4%96%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e5%b9%b2%e7%bb%86%e8%83%9e%e9%a2%86%e5%9f%9f%ef%bc%89-at-%e6%b7%b1%e5%9c%b3%e5%b8%82%e5%8d%8e%e7%b2%a4%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504711692": 1,
+    "https://www.linkedin.com/jobs/view/%e9%ab%98%e7%ba%a7%e5%b7%a5%e8%89%ba%e5%bc%80%e5%8f%91%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e8%87%aa%e5%8a%a8%e5%8c%96%ef%bc%89-at-%e9%98%bf%e6%b3%a2%e7%bd%97-%e4%b8%ad%e5%9b%bd-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504706833": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 17,
+    "cyclesToday": 18,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
