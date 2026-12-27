@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/tiktok-shop-platform-campaign-manager-shoptab-operations-at-tiktok-4505254889": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-product-marketing-at-kantata-4474324993": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-latam-at-bytedance-4505270132": 1,
-    "https://www.linkedin.com/jobs/view/industry-operations-manager-gbs-at-tiktok-4505255875": 1,
-    "https://www.linkedin.com/jobs/view/director-salesforce-systems-sales-service-marketing-coe-hybrid-in-office-on-a-regular-basis-at-covetrus-4472645489": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-ciberseguridad-cyberark-pam-full-remote-spain-at-joppy-4505252138": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-4506366444": 1,
     "https://www.linkedin.com/jobs/view/data-product-lead-at-datashift-4503463266": 1,
     "https://www.linkedin.com/jobs/view/data-product-lead-at-datashift-4503448903": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/sdr-appointment-setter-b2b-cold-calling-at-f5-hiring-solutions-f5-global-talent-4505538042": 1,
     "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-pretoria-at-blacksmith-agency-4506666069": 1,
     "https://www.linkedin.com/jobs/view/channel-solution-engineer-at-avepoint-4472822814": 1,
-    "https://www.linkedin.com/jobs/view/sr-sales-engineer-at-cohesity-4483181459": 1
+    "https://www.linkedin.com/jobs/view/sr-sales-engineer-at-cohesity-4483181459": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-cyber-at-twine-security-4505525316": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-jobsphere-4505539126": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-durbanville-at-blacksmith-agency-4506668070": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-umhlanga-at-blacksmith-agency-4506663093": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-jeffreys-bay-at-blacksmith-agency-4506658317": 1,
+    "https://www.linkedin.com/jobs/view/b2b-lead-generation-digital-marketing-manager-at-mirakl-4488954080": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 120,
+    "cyclesToday": 121,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
