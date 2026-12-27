@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-sophos-4497340387": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-nelspruit-at-blacksmith-agency-4506374204": 1,
-    "https://www.linkedin.com/jobs/view/community-business-development-argent-4504280118": 1,
-    "https://www.linkedin.com/jobs/view/base-de-talento-futuras-vacantes-de-auxiliar-de-laboratorio-planta-at-holcim-ecuador-4498217985": 1,
-    "https://www.linkedin.com/jobs/view/diamond-granulate-production-specialist-at-husqvarna-construction-4506358796": 1,
-    "https://www.linkedin.com/jobs/view/ai-strategy-director-at-cla-cliftonlarsonallen-4497318959": 1,
-    "https://www.linkedin.com/jobs/view/caas-assistant-controller-healthcare-at-cla-cliftonlarsonallen-4497328585": 1,
-    "https://www.linkedin.com/jobs/view/tile-apprentice-at-sutton-country-carpets-inc-4506357928": 1,
-    "https://www.linkedin.com/jobs/view/contract-marketing-operations-analyst-at-branch-4488574630": 1,
-    "https://www.linkedin.com/jobs/view/appops-senior-specialist-at-interac-corp-4464118098": 1,
-    "https://www.linkedin.com/jobs/view/revops-sales-engineer-at-flexiple-4506346265": 1,
     "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-ballito-at-blacksmith-agency-4506354896": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-development-representative-hf1386353-at-flourish-4506359399": 1,
     "https://www.linkedin.com/jobs/view/ai-integration-engineer-remote-concepcion-at-blacksmith-agency-4506357801": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/ai-integration-engineer-remote-quito-at-blacksmith-agency-4506654431": 1,
     "https://www.linkedin.com/jobs/view/ai-integration-engineer-remote-cuenca-at-blacksmith-agency-4506659228": 1,
     "https://www.linkedin.com/jobs/view/senior-engineer-core-services-backend-at-shipt-4483315073": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-software-engineer-i-at-foodpanda-4489861915": 1
+    "https://www.linkedin.com/jobs/view/senior-backend-software-engineer-i-at-foodpanda-4489861915": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-de-campo-en-tratamiento-de-agua-tocancip%c3%a1-at-ecolab-4465333333": 1,
+    "https://www.linkedin.com/jobs/view/senior-project-manager-biologist-or-environmental-scientist-at-haley-aldrich-4446370432": 1,
+    "https://www.linkedin.com/jobs/view/%e9%ab%98%e7%ba%a7%e5%9b%ba%e5%ae%9a%e5%8c%96%e7%a0%94%e7%a9%b6%e5%91%98%ef%bc%88%e7%94%9f%e7%89%a9%e5%82%ac%e5%8c%96-%e6%89%8b%e6%80%a7%e8%8d%af%e7%89%a9%e6%96%b9%e5%90%91%ef%bc%89-j10171-at-%e5%87%af%e7%91%9e%e6%96%af%e5%be%b7%e7%94%9f%e5%8c%96-%e8%8b%8f%e5%b7%9e-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504716492": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-commercial-at-skydio-4474710179": 1,
+    "https://www.linkedin.com/jobs/view/senior-customer-engineer-central-eastern-europe-russian-speaking-at-cloudflare-4480679880": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-gita-enterprises-india-4504747442": 1,
+    "https://www.linkedin.com/jobs/view/google-ads-executive-at-orn-journeys-4504745538": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-jeffreys-bay-at-blacksmith-agency-4506666049": 1,
+    "https://www.linkedin.com/jobs/view/influencer-and-events-marketing-manager-at-virtustant-4504747304": 1,
+    "https://www.linkedin.com/jobs/view/principal-analyst-at-lead-group-4505537153": 1,
+    "https://www.linkedin.com/jobs/view/charg%c3%a9-de-projets-adjoint-au-directeur-des-op%c3%a9rations-h-f-at-achil-4505535273": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 117,
+    "cyclesToday": 118,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
