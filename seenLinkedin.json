@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-solutions-engineer-hashicorp-at-ibm-4495738516": 1,
-    "https://www.linkedin.com/jobs/view/engineer-commercialization-footwear-altra-at-vf-corporation-4480773604": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-specialist-lab-water-at-merck-life-science-4481542347": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-director-growth-operation-at-okx-4409682676": 1,
-    "https://www.linkedin.com/jobs/view/associate-affiliate-marketing-operations-support-singapore-market-at-moneyhero-group-nasdaq-mny-4463165508": 1,
-    "https://www.linkedin.com/jobs/view/lifecycle-marketing-operations-manager-at-docebo-4498257905": 1,
-    "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-competitive-at-gitlab-4474369481": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-whizz-hr-4505933910": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489644089": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489640294": 1,
     "https://www.linkedin.com/jobs/view/equipment-operator-%e2%80%93-level-2-at-brandon-university-4506335495": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-outbound-english-at-rippling-4465362222": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-edge-at-torentify-4506644659": 1,
     "https://www.linkedin.com/jobs/view/salesforce-developer-revenue-cloud-cpq-revenue-systems-at-open-systems-4465807771": 1,
-    "https://www.linkedin.com/jobs/view/%e6%99%ba%e8%83%bd%e5%88%b6%e9%80%a0%e6%80%bb%e7%9b%91-at-%e9%83%91%e5%b7%9e%e6%80%9d%e5%bf%b5%e9%a3%9f%e5%93%81%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504716491": 1
+    "https://www.linkedin.com/jobs/view/%e6%99%ba%e8%83%bd%e5%88%b6%e9%80%a0%e6%80%bb%e7%9b%91-at-%e9%83%91%e5%b7%9e%e6%80%9d%e5%bf%b5%e9%a3%9f%e5%93%81%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504716491": 1,
+    "https://www.linkedin.com/jobs/view/field-metallurgist-mineral-processing-engineer-at-clariant-4482850072": 1,
+    "https://www.linkedin.com/jobs/view/activated-carbon-scientist-engineer-at-crosslinked-4505512717": 1,
+    "https://www.linkedin.com/jobs/view/general-laborer-at-okland-construction-4473196249": 1,
+    "https://www.linkedin.com/jobs/view/usa-principal-technology-operations-marketing-strategies-at-walmart-4463091309": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ireland-remote-at-grafana-labs-4483181864": 1,
+    "https://www.linkedin.com/jobs/view/acquisition-marketing-manager-at-crunch-fitness-4488570916": 1,
+    "https://www.linkedin.com/jobs/view/prospecteur-commercial-b2b-sdr-at-inetum-4494879563": 1,
+    "https://www.linkedin.com/jobs/view/lead-developer-at-scott-logic-4467753085": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8792,7 +8792,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 82,
+    "cyclesToday": 83,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
