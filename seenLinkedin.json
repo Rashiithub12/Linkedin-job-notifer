@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-glasgow-2027-at-stantec-4472530828": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-laboratorio-at-molins-4495789998": 1,
-    "https://www.linkedin.com/jobs/view/degree-apprentice-civil-engineer-water-leeds-2027-at-stantec-4472534646": 1,
-    "https://www.linkedin.com/jobs/view/solution-engineer-at-snowflake-4465896020": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-data-centres-at-grundfos-4497808348": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-nothing-4505263074": 1,
-    "https://www.linkedin.com/jobs/view/regional-revenue-operations-manager-at-siteminder-4479430591": 1,
-    "https://www.linkedin.com/jobs/view/commercial-excellence-manager-at-gsk-4504260002": 1,
-    "https://www.linkedin.com/jobs/view/production-operator-staff-at-umicore-4495720209": 1,
-    "https://www.linkedin.com/jobs/view/senior-r-d-process-engineer-at-carlisle-construction-materials-4489275105": 1,
-    "https://www.linkedin.com/jobs/view/industrial-wastewater-site-operations-lead-at-ecolab-4490375420": 1,
     "https://www.linkedin.com/jobs/view/operations-engineer-production-at-spacex-4497804066": 1,
     "https://www.linkedin.com/jobs/view/junior-digital-marketing-executive-at-group-welkin-4504251655": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-native-teams-4506375019": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/senior-user-acquisition-manager-at-realplay-4505516964": 1,
     "https://www.linkedin.com/jobs/view/machine-operator-i-at-westlake-royal-building-products-4408932477": 1,
     "https://www.linkedin.com/jobs/view/construction-real-estate-consultant-at-blue-coral-staffing-corp-4506662013": 1,
-    "https://www.linkedin.com/jobs/view/senior-global-marketing-manager-digital-solutions-at-livanova-4504711398": 1
+    "https://www.linkedin.com/jobs/view/senior-global-marketing-manager-digital-solutions-at-livanova-4504711398": 1,
+    "https://www.linkedin.com/jobs/view/wastewater-operator-at-cargill-4489306874": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-escavadeira-hidr%c3%a1ulica-at-jobbol-4506643844": 1,
+    "https://www.linkedin.com/jobs/view/strojn%c3%adk-%c4%8dist%c3%adrny-odpadn%c3%adch-vod-at-agrofert-a-s-4506615907": 1,
+    "https://www.linkedin.com/jobs/view/op%c3%a9rateur-d%c3%a9bit-h-f-at-mairie-d-escandoli%c3%a8res-4506628034": 1,
+    "https://www.linkedin.com/jobs/view/produktionsmitarbeiter-in-chemische-prozesse-production-operator-%e2%80%93-chemical-processes-at-asml-4482855910": 1,
+    "https://www.linkedin.com/jobs/view/operator-anlagenfahrer-in-der-chemischen-industrie-m-w-d-at-w-r-grace-4430456130": 1,
+    "https://www.linkedin.com/jobs/view/plant-healthcare-technician-chesterfield-mi-at-the-davey-tree-expert-company-4506659122": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-brazil-at-orca-security-4499051735": 1,
+    "https://www.linkedin.com/jobs/view/senior-client-solutions-engineer-at-ahead-4409929966": 1,
+    "https://www.linkedin.com/jobs/view/founding-forward-deployed-engineer-at-fonzi-ai-4506630461": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-coordinator-at-kla-4472928961": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 109,
+    "cyclesToday": 110,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
