@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4506345375": 1,
-    "https://www.linkedin.com/jobs/view/sales-performance-management-functional-transformation-manager-at-deloitte-4482198296": 1,
-    "https://www.linkedin.com/jobs/view/software-development-manager-at-lightspeed-commerce-4488230750": 1,
-    "https://www.linkedin.com/jobs/view/ua-manager-at-socialpoint-4489974666": 1,
     "https://www.linkedin.com/jobs/view/team-member-at-holiday-stationstores-4495494953": 1,
     "https://www.linkedin.com/jobs/view/finance-manager-head-of-controlling-at-ali-professional-4506199365": 1,
     "https://www.linkedin.com/jobs/view/social-influence-lead-at-parloa-4488883695": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4504717756": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4504735005": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-at-decagon-4490583101": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-at-agilegrid-solutions-4506627690": 1
+    "https://www.linkedin.com/jobs/view/marketing-manager-at-agilegrid-solutions-4506627690": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-cms-group-4505521091": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4505519139": 1,
+    "https://www.linkedin.com/jobs/view/partner-delivery-manager-at-plugit-4504286657": 1,
+    "https://www.linkedin.com/jobs/view/head-of-finance-at-helu-io-4504289709": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 40,
+    "cyclesToday": 41,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
