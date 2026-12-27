@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sr-associate-sales-excellence-at-tempus-ai-4489275936": 1,
-    "https://www.linkedin.com/jobs/view/batch-operator-at-custom-building-products-4454772680": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-esta%c3%a7%c3%a3o-de-tratamento-de-efluentes-at-jobbol-4506355643": 1,
-    "https://www.linkedin.com/jobs/view/2nd-shift-machine-operator-at-oldcastle-infrastructure-4504273236": 1,
-    "https://www.linkedin.com/jobs/view/r-d-technician-electrodialysis-membrane-at-captura-4481752426": 1,
-    "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-at-schnabel-engineering-4479441552": 1,
-    "https://www.linkedin.com/jobs/view/have-a-mechanical-engineering-background%3f-let-s-connect-at-colab-4482136640": 1,
     "https://www.linkedin.com/jobs/view/staff-product-manager-ai-platform-at-preply-4489007436": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504272357": 1,
     "https://www.linkedin.com/jobs/view/senior-director-of-revenue-operations-at-acceldata-4498190288": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/senior-backend-engineer-securities-trading-at-bitvavo-4483111539": 1,
     "https://www.linkedin.com/jobs/view/customer-service-representative-franchise-at-holiday-stationstores-4070151146": 1,
     "https://www.linkedin.com/jobs/view/operating-engineer-at-railquick-4505522608": 1,
-    "https://www.linkedin.com/jobs/view/spa-associate-front-desk-at-hand-stone-massage-and-facial-spa-4506646813": 1
+    "https://www.linkedin.com/jobs/view/spa-associate-front-desk-at-hand-stone-massage-and-facial-spa-4506646813": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-at-umbra-egypt-4503898403": 1,
+    "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88-%e5%8c%bb%e8%8d%af%e5%8c%bb%e7%96%97%e8%a1%8c%e4%b8%9a-%e6%9c%ba%e5%99%a8%e4%ba%ba%e4%b8%9a%e5%8a%a1-at-%e4%b8%8a%e6%b5%b7%e5%8f%91%e9%82%a3%e7%a7%91%e6%9c%ba%e5%99%a8%e4%ba%ba%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504710654": 1,
+    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-i%cc%87deal-sigorta-4504732804": 1,
+    "https://www.linkedin.com/jobs/view/director-of-sales-technology-remote-at-onedigital-4453708694": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-infrastructure-traffic-at-whatnot-4456033353": 1,
+    "https://www.linkedin.com/jobs/view/manager-crm-category-expansion-at-quince-4473375543": 1,
+    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4506652392": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 102,
+    "cyclesToday": 103,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
