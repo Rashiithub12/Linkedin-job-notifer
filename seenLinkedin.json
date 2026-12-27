@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505258231": 1,
-    "https://www.linkedin.com/jobs/view/hubspot-marketing-automation-manager-at-masa-4488244478": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-ninjaone-4490345695": 1,
     "https://www.linkedin.com/jobs/view/senior-business-development-representative-payer-sales-at-cadence-4498237669": 1,
     "https://www.linkedin.com/jobs/view/salesforce-revenue-cloud-sr-associate-at-pwc-acceleration-center-india-4488255729": 1,
     "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4505242897": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e7%bb%8f%e7%90%86field-marketing-manager-at-%e6%85%a7%e8%80%8c%e7%89%b9%ef%bc%88%e4%b8%ad%e5%9b%bd%ef%bc%89%e9%a4%90%e9%a5%ae%e8%ae%be%e5%a4%87%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504717394": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-payments-at-airwallex-4445062503": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-machinify-4410638295": 1,
-    "https://www.linkedin.com/jobs/view/director-software-engineer-prisma-access-at-palo-alto-networks-4480686899": 1
+    "https://www.linkedin.com/jobs/view/director-software-engineer-prisma-access-at-palo-alto-networks-4480686899": 1,
+    "https://www.linkedin.com/jobs/view/regional-sales-manager-health-systems-philadelphia-at-cleerly-4465844495": 1,
+    "https://www.linkedin.com/jobs/view/b2b-marketing-data-analyst-at-snap-finance-4464234943": 1,
+    "https://www.linkedin.com/jobs/view/manager-brands-media-digital-campaigns-all-genders-%e2%80%93-artist-x-brands-partnerships-commerce-revenue-%e2%80%93-universal-music-gmbh-at-universal-music-deutschland-4503180801": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 104,
+    "cyclesToday": 105,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
