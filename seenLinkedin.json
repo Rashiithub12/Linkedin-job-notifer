@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-specialist-at-workday-4495760929": 1,
     "https://www.linkedin.com/jobs/view/sr-marketing-operations-coordinator-at-dla-piper-4482138228": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-quantumgenie-inc-4504277196": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-transgulf-readymix-4504262645": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504748395": 1,
     "https://www.linkedin.com/jobs/view/application-specialist-payroll-at-jet-hr-4506660513": 1,
     "https://www.linkedin.com/jobs/view/asesor-comercial-at-i-one-s-a-s-4506655305": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-development-engineer-in-test-cypress-at-archipelago-4488950945": 1
+    "https://www.linkedin.com/jobs/view/senior-software-development-engineer-in-test-cypress-at-archipelago-4488950945": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-agent-developer-platform-at-alpaca-4506657654": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 143,
+    "cyclesToday": 144,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
