@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/associate-applied-engineer-sales-engineering-atlanta-ga-at-ncr-voyix-4471752288": 1,
     "https://www.linkedin.com/jobs/view/gtm-forward-deployed-engineer-at-adyen-4463537636": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-manger-australia-at-whatnot-4462924217": 1,
     "https://www.linkedin.com/jobs/view/commercial-strategy-operations-manager-at-property-finder-4450308414": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-4505519038": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4506625854": 1,
     "https://www.linkedin.com/jobs/view/product-specialist-at-the-cruculents-4506627757": 1,
-    "https://www.linkedin.com/jobs/view/data-scientist-at-copyleaks-4504729384": 1
+    "https://www.linkedin.com/jobs/view/data-scientist-at-copyleaks-4504729384": 1,
+    "https://www.linkedin.com/jobs/view/founding-forward-deployed-engineer-at-capitalcurve-advisory-4505520162": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8791,7 +8791,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 48,
+    "cyclesToday": 49,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
