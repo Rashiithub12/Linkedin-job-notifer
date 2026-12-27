@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-associate-at-stalks-n-%e2%80%8b-spice-4504281091": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-spread-ai-4495101329": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-hf1333398-at-flourish-4484042269": 1,
-    "https://www.linkedin.com/jobs/view/vice-president-of-sales-at-first-light-talent-co-limited-4505241363": 1,
     "https://www.linkedin.com/jobs/view/%e5%ae%a2%e6%88%b7%e6%80%bb%e7%9b%91-at-social-touch-beijing-co-ltd-4504237580": 1,
     "https://www.linkedin.com/jobs/view/sales-systems-engineer-iii-uki-at-undelucram-ro-4505253929": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-b2b-tech-at-raw-marketing-4505256939": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-khayelitsha-at-blacksmith-agency-4506651697": 1,
     "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-knysna-at-blacksmith-agency-4506655353": 1,
     "https://www.linkedin.com/jobs/view/saies-engineer-industrial-valves-at-zed-energy-limited-4504749289": 1,
-    "https://www.linkedin.com/jobs/view/%e7%94%b5%e6%b0%94%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e5%b7%a5%e7%a8%8b%e9%a1%b9%e7%9b%ae%e7%ae%a1%e7%90%86%ef%bc%89-at-%e6%b7%b1%e5%9c%b3%e5%b8%82%e8%8a%af%e5%90%af%e6%ba%90%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504713721": 1
+    "https://www.linkedin.com/jobs/view/%e7%94%b5%e6%b0%94%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e5%b7%a5%e7%a8%8b%e9%a1%b9%e7%9b%ae%e7%ae%a1%e7%90%86%ef%bc%89-at-%e6%b7%b1%e5%9c%b3%e5%b8%82%e8%8a%af%e5%90%af%e6%ba%90%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504713721": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-%e2%80%93-school-partnerships-at-steamx-4505297968": 1,
+    "https://www.linkedin.com/jobs/view/senior-director-of-product-marketing-at-veriff-4435670951": 1,
+    "https://www.linkedin.com/jobs/view/senior-director-software-marketing-caris-ai-insights-at-caris-life-sciences-4446567595": 1,
+    "https://www.linkedin.com/jobs/view/tech-entrepreneur-co-founder-cto-at-safeautodrive-4504745564": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 125,
+    "cyclesToday": 126,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
