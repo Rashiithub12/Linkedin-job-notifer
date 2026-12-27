@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/principal-scientist-natural-solutions-plant-extract-at-kimberly-clark-4488583315": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-manager-ai-platform-at-preply-4489265387": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-preply-4497196958": 1,
-    "https://www.linkedin.com/jobs/view/ai-quality-specialist-customer-care-at-preply-4497349233": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-msp-at-sophos-4497330788": 1,
-    "https://www.linkedin.com/jobs/view/applications-engineering-at-emerson-4498259951": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-specialist-gynaecology-northern-india-m-f-d-at-karl-storz-4465019643": 1,
-    "https://www.linkedin.com/jobs/view/commercial-excellence-specialist-at-alfa-laval-4498253883": 1,
-    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4505240957": 1,
-    "https://www.linkedin.com/jobs/view/l%c3%adder-de-crm-martech-e-projetos-campinas-sp-at-agibank-4495729091": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489649225": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489640293": 1,
     "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-gainsight-4496100691": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/mid-market-sales-development-representative-dach-m-w-d-at-sosafe-4447065482": 1,
     "https://www.linkedin.com/jobs/view/manager-broker-channel-marketing-at-questrade-financial-group-4489579393": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-netherlands-f-m-d-at-moss-4438231989": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386360-at-apprentify-4505519624": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386360-at-apprentify-4505519624": 1,
+    "https://www.linkedin.com/jobs/view/geotekniker-at-norconsult-sverige-4505518100": 1,
+    "https://www.linkedin.com/jobs/view/principal-engineer-core-infrastructure-at-klaviyo-4331083367": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-ops-strategy-analyst-at-risepoint-4463913965": 1,
+    "https://www.linkedin.com/jobs/view/director-mobile-marketing-at-mrbeast-4443633147": 1,
+    "https://www.linkedin.com/jobs/view/ip%e8%90%a5%e9%94%80%e8%bf%90%e8%90%a5%e7%bb%8f%e7%90%86-at-%e8%93%9d%e6%9c%88%e4%ba%ae%ef%bc%88%e4%b8%ad%e5%9b%bd%ef%bc%89%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504709836": 1,
+    "https://www.linkedin.com/jobs/view/architect-i-segmentation-and-activation-at-st-jude-children-s-research-hospital-alsac-4498806613": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386357-at-apprentify-4505530307": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-hf1386359-at-apprentify-4505523572": 1,
+    "https://www.linkedin.com/jobs/view/crm-admin-analyst-at-al-rasikhoon-real-estate-%d8%a7%d9%84%d8%b1%d8%a7%d8%b3%d8%ae%d9%88%d9%86-%d9%84%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-4504739518": 1,
+    "https://www.linkedin.com/jobs/view/head-of-saas-at-leader-investment-group-lig-4504745296": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 91,
+    "cyclesToday": 92,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
