@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-solarwinds-4498204432": 1,
-    "https://www.linkedin.com/jobs/view/head-of-pre-sales-solutions-at-nshift-4489975140": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504259782": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4480040796": 1,
-    "https://www.linkedin.com/jobs/view/influencer-campaign-manager-at-influur-4505231784": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505244732": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505263029": 1,
-    "https://www.linkedin.com/jobs/view/production-associate-at-oldcastle-apg-4504262710": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505259222": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505242950": 1,
-    "https://www.linkedin.com/jobs/view/inside-sales-representative-at-openspace-4489021328": 1,
-    "https://www.linkedin.com/jobs/view/market-development-representative-hf1386353-at-flourish-4506352799": 1,
-    "https://www.linkedin.com/jobs/view/bilingual-business-development-representative-hf1386353-at-flourish-4506359409": 1,
     "https://www.linkedin.com/jobs/view/sr-associate-sales-excellence-at-tempus-ai-4489275936": 1,
     "https://www.linkedin.com/jobs/view/batch-operator-at-custom-building-products-4454772680": 1,
     "https://www.linkedin.com/jobs/view/operador-de-esta%c3%a7%c3%a3o-de-tratamento-de-efluentes-at-jobbol-4506355643": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/strata-external-claims-adjuster-at-crawford-company-4483321242": 1,
     "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4480044741": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-comcast-4505524556": 1,
-    "https://www.linkedin.com/jobs/view/embedded-software-engineer-m-f-d-at-alpitronic-4385741400": 1
+    "https://www.linkedin.com/jobs/view/embedded-software-engineer-m-f-d-at-alpitronic-4385741400": 1,
+    "https://www.linkedin.com/jobs/view/senior-security-operations-engineer-at-claroty-4488520962": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-claroty-4488526794": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-fl-sarasota-at-charlie-health-4464127050": 1,
+    "https://www.linkedin.com/jobs/view/it-operations-manager-at-chegg-india-4495017330": 1,
+    "https://www.linkedin.com/jobs/view/senior-onboarding-specialist-mandarin-speaker-at-klaviyo-4471425732": 1,
+    "https://www.linkedin.com/jobs/view/provozn%c3%ad-%c5%99editel-at-chladn%c3%a9-zbran%c4%9b-4506106563": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-france-at-horizon3-ai-4481904074": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-maintainx-4465172555": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-new-york-at-elastic-4483132862": 1,
+    "https://www.linkedin.com/jobs/view/senior-backend-engineer-securities-trading-at-bitvavo-4483111539": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-representative-franchise-at-holiday-stationstores-4070151146": 1,
+    "https://www.linkedin.com/jobs/view/operating-engineer-at-railquick-4505522608": 1,
+    "https://www.linkedin.com/jobs/view/spa-associate-front-desk-at-hand-stone-massage-and-facial-spa-4506646813": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 101,
+    "cyclesToday": 102,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
