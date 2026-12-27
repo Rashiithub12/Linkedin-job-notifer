@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-ballito-at-blacksmith-agency-4506354896": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-development-representative-hf1386353-at-flourish-4506359399": 1,
-    "https://www.linkedin.com/jobs/view/ai-integration-engineer-remote-concepcion-at-blacksmith-agency-4506357801": 1,
-    "https://www.linkedin.com/jobs/view/llm-applications-engineer-remote-lima-at-blacksmith-agency-4506359625": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-3-atlas-agent-engine-at-mongodb-4490312120": 1,
-    "https://www.linkedin.com/jobs/view/water-resources-scientist-%e2%80%93-senior-level-hybrid-at-barr-engineering-co-4495774555": 1,
-    "https://www.linkedin.com/jobs/view/senior-officer-conserving-the-pantanal-and-gran-chaco-wildlands-at-the-pew-charitable-trusts-4489048570": 1,
-    "https://www.linkedin.com/jobs/view/application-engineer-architect-at-cadence-4497526178": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-zara-globe-solution-pvt-ltd-4506357930": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-brand-executive-at-medikno-4504278162": 1,
     "https://www.linkedin.com/jobs/view/tiktok-shop-platform-campaign-manager-shoptab-operations-at-tiktok-4505254889": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-jeffreys-bay-at-blacksmith-agency-4506666049": 1,
     "https://www.linkedin.com/jobs/view/influencer-and-events-marketing-manager-at-virtustant-4504747304": 1,
     "https://www.linkedin.com/jobs/view/principal-analyst-at-lead-group-4505537153": 1,
-    "https://www.linkedin.com/jobs/view/charg%c3%a9-de-projets-adjoint-au-directeur-des-op%c3%a9rations-h-f-at-achil-4505535273": 1
+    "https://www.linkedin.com/jobs/view/charg%c3%a9-de-projets-adjoint-au-directeur-des-op%c3%a9rations-h-f-at-achil-4505535273": 1,
+    "https://www.linkedin.com/jobs/view/carpintero-madera-pulimentadores-at-carpinteros-oliver-sl-4506648915": 1,
+    "https://www.linkedin.com/jobs/view/field-sales-engineer-at-analog-devices-4479417252": 1,
+    "https://www.linkedin.com/jobs/view/senior-business-value-engineer-germany-remote-at-grafana-labs-4456727768": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-brand-buzz-pvt-ltd-4505541003": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-woolworths-group-4493397325": 1,
+    "https://www.linkedin.com/jobs/view/domestic-marketing-executive-at-universal-music-group-4506667160": 1,
+    "https://www.linkedin.com/jobs/view/sdr-appointment-setter-b2b-cold-calling-at-f5-hiring-solutions-f5-global-talent-4505538042": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-pretoria-at-blacksmith-agency-4506666069": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8794,7 +8794,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 118,
+    "cyclesToday": 119,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
