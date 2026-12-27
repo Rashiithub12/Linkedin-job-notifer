@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/site-reliability-engineer-oracledb-4-to-8-years-at-phonepe-4479481985": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineering-lead-at-aircall-4497507378": 1,
-    "https://www.linkedin.com/jobs/view/base-de-datos-operadora-de-equipo-pesado-guayaquil-at-holcim-ecuador-4498244104": 1,
-    "https://www.linkedin.com/jobs/view/tile-kiln-operator-d-shift-at-mohawk-industries-4481143778": 1,
-    "https://www.linkedin.com/jobs/view/senior-staff-dams-engineer-at-schnabel-engineering-4495705404": 1,
-    "https://www.linkedin.com/jobs/view/senior-purview-specialist-data-ai-governance-at-columbus-4490580229": 1,
-    "https://www.linkedin.com/jobs/view/3d%e6%89%93%e5%8d%b0%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e9%83%91%e5%b7%9e%e5%ba%b7%e7%91%9e%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504229845": 1,
-    "https://www.linkedin.com/jobs/view/mid-level-geotechnical-engineer-at-schnabel-engineering-4479446235": 1,
-    "https://www.linkedin.com/jobs/view/sichtbetonkosmetiker-in-m-w-d-at-archiaktion-gmbh-4504269359": 1,
-    "https://www.linkedin.com/jobs/view/senior-construction-superintendent-crest-and-clay-forge-construction-at-denton-floyd-real-estate-group-4498185237": 1,
     "https://www.linkedin.com/jobs/view/batcher-in-charge-concrete-at-boral-4495752241": 1,
     "https://www.linkedin.com/jobs/view/bts-plasterer-at-university-of-missouri-columbia-4472646028": 1,
     "https://www.linkedin.com/jobs/view/handwerker-in-%e2%80%93-maler-in-stuckateur-in-maurer-in-f%c3%bcr-beton-oberfl%c3%a4chen-bestand-at-archiaktion-gmbh-4504270370": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/staff-gtm-engineer-at-1password-4480574347": 1,
     "https://www.linkedin.com/jobs/view/remote-igaming-affiliate-lead-at-undercurrent-technologies-pte-ltd-4505528376": 1,
     "https://www.linkedin.com/jobs/view/%e6%97%a0%e6%8d%9f%e6%a3%80%e6%b5%8b%e4%b8%bb%e7%ae%a1-at-airswift-4504734677": 1,
-    "https://www.linkedin.com/jobs/view/ams-cloud-epm-arcs-consultant-at-peloton-consulting-group-4474547322": 1
+    "https://www.linkedin.com/jobs/view/ams-cloud-epm-arcs-consultant-at-peloton-consulting-group-4474547322": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-engineer-at-xtium-4474530397": 1,
+    "https://www.linkedin.com/jobs/view/power-umodule-senior-principal-product-marketing-engineer-at-analog-devices-4496128865": 1,
+    "https://www.linkedin.com/jobs/view/business-development-senior-specialist-at-symphony-4482747474": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-brooks-automation-4472903132": 1,
+    "https://www.linkedin.com/jobs/view/senior-field-marketing-specialist-at-ripple-4472801016": 1,
+    "https://www.linkedin.com/jobs/view/perfil-t%c3%a9cnico-de-mkt-gtm-specialist-%e2%80%93-junior-developer-relations-at-oracle-4488995543": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-i-ii-consumer-%e2%80%93-parkinson%e2%80%99s-disease-at-abbvie-4489834311": 1,
+    "https://www.linkedin.com/jobs/view/customer-lifecycle-campaign-manager-m-w-d-at-crewmeister-4489583374": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-at-start-follow-up-4504749054": 1,
+    "https://www.linkedin.com/jobs/view/network-operations-and-construction-seeking-applicants-for-positions-starting-march-2027%21-%40tokyo-at-rise-for-career-jobs-in-japan-for-foreign-engineers-4504741432": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8793,7 +8793,7 @@
   },
   "stats": {
     "date": "2026-12-27",
-    "cyclesToday": 95,
+    "cyclesToday": 96,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
