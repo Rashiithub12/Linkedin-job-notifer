@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-distributed-systems-networking-at-toast-4490506094": 1,
-    "https://www.linkedin.com/jobs/view/software-development-engineer-at-clearwater-analytics-4480622368": 1,
-    "https://www.linkedin.com/jobs/view/jefe-de-ingenier%c3%ada-y-proyectos-el%c3%a9ctricos-at-helplearte-consultores-4504232333": 1,
-    "https://www.linkedin.com/jobs/view/member-experience-manager-tampa-at-industrious-4497582821": 1,
-    "https://www.linkedin.com/jobs/view/distribution-supervisor-at-air-products-4498558824": 1,
-    "https://www.linkedin.com/jobs/view/manager-incident-operations-at-paypal-4498559798": 1,
     "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4504971361": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-sps-commerce-4489500579": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-cohesity-4455992389": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/campaign-manager-%e2%80%93-search-social-at-atidiv-4505543897": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-idp-education-ltd-4497563410": 1,
     "https://www.linkedin.com/jobs/view/myyntineuvottelijoita-at-if-insurance-4504770775": 1,
-    "https://www.linkedin.com/jobs/view/relocation-seo-marketing-all-level-at-sixmedia-4505551644": 1
+    "https://www.linkedin.com/jobs/view/relocation-seo-marketing-all-level-at-sixmedia-4505551644": 1,
+    "https://www.linkedin.com/jobs/view/optical-pattern-operator-at-lockheed-martin-4504781119": 1,
+    "https://www.linkedin.com/jobs/view/optical-pattern-operator-at-lockheed-martin-4504777292": 1,
+    "https://www.linkedin.com/jobs/view/material-process-engineer-sr-e3-at-lockheed-martin-4504778241": 1,
+    "https://www.linkedin.com/jobs/view/founder-s-office-associate-business-development-strategy-at-chkstep-4504419633": 1,
+    "https://www.linkedin.com/jobs/view/solution-engineer-latam-at-coralogix-4495268574": 1,
+    "https://www.linkedin.com/jobs/view/senior-director-product-management-at-archer-4505565028": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8797,7 +8797,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 42,
+    "cyclesToday": 43,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
