@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/tax-manager-or-director-at-cla-cliftonlarsonallen-4446155648": 1,
-    "https://www.linkedin.com/jobs/view/geochemist-%e2%80%93-senior-level-hybrid-at-barr-engineering-co-4444189202": 1,
-    "https://www.linkedin.com/jobs/view/business-development-trainee-at-crio-do-4505500131": 1,
-    "https://www.linkedin.com/jobs/view/field-account-executive-sweden-remote-at-classpass-4490740880": 1,
     "https://www.linkedin.com/jobs/view/principal-technical-marketing-engineer-at-infineon-technologies-4490708441": 1,
     "https://www.linkedin.com/jobs/view/senior-technical-marketing-engineer-cae-performance-at-nvidia-4489552218": 1,
     "https://www.linkedin.com/jobs/view/senior-technical-marketing-engineer-cae-performance-at-nvidia-4489537643": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/assistant-site-manager-at-tsunami-express-car-wash-4506809938": 1,
     "https://www.linkedin.com/jobs/view/chief-of-staff-at-insideout-4505011815": 1,
     "https://www.linkedin.com/jobs/view/food-service-specialist-all-shifts-franchise-3826-at-holiday-stationstores-3662344969": 1,
-    "https://www.linkedin.com/jobs/view/chief-of-staff-at-insideout-4505021339": 1
+    "https://www.linkedin.com/jobs/view/chief-of-staff-at-insideout-4505021339": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-at-cohere-4418862485": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-infrastructure-traffic-at-whatnot-4456041256": 1,
+    "https://www.linkedin.com/jobs/view/entry-level-marketing-representative-at-southern-national-roofing-4506656168": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-lima-one-capital-4447206233": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8809,7 +8809,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 99,
+    "cyclesToday": 100,
     "matchedToday": 15,
     "sentToday": 15,
     "lastSummaryDate": ""
