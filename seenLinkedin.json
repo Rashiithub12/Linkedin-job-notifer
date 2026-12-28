@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-dynatrace-4410073368": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-ii-streaming-and-durability-at-compass-4448471579": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-ii-streaming-and-durability-at-compass-4450692284": 1,
-    "https://www.linkedin.com/jobs/view/backend-applied-machine-learning-engineer-graduate-aml-efficiency-tool-2027-start-at-bytedance-4475059300": 1,
-    "https://www.linkedin.com/jobs/view/lead-development-representative-pacific-at-aveva-4497198039": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-cdata-4463389610": 1,
-    "https://www.linkedin.com/jobs/view/cybersecurity-infrastructure-security-operations-manager-%e2%82%ac64k-%e2%82%ac78k-at-joppy-4505277803": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-ciberseguridad-cyberark-pam-full-remote-spain-at-joppy-4505272866": 1,
-    "https://www.linkedin.com/jobs/view/backend-engineer-partnerships-at-xsolla-4462293836": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-distributed-systems-networking-at-toast-4490506094": 1,
     "https://www.linkedin.com/jobs/view/software-development-engineer-at-clearwater-analytics-4480622368": 1,
     "https://www.linkedin.com/jobs/view/jefe-de-ingenier%c3%ada-y-proyectos-el%c3%a9ctricos-at-helplearte-consultores-4504232333": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-infozy-media-private-limited-4504784174": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-english-chinese-communication-at-komo-wellness-4505543933": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-targetbay-4505558296": 1,
-    "https://www.linkedin.com/jobs/view/business-development-represetative-junior-b2b-outbound-at-base-careers-4505546343": 1
+    "https://www.linkedin.com/jobs/view/business-development-represetative-junior-b2b-outbound-at-base-careers-4505546343": 1,
+    "https://www.linkedin.com/jobs/view/sap-fiori-ui5-consultant-bdm-jis161339-at-krayr-solutions-4506672823": 1,
+    "https://www.linkedin.com/jobs/view/search-engine-optimization-executive-at-curefit-4504767874": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-at-crio-do-4504770549": 1,
+    "https://www.linkedin.com/jobs/view/founding-forward-deployed-engineer-at-fonzi-ai-4506680461": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-akumenbyq-4505552450": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-%e2%80%93-search-social-at-atidiv-4505543897": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-idp-education-ltd-4497563410": 1,
+    "https://www.linkedin.com/jobs/view/myyntineuvottelijoita-at-if-insurance-4504770775": 1,
+    "https://www.linkedin.com/jobs/view/relocation-seo-marketing-all-level-at-sixmedia-4505551644": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8797,7 +8797,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 41,
+    "cyclesToday": 42,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
