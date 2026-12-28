@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/assistente-de-entrada-de-dados-remoto-at-pixowl-4505506604": 1,
-    "https://www.linkedin.com/jobs/view/director-senior-director-strategic-sales-operations-nam-at-palo-alto-networks-4488928197": 1,
-    "https://www.linkedin.com/jobs/view/geotekniker-at-norconsult-sverige-4505506712": 1,
     "https://www.linkedin.com/jobs/view/geotekniker-at-norconsult-sverige-4505506711": 1,
     "https://www.linkedin.com/jobs/view/senior-milj%c3%b6konsult-f%c3%b6rorenade-omr%c3%a5den-at-norconsult-4505514288": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-bulqai-4504729233": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/senior-campaign-management-at-bread-financial-4506858008": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-messaging-middleware-infrastructure-at-bytedance-4505809321": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-2-at-oracle-4505020726": 1,
-    "https://www.linkedin.com/jobs/view/auxiliar-operator-guiding-shop-hiring-immediately-at-swipejobs-4506847397": 1
+    "https://www.linkedin.com/jobs/view/auxiliar-operator-guiding-shop-hiring-immediately-at-swipejobs-4506847397": 1,
+    "https://www.linkedin.com/jobs/view/ingeniero-preventa-hvac-data-centers-at-magnet-m%c3%a9xico-4506856145": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-hb-wealth-4497198247": 1,
+    "https://www.linkedin.com/jobs/view/multicultural-social-media-ads-specialist-at-hireends-llc-4505801838": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8816,7 +8816,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 118,
+    "cyclesToday": 119,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
