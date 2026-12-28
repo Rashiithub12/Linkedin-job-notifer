@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4506394183": 1,
-    "https://www.linkedin.com/jobs/view/environmental-assistant-f-m-d-at-arcadis-4494830609": 1,
-    "https://www.linkedin.com/jobs/view/specialist-geohydrologie-at-arcadis-4486637432": 1,
-    "https://www.linkedin.com/jobs/view/media-preparation-and-mold-remediation-specialist-at-amia-assn-of-moving-image-archivists-4506378740": 1,
     "https://www.linkedin.com/jobs/view/business-development-associate-at-crio-do-4504295146": 1,
     "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504283607": 1,
     "https://www.linkedin.com/jobs/view/outbound-sdr-at-virtustant-4504295132": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-and-creative-executive-at-dexio-labx-pvt-ltd-4505555052": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-fico-4496929378": 1,
     "https://www.linkedin.com/jobs/view/retail-sales-executive-at-istyle-iraq-4387511782": 1,
-    "https://www.linkedin.com/jobs/view/backend-tech-lead-%e2%80%93-core-infrastructure-integrations-at-plainid-4492874666": 1
+    "https://www.linkedin.com/jobs/view/backend-tech-lead-%e2%80%93-core-infrastructure-integrations-at-plainid-4492874666": 1,
+    "https://www.linkedin.com/jobs/view/vice-president-biopharma-marketing-coe-operations-at-danaher-4504763099": 1,
+    "https://www.linkedin.com/jobs/view/capability-development-and-trade-marketing-at-chaudhary-group-4505532931": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-a-r-m-group-4506670768": 1,
+    "https://www.linkedin.com/jobs/view/digital-executive-hong-kong-at-stagwell-media-4490267612": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8796,7 +8796,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 26,
+    "cyclesToday": 27,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
