@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/crm-manager-at-allianz-direct-4506640180": 1,
-    "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-state-street-4491563107": 1,
-    "https://www.linkedin.com/jobs/view/content-manager-at-landmark-group-4504735164": 1,
-    "https://www.linkedin.com/jobs/view/ai-expert-in-health-care-at-skillstango-4505518235": 1,
-    "https://www.linkedin.com/jobs/view/home-based-data-entry-job-immediate-hiring-at-eventtime-4505505603": 1,
-    "https://www.linkedin.com/jobs/view/technical-support-and-maintenance-associates-at-apex-college-4505507514": 1,
-    "https://www.linkedin.com/jobs/view/apprentice-gardener-at-blue-ridge-property-maintenance-4505515464": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-adasat-online-4504729330": 1,
-    "https://www.linkedin.com/jobs/view/marketing-automation-executive-outreach-and-ads-4505517307": 1,
-    "https://www.linkedin.com/jobs/view/developer-advocate-network-apis-at-aduna-global-4490776193": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-4505519038": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4506625854": 1,
     "https://www.linkedin.com/jobs/view/product-specialist-at-the-cruculents-4506627757": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/qa-engineer-at-air-apps-4501684649": 1,
     "https://www.linkedin.com/jobs/view/quality-assurance-analyst-lisbon-at-air-apps-4480065413": 1,
     "https://www.linkedin.com/jobs/view/site-reliability-engineer-4-to-8-years-azure-at-phonepe-4496427789": 1,
-    "https://www.linkedin.com/jobs/view/site-reliability-engineer-4-to-8-years-azure-at-phonepe-4496443025": 1
+    "https://www.linkedin.com/jobs/view/site-reliability-engineer-4-to-8-years-azure-at-phonepe-4496443025": 1,
+    "https://www.linkedin.com/jobs/view/operator-operatorka-r%c3%b3wniarki-kl-i-at-praca-pl-4506862096": 1,
+    "https://www.linkedin.com/jobs/view/jr-graphic-designer-and-social-media-assistant-at-cleardesk-4505020699": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505024454": 1,
+    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-emea-at-mydigitalwork-4506838991": 1,
+    "https://www.linkedin.com/jobs/view/platform-campaign-strategist-tiktok-shop-malaysia-at-tiktok-4505594968": 1,
+    "https://www.linkedin.com/jobs/view/omnichannel-marketing-manager-retail-at-elanco-4502567858": 1,
+    "https://www.linkedin.com/jobs/view/omnichannel-marketing-manager-%e2%80%93-us-pet-health-strategic-partnerships-at-elanco-4502579241": 1,
+    "https://www.linkedin.com/jobs/view/remote-account-representative-at-task-buddie-virtual-assistance-services-4505044038": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-reachdesk-4505599956": 1,
+    "https://www.linkedin.com/jobs/view/junior-business-systems-engineer-at-reachdesk-4505805802": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8812,13 +8812,14 @@
     "outreach specialist|||aids healthcare foundation": "2026-12-28T18:33:26.116Z",
     "gtm engineer|||datarails": "2026-12-28T18:53:30.158Z",
     "especialista growth operations | growth|||jeitto": "2026-12-28T19:04:02.375Z",
-    "engineer - gtm tech|||mongodb": "2026-12-28T19:04:04.161Z"
+    "engineer - gtm tech|||mongodb": "2026-12-28T19:04:04.161Z",
+    "gtm strategy & operations manager, emea|||mydigitalwork": "2026-12-28T20:13:43.379Z"
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 122,
-    "matchedToday": 22,
-    "sentToday": 22,
+    "cyclesToday": 123,
+    "matchedToday": 23,
+    "sentToday": 23,
     "lastSummaryDate": ""
   }
 }
