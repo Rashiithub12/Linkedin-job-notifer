@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506627141": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506625260": 1,
-    "https://www.linkedin.com/jobs/view/auxiliar-de-marcenaria-at-jobbol-4506617563": 1,
-    "https://www.linkedin.com/jobs/view/skilled-labourer-4506619553": 1,
-    "https://www.linkedin.com/jobs/view/sr-sales-development-representative-lead-generation-at-egybell-facility-management-solutions-4504705755": 1,
-    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504709572": 1,
-    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504716312": 1,
     "https://www.linkedin.com/jobs/view/asesor-a-de-atenci%c3%b3n-al-cliente-junior-catal%c3%a1n-solo-turnos-de-tarde-at-ignite-4505297660": 1,
     "https://www.linkedin.com/jobs/view/asesor-a-de-atenci%c3%b3n-al-cliente-junior-catal%c3%a1n-solo-turnos-de-tarde-at-ignite-4505505435": 1,
     "https://www.linkedin.com/jobs/view/recycle-operator-rotational-day-shift-at-ahf-4501146895": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/gtm-strategy-operations-analyst-at-docusign-4446934804": 1,
     "https://www.linkedin.com/jobs/view/ejecutivo-a-de-prospecci%c3%b3n-comercial-sdr-at-kc-rentas-4505800546": 1,
     "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505028215": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-at-cleardesk-4505036133": 1
+    "https://www.linkedin.com/jobs/view/appointment-setter-at-cleardesk-4505036133": 1,
+    "https://www.linkedin.com/jobs/view/r%c3%a9f%c3%a9rent-travaux-neufs-espaces-verts-h-f-at-mairie-de-saint-cloud-4505019729": 1,
+    "https://www.linkedin.com/jobs/view/block-and-plaster-mason-at-automech-dewatering-land-draining-llc-4505806249": 1,
+    "https://www.linkedin.com/jobs/view/senior-revenue-ops-at-alan-4506830454": 1,
+    "https://www.linkedin.com/jobs/view/senior-global-marketing-manager-digital-solutions-at-livanova-4505032104": 1,
+    "https://www.linkedin.com/jobs/view/community-liaison-%e2%80%93-be-the-face-of-caretech-in-wichita-kansas-at-caretech-4506833475": 1,
+    "https://www.linkedin.com/jobs/view/gtm-associate-at-techtree-4505024288": 1,
+    "https://www.linkedin.com/jobs/view/monitor-de-produ%c3%a7%c3%a3o-at-aurora-coop-4505032160": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8810,7 +8810,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 108,
+    "cyclesToday": 109,
     "matchedToday": 16,
     "sentToday": 16,
     "lastSummaryDate": ""
