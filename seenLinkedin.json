@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/project-management-officer-at-pakistan-solar-association-4504287672": 1,
     "https://www.linkedin.com/jobs/view/%e6%8a%96%e9%9f%b3%e8%bf%90%e8%90%a5-at-%e4%b8%8a%e6%b5%b7%e5%a5%bd%e5%8d%93%e5%bb%ba%e6%9d%90%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504272936": 1,
     "https://www.linkedin.com/jobs/view/revops-sales-engineer-at-flexiple-4506385584": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4505273769": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/outbound-sdr-at-virtustant-4504748775": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-lead-at-lalamove-4506670864": 1,
     "https://www.linkedin.com/jobs/view/%e7%94%b5%e6%ba%90%e5%b7%a5%e7%a8%8b%e5%b8%88-at-leadrive-4504760110": 1,
-    "https://www.linkedin.com/jobs/view/aws-support-l3-at-infospeed-services-inc-4506686120": 1
+    "https://www.linkedin.com/jobs/view/aws-support-l3-at-infospeed-services-inc-4506686120": 1,
+    "https://www.linkedin.com/jobs/view/campaign-ops-freshers-at-firsthive-cdp%2bai-data-platform-4504755646": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8796,7 +8796,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 33,
+    "cyclesToday": 34,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
