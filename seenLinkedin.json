@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/executive-marketing-digital-and-communications-at-minor-lifestyle-4504237995": 1,
-    "https://www.linkedin.com/jobs/view/marketing-enablement-coe-lead-at-erm-4504270468": 1,
     "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479728084": 1,
     "https://www.linkedin.com/jobs/view/senior-forward-deployed-solution-engineer-at-spectro-cloud-4506377372": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504222956": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/ai-solution-specialist-data-customer-background-at-source-ag-4504742710": 1,
     "https://www.linkedin.com/jobs/view/website-operations-manager-at-creative-circle-4504753242": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-at-talentbridge-4506665490": 1,
-    "https://www.linkedin.com/jobs/view/media-buyer-%e2%80%94-%d9%85%d9%8a%d8%af%d9%8a%d8%a7-%d8%a8%d8%a7%d9%8a%d8%b1-4489999988": 1
+    "https://www.linkedin.com/jobs/view/media-buyer-%e2%80%94-%d9%85%d9%8a%d8%af%d9%8a%d8%a7-%d8%a8%d8%a7%d9%8a%d8%b1-4489999988": 1,
+    "https://www.linkedin.com/jobs/view/comet-scientist-v-at-ucar-the-university-corporation-for-atmospheric-research-4505537284": 1,
+    "https://www.linkedin.com/jobs/view/gtm-ai-lead-at-valdera-4504748464": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8790,13 +8790,14 @@
     "perfil técnico de mkt gtm specialist – junior developer relations|||oracle": "2026-12-26T18:43:23.859Z",
     "gtm associate, apac|||rogo": "2026-12-27T11:23:43.304Z",
     "growth marketing manager|||worxwide consulting": "2026-12-27T13:34:43.231Z",
-    "growth marketing manager - sfos|||addepar": "2026-12-27T17:03:28.061Z"
+    "growth marketing manager - sfos|||addepar": "2026-12-27T17:03:28.061Z",
+    "gtm ai lead|||valdera": "2026-12-28T00:14:05.051Z"
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 1,
-    "matchedToday": 0,
-    "sentToday": 0,
+    "cyclesToday": 2,
+    "matchedToday": 1,
+    "sentToday": 1,
     "lastSummaryDate": ""
   }
 }
