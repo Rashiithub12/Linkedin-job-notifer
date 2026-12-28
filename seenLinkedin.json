@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-zoomlion-4506640376": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-lightspeed-commerce-4473100210": 1,
     "https://www.linkedin.com/jobs/view/platform-engineer-digital-measurement-at-milwaukee-tool-4482823742": 1,
     "https://www.linkedin.com/jobs/view/sr-marketing-systems-integration-engineer-at-tailored-brands-inc-4429739320": 1,
     "https://www.linkedin.com/jobs/view/junior-marketing-executive-at-beyond-insurance-brokerage-s-a-e-4506144666": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/high-ticket-sales-closer-tv-media-remote-at-inside-success-tv-network-4505022557": 1,
     "https://www.linkedin.com/jobs/view/analista-de-control-monitoreo-at-pollo-campero-4506864313": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-us-b2b-campaign-at-bpo-impact-4505035572": 1,
-    "https://www.linkedin.com/jobs/view/gtm-specialist-latam-remote-at-growthassistant-4506861443": 1
+    "https://www.linkedin.com/jobs/view/gtm-specialist-latam-remote-at-growthassistant-4506861443": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-permitflow-4506863313": 1,
+    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505807825": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8818,7 +8818,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 135,
+    "cyclesToday": 136,
     "matchedToday": 24,
     "sentToday": 24,
     "lastSummaryDate": ""
