@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-sales-strategy-and-operations-manager-at-armada-4473963967": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-operations-manager-emea-at-tricentis-4456345420": 1,
-    "https://www.linkedin.com/jobs/view/growth-gtm-engineer-revenue-operations-at-perplexity-4489534666": 1,
-    "https://www.linkedin.com/jobs/view/growth-gtm-engineer-revenue-operations-at-perplexity-4489545362": 1,
-    "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-honeywell-technologies-4490785546": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-ironclad-4491027421": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-development-engineer-platform-engineering-at-zillow-4498820976": 1,
-    "https://www.linkedin.com/jobs/view/outbound-sdr-at-virtustant-4504298957": 1,
-    "https://www.linkedin.com/jobs/view/senior-business-development-representative-emea-at-basware-4497541770": 1,
-    "https://www.linkedin.com/jobs/view/event-marketing-pipeline-strategy-manager-at-motorola-solutions-4490519598": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-infobip-4459430648": 1,
     "https://www.linkedin.com/jobs/view/fundraising-manager-walk-to-end-alzheimer-s-at-alzheimer-s-association%c2%ae-4476803684": 1,
     "https://www.linkedin.com/jobs/view/sdr-manager-at-9fin-4481636111": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/head-of-engineering-ai-legal-tech-at-cornerstone-global-partners-cgp-group-4498462645": 1,
     "https://www.linkedin.com/jobs/view/media-buyer-at-shinycatch-4505003288": 1,
     "https://www.linkedin.com/jobs/view/%cf%84%ce%b5%cf%87%ce%bd%ce%b9%ce%ba%cf%8c%cf%82-%cf%83%cf%85%ce%bd%cf%84%ce%ae%cf%81%ce%b7%cf%83%ce%b7%cf%82-%e2%80%93-%ce%be%ce%b5%ce%bd%ce%bf%ce%b4%ce%bf%cf%87%ce%b5%ce%af%ce%b1-%ce%b4%ce%b9%ce%b1%ce%bc%ce%b5%cf%81%ce%af%cf%83%ce%bc%ce%b1%cf%84%ce%b1-at-stay-u-nique-4505005789": 1,
-    "https://www.linkedin.com/jobs/view/it-help-desk-engineer-at-shipin-systems-4505582575": 1
+    "https://www.linkedin.com/jobs/view/it-help-desk-engineer-at-shipin-systems-4505582575": 1,
+    "https://www.linkedin.com/jobs/view/addetto-a-esercizio-e-conduzione-impianto-fanghi-at-a2a-4505012657": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-sig-at-cial-dun-bradstreet-4495530519": 1,
+    "https://www.linkedin.com/jobs/view/fliesenleger-m-w-d-4505582647": 1,
+    "https://www.linkedin.com/jobs/view/maler-und-lackierer-m-w-d-4505588371": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-settore-impiantistico-at-maw-4505026000": 1,
+    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-%e2%80%93-rack-scale-infrastructure-customer-demonstrations-at-dell-technologies-4505589323": 1,
+    "https://www.linkedin.com/jobs/view/digital-sales-engineer-market-development-manager-automation-flygt-at-xylem-4503513019": 1,
+    "https://www.linkedin.com/jobs/view/ubuntu-sales-engineer-entry-level-at-canonical-4286642878": 1,
+    "https://www.linkedin.com/jobs/view/channel-solution-engineer-at-avepoint-4472589398": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-at-remotelyx-4506816553": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8806,7 +8806,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 93,
+    "cyclesToday": 94,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
