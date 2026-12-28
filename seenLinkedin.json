@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/customer-success-manager-spanish-speaker-at-claroty-4504726628": 1,
-    "https://www.linkedin.com/jobs/view/corporate-account-manager-spain-at-classpass-4490756372": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-cloudfresh-%e2%9b%85-4505672502": 1,
-    "https://www.linkedin.com/jobs/view/gerente-de-ventas-corporativo-at-claro-argentina-4481993379": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-strategic-inference-at-together-ai-4463550677": 1,
     "https://www.linkedin.com/jobs/view/partner-deployed-engineer-europe-at-cognition-4363181038": 1,
     "https://www.linkedin.com/jobs/view/ai-field-engineer-strategic-partnerships-at-fireworks-ai-4456410145": 1,
     "https://www.linkedin.com/jobs/view/marketing-specialist-pl-cee-at-aspen-pharma-group-4490758170": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/business-development-coordinator-at-intercare-therapy-inc-4505050141": 1,
     "https://www.linkedin.com/jobs/view/business-development-coordinator-at-intercare-therapy-inc-4505038651": 1,
     "https://www.linkedin.com/jobs/view/consultant-senior-salesforce-revenue-cloud-service-cloud-f-h-at-kpmg-france-4502770943": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-gambit-security-4506867684": 1
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-gambit-security-4506867684": 1,
+    "https://www.linkedin.com/jobs/view/interpretation-specialist-at-mt-cuba-center-4505818638": 1,
+    "https://www.linkedin.com/jobs/view/3d-printing-operations-specialist-at-guidehouse-4506886056": 1,
+    "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-nebius-4505037590": 1,
+    "https://www.linkedin.com/jobs/view/abm-demand-generation-manager-at-drips-4505831135": 1,
+    "https://www.linkedin.com/jobs/view/hubspot-specialist-at-insidea-4505595860": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 145,
+    "cyclesToday": 146,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
