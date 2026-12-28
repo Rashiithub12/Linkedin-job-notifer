@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/customer-service-rep-03314-1785-victory-blvd-at-domino-s-4504288026": 1,
-    "https://www.linkedin.com/jobs/view/work-at-home-data-entry-clerk-at-atlantic-lining-company-inc-4506383189": 1,
-    "https://www.linkedin.com/jobs/view/technician-ceramics-casting-at-the-new-school-4493037676": 1,
-    "https://www.linkedin.com/jobs/view/%e5%82%a8%e5%a4%87%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88-%e4%ba%a7%e5%93%81%e5%b7%a5%e7%a8%8b%e5%b8%88-fae%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e7%99%be%e6%b3%b0%e7%94%9f%e7%89%a9%e8%8d%af%e4%b8%9a%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504287261": 1,
-    "https://www.linkedin.com/jobs/view/retention-strategy-analytics-manager-at-consensus-cloud-solutions-4482173864": 1,
-    "https://www.linkedin.com/jobs/view/%e6%b4%bb%e5%8a%a8%e6%89%a7%e8%a1%8c%e5%b2%97-mj002269-at-cigna-cmb-life-insurance-company-limited-4504281304": 1,
-    "https://www.linkedin.com/jobs/view/%e4%bc%9a%e5%91%98%e6%b4%bb%e5%8a%a8%e7%bb%8f%e7%90%86-at-%e5%8d%8e%e8%b4%b8%e4%b8%ad%e5%bf%83-4504283422": 1,
     "https://www.linkedin.com/jobs/view/power-%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e6%b4%81%e5%88%9b%e8%b4%b8%e6%98%93-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504277650": 1,
     "https://www.linkedin.com/jobs/view/assistant-manager-manager-valuation-advisory-services-at-colliers-4473901695": 1,
     "https://www.linkedin.com/jobs/view/ai-builder-at-clarity-formerly-hiive-4478981235": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/junior-digital-marketing-executive-in-mumbai-virar-mira-bhayandar-nala-sopara-bandra-vasai-virar-mumbai-dahisar-at-break-the-code-4506615676": 1,
     "https://www.linkedin.com/jobs/view/lead-scientist-at-crosslinked-4505536466": 1,
     "https://www.linkedin.com/jobs/view/expansion-microscopy-chemist-at-crosslinked-4505540289": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-cooler-master-4504745736": 1
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-cooler-master-4504745736": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-25d776d-at-referment-4506669570": 1,
+    "https://www.linkedin.com/jobs/view/product-operations-manager-ads-at-toss-4505531394": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-zyro-logistics-4505506210": 1,
+    "https://www.linkedin.com/jobs/view/marketing-coordinator-at-dentaview-dental-radiology-center-4506666592": 1,
+    "https://www.linkedin.com/jobs/view/junior-marketing-associate-at-virtus-collective-4505548032": 1,
+    "https://www.linkedin.com/jobs/view/business-development-marketing-coordinator-at-my-online-staff-4505529888": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-torentify-4506655038": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8795,7 +8795,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 7,
+    "cyclesToday": 8,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
