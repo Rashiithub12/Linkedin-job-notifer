@@ -1,20 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-technical-product-marketing-manager-tmm-confluent-at-ibm-4480047667": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-adaa-elite-4504713270": 1,
-    "https://www.linkedin.com/jobs/view/marketing-specialist-korea-growth-marketing-at-hach-4473922329": 1,
-    "https://www.linkedin.com/jobs/view/staff-revenue-strategy-operations-manager-gtm-planning-at-horizon3-ai-4489853672": 1,
-    "https://www.linkedin.com/jobs/view/gtm-product-enablement-manager-at-harvey-4497706438": 1,
-    "https://www.linkedin.com/jobs/view/crm-lifecycle-manager-germany-at-eucalyptus-4472310477": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-f-m-d-at-upvest-4356507350": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-at-munvo-4498866691": 1,
-    "https://www.linkedin.com/jobs/view/associate-demand-generation-manager-at-yipitdata-4482790188": 1,
-    "https://www.linkedin.com/jobs/view/fundraising-manager-walk-to-end-alzheimer-s-at-alzheimer-s-association%c2%ae-4489265618": 1,
-    "https://www.linkedin.com/jobs/view/assistant-site-manager-at-lazer-logistics-4498846534": 1,
-    "https://www.linkedin.com/jobs/view/%e8%b3%87%e8%a8%8a%e8%aa%b2%e7%b4%9a%e4%b8%bb%e7%ae%a1-%e5%8f%b0%e5%8d%97-at-bizlink-group-4464524175": 1,
-    "https://www.linkedin.com/jobs/view/finance-manager-head-of-controlling-at-ali-professional-4506606003": 1,
-    "https://www.linkedin.com/jobs/view/engineering-technician-actuators-at-openai-4472367464": 1,
-    "https://www.linkedin.com/jobs/view/esha-igsm-analyst-3-at-clariant-4506613151": 1,
     "https://www.linkedin.com/jobs/view/aide-ma%c3%a7on-vrd-h-f-at-nge-btp-4474767367": 1,
     "https://www.linkedin.com/jobs/view/construction-team-lead-finisher-at-blox-4401993032": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-cloud-security-at-palo-alto-networks-4480071948": 1,
@@ -1999,7 +1984,22 @@
     "https://www.linkedin.com/jobs/view/geologo-ingegnere-ambientale-at-castalia-operations-s-r-l-4495477650": 1,
     "https://www.linkedin.com/jobs/view/ajudante-at-concrejato-engenharia-4505572986": 1,
     "https://www.linkedin.com/jobs/view/ajudante-at-concrejato-engenharia-4505585413": 1,
-    "https://www.linkedin.com/jobs/view/ai-customer-engineer-google-cloud-southeast-asia-at-google-4505579760": 1
+    "https://www.linkedin.com/jobs/view/ai-customer-engineer-google-cloud-southeast-asia-at-google-4505579760": 1,
+    "https://www.linkedin.com/jobs/view/compliance-analyst-at-clark-construction-group-4465326003": 1,
+    "https://www.linkedin.com/jobs/view/concrete-crew-laborer-at-brothers-paving-concrete-4416835458": 1,
+    "https://www.linkedin.com/jobs/view/director-of-engineering-internal-platforms-remote-at-crewlia-4506823020": 1,
+    "https://www.linkedin.com/jobs/view/community-manager-remote-at-crewlia-4506815429": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-staff-platform-engineering-remote-at-crewlia-4506822067": 1,
+    "https://www.linkedin.com/jobs/view/member-of-technical-staff-infrastructure-remote-at-crewlia-4506801783": 1,
+    "https://www.linkedin.com/jobs/view/grants-and-partnerships-manager-at-kitab-4504703378": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-arun-ice-cream-4505014335": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-manager-at-procter-gamble-4466272409": 1,
+    "https://www.linkedin.com/jobs/view/ad-operations-manager-at-olive-4505575800": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-revops-specialist-at-yodeck-4506820145": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-pattern-4456797767": 1,
+    "https://www.linkedin.com/jobs/view/head-of-marketing-till-savelend-stockholm-at-savelend-4505016037": 1,
+    "https://www.linkedin.com/jobs/view/head-of-saas-business-unit-%e2%80%93-saudi-markets-at-leader-investment-group-lig-4505011467": 1,
+    "https://www.linkedin.com/jobs/view/head-of-group-marketing-at-level-consulting-ag-4505580747": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8805,7 +8805,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 88,
+    "cyclesToday": 89,
     "matchedToday": 11,
     "sentToday": 11,
     "lastSummaryDate": ""
