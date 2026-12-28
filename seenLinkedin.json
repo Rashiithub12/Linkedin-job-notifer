@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-associate-at-crio-do-4504295146": 1,
-    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504283607": 1,
-    "https://www.linkedin.com/jobs/view/outbound-sdr-at-virtustant-4504295132": 1,
-    "https://www.linkedin.com/jobs/view/backend-engineer-at-virtustant-4504279731": 1,
-    "https://www.linkedin.com/jobs/view/staff-backend-engineer-at-leonar-4505257220": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4504273996": 1,
-    "https://www.linkedin.com/jobs/view/abm-manager-at-perk-4506398079": 1,
-    "https://www.linkedin.com/jobs/view/club-ambassador-%e2%80%93-honolulu-hawaii-at-westfield-fc-4499399864": 1,
     "https://www.linkedin.com/jobs/view/club-ambassador-%e2%80%93-tirana-albania-at-westfield-fc-4499359891": 1,
     "https://www.linkedin.com/jobs/view/manovale-lavori-edili-m-f-at-cefla-4473246260": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-associate-at-brightchamps-4505282204": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/vice-president-biopharma-marketing-coe-operations-at-danaher-4504763099": 1,
     "https://www.linkedin.com/jobs/view/capability-development-and-trade-marketing-at-chaudhary-group-4505532931": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-a-r-m-group-4506670768": 1,
-    "https://www.linkedin.com/jobs/view/digital-executive-hong-kong-at-stagwell-media-4490267612": 1
+    "https://www.linkedin.com/jobs/view/digital-executive-hong-kong-at-stagwell-media-4490267612": 1,
+    "https://www.linkedin.com/jobs/view/sales-marketing-officer-4504735921": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-abb-4506688001": 1,
+    "https://www.linkedin.com/jobs/view/business-operations-analyst-at-haystack-4505551260": 1,
+    "https://www.linkedin.com/jobs/view/vice-president-biopharma-marketing-coe-operations-at-danaher-4504754388": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-executive-at-thinkcad-4504753464": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-uae-at-paymob-4505545402": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-m-w-d-at-proalpha-4340729955": 1,
+    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4506669893": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8796,7 +8796,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 27,
+    "cyclesToday": 28,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
