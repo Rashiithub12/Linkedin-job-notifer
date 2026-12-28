@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lead-generation-manager-at-tromenz-learning-4505261978": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4506398007": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-improve-group-4505272420": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-hybrid-at-jet-hr-4506376692": 1,
     "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-blinq-4502801828": 1,
     "https://www.linkedin.com/jobs/view/salesops-business-analytics-specialist-remote-at-crewlia-4504958969": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4506680085": 1,
     "https://www.linkedin.com/jobs/view/marketing-brand-executive-at-the-wedding-fellas-4504756292": 1,
     "https://www.linkedin.com/jobs/view/strategic-program-manager-at-cinta-quran-foundation-4505530941": 1,
-    "https://www.linkedin.com/jobs/view/sales-consulting-at-rise-for-career-jobs-in-japan-for-foreign-engineers-4504745857": 1
+    "https://www.linkedin.com/jobs/view/sales-consulting-at-rise-for-career-jobs-in-japan-for-foreign-engineers-4504745857": 1,
+    "https://www.linkedin.com/jobs/view/bulldozer-operator-worksite-tech-at-equipmentshare-4446181646": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-tp-link-thailand-4505547287": 1,
+    "https://www.linkedin.com/jobs/view/regional-marketing-manager-fintech-open-for-mid-level-marketers-at-justmarkets-4505552103": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8795,7 +8795,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 21,
+    "cyclesToday": 22,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
