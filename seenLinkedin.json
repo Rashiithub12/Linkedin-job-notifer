@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-infobip-4459430648": 1,
-    "https://www.linkedin.com/jobs/view/fundraising-manager-walk-to-end-alzheimer-s-at-alzheimer-s-association%c2%ae-4476803684": 1,
     "https://www.linkedin.com/jobs/view/sdr-manager-at-9fin-4481636111": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-payhawk-4456348193": 1,
     "https://www.linkedin.com/jobs/view/partnerships-coordinator-appalachian-and-rural-center-for-health-at-the-ohio-state-university-wexner-medical-center-4489185477": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/digital-sales-engineer-market-development-manager-automation-flygt-at-xylem-4503513019": 1,
     "https://www.linkedin.com/jobs/view/ubuntu-sales-engineer-entry-level-at-canonical-4286642878": 1,
     "https://www.linkedin.com/jobs/view/channel-solution-engineer-at-avepoint-4472589398": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-at-remotelyx-4506816553": 1
+    "https://www.linkedin.com/jobs/view/appointment-setter-at-remotelyx-4506816553": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-new-relic-4491509256": 1,
+    "https://www.linkedin.com/jobs/view/paid-acquisition-manager-h-f-%40chargemap-at-chargemap-4505597129": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8806,7 +8806,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 94,
+    "cyclesToday": 95,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
