@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sdr-manager-at-9fin-4481636111": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-payhawk-4456348193": 1,
-    "https://www.linkedin.com/jobs/view/partnerships-coordinator-appalachian-and-rural-center-for-health-at-the-ohio-state-university-wexner-medical-center-4489185477": 1,
-    "https://www.linkedin.com/jobs/view/business-development-officer-at-lowlight-studio-private-limited-4504297644": 1,
-    "https://www.linkedin.com/jobs/view/machine-operator-i-at-westlake-royal-building-products-4464124982": 1,
-    "https://www.linkedin.com/jobs/view/aeo-geo-seo-lead-at-replit-4456053821": 1,
-    "https://www.linkedin.com/jobs/view/go-to-market-gtm-growth-manager-at-trsb-inc-4485118250": 1,
-    "https://www.linkedin.com/jobs/view/field-assistant-superintendent-at-the-beck-group-4464126610": 1,
-    "https://www.linkedin.com/jobs/view/concrete-finisher-apprentice-journeyperson-at-aecon-group-inc-4497543705": 1,
     "https://www.linkedin.com/jobs/view/monteur-dak-en-wandbeplating-varsseveld-elan-fulltime-at-ten-brinke-4433162096": 1,
     "https://www.linkedin.com/jobs/view/carpenters-concrete-construction-albuquerque-nm-at-concrete-frame-associates-llc-4481396633": 1,
     "https://www.linkedin.com/jobs/view/productiemedewerker-at-artiflex-4505290516": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/channel-solution-engineer-at-avepoint-4472589398": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-at-remotelyx-4506816553": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-new-relic-4491509256": 1,
-    "https://www.linkedin.com/jobs/view/paid-acquisition-manager-h-f-%40chargemap-at-chargemap-4505597129": 1
+    "https://www.linkedin.com/jobs/view/paid-acquisition-manager-h-f-%40chargemap-at-chargemap-4505597129": 1,
+    "https://www.linkedin.com/jobs/view/encarregado-de-%c3%a1reas-verdes-at-bob-clean-4504799624": 1,
+    "https://www.linkedin.com/jobs/view/outbound-growth-speclialist-at-macrohealth-4505012705": 1,
+    "https://www.linkedin.com/jobs/view/operations-engineer-%e2%80%93-microsoft-fabric-power-bi-at-bayforce-4506811664": 1,
+    "https://www.linkedin.com/jobs/view/marketing-automation-engineer-100%25-remoto-at-stefanini-latam-4505587442": 1,
+    "https://www.linkedin.com/jobs/view/creative-digital-marketing-executive-doubletree-by-hilton-jakarta-bintaro-jaya-at-hilton-4505595134": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-publicis-groupe-4505005827": 1,
+    "https://www.linkedin.com/jobs/view/patient-marketing-manager-at-serenity-healthcare-4505590322": 1,
+    "https://www.linkedin.com/jobs/view/ppc-manager-remote-us-future-opening-at-directive-4457356918": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-executive-at-unbound-ia-4506813536": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8806,7 +8806,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 95,
+    "cyclesToday": 96,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
