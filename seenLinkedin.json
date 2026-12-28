@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-nominal-4478963129": 1,
-    "https://www.linkedin.com/jobs/view/account-executive-at-siteminder-4406087706": 1,
-    "https://www.linkedin.com/jobs/view/banco-de-talentos-operador-de-processo-mineral-i-pessoa-com-defici%c3%aancia-catal%c3%a3o-go-at-the-mosaic-company-4427142413": 1,
     "https://www.linkedin.com/jobs/view/operator-operatorka-proces%c3%b3w-galwanicznych-at-collins-aerospace-4474781316": 1,
     "https://www.linkedin.com/jobs/view/logistics-specialist-at-splash-egypt-4506638356": 1,
     "https://www.linkedin.com/jobs/view/program-manager-at-kommon-school-kommonify-ventures-private-limited-4504728482": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/director-of-sales-operations-at-marco-technologies-4492129296": 1,
     "https://www.linkedin.com/jobs/view/compensation-hr-reporting-analyst-at-aoi-4497043112": 1,
     "https://www.linkedin.com/jobs/view/hr-benefits-and-payroll-manager-at-aoi-4496797886": 1,
-    "https://www.linkedin.com/jobs/view/sc-pls-regional-survey-manager-at-mckim-creed-inc-4485022350": 1
+    "https://www.linkedin.com/jobs/view/sc-pls-regional-survey-manager-at-mckim-creed-inc-4485022350": 1,
+    "https://www.linkedin.com/jobs/view/finish-application-process-specialist-at-comlux-america-4506860280": 1,
+    "https://www.linkedin.com/jobs/view/cs-qa-lead-at-marvelsoft-4505031621": 1,
+    "https://www.linkedin.com/jobs/view/high-ticket-sales-closer-tv-media-remote-at-inside-success-tv-network-4505022557": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8817,7 +8817,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 132,
+    "cyclesToday": 133,
     "matchedToday": 23,
     "sentToday": 23,
     "lastSummaryDate": ""
