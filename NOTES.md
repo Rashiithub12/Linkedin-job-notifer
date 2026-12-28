@@ -18,6 +18,8 @@ Removed Dec 22, 2026: `bdr`, `sales development representative`, `account execut
 - Founding GTM Engineer, GTM Director
 - **RevOps / Sales Ops** — `revops`, `revenue operations`, `sales operations`, `sales ops`
   - Note: `marketing operations` / `growth operations` are NOT blocked — those are marketing-ops roles, not RevOps.
+- Added Dec 28, 2026: `GTM Lead`, `Growth Operations Manager`, `Product Manager`
+  - `GTM Lead Generation` roles are kept; `Product Marketing Manager` is kept.
 
 ## Keyword Filter (linkedin-keywords.json)
 53 keywords. Two different scopes:

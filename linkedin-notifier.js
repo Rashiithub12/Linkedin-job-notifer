@@ -56,7 +56,13 @@ const EXCLUDED_TITLE_PATTERNS = [
   /\bsales\s+ops\b/i,
   // Exclude Founding GTM Engineer and GTM Director
   /founding\s+gtm\s*engineer/i,
-  /gtm\s+director/i
+  /gtm\s+director/i,
+  // Exclude GTM Lead (but keep GTM Lead Generation roles)
+  /\bgtm\s+lead\b(?!\s+generation)/i,
+  // Exclude Growth Operations Manager (Growth Operations Engineer still passes)
+  /\bgrowth\s+operations?\s+manager\b/i,
+  // Exclude Product Manager roles
+  /\bproduct\s+manager\b/i
 ];
 
 // Google News RSS query groups for LinkedIn posts
