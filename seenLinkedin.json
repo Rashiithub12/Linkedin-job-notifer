@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/service-desk-lead-at-linedata-4472350468": 1,
-    "https://www.linkedin.com/jobs/view/%e5%ae%a2%e6%88%b7%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e6%9f%b3%e5%b7%9e%ef%bc%89-at-%e8%81%94%e5%88%9b%e7%a7%91%e6%8a%80%e9%9b%86%e5%9b%a2-4504268913": 1,
-    "https://www.linkedin.com/jobs/view/%e5%8d%9a%e5%a3%ab%e7%ae%a1%e5%9f%b9%e7%94%9f-%e7%a1%95%e5%a3%ab%e7%ae%a1%e5%9f%b9%e7%94%9f-at-%e6%b5%b7%e4%ba%ae%e6%95%99%e8%82%b2%e9%9b%86%e5%9b%a2-4504279427": 1,
-    "https://www.linkedin.com/jobs/view/junior-sportsbook-operations-executive-at-kwiff-4504296918": 1,
-    "https://www.linkedin.com/jobs/view/ma%c3%a7on-coffreur-g%c3%a9nie-civil-h-f-at-nge-btp-4498513847": 1,
-    "https://www.linkedin.com/jobs/view/stolarz-cie%c5%9bla-at-booston-io-4505272649": 1,
-    "https://www.linkedin.com/jobs/view/beton-und-stahlbetonbauer-m-w-d-at-heinrich-schmid-4505274920": 1,
-    "https://www.linkedin.com/jobs/view/concrete-superintendent-at-alabama-grading-excavation-4506601253": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-juiz-de-fora-at-mrv-co-4506396404": 1,
-    "https://www.linkedin.com/jobs/view/production-team-member-at-oldcastle-infrastructure-4504266578": 1,
-    "https://www.linkedin.com/jobs/view/senior-solutions-engineer-enterprise-at-vanta-4489513803": 1,
     "https://www.linkedin.com/jobs/view/technical-sales-enablement-specialist-german-speaker-at-fever-4479443702": 1,
     "https://www.linkedin.com/jobs/view/senior-staff-technical-go-to-market-gtm-product-marketing-manager-access-security-at-1password-4482427510": 1,
     "https://www.linkedin.com/jobs/view/senior-solutions-engineer-hashicorp-at-ibm-4488912783": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/sales-ops-analyst-at-talana-4506801718": 1,
     "https://www.linkedin.com/jobs/view/sales-administrator-at-babylon-urban-development-4506696812": 1,
     "https://www.linkedin.com/jobs/view/account-management-lead-m-w-d-at-shyftplan-4505011305": 1,
-    "https://www.linkedin.com/jobs/view/collection-manager-two-wheeler-loans-soft-bkt-at-skilllabs-4505588094": 1
+    "https://www.linkedin.com/jobs/view/collection-manager-two-wheeler-loans-soft-bkt-at-skilllabs-4505588094": 1,
+    "https://www.linkedin.com/jobs/view/operations-manager-at-kliro-%c3%baklid-komer%c4%8dn%c3%adch-nemovitost%c3%ad-4505018040": 1,
+    "https://www.linkedin.com/jobs/view/pmo-asiantuntija-l%c3%a4hitapiola-espoo-at-clevry-4506699912": 1,
+    "https://www.linkedin.com/jobs/view/sales-consultant-at-kerakoll-group-4506696904": 1,
+    "https://www.linkedin.com/jobs/view/verkaufsberater-in-f%c3%bcr-photovoltaik-w%c3%a4rmepumpen-und-batteriespeicher-at-krila-consultancy-recruitment-4506173857": 1,
+    "https://www.linkedin.com/jobs/view/senior-lead-product-marketing-manager-at-carta-4454661466": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-insurity-4446974518": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-whizz-hr-4506819100": 1,
+    "https://www.linkedin.com/jobs/view/marketing-community-outreach-executive-at-lean-outset-4505006465": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-servicenow-4505474298": 1,
+    "https://www.linkedin.com/jobs/view/cashiers-and-porters-all-shifts-hiring-now-at-lv-petroleum-llc-4506807540": 1,
+    "https://www.linkedin.com/jobs/view/senior-backend-engineer-sre-reliability-performance-at-appier-4437194994": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8804,7 +8804,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 82,
+    "cyclesToday": 83,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
