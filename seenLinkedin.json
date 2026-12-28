@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/media-manager-based-in-melbourne-at-fever-4353554856": 1,
-    "https://www.linkedin.com/jobs/view/sdr-bdr-at-avalyst-garantia-digital-de-aluguel-4504296829": 1,
-    "https://www.linkedin.com/jobs/view/hardwood-floor-installer-finisher-4505241983": 1,
-    "https://www.linkedin.com/jobs/view/territory-manager-hospitals-or-portland-at-charlie-health-4498590420": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-packaging-lines-at-nama-4506605455": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-growth-at-gorgias-4483104750": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-artera-4497594221": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-hyperexponential-4497556163": 1,
-    "https://www.linkedin.com/jobs/view/senior-specialist-salesforce-techno-functional-at-avient-corporation-4488534718": 1,
-    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4505257207": 1,
-    "https://www.linkedin.com/jobs/view/sales-coordinator-at-dematic-4451253379": 1,
-    "https://www.linkedin.com/jobs/view/commercial-excellence-consultant-salesforce-at-tata-consultancy-services-4453703552": 1,
     "https://www.linkedin.com/jobs/view/mischmeister-m-w-d-at-dyckerhoff-4463911803": 1,
     "https://www.linkedin.com/jobs/view/operador-a-classificador-a-iii-sorriso-barreiro-mt-at-bunge-4491001124": 1,
     "https://www.linkedin.com/jobs/view/production-technician-i-at-ecolab-4498509915": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/sales-enablement-operations-manager-at-nadia-4505003219": 1,
     "https://www.linkedin.com/jobs/view/founders-office-at-o-signal-4504786912": 1,
     "https://www.linkedin.com/jobs/view/senior-technical-engineering-manager-autonomy-solutions-at-shield-4491213042": 1,
-    "https://www.linkedin.com/jobs/view/product-analytics-manager-at-olx-4502722433": 1
+    "https://www.linkedin.com/jobs/view/product-analytics-manager-at-olx-4502722433": 1,
+    "https://www.linkedin.com/jobs/view/kunststofftechnologe-spritzguss-m-w-d-at-rocken%c2%ae-4505572749": 1,
+    "https://www.linkedin.com/jobs/view/jefe-de-recursos-humanos-4506688921": 1,
+    "https://www.linkedin.com/jobs/view/member-of-technical-staff-cortex-lab-applied-ai-research-at-crewlia-4506665864": 1,
+    "https://www.linkedin.com/jobs/view/operational-intelligence-enterprise-automation-engineer-at-segula-technologies-4491587790": 1,
+    "https://www.linkedin.com/jobs/view/analytics-engineer-m-w-d-dhw-tracking-at-pixum-4504799469": 1,
+    "https://www.linkedin.com/jobs/view/inside-sales-executive-at-datamatics-4506806290": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-italian-speaker-at-teamviewer-4456750613": 1,
+    "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-ladders-4504794721": 1,
+    "https://www.linkedin.com/jobs/view/uk-field-and-partner-marketing-manager-at-audiocodes-4497775725": 1,
+    "https://www.linkedin.com/jobs/view/bilingual-sales-development-representative-sme-growth-at-airwallex-4408447689": 1,
+    "https://www.linkedin.com/jobs/view/rural-business-development-associate-at-phonepe-4505567878": 1,
+    "https://www.linkedin.com/jobs/view/crm-manager-m-f-at-sana-hotels-4506696728": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8804,7 +8804,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 77,
+    "cyclesToday": 78,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
