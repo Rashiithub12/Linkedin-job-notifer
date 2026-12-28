@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-hf1386359-at-flourish-4506398387": 1,
-    "https://www.linkedin.com/jobs/view/senior-growth-manager-outbound-at-rippling-4490337091": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-us-region-at-native-teams-4506355720": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-campaign-manager-at-erm-4504266605": 1,
-    "https://www.linkedin.com/jobs/view/cs-qa-lead-at-marvelsoft-4504288750": 1,
-    "https://www.linkedin.com/jobs/view/teamlead-identity-platform-integration-m-w-d-at-senior-quality-jobplattform-45plus-4506385660": 1,
-    "https://www.linkedin.com/jobs/view/lead-platform-engineer-at-scott-logic-4457380492": 1,
-    "https://www.linkedin.com/jobs/view/architect-at-look-architects-pte-ltd-4504279310": 1,
     "https://www.linkedin.com/jobs/view/accountant-at-zigsaw-4505293055": 1,
     "https://www.linkedin.com/jobs/view/laminator-day-shift-at-latham-the-pool-company-4498259975": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-engineer-standard-analog-at-monolithic-power-systems-4490593024": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/mechanical-engineer-at-aop-4505527435": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-platform-engineer-at-avepoint-4387992019": 1,
     "https://www.linkedin.com/jobs/view/sales-development-manager-at-placer-ai-4504845784": 1,
-    "https://www.linkedin.com/jobs/view/escort-at-air-products-4506681234": 1
+    "https://www.linkedin.com/jobs/view/escort-at-air-products-4506681234": 1,
+    "https://www.linkedin.com/jobs/view/consultant-ai-platform-implementation-at-mastercard-4504749892": 1,
+    "https://www.linkedin.com/jobs/view/material-process-engineer-sr-e3-at-lockheed-martin-4504776283": 1,
+    "https://www.linkedin.com/jobs/view/deployment-systems-engineer-at-nominal-4433716306": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-specialist-at-perkinelmer-4455642101": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-xtreamdigital-4505554526": 1,
+    "https://www.linkedin.com/jobs/view/associate-marketing-crm-campaigns-at-carousell-group-4504764290": 1,
+    "https://www.linkedin.com/jobs/view/social-media-performance-marketing-executive-immediate-etl-at-easetolearn-4505546476": 1,
+    "https://www.linkedin.com/jobs/view/us-tax-associate-at-runmap-infotech-private-ltd-4506676714": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8797,7 +8797,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 38,
+    "cyclesToday": 39,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
