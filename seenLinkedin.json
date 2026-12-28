@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/assistente-de-apoio-ao-cliente-remoto-at-pixowl-4505504671": 1,
-    "https://www.linkedin.com/jobs/view/assistente-de-apoio-por-e-mail-teletrabalho-at-pixowl-4505513204": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-chat-de-apoio-ao-cliente-teletrabalho-at-pixowl-4505505610": 1,
-    "https://www.linkedin.com/jobs/view/live-chat-agent-remote-at-eventtime-4505514203": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-tzaneen-at-blacksmith-agency-4506607547": 1,
-    "https://www.linkedin.com/jobs/view/global-sourcing-and-supply-manager-at-apple-4505503711": 1,
-    "https://www.linkedin.com/jobs/view/assistant-engineer-4505296865": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-cerebral-palsy-alliance-4506626559": 1,
     "https://www.linkedin.com/jobs/view/marketplace-ads-manager-at-zigsaw-4505513224": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-upington-at-blacksmith-agency-4506614409": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-legion-technologies-4488954973": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-2-at-oracle-4505015996": 1,
     "https://www.linkedin.com/jobs/view/senior-engineer-gtm-tech-at-mongodb-4457048331": 1,
     "https://www.linkedin.com/jobs/view/analista-de-marketing-h%c3%adbrido-belo-horizonte-mg-at-aiko-4505802686": 1,
-    "https://www.linkedin.com/jobs/view/director-political-engagement-%e2%80%93-southwest-region-at-aipac-4369960701": 1
+    "https://www.linkedin.com/jobs/view/director-political-engagement-%e2%80%93-southwest-region-at-aipac-4369960701": 1,
+    "https://www.linkedin.com/jobs/view/production-officer-at-holcim-latinoam%c3%a9rica-4505814042": 1,
+    "https://www.linkedin.com/jobs/view/batch-maker-1st-shift-at-behr-paint-company-4506858034": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-representative-4505019906": 1,
+    "https://www.linkedin.com/jobs/view/fulfillment-specialist-at-brass-check-4506846614": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-%e2%80%94-funnel-lifecycle-at-justworks-4506836894": 1,
+    "https://www.linkedin.com/jobs/view/campaign-operation-specialist-at-tiktok-usds-joint-venture-4506843667": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-flex-h-f-at-hello-watt-4505818055": 1,
+    "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4490671051": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8816,7 +8816,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 116,
+    "cyclesToday": 117,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
