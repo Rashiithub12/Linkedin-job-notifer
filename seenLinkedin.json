@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/junior-web-developer-at-curelex-healthtech-4504707650": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-cloud-platform-at-clickup-4481630403": 1,
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-tecr%c3%bcbeli-adaylar-at-ege-nisan-sigorta-4504721113": 1,
-    "https://www.linkedin.com/jobs/view/senior-content-creator-at-leading-system-4506611585": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-cpl-4486183934": 1,
-    "https://www.linkedin.com/jobs/view/service-engineer-%e2%80%93-industrial-automation-at-zigsaw-4505299218": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506627141": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506625260": 1,
     "https://www.linkedin.com/jobs/view/auxiliar-de-marcenaria-at-jobbol-4506617563": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/partner-acceleration-manager-at-revalize-4505025377": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-ops-analytics-manager-bellevue-wa-at-logicgate-4501625051": 1,
     "https://www.linkedin.com/jobs/view/martech-operations-manager-at-turo-4506836339": 1,
-    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4505032005": 1
+    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4505032005": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-at-trimphtek-4505804370": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-cbs-at-grundfos-4437051952": 1,
+    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-analyst-at-docusign-4446934804": 1,
+    "https://www.linkedin.com/jobs/view/ejecutivo-a-de-prospecci%c3%b3n-comercial-sdr-at-kc-rentas-4505800546": 1,
+    "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505028215": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-at-cleardesk-4505036133": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8810,7 +8810,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 107,
+    "cyclesToday": 108,
     "matchedToday": 16,
     "sentToday": 16,
     "lastSummaryDate": ""
