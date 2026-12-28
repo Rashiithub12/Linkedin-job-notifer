@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-4505519038": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4506625854": 1,
-    "https://www.linkedin.com/jobs/view/product-specialist-at-the-cruculents-4506627757": 1,
-    "https://www.linkedin.com/jobs/view/data-scientist-at-copyleaks-4504729384": 1,
-    "https://www.linkedin.com/jobs/view/founding-forward-deployed-engineer-at-capitalcurve-advisory-4505520162": 1,
     "https://www.linkedin.com/jobs/view/lifecycle-marketing-coordinator-crm-at-pizza-hut-4500458554": 1,
     "https://www.linkedin.com/jobs/view/rejuntador-contagem-mg-at-mrv-co-4506636400": 1,
     "https://www.linkedin.com/jobs/view/montador-formas-met%c3%a1licas-nova-igua%c3%a7u-at-mrv-co-4506631570": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/omnichannel-marketing-manager-%e2%80%93-us-pet-health-strategic-partnerships-at-elanco-4502579241": 1,
     "https://www.linkedin.com/jobs/view/remote-account-representative-at-task-buddie-virtual-assistance-services-4505044038": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-reachdesk-4505599956": 1,
-    "https://www.linkedin.com/jobs/view/junior-business-systems-engineer-at-reachdesk-4505805802": 1
+    "https://www.linkedin.com/jobs/view/junior-business-systems-engineer-at-reachdesk-4505805802": 1,
+    "https://www.linkedin.com/jobs/view/technical-field-sales-engineer-hydraulic-fracturing-at-jereh-north-america-group-4485778247": 1,
+    "https://www.linkedin.com/jobs/view/senior-systems-engineer-southeast-region-hybrid-cloud-storage-at-qumulo-4476837704": 1,
+    "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-lead-at-buk-4496913480": 1,
+    "https://www.linkedin.com/jobs/view/praticien-masseur-4506858052": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-at-elanco-4456582172": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8817,7 +8817,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 123,
+    "cyclesToday": 124,
     "matchedToday": 23,
     "sentToday": 23,
     "lastSummaryDate": ""
