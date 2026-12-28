@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-idr-inc-4497556996": 1,
-    "https://www.linkedin.com/jobs/view/business-operations-associate-marketing-japanese-speaker-at-roche-4498564936": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4505273056": 1,
-    "https://www.linkedin.com/jobs/view/virtual-sales-development-representative-at-iqvia-4505290443": 1,
-    "https://www.linkedin.com/jobs/view/campaign-development-manager-light-the-night-salt-lake-city-ut-at-blood-cancer-united-4446547240": 1,
-    "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-light-the-night-pittsburgh-at-blood-cancer-united-4491016099": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-analyst-at-verint-4498585574": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-centurion-at-blacksmith-agency-4506609424": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-newcastle-at-blacksmith-agency-4506615314": 1,
     "https://www.linkedin.com/jobs/view/business-development-associate-at-corpay-4497551455": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-block-4488591316": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/pie-assistant-manager-at-bizlink-group-4462166343": 1,
     "https://www.linkedin.com/jobs/view/analista-operacion-transporte-at-ypf-4505012652": 1,
     "https://www.linkedin.com/jobs/view/director-a-produ%c3%a7%c3%a3o-at-michael-page-4505016533": 1,
-    "https://www.linkedin.com/jobs/view/iris2-head-of-service-and-operations-at-eutelsat-4488217037": 1
+    "https://www.linkedin.com/jobs/view/iris2-head-of-service-and-operations-at-eutelsat-4488217037": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-responsabilidade-socioambiental-feria-de-santana-ba-at-klabin-4506677268": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-responsabilidade-socioambiental-lages-sc-at-klabin-4506673530": 1,
+    "https://www.linkedin.com/jobs/view/go-to-market-specialist-at-happydemics-4505589439": 1,
+    "https://www.linkedin.com/jobs/view/mlops-field-engineer-at-canonical-4310162339": 1,
+    "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-federal-at-nexthink-4506826029": 1,
+    "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-federal-at-nexthink-4506825025": 1,
+    "https://www.linkedin.com/jobs/view/enrollment-development-specialist-i-in-la-county-at-altamed-health-services-4370833672": 1,
+    "https://www.linkedin.com/jobs/view/ams-cloud-oic-technical-consultant-at-peloton-consulting-group-4474536815": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8804,13 +8804,14 @@
     "gtm strategy & operations manager, emea|||n8n": "2026-12-28T13:44:01.287Z",
     "gtm engineer|||silverfin": "2026-12-28T14:43:45.541Z",
     "gtm strategy & operations manager, post-sales|||n8n": "2026-12-28T15:53:12.021Z",
-    "growth marketing manager|||deba jyoti group": "2026-12-28T15:53:13.647Z"
+    "growth marketing manager|||deba jyoti group": "2026-12-28T15:53:13.647Z",
+    "go-to-market specialist|||happydemics": "2026-12-28T16:03:56.746Z"
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 97,
-    "matchedToday": 14,
-    "sentToday": 14,
+    "cyclesToday": 98,
+    "matchedToday": 15,
+    "sentToday": 15,
     "lastSummaryDate": ""
   }
 }
