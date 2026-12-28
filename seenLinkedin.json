@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/staff-revenue-operations-manager-sales-ops-at-evenup-4472881586": 1,
-    "https://www.linkedin.com/jobs/view/strategy-operations-customer-marketing-at-cognition-4493073013": 1,
-    "https://www.linkedin.com/jobs/view/growth-analytics-manager-at-ro-4497580799": 1,
-    "https://www.linkedin.com/jobs/view/ai-operations-associate-at-loop-4482894511": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-dentsu-4495061281": 1,
-    "https://www.linkedin.com/jobs/view/marketing-campaign-manager-at-tata-consultancy-services-4461935155": 1,
     "https://www.linkedin.com/jobs/view/campaign-manager-salesforce-marketing-at-tlc-digitech-pvt-ltd-4505286589": 1,
     "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-tata-consultancy-services-4460625285": 1,
     "https://www.linkedin.com/jobs/view/founding-backend-engineer-at-olumia-dev-4505280934": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-mecpower-solutions-limited-4504788459": 1,
     "https://www.linkedin.com/jobs/view/quality-director-at-michael-page-4504775953": 1,
     "https://www.linkedin.com/jobs/view/data-analyst-at-air-apps-4481671535": 1,
-    "https://www.linkedin.com/jobs/view/data-engineer-at-air-apps-4501600601": 1
+    "https://www.linkedin.com/jobs/view/data-engineer-at-air-apps-4501600601": 1,
+    "https://www.linkedin.com/jobs/view/excavator-operator-gruyere-at-thiess-4466439698": 1,
+    "https://www.linkedin.com/jobs/view/laboratory-technician-sustainable-constructions-at-imerys-4498973562": 1,
+    "https://www.linkedin.com/jobs/view/leerling-betontimmerman-at-dura-vermeer-4473155205": 1,
+    "https://www.linkedin.com/jobs/view/maurer-stahlbetonbauer-m-w-d-at-schwalbe-baugesellschaft-4504793346": 1,
+    "https://www.linkedin.com/jobs/view/field-assistant-superintendent-at-the-beck-group-4464526874": 1,
+    "https://www.linkedin.com/jobs/view/leadership-role-digital-email-marketing-gcc-client-at-people-konnect-4501678522": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8802,7 +8802,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 62,
+    "cyclesToday": 63,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
