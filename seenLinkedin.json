@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/shipment-executive-at-one94store-4504294548": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-especialista-de-sistemas-linux-oracle-tomcat-100%25-remoto-%e2%82%ac30k-%e2%82%ac35k-at-joppy-4505283441": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-client-partner-enterprise-ai-remote-at-crewlia-4504973462": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-representative-%e2%80%94-outbound-calling-at-royal-york-property-management-4488593653": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-dach-remote-from-germany-at-sendcloud-4497193901": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-sydecar-4479444985": 1,
     "https://www.linkedin.com/jobs/view/sales-performance-management-spm-transformation-senior-consultant-at-deloitte-4491050646": 1,
     "https://www.linkedin.com/jobs/view/crm-abm-database-segmentation-strategist-analyst-at-randstad-4494818977": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/senior-manager-%e2%80%93-sales-marketing-m3-at-nucore-software-solutions-4505555363": 1,
     "https://www.linkedin.com/jobs/view/assistant-manager-%e2%80%93-business-excellence-operations-strategy-at-rize-4506678633": 1,
     "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4506694189": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-worldfirst-4505565101": 1
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-worldfirst-4505565101": 1,
+    "https://www.linkedin.com/jobs/view/duplicating-scanning-machine-operator-spec-n3-at-lockheed-martin-4504761832": 1,
+    "https://www.linkedin.com/jobs/view/responsable-laboratoire-route-confirm%c3%a9-f-h-at-groupe-audemard-4506673895": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-t%e1%ba%adp-%c4%91o%c3%a0n-th%e1%bb%83-thao-kingsport-4505562231": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-terveys-technology-solutions-pvt-ltd-4505558461": 1,
+    "https://www.linkedin.com/jobs/view/social-media-performance-marketing-executive-immediate-joining-etl-at-easetolearn-4505560337": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8798,7 +8798,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 45,
+    "cyclesToday": 46,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
