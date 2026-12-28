@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-compute-at-telnyx-4482199333": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-legora-4478686393": 1,
     "https://www.linkedin.com/jobs/view/director-seller-experience-productivity-at-paypal-4465870269": 1,
     "https://www.linkedin.com/jobs/view/sales-performance-management-spm-transformation-senior-consultant-at-deloitte-4491053534": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/director-accounting-at-american-electric-power-4505043380": 1,
     "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4506804412": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-at-propstar-technologies-4505050094": 1,
-    "https://www.linkedin.com/jobs/view/international-lead-generation-executive-at-propstar-technologies-4505048124": 1
+    "https://www.linkedin.com/jobs/view/international-lead-generation-executive-at-propstar-technologies-4505048124": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-shields-group-search-4502469492": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 143,
+    "cyclesToday": 144,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
