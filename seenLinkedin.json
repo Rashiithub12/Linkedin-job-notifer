@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/dagvatten-och-skyfallsutredare-at-norconsult-sverige-4505510425": 1,
-    "https://www.linkedin.com/jobs/view/milj%c3%b6konsult-f%c3%b6rorenade-omr%c3%a5den-at-norconsult-4505502780": 1,
-    "https://www.linkedin.com/jobs/view/search-engine-optimization-specialist-at-himalayan-scenery-treks-expedition-pvt-ltd-4505299926": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4504717756": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4504735005": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-at-decagon-4490583101": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-at-agilegrid-solutions-4506627690": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-cms-group-4505521091": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4505519139": 1,
-    "https://www.linkedin.com/jobs/view/partner-delivery-manager-at-plugit-4504286657": 1,
-    "https://www.linkedin.com/jobs/view/head-of-finance-at-helu-io-4504289709": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505506715": 1,
-    "https://www.linkedin.com/jobs/view/productiemedewerker-afbouw-at-artiflex-4505508634": 1,
     "https://www.linkedin.com/jobs/view/crm-manager-at-allianz-direct-4506640180": 1,
     "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-state-street-4491563107": 1,
     "https://www.linkedin.com/jobs/view/content-manager-at-landmark-group-4504735164": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-full-time-at-clube-finan%c3%a7as-4506837988": 1,
     "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-gooa-global-office-of-architecture-4506847572": 1,
     "https://www.linkedin.com/jobs/view/senior-salesforce-administrator-gtm-at-qumulo-4486542735": 1,
-    "https://www.linkedin.com/jobs/view/senior-salesforce-administrator-at-qumulo-4492187686": 1
+    "https://www.linkedin.com/jobs/view/senior-salesforce-administrator-at-qumulo-4492187686": 1,
+    "https://www.linkedin.com/jobs/view/web-specialist-at-crh-4502474606": 1,
+    "https://www.linkedin.com/jobs/view/inbound-sdr-at-buk-4499360829": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-vintti-4505800888": 1,
+    "https://www.linkedin.com/jobs/view/video-producer-at-air-apps-4481675495": 1,
+    "https://www.linkedin.com/jobs/view/financial-analyst-at-air-apps-4479422953": 1,
+    "https://www.linkedin.com/jobs/view/social-and-engagement-coordinator-at-apostle-4505801305": 1,
+    "https://www.linkedin.com/jobs/view/people-operations-specialist-at-air-apps-4501194889": 1,
+    "https://www.linkedin.com/jobs/view/human-capital-business-partner-associate-director-at-apollo-global-management-inc-4464882907": 1,
+    "https://www.linkedin.com/jobs/view/senior-gl-accountant-at-apleona-italy-4504795059": 1,
+    "https://www.linkedin.com/jobs/view/qa-engineer-at-air-apps-4501684649": 1,
+    "https://www.linkedin.com/jobs/view/quality-assurance-analyst-lisbon-at-air-apps-4480065413": 1,
+    "https://www.linkedin.com/jobs/view/site-reliability-engineer-4-to-8-years-azure-at-phonepe-4496427789": 1,
+    "https://www.linkedin.com/jobs/view/site-reliability-engineer-4-to-8-years-azure-at-phonepe-4496443025": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8816,7 +8816,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 121,
+    "cyclesToday": 122,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
