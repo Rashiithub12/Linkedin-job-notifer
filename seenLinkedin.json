@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-fenergo-4472150946": 1,
-    "https://www.linkedin.com/jobs/view/director-seller-experience-productivity-at-paypal-4465882100": 1,
-    "https://www.linkedin.com/jobs/view/analista-comercial-junior-dados-e-automa%c3%a7%c3%a3o-at-segula-technologies-4482170220": 1,
-    "https://www.linkedin.com/jobs/view/sales-performance-management-spm-transformation-senior-consultant-at-deloitte-4491058237": 1,
-    "https://www.linkedin.com/jobs/view/sales-performance-management-functional-transformation-manager-at-deloitte-4482406111": 1,
-    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504298489": 1,
     "https://www.linkedin.com/jobs/view/shipment-executive-at-one94store-4504294548": 1,
     "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-especialista-de-sistemas-linux-oracle-tomcat-100%25-remoto-%e2%82%ac30k-%e2%82%ac35k-at-joppy-4505283441": 1,
     "https://www.linkedin.com/jobs/view/enterprise-client-partner-enterprise-ai-remote-at-crewlia-4504973462": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/head-of-service-operations-at-stratpoint-technologies-4495121669": 1,
     "https://www.linkedin.com/jobs/view/lead-full-stack-engineer-at-heaptrace-technology-4504772582": 1,
     "https://www.linkedin.com/jobs/view/quality-assurance-manager-at-heaptrace-technology-4504776406": 1,
-    "https://www.linkedin.com/jobs/view/head-of-application-modernization-at-stratpoint-technologies-4496263713": 1
+    "https://www.linkedin.com/jobs/view/head-of-application-modernization-at-stratpoint-technologies-4496263713": 1,
+    "https://www.linkedin.com/jobs/view/menuisier-4506683426": 1,
+    "https://www.linkedin.com/jobs/view/senior-director-gtm-strategy-operations-at-swooped-4506680489": 1,
+    "https://www.linkedin.com/jobs/view/senior-manager-%e2%80%93-sales-marketing-m3-at-nucore-software-solutions-4505555363": 1,
+    "https://www.linkedin.com/jobs/view/assistant-manager-%e2%80%93-business-excellence-operations-strategy-at-rize-4506678633": 1,
+    "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4506694189": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-worldfirst-4505565101": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8798,7 +8798,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 44,
+    "cyclesToday": 45,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
