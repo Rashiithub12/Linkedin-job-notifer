@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4506634118": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386360-at-flourish-4506601202": 1,
-    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-finance-operations-fixed-assets-implementation-lead-at-crowe-4475054088": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-american-express-global-business-travel-4498885803": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-ttec-4489855414": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-nominal-4478963129": 1,
     "https://www.linkedin.com/jobs/view/account-executive-at-siteminder-4406087706": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/exhibits-communications-coordinator-4506865191": 1,
     "https://www.linkedin.com/jobs/view/senior-b2b-cold-caller-%e2%80%93-outbound-appointment-setter-200%e2%80%93250-dials-day-at-brokerpartnerz-4505815273": 1,
     "https://www.linkedin.com/jobs/view/real-estate-cold-caller-remote-full-time-at-mpower-sourcing-4505805825": 1,
-    "https://www.linkedin.com/jobs/view/professional-ai-builder-assistant-at-0xai-4505038368": 1
+    "https://www.linkedin.com/jobs/view/professional-ai-builder-assistant-at-0xai-4505038368": 1,
+    "https://www.linkedin.com/jobs/view/land-application-scientist-at-brown-and-caldwell-4505030607": 1,
+    "https://www.linkedin.com/jobs/view/director-of-sales-operations-at-marco-technologies-4492129296": 1,
+    "https://www.linkedin.com/jobs/view/compensation-hr-reporting-analyst-at-aoi-4497043112": 1,
+    "https://www.linkedin.com/jobs/view/hr-benefits-and-payroll-manager-at-aoi-4496797886": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8817,7 +8817,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 130,
+    "cyclesToday": 131,
     "matchedToday": 23,
     "sentToday": 23,
     "lastSummaryDate": ""
