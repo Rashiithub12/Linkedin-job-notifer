@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-ii-full-time-united-states-at-cisco-4497726197": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-stratusgrid-4481371728": 1,
-    "https://www.linkedin.com/jobs/view/junior-digital-marketing-specialist-at-iqvia-4505287534": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-netic-4463072374": 1,
-    "https://www.linkedin.com/jobs/view/regional-digital-marketing-manager-at-crimson-education-4481351770": 1,
-    "https://www.linkedin.com/jobs/view/field-canvassing-team-lead-at-leaf-home-4482766752": 1,
-    "https://www.linkedin.com/jobs/view/sr-sales-development-representative-lead-generation-at-egybell-facility-management-solutions-4504296684": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-development-representative-sdr-enterprise-sales-w-m-d-at-xing-4454769444": 1,
-    "https://www.linkedin.com/jobs/view/sustainable-product-design-innovation-workspace-manager-educator-at-keene-state-college-4482835484": 1,
-    "https://www.linkedin.com/jobs/view/geochemist-at-slr-consulting-4497569746": 1,
-    "https://www.linkedin.com/jobs/view/senior-hydrogeologist-2-at-haley-aldrich-4465394032": 1,
-    "https://www.linkedin.com/jobs/view/research-and-development-assistant-at-recove-4504299595": 1,
-    "https://www.linkedin.com/jobs/view/director-of-infrastructure-engineering-remote-at-crewlia-4506387261": 1,
-    "https://www.linkedin.com/jobs/view/video-editor-at-vidyakul-4504702365": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-m-w-d-at-scaile-4504706245": 1,
     "https://www.linkedin.com/jobs/view/field-application-engineer-cabinet-efficiency-at-phoenix-contact-usa-4471758848": 1,
     "https://www.linkedin.com/jobs/view/site-reliability-engineer-ed-a-global-industrial-at-motion-4474548458": 1,
@@ -1999,7 +1985,21 @@
     "https://www.linkedin.com/jobs/view/key-account-manager-at-capalo-ai-4506682807": 1,
     "https://www.linkedin.com/jobs/view/desarrollador-a-oracle-apex-sevilla-at-apiux-tech-4496355509": 1,
     "https://www.linkedin.com/jobs/view/project-manager-at-air-products-4475036397": 1,
-    "https://www.linkedin.com/jobs/view/disaster-continuity-advisor-at-alpiq-4504794396": 1
+    "https://www.linkedin.com/jobs/view/disaster-continuity-advisor-at-alpiq-4504794396": 1,
+    "https://www.linkedin.com/jobs/view/sachbearbeiter-naturschutzbezirk-heide-und-klosterwasser-m-w-d-at-bautzen-der-landkreis-4506692597": 1,
+    "https://www.linkedin.com/jobs/view/expert-bodemsanering-at-sedgwick-4494548713": 1,
+    "https://www.linkedin.com/jobs/view/geotechnical-engineer-at-klohn-crippen-berger-4506696325": 1,
+    "https://www.linkedin.com/jobs/view/geotechnical-engineer-at-klohn-crippen-berger-4506689659": 1,
+    "https://www.linkedin.com/jobs/view/environmental-project-engineer-%e2%80%93-remediation-design-at-woodard-curran-4457521733": 1,
+    "https://www.linkedin.com/jobs/view/emie-calg-veg-wetland-ecologist-at-klohn-crippen-berger-4506686810": 1,
+    "https://www.linkedin.com/jobs/view/senior-geochemist-at-klohn-crippen-berger-4506696326": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-pre-sales-and-implementation-at-fluent-trade-technologies-4476337176": 1,
+    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-gtm-solutions-at-legora-4417256070": 1,
+    "https://www.linkedin.com/jobs/view/corporate-sales-development-representative-at-classpass-4498998574": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-consultant-senior-associate-adv-at-pwc-italy-4438269632": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-associate-energy-storage-europe-m-f-d-at-canadian-solar-inc-4499176232": 1,
+    "https://www.linkedin.com/jobs/view/crm-specialist-at-air-apps-4478905833": 1,
+    "https://www.linkedin.com/jobs/view/chief-of-staff-at-apollo-4504778624": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8802,7 +8802,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 64,
+    "cyclesToday": 65,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
