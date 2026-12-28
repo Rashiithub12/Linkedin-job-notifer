@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506395736": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-representative-%e2%80%94-outbound-calling-at-langford-staffing-4489557313": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506601423": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-representative-%e2%80%94-outbound-calling-at-langford-staffing-4489839113": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-ii-identity-and-access-management-at-brex-4474530572": 1,
-    "https://www.linkedin.com/jobs/view/lead-customer-service-representative-at-holiday-stationstores-4504266559": 1,
-    "https://www.linkedin.com/jobs/view/graduate-hydrologist-at-slr-consulting-4497563856": 1,
-    "https://www.linkedin.com/jobs/view/laborers-for-concrete-construction-albuquerque-nm-at-concrete-frame-associates-llc-4481609138": 1,
-    "https://www.linkedin.com/jobs/view/territory-manager-oh-mansfield-at-charlie-health-4498593484": 1,
     "https://www.linkedin.com/jobs/view/program-manager-digital-and-scaled-outcomes-customer-success-at-notion-4497710739": 1,
     "https://www.linkedin.com/jobs/view/media-manager-at-beiersdorf-4473114058": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506395745": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/asst-manager-outreach-4505562690": 1,
     "https://www.linkedin.com/jobs/view/lead-game-developer-unity-c%23-at-skylink-studio-4506677978": 1,
     "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504788643": 1,
-    "https://www.linkedin.com/jobs/view/ielts-pte-instructor-at-sathijob-com-your-sathi-for-jobs-4505567331": 1
+    "https://www.linkedin.com/jobs/view/ielts-pte-instructor-at-sathijob-com-your-sathi-for-jobs-4505567331": 1,
+    "https://www.linkedin.com/jobs/view/agronom-in%c5%beenjer-poljoprivrede-at-adecco-4504785783": 1,
+    "https://www.linkedin.com/jobs/view/materials-engineer-at-rivan-industries-4506677970": 1,
+    "https://www.linkedin.com/jobs/view/ai-field-engineer-strategic-partnerships-at-fireworks-ai-4456404944": 1,
+    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4506802009": 1,
+    "https://www.linkedin.com/jobs/view/commercial-operations-specialist-at-sonic-equipment-bv-4506694450": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-marketing-sdr-at-fireworks-ai-4456403938": 1,
+    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504798063": 1,
+    "https://www.linkedin.com/jobs/view/account-manager-%e2%80%94-client-retention-sales-at-movesmart-rentals-4490756874": 1,
+    "https://www.linkedin.com/jobs/view/finance-lead-at-speedioo-4504781897": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8802,7 +8802,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 66,
+    "cyclesToday": 67,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
