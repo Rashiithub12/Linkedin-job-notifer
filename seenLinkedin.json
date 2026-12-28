@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/mid-level-forward-deployed-engineer-at-sharkninja-4490323309": 1,
-    "https://www.linkedin.com/jobs/view/product-data-specialist-at-plyform-studio-4505255556": 1,
     "https://www.linkedin.com/jobs/view/trade-marketing-specialist-at-%e5%a8%81%e8%83%bd-%e4%b8%ad%e5%9b%bd-%e4%be%9b%e7%83%ad%e5%88%b6%e5%86%b7%e7%8e%af%e5%a2%83%e6%8a%80%e6%9c%af%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504274776": 1,
     "https://www.linkedin.com/jobs/view/regional-mkt-specialist-%e5%8c%ba%e5%9f%9f%e5%b8%82%e5%9c%ba%e4%b8%93%e5%91%98-at-%e7%a7%91%e5%8b%92-%e4%b8%ad%e5%9b%bd-%e6%8a%95%e8%b5%84%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504274703": 1,
     "https://www.linkedin.com/jobs/view/specialist-lead-channel-sales-servicenow-c-mat-at-deloitte-4482843188": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/alba%c3%b1iler%c3%ada-comercial-%e2%80%93-alba%c3%b1iles-ayudantes-y-operadores-at-watertown-enterprises-4504385697": 1,
     "https://www.linkedin.com/jobs/view/striping-crew-laborer-at-platinum-paving-and-concrete-llc-4473151920": 1,
     "https://www.linkedin.com/jobs/view/bts-carpenter-at-university-of-missouri-columbia-4443631467": 1,
-    "https://www.linkedin.com/jobs/view/%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e9%83%a8%e3%80%80crm%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e6%8b%85%e5%bd%93%ef%bc%88salesforce-marketing-cloud%e9%81%8b%e7%94%a8%e3%83%bb%e6%b4%bb%e7%94%a8%ef%bc%89-at-%e8%89%af%e5%93%81%e8%a8%88%e7%94%bb-muji-4446601808": 1
+    "https://www.linkedin.com/jobs/view/%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e9%83%a8%e3%80%80crm%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e6%8b%85%e5%bd%93%ef%bc%88salesforce-marketing-cloud%e9%81%8b%e7%94%a8%e3%83%bb%e6%b4%bb%e7%94%a8%ef%bc%89-at-%e8%89%af%e5%93%81%e8%a8%88%e7%94%bb-muji-4446601808": 1,
+    "https://www.linkedin.com/jobs/view/technisch-operator-cleanroom-at-umicore-4482557964": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-2x-4460487624": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8795,7 +8795,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 15,
+    "cyclesToday": 16,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
