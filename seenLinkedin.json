@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-milj%c3%b6konsult-f%c3%b6rorenade-omr%c3%a5den-at-norconsult-4505514288": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-bulqai-4504729233": 1,
-    "https://www.linkedin.com/jobs/view/milj%c3%b6konsult-inom-f%c3%b6rorenade-omr%c3%a5den-at-norconsult-sverige-4505509487": 1,
     "https://www.linkedin.com/jobs/view/dagvatten-och-skyfallsutredare-at-norconsult-sverige-4505510425": 1,
     "https://www.linkedin.com/jobs/view/milj%c3%b6konsult-f%c3%b6rorenade-omr%c3%a5den-at-norconsult-4505502780": 1,
     "https://www.linkedin.com/jobs/view/search-engine-optimization-specialist-at-himalayan-scenery-treks-expedition-pvt-ltd-4505299926": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/ingeniero-preventa-hvac-data-centers-at-magnet-m%c3%a9xico-4506856145": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-hb-wealth-4497198247": 1,
     "https://www.linkedin.com/jobs/view/multicultural-social-media-ads-specialist-at-hireends-llc-4505801838": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-full-time-at-clube-finan%c3%a7as-4506837988": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-full-time-at-clube-finan%c3%a7as-4506837988": 1,
+    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-gooa-global-office-of-architecture-4506847572": 1,
+    "https://www.linkedin.com/jobs/view/senior-salesforce-administrator-gtm-at-qumulo-4486542735": 1,
+    "https://www.linkedin.com/jobs/view/senior-salesforce-administrator-at-qumulo-4492187686": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8816,7 +8816,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 120,
+    "cyclesToday": 121,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
