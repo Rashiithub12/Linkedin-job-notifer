@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-flowgen-labs-4506605031": 1,
-    "https://www.linkedin.com/jobs/view/manager-smb-sales-at-istyle-slovakia-4496132675": 1,
-    "https://www.linkedin.com/jobs/view/director-of-supplier-quality-at-apex-4482037178": 1,
-    "https://www.linkedin.com/jobs/view/senior-analyst-communications-at-paypal-4498572355": 1,
-    "https://www.linkedin.com/jobs/view/accounts-receivable-accountant-junior-to-senior-level-f-m-at-air-liquide-4498523438": 1,
-    "https://www.linkedin.com/jobs/view/business-operations-analyst-at-applovin-4482194874": 1,
-    "https://www.linkedin.com/jobs/view/member-of-technical-staff-infrastructure-remote-at-crewlia-4504973329": 1,
-    "https://www.linkedin.com/jobs/view/%e8%a1%8c%e6%94%bf%e4%b8%93%e5%91%98-at-%e5%85%8b%e5%8a%b3%e7%9f%b3%e7%a7%91%e6%8a%80%ef%bc%88%e5%8c%97%e4%ba%ac%ef%bc%89%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504285420": 1,
-    "https://www.linkedin.com/jobs/view/partner-deployed-engineer-apac-at-cognition-4363171579": 1,
-    "https://www.linkedin.com/jobs/view/senior-customer-engineer-denver-las-vegas-utah-at-cloudflare-4496140565": 1,
-    "https://www.linkedin.com/jobs/view/senior-customer-engineer-denver-las-vegas-utah-at-cloudflare-4496138644": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-at-reducto-4464681293": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-sps-commerce-4489282990": 1,
     "https://www.linkedin.com/jobs/view/vp-revenue-operations-at-verndale-4497514580": 1,
     "https://www.linkedin.com/jobs/view/director-of-commercialization-sales-enablement-it-at-marco-technologies-4488652686": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-le-planteur-restaurants-lounge-4505561316": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-talent-corner-hr-services-pvt-ltd-4504776588": 1,
     "https://www.linkedin.com/jobs/view/ads-specialist-amazon-flipkart-quick-commerce-at-colors-queen-4505548929": 1,
-    "https://www.linkedin.com/jobs/view/logistic-supervisor-for-container-and-bulk-at-asiapalm-4505546858": 1
+    "https://www.linkedin.com/jobs/view/logistic-supervisor-for-container-and-bulk-at-asiapalm-4505546858": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-at-klaiya-4505560311": 1,
+    "https://www.linkedin.com/jobs/view/cloud-pre-sales-engineer-at-kartaca-4506687433": 1,
+    "https://www.linkedin.com/jobs/view/gtm-customer-growth-specialist-ai-platforms-at-base-careers-4505566148": 1,
+    "https://www.linkedin.com/jobs/view/b2b-email-marketing-manager-at-asc-global-4506690367": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-primebridge-group-4505566153": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-zinble-media-4505544959": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-strike-holdings-4505559478": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-purelogics-4504774552": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-m-w-d-b2b-akquise-steile-karriere-at-hirelight-eb-consulting-4504774640": 1,
+    "https://www.linkedin.com/jobs/view/audience-generation-generation-executives-at-kestone-4505546907": 1,
+    "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-aupod-4504774658": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-especialista-de-sistemas-linux-oracle-tomcat-100%25-remoto-%e2%82%ac30k-%e2%82%ac35k-at-joppy-4505561429": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8798,7 +8798,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 48,
+    "cyclesToday": 49,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
