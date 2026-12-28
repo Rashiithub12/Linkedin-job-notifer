@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-livo-yaz%c4%b1l%c4%b1m-4504718108": 1,
-    "https://www.linkedin.com/jobs/view/perfil-t%c3%a9cnico-de-mkt-gtm-specialist-%e2%80%93-junior-developer-relations-at-oracle-4488991773": 1,
-    "https://www.linkedin.com/jobs/view/data-ops-senior-h-f-nearshore-at-devoteam-4464530513": 1,
-    "https://www.linkedin.com/jobs/view/account-development-representative-italian-speaking-at-mongodb-4446585352": 1,
-    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-newcastle-at-blacksmith-agency-4506611348": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-edenvale-at-blacksmith-agency-4506608621": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-avepoint-4472595235": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-benefits-insurance-february-2027-at-cbiz-4481136436": 1,
-    "https://www.linkedin.com/jobs/view/ai-integration-engineer-remote-lima-at-blacksmith-agency-4506621276": 1,
     "https://www.linkedin.com/jobs/view/ai-integration-engineer-remote-barranquilla-at-blacksmith-agency-4506619311": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-3-query-optimization-at-mongodb-4482871466": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-kroonstad-at-blacksmith-agency-4506623022": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/product-commercialization-leader-riston-at-qnity-4506826290": 1,
     "https://www.linkedin.com/jobs/view/bd-hunter-merida-at-didi-4505018611": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-otr-solutions-4505006934": 1,
-    "https://www.linkedin.com/jobs/view/senior-microsoft-dynamics-365-ce-functional-lead-at-search-partner-group-llc-4497225237": 1
+    "https://www.linkedin.com/jobs/view/senior-microsoft-dynamics-365-ce-functional-lead-at-search-partner-group-llc-4497225237": 1,
+    "https://www.linkedin.com/jobs/view/machine-operator-2nd-shift-at-oldcastle-apg-4505018558": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-de-m%c3%a1quinas-pesadas-iii-at-arauco-brasil-4506826260": 1,
+    "https://www.linkedin.com/jobs/view/agricultural-equipment-operator-i-or-agricultural-equipment-operator-ii-at-uw%e2%80%93madison-college-of-agricultural-and-life-sciences-4506824417": 1,
+    "https://www.linkedin.com/jobs/view/ajudante-de-obras-at-jobbol-4506813961": 1,
+    "https://www.linkedin.com/jobs/view/auxiliar-de-constru%c3%a7%c3%a3o-civil-at-jobbol-4506815930": 1,
+    "https://www.linkedin.com/jobs/view/technical-sales-engineer-specialist-at-xylem-4505580953": 1,
+    "https://www.linkedin.com/jobs/view/senior-gtm-enablement-lead-at-tractian-4489277884": 1,
+    "https://www.linkedin.com/jobs/view/linkedin-outreach-associate-onsite-karachi-at-converaix-4505022174": 1,
+    "https://www.linkedin.com/jobs/view/market-and-community-engagement-officer-at-international-rescue-committee-4506836020": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8809,7 +8809,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 101,
+    "cyclesToday": 102,
     "matchedToday": 15,
     "sentToday": 15,
     "lastSummaryDate": ""
