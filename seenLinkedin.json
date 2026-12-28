@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/locker-network-manager-at-instabee-4489812031": 1,
-    "https://www.linkedin.com/jobs/view/service-technician-4505273976": 1,
-    "https://www.linkedin.com/jobs/view/head-of-retention-marketing-at-arb-interactive-4488570834": 1,
-    "https://www.linkedin.com/jobs/view/member-experience-manager-san-francisco-at-industrious-4489286025": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-incident-response-coordination-at-paypal-4498572546": 1,
-    "https://www.linkedin.com/jobs/view/full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505274849": 1,
-    "https://www.linkedin.com/jobs/view/junior-account-executive-at-scrapuncle-4501322469": 1,
-    "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4506395634": 1,
-    "https://www.linkedin.com/jobs/view/stavbyvedouc%c3%ad-at-zakl%c3%a1d%c3%a1n%c3%ad-staveb-a-s-4506387748": 1,
-    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-at-cylake-4465371396": 1,
-    "https://www.linkedin.com/jobs/view/digital-growth-optimization-specialist-at-microsourcing-4489519994": 1,
-    "https://www.linkedin.com/jobs/view/integrated-campaign-program-manager-at-atos-4497707672": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-outset-4426865549": 1,
     "https://www.linkedin.com/jobs/view/t%c3%a9cnico-s%c3%a9nior-de-marketing-e-vendas-at-sdo-mo%c3%a7ambique-4506397481": 1,
     "https://www.linkedin.com/jobs/view/marketing-communications-specialist-senior-data-center-at-qualcomm-4472312239": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/lms-executive-at-skill-college-4504780317": 1,
     "https://www.linkedin.com/jobs/view/assistenz-w-m-d-der-betriebsleitung-at-apleona-italy-4504781586": 1,
     "https://www.linkedin.com/jobs/view/cybersecurity-infrastructure-security-operations-manager-%e2%82%ac64k-%e2%82%ac78k-at-joppy-4505571100": 1,
-    "https://www.linkedin.com/jobs/view/cloud-platform-engineer-sre-ki-plattform-w-m-d-at-apleona-italy-4504790216": 1
+    "https://www.linkedin.com/jobs/view/cloud-platform-engineer-sre-ki-plattform-w-m-d-at-apleona-italy-4504790216": 1,
+    "https://www.linkedin.com/jobs/view/process-operator-at-xylem-4474739410": 1,
+    "https://www.linkedin.com/jobs/view/mitarbeiter-m-w-d-umweltlabore-probenvorbereitung-at-als-4446748160": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-supply-chain-management-optimization-customer-outcome-senior-consultant-at-crowe-4457522984": 1,
+    "https://www.linkedin.com/jobs/view/consultant-at-cad2m-4500674542": 1,
+    "https://www.linkedin.com/jobs/view/principal-consultant-workday-student-at-cognizant-4499224014": 1,
+    "https://www.linkedin.com/jobs/view/principal-consultant-workday-student-at-cognizant-4499220130": 1,
+    "https://www.linkedin.com/jobs/view/technical-sales-engineer-at-egy-pump-4506683620": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-engineer-fpga-asic-at-mathworks-4399549663": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-top-source-executive-search-4506685595": 1,
+    "https://www.linkedin.com/jobs/view/manager-marketing-operations-at-yelp-4475005804": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-specialist-telecalling-at-tribiz-india-4505552984": 1,
+    "https://www.linkedin.com/jobs/view/client-acquisition-specialist-at-simulated-logic-4504789205": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8802,7 +8802,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 56,
+    "cyclesToday": 57,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
