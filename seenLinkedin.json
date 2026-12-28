@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-infoblox-4473193192": 1,
     "https://www.linkedin.com/jobs/view/finance-accounting-manager-at-slimcase-4505509682": 1,
     "https://www.linkedin.com/jobs/view/servo-motor-control-team-leader-at-sqlink-group-4504726491": 1,
     "https://www.linkedin.com/jobs/view/b2b-sales-engineer-outdoor-at-ibc-thermo-king-4504723808": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/%e8%b2%a1%e6%9c%83%e4%b8%bb%e7%ae%a1%ef%bc%88%e8%b6%8a%e5%8d%97%ef%bc%89-at-bizlink-group-4408908122": 1,
     "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505594857": 1,
     "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505593967": 1,
-    "https://www.linkedin.com/jobs/view/onsite-lead-at-balance-staffing-company-4505810072": 1
+    "https://www.linkedin.com/jobs/view/onsite-lead-at-balance-staffing-company-4505810072": 1,
+    "https://www.linkedin.com/jobs/view/revenue-systems-and-integrations-engineer-at-reachdesk-4505815277": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8817,7 +8817,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 127,
+    "cyclesToday": 128,
     "matchedToday": 23,
     "sentToday": 23,
     "lastSummaryDate": ""
