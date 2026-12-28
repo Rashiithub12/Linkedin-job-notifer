@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/finance-accounting-manager-at-slimcase-4505509682": 1,
-    "https://www.linkedin.com/jobs/view/servo-motor-control-team-leader-at-sqlink-group-4504726491": 1,
     "https://www.linkedin.com/jobs/view/b2b-sales-engineer-outdoor-at-ibc-thermo-king-4504723808": 1,
     "https://www.linkedin.com/jobs/view/director-marketing-operations-and-performance-hybrid-reston-va-at-ellucian-4483188891": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4506634118": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505594857": 1,
     "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505593967": 1,
     "https://www.linkedin.com/jobs/view/onsite-lead-at-balance-staffing-company-4505810072": 1,
-    "https://www.linkedin.com/jobs/view/revenue-systems-and-integrations-engineer-at-reachdesk-4505815277": 1
+    "https://www.linkedin.com/jobs/view/revenue-systems-and-integrations-engineer-at-reachdesk-4505815277": 1,
+    "https://www.linkedin.com/jobs/view/exhibits-communications-coordinator-4506865191": 1,
+    "https://www.linkedin.com/jobs/view/senior-b2b-cold-caller-%e2%80%93-outbound-appointment-setter-200%e2%80%93250-dials-day-at-brokerpartnerz-4505815273": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8817,7 +8817,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 128,
+    "cyclesToday": 129,
     "matchedToday": 23,
     "sentToday": 23,
     "lastSummaryDate": ""
