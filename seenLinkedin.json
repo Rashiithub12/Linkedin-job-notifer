@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/carpenter-helper-at-baker-construction-4483164733": 1,
-    "https://www.linkedin.com/jobs/view/maler-trockenbauer-allrounder-m-w-d-4505526055": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-saas-product-specialist-at-rubrik-4491023255": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-compute-at-telnyx-4482199333": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-legora-4478686393": 1,
     "https://www.linkedin.com/jobs/view/director-seller-experience-productivity-at-paypal-4465870269": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/outreach-coordinator-at-venture-forthe-inc-4506863727": 1,
     "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505042299": 1,
     "https://www.linkedin.com/jobs/view/outreach-coordinator-at-indian-rivers-behavioral-health-4505817571": 1,
-    "https://www.linkedin.com/jobs/view/director-accounting-at-american-electric-power-4505043380": 1
+    "https://www.linkedin.com/jobs/view/director-accounting-at-american-electric-power-4505043380": 1,
+    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4506804412": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-representative-at-propstar-technologies-4505050094": 1,
+    "https://www.linkedin.com/jobs/view/international-lead-generation-executive-at-propstar-technologies-4505048124": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 142,
+    "cyclesToday": 143,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
