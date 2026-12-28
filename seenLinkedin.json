@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketplace-ads-manager-at-zigsaw-4505513224": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-upington-at-blacksmith-agency-4506614409": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-legion-technologies-4488954973": 1,
-    "https://www.linkedin.com/jobs/view/building-envelope-consultant-at-walker-consultants-4500900498": 1,
-    "https://www.linkedin.com/jobs/view/principal-senior-engineer-data-analytics-management-technical-operations-management-at-aumovio-4506637085": 1,
-    "https://www.linkedin.com/jobs/view/%d9%81%d9%86%d9%8a-%d9%85%d8%b9%d9%85%d9%84%d9%8a-4504293980": 1,
-    "https://www.linkedin.com/jobs/view/construction-site-engineer-at-balaji-wall-texture-lime-plaster-solutions-balaji-stonecrete-pebblecrete-for-outdoor-4504716787": 1,
-    "https://www.linkedin.com/jobs/view/growth-advisor-at-sent-4506620952": 1,
-    "https://www.linkedin.com/jobs/view/network-marketing-specialist-4504718690": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-knysna-at-blacksmith-agency-4506618391": 1,
     "https://www.linkedin.com/jobs/view/assistente-de-entrada-de-dados-remoto-at-pixowl-4505506604": 1,
     "https://www.linkedin.com/jobs/view/director-senior-director-strategic-sales-operations-nam-at-palo-alto-networks-4488928197": 1,
     "https://www.linkedin.com/jobs/view/geotekniker-at-norconsult-sverige-4505506712": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-%e2%80%94-funnel-lifecycle-at-justworks-4506836894": 1,
     "https://www.linkedin.com/jobs/view/campaign-operation-specialist-at-tiktok-usds-joint-venture-4506843667": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-flex-h-f-at-hello-watt-4505818055": 1,
-    "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4490671051": 1
+    "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4490671051": 1,
+    "https://www.linkedin.com/jobs/view/supervisor-a-de-calidad-rmx-at-holcim-colombia-4506854094": 1,
+    "https://www.linkedin.com/jobs/view/auxiliar-de-laborat%c3%b3rio-%e2%80%93-campo-at-keller-ambiental-4505026621": 1,
+    "https://www.linkedin.com/jobs/view/senior-revenue-ops-at-mydigitalwork-4506849374": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-growth-marketing-pleno-at-condoconta-4505803692": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-technology-operations-manager-at-quanex-4506857028": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-and-project-coordinator-at-robert-half-4505800847": 1,
+    "https://www.linkedin.com/jobs/view/senior-campaign-management-at-bread-financial-4506858008": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-messaging-middleware-infrastructure-at-bytedance-4505809321": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-2-at-oracle-4505020726": 1,
+    "https://www.linkedin.com/jobs/view/auxiliar-operator-guiding-shop-hiring-immediately-at-swipejobs-4506847397": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8816,7 +8816,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 117,
+    "cyclesToday": 118,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
