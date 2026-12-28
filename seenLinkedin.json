@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lead-qualification-senior-analyst-sales-development-representative-at-accenture-services-pvt-ltd-4505516546": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-adyen-4437319928": 1,
-    "https://www.linkedin.com/jobs/view/cloudops-engineer-ii-at-chegg-india-4494796832": 1,
-    "https://www.linkedin.com/jobs/view/cloudops-engineer-ii-at-chegg-india-4494910167": 1,
-    "https://www.linkedin.com/jobs/view/strategy-and-operations-revenue-at-agentio-4476528020": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-priority-software-4499592604": 1,
-    "https://www.linkedin.com/jobs/view/lifecycle-growth-manager-at-classpass-4490750605": 1,
-    "https://www.linkedin.com/jobs/view/client-acquisition-specialist-inbound-outbound-at-chapter-renovation-4505518385": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-toronto-at-salesforce-4481756560": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-shorewood-behavioral-health-4497754962": 1,
     "https://www.linkedin.com/jobs/view/test-engineer-%e5%98%89%e5%85%b4-at-skillzone-4504721455": 1,
     "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4504730490": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/jefe-a-de-campa%c3%b1as-at-metlife-chile-4505427092": 1,
     "https://www.linkedin.com/jobs/view/outreach-representative-adolescent-mental-health-at-havenrise-academy-4506874107": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505476273": 1,
-    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505825191": 1
+    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505825191": 1,
+    "https://www.linkedin.com/jobs/view/consultor-a-%c3%a1gua-e-efluentes-at-arauco-brasil-4506867106": 1,
+    "https://www.linkedin.com/jobs/view/research-technician-ii-biologics-program-antibody-discovery-at-cleveland-clinic-4505829155": 1,
+    "https://www.linkedin.com/jobs/view/research-technician-ii-biologics-program-protein-design-at-cleveland-clinic-4505828180": 1,
+    "https://www.linkedin.com/jobs/view/plant-health-care-specialist-at-savatree-4506847908": 1,
+    "https://www.linkedin.com/jobs/view/lead-sales-systems-engineer-at-veeam-software-4505813623": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-at-slide-4506858835": 1,
+    "https://www.linkedin.com/jobs/view/revops-solutions-architect-at-go-nimbly-4506873105": 1,
+    "https://www.linkedin.com/jobs/view/revops-solutions-architect-at-go-nimbly-4506859812": 1,
+    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4506864576": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 139,
+    "cyclesToday": 140,
     "matchedToday": 25,
     "sentToday": 25,
     "lastSummaryDate": ""
