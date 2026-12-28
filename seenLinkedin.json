@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-infobip-4429323117": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-marketer-at-webflow-4490580103": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-at-ascension-4472385527": 1,
-    "https://www.linkedin.com/jobs/view/manager-loyalty-marketing-apec-at-marriott-international-4491070362": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-mclean-company-4455423728": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-tewkesbury-hf1385846-at-apprentify-4505500186": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-german-speaking-at-abnormal-ai-4498806070": 1,
     "https://www.linkedin.com/jobs/view/expression-of-interest-sales-development-representative-toronto-at-darktrace-4414691077": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-harness-4463053118": 1,
     "https://www.linkedin.com/jobs/view/graduate-product-manager-picnic-app-at-picnic-technologies-4331347194": 1,
     "https://www.linkedin.com/jobs/view/account-executive-at-mytab-powered-by-tapitab-4505533745": 1,
-    "https://www.linkedin.com/jobs/view/human-resources-lead-at-speedioo-4505009134": 1
+    "https://www.linkedin.com/jobs/view/human-resources-lead-at-speedioo-4505009134": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-industriekaufmann-m-w-d-at-dyckerhoff-4496449541": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-mypursu-4505000545": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-real-time-applications-center-rtac-4505584295": 1,
+    "https://www.linkedin.com/jobs/view/process-innovation-professional-marketing-operations-at-ibm-4504796381": 1,
+    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-phalaborwa-at-blacksmith-agency-4506648779": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8804,7 +8804,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 80,
+    "cyclesToday": 81,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
