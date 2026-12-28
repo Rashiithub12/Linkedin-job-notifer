@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/partner-deployed-engineer-apac-at-cognition-4498256575": 1,
-    "https://www.linkedin.com/jobs/view/sales-applications-engineer-at-altera-4428696238": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-pre-sales-at-anrok-4464901929": 1,
-    "https://www.linkedin.com/jobs/view/product-sales-specialist-at-yugabyte-4445185195": 1,
-    "https://www.linkedin.com/jobs/view/senior-analyst-marketing-operations-at-qualtrics-4498579106": 1,
-    "https://www.linkedin.com/jobs/view/gtm-strategy-and-operations-analyst-at-confido-4474107313": 1,
-    "https://www.linkedin.com/jobs/view/partner-operations-manager-at-twelvelabs-4489867084": 1,
-    "https://www.linkedin.com/jobs/view/partner-operations-manager-at-twelvelabs-4489850830": 1,
     "https://www.linkedin.com/jobs/view/staff-revenue-operations-manager-sales-ops-at-evenup-4472881586": 1,
     "https://www.linkedin.com/jobs/view/strategy-operations-customer-marketing-at-cognition-4493073013": 1,
     "https://www.linkedin.com/jobs/view/growth-analytics-manager-at-ro-4497580799": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/chef-de-projet-crm-h-f-at-omnes-education-4504781763": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-enterprise-north-america-at-joveo-4504791433": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-representant-e-en-developpement-des-ventes-at-nuvei-4408906158": 1,
-    "https://www.linkedin.com/jobs/view/sdr-junior-at-prodity-4504768930": 1
+    "https://www.linkedin.com/jobs/view/sdr-junior-at-prodity-4504768930": 1,
+    "https://www.linkedin.com/jobs/view/field-product-application-engineer-at-gates-corporation-4496418828": 1,
+    "https://www.linkedin.com/jobs/view/%e3%80%90%e3%83%aa%e3%83%a2%e3%83%bc%e3%83%88%e5%8f%af%e3%80%91product-specialist-at-persol-career-brs-bilingual-recruitment-solutions-4504408510": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-executive-at-realatte-4504786638": 1,
+    "https://www.linkedin.com/jobs/view/marketing-communications-executive-at-hilton-4465643723": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-mecpower-solutions-limited-4504788459": 1,
+    "https://www.linkedin.com/jobs/view/quality-director-at-michael-page-4504775953": 1,
+    "https://www.linkedin.com/jobs/view/data-analyst-at-air-apps-4481671535": 1,
+    "https://www.linkedin.com/jobs/view/data-engineer-at-air-apps-4501600601": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8802,7 +8802,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 61,
+    "cyclesToday": 62,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
