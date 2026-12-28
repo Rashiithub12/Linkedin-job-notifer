@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/inside-sales-account-executive-remote-durban-at-blacksmith-agency-4506607516": 1,
-    "https://www.linkedin.com/jobs/view/lead-support-engineer-l3-at-logile-inc-4497541604": 1,
-    "https://www.linkedin.com/jobs/view/slam%e7%ae%97%e6%b3%95%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e6%b7%b1%e5%9c%b3%e5%90%89%e9%98%b3%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504279441": 1,
-    "https://www.linkedin.com/jobs/view/specialist-za-performance-marketing-m-%c5%be-at-point-out-4506613611": 1,
-    "https://www.linkedin.com/jobs/view/schalungsbauer-einschaler-m-w-d-at-steuler-linings-4506392554": 1,
-    "https://www.linkedin.com/jobs/view/account-payable-analyst-at-xylem-4456191421": 1,
     "https://www.linkedin.com/jobs/view/junior-web-developer-at-curelex-healthtech-4504707650": 1,
     "https://www.linkedin.com/jobs/view/senior-backend-engineer-cloud-platform-at-clickup-4481630403": 1,
     "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-tecr%c3%bcbeli-adaylar-at-ege-nisan-sigorta-4504721113": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-conversion-4446423855": 1,
     "https://www.linkedin.com/jobs/view/social-media-and-sales-coordinator-at-virtustant-4505028217": 1,
     "https://www.linkedin.com/jobs/view/housecalls-community-liaison-miami-fl-at-ennoble-care-4505017706": 1,
-    "https://www.linkedin.com/jobs/view/senior-care-community-outreach-liaison-at-trinity-health-4506833244": 1
+    "https://www.linkedin.com/jobs/view/senior-care-community-outreach-liaison-at-trinity-health-4506833244": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-gtm-engineer-at-veho-4505017798": 1,
+    "https://www.linkedin.com/jobs/view/principal-kubernetes-field-engineer-at-broadcom-4498453628": 1,
+    "https://www.linkedin.com/jobs/view/partner-acceleration-manager-at-revalize-4505025377": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-ops-analytics-manager-bellevue-wa-at-logicgate-4501625051": 1,
+    "https://www.linkedin.com/jobs/view/martech-operations-manager-at-turo-4506836339": 1,
+    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4505032005": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8805,13 +8805,14 @@
     "gtm engineer|||silverfin": "2026-12-28T14:43:45.541Z",
     "gtm strategy & operations manager, post-sales|||n8n": "2026-12-28T15:53:12.021Z",
     "growth marketing manager|||deba jyoti group": "2026-12-28T15:53:13.647Z",
-    "go-to-market specialist|||happydemics": "2026-12-28T16:03:56.746Z"
+    "go-to-market specialist|||happydemics": "2026-12-28T16:03:56.746Z",
+    "enterprise gtm engineer|||veho": "2026-12-28T17:34:03.830Z"
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 106,
-    "matchedToday": 15,
-    "sentToday": 15,
+    "cyclesToday": 107,
+    "matchedToday": 16,
+    "sentToday": 16,
     "lastSummaryDate": ""
   }
 }
