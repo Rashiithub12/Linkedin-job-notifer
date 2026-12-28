@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/accountant-at-zigsaw-4505293055": 1,
-    "https://www.linkedin.com/jobs/view/laminator-day-shift-at-latham-the-pool-company-4498259975": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-engineer-standard-analog-at-monolithic-power-systems-4490593024": 1,
-    "https://www.linkedin.com/jobs/view/product-deployment-specialist-at-tennant-company-4498583091": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-icertis-4482820295": 1,
-    "https://www.linkedin.com/jobs/view/marketing-business-developer-at-italdesign-4498557424": 1,
-    "https://www.linkedin.com/jobs/view/marketing-planning-specialist-rakuten-mobile-shop-sales-planning-section-business-operations-department-area-business-supervisory-department-gsd-at-rakuten-4474579223": 1,
     "https://www.linkedin.com/jobs/view/specialist-lead-channel-sales-servicenow-c-mat-at-deloitte-4482843192": 1,
     "https://www.linkedin.com/jobs/view/specialist-lead-channel-sales-servicenow-c-mat-at-deloitte-4482845170": 1,
     "https://www.linkedin.com/jobs/view/director-go-to-market-qualcomm-insight-platform-qip-at-qualcomm-4505242972": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-xtreamdigital-4505554526": 1,
     "https://www.linkedin.com/jobs/view/associate-marketing-crm-campaigns-at-carousell-group-4504764290": 1,
     "https://www.linkedin.com/jobs/view/social-media-performance-marketing-executive-immediate-etl-at-easetolearn-4505546476": 1,
-    "https://www.linkedin.com/jobs/view/us-tax-associate-at-runmap-infotech-private-ltd-4506676714": 1
+    "https://www.linkedin.com/jobs/view/us-tax-associate-at-runmap-infotech-private-ltd-4506676714": 1,
+    "https://www.linkedin.com/jobs/view/geoscience-trainee-at-commonwealth-of-pennsylvania-4506689240": 1,
+    "https://www.linkedin.com/jobs/view/influencer-marketing-executive-at-paperplanes-llp-4505558316": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-madipakkam-at-sanvi-engineering-and-business-consulting-solutions-4505540861": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-fmg-4506690171": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-madipakkam-immediate-joiners-at-sanvi-engineering-and-business-consulting-solutions-4505559125": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-apex-mind-collective-pvt-ltd-4504757875": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-insutech-4506681439": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8797,7 +8797,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 39,
+    "cyclesToday": 40,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
