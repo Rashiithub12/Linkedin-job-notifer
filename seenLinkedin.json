@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/staff-software-engineer-retail-integrations-at-on-4476321826": 1,
-    "https://www.linkedin.com/jobs/view/account-based-bdr-manager-at-vigience-4505266478": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-rep-03312-25-victory-blvd-at-domino-s-4504276456": 1,
     "https://www.linkedin.com/jobs/view/car-wash-customer-service-associate-at-tsp-talent-4505276146": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-tsp-talent-4505274207": 1,
     "https://www.linkedin.com/jobs/view/technical-architect-revenue-systems-salesforce-dynamics-365-at-open-systems-4498218385": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/finance-manager-%e2%80%93-luxembourg-at-rmt-labs-4505534484": 1,
     "https://www.linkedin.com/jobs/view/chief-operating-officer-till-scama-at-skill-4505524864": 1,
     "https://www.linkedin.com/jobs/view/vd-till-fodina-language-technology-at-skill-4505523978": 1,
-    "https://www.linkedin.com/jobs/view/%e7%a7%91%e5%88%9b%e8%9e%8d%e8%b5%84%e7%a7%9f%e8%b5%81%e9%a3%8e%e6%8e%a7%e4%b8%93%e5%91%98-at-%e4%b8%8a%e6%b5%b7%e5%8a%9b%e5%90%88%e8%9e%8d%e8%b5%84%e7%a7%9f%e8%b5%81%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504708883": 1
+    "https://www.linkedin.com/jobs/view/%e7%a7%91%e5%88%9b%e8%9e%8d%e8%b5%84%e7%a7%9f%e8%b5%81%e9%a3%8e%e6%8e%a7%e4%b8%93%e5%91%98-at-%e4%b8%8a%e6%b5%b7%e5%8a%9b%e5%90%88%e8%9e%8d%e8%b5%84%e7%a7%9f%e8%b5%81%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504708883": 1,
+    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479728084": 1,
+    "https://www.linkedin.com/jobs/view/senior-forward-deployed-engineer-at-mimecast-4506660773": 1,
+    "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-reactivations-all-genders-at-hellofresh-4506668546": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8795,7 +8795,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 3,
+    "cyclesToday": 4,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
