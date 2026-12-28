@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/logistics-specialist-at-splash-egypt-4506638356": 1,
-    "https://www.linkedin.com/jobs/view/program-manager-at-kommon-school-kommonify-ventures-private-limited-4504728482": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-zoomlion-4506640376": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-lightspeed-commerce-4473100210": 1,
     "https://www.linkedin.com/jobs/view/platform-engineer-digital-measurement-at-milwaukee-tool-4482823742": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/finish-application-process-specialist-at-comlux-america-4506860280": 1,
     "https://www.linkedin.com/jobs/view/cs-qa-lead-at-marvelsoft-4505031621": 1,
     "https://www.linkedin.com/jobs/view/high-ticket-sales-closer-tv-media-remote-at-inside-success-tv-network-4505022557": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-control-monitoreo-at-pollo-campero-4506864313": 1
+    "https://www.linkedin.com/jobs/view/analista-de-control-monitoreo-at-pollo-campero-4506864313": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-us-b2b-campaign-at-bpo-impact-4505035572": 1,
+    "https://www.linkedin.com/jobs/view/gtm-specialist-latam-remote-at-growthassistant-4506861443": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8813,13 +8813,14 @@
     "gtm engineer|||datarails": "2026-12-28T18:53:30.158Z",
     "especialista growth operations | growth|||jeitto": "2026-12-28T19:04:02.375Z",
     "engineer - gtm tech|||mongodb": "2026-12-28T19:04:04.161Z",
-    "gtm strategy & operations manager, emea|||mydigitalwork": "2026-12-28T20:13:43.379Z"
+    "gtm strategy & operations manager, emea|||mydigitalwork": "2026-12-28T20:13:43.379Z",
+    "gtm specialist (latam, remote)|||growthassistant": "2026-12-28T22:03:16.467Z"
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 134,
-    "matchedToday": 23,
-    "sentToday": 23,
+    "cyclesToday": 135,
+    "matchedToday": 24,
+    "sentToday": 24,
     "lastSummaryDate": ""
   }
 }
