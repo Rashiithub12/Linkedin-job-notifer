@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-performance-management-spm-transformation-senior-consultant-at-deloitte-4491050646": 1,
-    "https://www.linkedin.com/jobs/view/crm-abm-database-segmentation-strategist-analyst-at-randstad-4494818977": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-groundiq-at-fugro-4441307378": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-us-at-scaleops-4489292358": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-ripple-4489069325": 1,
-    "https://www.linkedin.com/jobs/view/partner-marketer-at-cognition-4487815352": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-flowgen-labs-4506605031": 1,
     "https://www.linkedin.com/jobs/view/manager-smb-sales-at-istyle-slovakia-4496132675": 1,
     "https://www.linkedin.com/jobs/view/director-of-supplier-quality-at-apex-4482037178": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/marketing-executive-at-t%e1%ba%adp-%c4%91o%c3%a0n-th%e1%bb%83-thao-kingsport-4505562231": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-terveys-technology-solutions-pvt-ltd-4505558461": 1,
     "https://www.linkedin.com/jobs/view/social-media-performance-marketing-executive-immediate-joining-etl-at-easetolearn-4505560337": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-asktalos-4504775499": 1
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-asktalos-4504775499": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-performance-executive-at-chemtech-group-4504783289": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-seo-web-smm-at-professional-institute-of-business-studies-pibs-4505560162": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-le-planteur-restaurants-lounge-4505561316": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-talent-corner-hr-services-pvt-ltd-4504776588": 1,
+    "https://www.linkedin.com/jobs/view/ads-specialist-amazon-flipkart-quick-commerce-at-colors-queen-4505548929": 1,
+    "https://www.linkedin.com/jobs/view/logistic-supervisor-for-container-and-bulk-at-asiapalm-4505546858": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8798,7 +8798,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 47,
+    "cyclesToday": 48,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
