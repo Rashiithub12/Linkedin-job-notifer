@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/platform-engineer-digital-measurement-at-milwaukee-tool-4482823742": 1,
-    "https://www.linkedin.com/jobs/view/sr-marketing-systems-integration-engineer-at-tailored-brands-inc-4429739320": 1,
-    "https://www.linkedin.com/jobs/view/junior-marketing-executive-at-beyond-insurance-brokerage-s-a-e-4506144666": 1,
-    "https://www.linkedin.com/jobs/view/paid-search-manager-at-omnicom-media-4481381574": 1,
-    "https://www.linkedin.com/jobs/view/director-seller-experience-productivity-at-paypal-4465867972": 1,
-    "https://www.linkedin.com/jobs/view/tendering-estimation-%e2%80%93-open-roles-at-curve-4506164990": 1,
     "https://www.linkedin.com/jobs/view/senior-campaign-manager-programmatic-at-omnicom-media-4481972366": 1,
     "https://www.linkedin.com/jobs/view/%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e3%83%87%e3%82%a3%e3%83%93%e3%82%b8%e3%83%a7%e3%83%b3-%e3%83%96%e3%83%a9%e3%83%b3%e3%83%89%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e6%88%a6%e7%95%a5%e9%83%a8%ef%bc%9a%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e3%82%aa%e3%83%9a%e3%83%ac%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e6%8b%85%e5%bd%93-at-rakuten-4472850717": 1,
     "https://www.linkedin.com/jobs/view/sales-performance-management-spm-transformation-senior-consultant-at-deloitte-4491059191": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-us-b2b-campaign-at-bpo-impact-4505035572": 1,
     "https://www.linkedin.com/jobs/view/gtm-specialist-latam-remote-at-growthassistant-4506861443": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-permitflow-4506863313": 1,
-    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505807825": 1
+    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505807825": 1,
+    "https://www.linkedin.com/jobs/view/craft-field-worker-at-clark-construction-group-4492710681": 1,
+    "https://www.linkedin.com/jobs/view/concrete-laborer-at-clark-construction-group-4346705814": 1,
+    "https://www.linkedin.com/jobs/view/sdr-69660929899-at-somewhere-4506867154": 1,
+    "https://www.linkedin.com/jobs/view/future-business-development-representative-opportunities-at-timelycare-4506851738": 1,
+    "https://www.linkedin.com/jobs/view/data-analyst-bi-analyst-at-oppo-4505813426": 1,
+    "https://www.linkedin.com/jobs/view/operational-specialist-at-pokioo-4505033657": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8818,7 +8818,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 136,
+    "cyclesToday": 137,
     "matchedToday": 24,
     "sentToday": 24,
     "lastSummaryDate": ""
