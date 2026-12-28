@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-supermicro-4456496469": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4504289864": 1,
     "https://www.linkedin.com/jobs/view/field-channel-marketing-executive-anz-at-bitdefender-4490555728": 1,
     "https://www.linkedin.com/jobs/view/partner-systems-operations-at-lovable-4481610863": 1,
     "https://www.linkedin.com/jobs/view/director-of-revenue-operations-at-athlete-to-athlete-4497706101": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-ciberseguridad-cyberark-pam-full-remote-spain-at-joppy-4505555755": 1,
     "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505557554": 1,
     "https://www.linkedin.com/jobs/view/heating-air-conditioning-design-and-planning-engineer-4504781373": 1,
-    "https://www.linkedin.com/jobs/view/lead-software-engineer-%e2%80%94-product-reliability-engineering-%e2%82%ac50k-%e2%82%ac70k-at-joppy-4505558603": 1
+    "https://www.linkedin.com/jobs/view/lead-software-engineer-%e2%80%94-product-reliability-engineering-%e2%82%ac50k-%e2%82%ac70k-at-joppy-4505558603": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-advocate-upadhye-associates-4504787358": 1,
+    "https://www.linkedin.com/jobs/view/project-delivery-lead-at-crewlogix-technologies-4504785350": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8800,7 +8800,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 51,
+    "cyclesToday": 52,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
