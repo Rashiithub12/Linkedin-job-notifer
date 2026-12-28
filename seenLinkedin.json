@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-business-development-representative-sdr-bdr-m-w-d-at-artrevolver-4506389832": 1,
-    "https://www.linkedin.com/jobs/view/entry-level-investigator-at-ethos-4498826984": 1,
-    "https://www.linkedin.com/jobs/view/hydraulic-press-operator-2nd-shift-at-dal-tile-llc-4482794081": 1,
-    "https://www.linkedin.com/jobs/view/site-paint-operator-water-treatment-at-opmobility-4472983375": 1,
-    "https://www.linkedin.com/jobs/view/diecast-hmo-1st-shift-at-hubbell-incorporated-4498834267": 1,
-    "https://www.linkedin.com/jobs/view/marketing-specialist-at-clayton-crume-4505938460": 1,
-    "https://www.linkedin.com/jobs/view/project-manager-environmental-engineer-or-geologist-at-haley-aldrich-4456360758": 1,
-    "https://www.linkedin.com/jobs/view/us-tax-consultant-%e2%80%93-cayman-islands-at-deloitte-4141178597": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-strategy-planning-manager-at-rippling-4498835275": 1,
-    "https://www.linkedin.com/jobs/view/events-marketing-executive-at-microsourcing-4489536131": 1,
     "https://www.linkedin.com/jobs/view/senior-backend-engineer-search-discovery-all-genders-at-about-you-4497313774": 1,
     "https://www.linkedin.com/jobs/view/golang-software-engineer-at-thunes-4156638094": 1,
     "https://www.linkedin.com/jobs/view/golang-developer-with-java-experience-at-version-1-4488540278": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/salesforce-administrator-at-house-of-covebo-4506699386": 1,
     "https://www.linkedin.com/jobs/view/over-the-road-driver-at-levin-furniture-mattress-4438164729": 1,
     "https://www.linkedin.com/jobs/view/nh%c3%a2n-vi%c3%aan-kinh-doanh-showroom-n%e1%bb%99i-th%e1%ba%a5t-%e2%80%93-ch%c3%a0o-%c4%91%c3%b3n-sinh-vi%c3%aan-m%e1%bb%9bi-t%e1%bb%91t-nghi%e1%bb%87p-at-space-t-one-stop-interior-solution-furniture-construction-and-design-4505540442": 1,
-    "https://www.linkedin.com/jobs/view/customer-support-coach-%e2%80%93-integrations-at-cloudbeds-4490732522": 1
+    "https://www.linkedin.com/jobs/view/customer-support-coach-%e2%80%93-integrations-at-cloudbeds-4490732522": 1,
+    "https://www.linkedin.com/jobs/view/cme-content-manager-at-clientelis-4505001175": 1,
+    "https://www.linkedin.com/jobs/view/associate-forward-deployed-engineer-afde-remote-at-crewlia-4506663906": 1,
+    "https://www.linkedin.com/jobs/view/team-lead-technical-account-manager-at-coralogix-4495258990": 1,
+    "https://www.linkedin.com/jobs/view/technical-staff-member-%e2%80%93-coding-research-remote-at-crewlia-4506671668": 1,
+    "https://www.linkedin.com/jobs/view/revenue-strategy-operations-manager-at-selfwealth-by-syfe-4498530348": 1,
+    "https://www.linkedin.com/jobs/view/manager-marketing-insights-operations-%e2%80%94-emea-at-databricks-4473602997": 1,
+    "https://www.linkedin.com/jobs/view/b2b-campagne-performance-manager-at-gitp-4506689725": 1,
+    "https://www.linkedin.com/jobs/view/sr-demand-generation-manager-at-otava%c2%ae-4483629293": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-erie-home-4443638402": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-navan-4216566630": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8803,7 +8803,7 @@
   },
   "stats": {
     "date": "2026-12-28",
-    "cyclesToday": 69,
+    "cyclesToday": 70,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
