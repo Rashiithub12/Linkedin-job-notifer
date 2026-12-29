@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/concrete-finisher-at-granite-construction-4455438064": 1,
-    "https://www.linkedin.com/jobs/view/stavbyvedouc%c3%ad-at-zakl%c3%a1d%c3%a1n%c3%ad-staveb-a-s-4506649164": 1,
     "https://www.linkedin.com/jobs/view/enablement-engineer-remote-philippines-or-singapore-at-appdome-4482202840": 1,
     "https://www.linkedin.com/jobs/view/data-and-analytics-engineer-at-burlebo-4489886284": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-amsterdam-at-rightangled-4482876081": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/remote-cold-caller-appointment-setter-full-time-latin-america-at-confidential-4506882786": 1,
     "https://www.linkedin.com/jobs/view/production-team-member-at-clayton-home-building-group-4505826678": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-regional-sapezal-at-scheffer-oficial-4505034930": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-golang-at-offertoday-sg-4506897149": 1
+    "https://www.linkedin.com/jobs/view/software-engineer-golang-at-offertoday-sg-4506897149": 1,
+    "https://www.linkedin.com/jobs/view/environmental-executive-at-evyap-4505039838": 1,
+    "https://www.linkedin.com/jobs/view/graduate-hiring-golang-engineer-at-bit-official-4330912749": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 14,
+    "cyclesToday": 15,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
