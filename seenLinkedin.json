@@ -1,20 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-waphire-4506672443": 1,
-    "https://www.linkedin.com/jobs/view/backend-engineer-%e2%80%93-ai-agent-at-nexadept-4505530835": 1,
-    "https://www.linkedin.com/jobs/view/bouwkundig-ontwerper-senior-at-geldersche-houtbouw-4506672402": 1,
-    "https://www.linkedin.com/jobs/view/alba%c3%b1iler%c3%ada-comercial-%e2%80%93-alba%c3%b1iles-ayudantes-y-operadores-at-watertown-enterprises-4504385697": 1,
-    "https://www.linkedin.com/jobs/view/striping-crew-laborer-at-platinum-paving-and-concrete-llc-4473151920": 1,
-    "https://www.linkedin.com/jobs/view/bts-carpenter-at-university-of-missouri-columbia-4443631467": 1,
-    "https://www.linkedin.com/jobs/view/%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e9%83%a8%e3%80%80crm%e3%83%9e%e3%83%bc%e3%82%b1%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0%e6%8b%85%e5%bd%93%ef%bc%88salesforce-marketing-cloud%e9%81%8b%e7%94%a8%e3%83%bb%e6%b4%bb%e7%94%a8%ef%bc%89-at-%e8%89%af%e5%93%81%e8%a8%88%e7%94%bb-muji-4446601808": 1,
-    "https://www.linkedin.com/jobs/view/technisch-operator-cleanroom-at-umicore-4482557964": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-2x-4460487624": 1,
-    "https://www.linkedin.com/jobs/view/g%c3%a9pkezel%c5%91-at-schaeffler-4474744849": 1,
-    "https://www.linkedin.com/jobs/view/senior-specialist-customer-service-program-management-at-secretlab-4486041038": 1,
-    "https://www.linkedin.com/jobs/view/%e5%a4%a7%e6%a8%a1%e5%9e%8b%e7%ae%97%e6%b3%95-at-momenta-4504717561": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-at-trendai-4465804480": 1,
-    "https://www.linkedin.com/jobs/view/senior-performance-monitoring-reporting-engineer-at-hill-international-inc-4504580594": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-jobsphere-4505530963": 1,
     "https://www.linkedin.com/jobs/view/marketing-specialist-at-tea-avenue-4505538425": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-haystack-4505543417": 1,
     "https://www.linkedin.com/jobs/view/web3-branding-designer-3d-%2b-exhibition-at-confidential-4503412411": 1,
@@ -1999,7 +1984,22 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-latam-at-elastic-4499434965": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-executive-at-propstar-technologies-4505095633": 1,
     "https://www.linkedin.com/jobs/view/hpc-ai-technical-solution-engineer-at-viridien-4496477951": 1,
-    "https://www.linkedin.com/jobs/view/creator-marketing-manager-at-high-growth-d2c-consumer-health-startup-%c2%a330-40k-at-jumpstart-4507056599": 1
+    "https://www.linkedin.com/jobs/view/creator-marketing-manager-at-high-growth-d2c-consumer-health-startup-%c2%a330-40k-at-jumpstart-4507056599": 1,
+    "https://www.linkedin.com/jobs/view/customer-success-manager-at-claroty-4505098668": 1,
+    "https://www.linkedin.com/jobs/view/logistics-coordinator-entry-level-at-pheedloop-4506213975": 1,
+    "https://www.linkedin.com/jobs/view/helpdesk-it-operations-manager-at-claroty-4505091931": 1,
+    "https://www.linkedin.com/jobs/view/technical-design-promotion-specialist-at-abb-4507065389": 1,
+    "https://www.linkedin.com/jobs/view/director-of-gtm-engineering-ops-at-tractian-4498668385": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-tailscale-4496823656": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-tailscale-4496836075": 1,
+    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4506222738": 1,
+    "https://www.linkedin.com/jobs/view/revenue-marketeer-at-aareon-nl-4506235177": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-confidentiel-4486540252": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-innoscripta-group-4507044868": 1,
+    "https://www.linkedin.com/jobs/view/senior-backend-engineer-b2b-ai-payments-card-experience-start-up-london-hybrid-2-days-up-to-%c2%a3130-000-%2bbenefits-equity-at-owen-thomas-b-corp%e2%84%a2-4507064360": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-german-speaking-all-genders-at-kertos-4507058718": 1,
+    "https://www.linkedin.com/jobs/view/sales-enablement-delegate-sales-at-assemble-4496229796": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-administrator-cpq-flow-automation-at-talent-harbor-4507059525": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 101,
+    "cyclesToday": 102,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
