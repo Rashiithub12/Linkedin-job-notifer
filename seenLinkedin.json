@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/manager-crm-category-expansion-at-quince-4473386036": 1,
-    "https://www.linkedin.com/jobs/view/bilingual-business-development-representative-hf1386353-at-apprentify-4505525429": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386352-at-apprentify-4505517773": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-everlaw-4438247691": 1,
-    "https://www.linkedin.com/jobs/view/cyber-security-team-leader-at-log-on-software-4504728790": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-de-campo-arequipa-at-ecolab-4474712800": 1,
-    "https://www.linkedin.com/jobs/view/market-transformation-specialist-aka-mycelium-matchmaker-at-canopy-4481689885": 1,
-    "https://www.linkedin.com/jobs/view/tadilat-boya-s%c4%b1va-ustas%c4%b1-4505519546": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-growth-at-gorgias-4482898994": 1,
-    "https://www.linkedin.com/jobs/view/sr-solutions-engineer-digital-natives-business-at-neo4j-4498833926": 1,
-    "https://www.linkedin.com/jobs/view/senior-field-application-engineer-emulation-at-siemens-eda-siemens-digital-industries-software-4482365948": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-4505529383": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4506646648": 1,
     "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-honeywell-technologies-4490789300": 1,
     "https://www.linkedin.com/jobs/view/manager-digital-growth-performance-at-red-bull-new-york-4475031091": 1,
     "https://www.linkedin.com/jobs/view/native-rtb-campaign-manager-at-tarzo-4504731793": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-doctify-4395432842": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-gn-paris-at-unite-4500250743": 1,
     "https://www.linkedin.com/jobs/view/outbound-business-development-representative-at-relativity-4457397137": 1,
-    "https://www.linkedin.com/jobs/view/outbound-business-development-representative-at-relativity-4457385213": 1
+    "https://www.linkedin.com/jobs/view/outbound-business-development-representative-at-relativity-4457385213": 1,
+    "https://www.linkedin.com/jobs/view/plant-operator-quarries-at-boral-4499471360": 1,
+    "https://www.linkedin.com/jobs/view/buying-manager-luxury-packaging-paper-at-clutch-4507027078": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-supply-chain-management-optimization-customer-outcome-senior-consultant-at-crowe-4457524974": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-mavnixit-and-marketing-services-pvt-ltd-4505068573": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-4505053801": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-manager-at-allied-global-marketing-4485210712": 1,
+    "https://www.linkedin.com/jobs/view/manager-enterprise-paid-media-at-covista-4496838029": 1,
+    "https://www.linkedin.com/jobs/view/manager-enterprise-paid-media-at-covista-4496820787": 1,
+    "https://www.linkedin.com/jobs/view/abm-demand-generation-expert-at-datawalk-4496506784": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-cpq-consultant-technical-transformation-sales-service-customer-at-deloitte-4498410768": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-cpq-consultant-technical-transformation-sales-service-customer-at-deloitte-4498415640": 1,
+    "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-domain-at-smartedge-solutions-4505869324": 1,
+    "https://www.linkedin.com/jobs/view/data-analyst-banking-fs-at-smartedge-solutions-4505879130": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8824,7 +8824,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 58,
+    "cyclesToday": 59,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
