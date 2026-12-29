@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/foundry-utility-operator-at-sloan-4438806891": 1,
-    "https://www.linkedin.com/jobs/view/apprentice-carpenter-4505519442": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-enterprise-east-at-factory-4475074763": 1,
-    "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-manager-at-fireworks-ai-4456411141": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-lead-at-dualentry-4456447644": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-genix-entertainment-4505518501": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-growth-at-m3aarf-%d9%85%d9%86%d8%b5%d8%a9-%d9%85%d8%b9%d8%a7%d8%b1%d9%81-4504730628": 1,
-    "https://www.linkedin.com/jobs/view/lead-qualification-representative-at-royal-york-property-management-4488987577": 1,
     "https://www.linkedin.com/jobs/view/software-integration-test-manager-at-shield-4491005499": 1,
     "https://www.linkedin.com/jobs/view/senior-environmental-water-quality-consultant-modelling-at-stantec-4437977860": 1,
     "https://www.linkedin.com/jobs/view/principal-water-quality-consultant-modeller-at-stantec-4310333345": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/community-outreach-and-member-specialist-at-24-hour-fitness-4505825946": 1,
     "https://www.linkedin.com/jobs/view/sales-ops-manager-at-waste-solution-services-4506891974": 1,
     "https://www.linkedin.com/jobs/view/manager-assistant-manager-sustainability-at-lalamove-4507008240": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-de-mensajer%c3%ada-tuxtla-guti%c3%a9rrez-at-smarthire-4505847075": 1
+    "https://www.linkedin.com/jobs/view/supervisor-de-mensajer%c3%ada-tuxtla-guti%c3%a9rrez-at-smarthire-4505847075": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-usina-de-concreto-at-jobbol-4507001492": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-usina-de-concreto-at-jobbol-4507006265": 1,
+    "https://www.linkedin.com/jobs/view/landfill-equipment-operator-at-dekalb-county-government-4505046691": 1,
+    "https://www.linkedin.com/jobs/view/%ef%bc%9c%e5%b0%8f%e7%89%a7%e5%b8%82%ef%bc%9e%e3%82%bb%e3%83%a9%e3%83%9f%e3%83%83%e3%82%af%e8%a3%bd%e5%93%81%e3%81%ae%e5%8d%b0%e5%88%b7%e3%83%bb%e3%83%9a%e3%83%bc%e3%82%b9%e3%83%88%e8%aa%bf%e5%90%88-%e6%97%a5%e6%89%95%e3%81%84ok%e3%80%90%e6%9c%aa%e7%b5%8c%e9%a8%93%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%88ok%ef%bc%81%e3%80%91%e7%a8%bc%e3%81%90%e5%84%aa%e5%85%88%e3%83%bb%e9%ab%98%e5%8f%8e%e5%85%a5work%e2%98%86%e3%81%93%e3%82%8c%e3%81%8b%e3%82%89%e8%ba%8d%e9%80%b2%ef%bc%81%ef%bc%8120%e4%bb%a3%e6%b4%bb%e8%ba%8d%e4%b8%ad%e2%99%aa-at-%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e7%b6%9c%e5%90%88%e3%82%ad%e3%83%a3%e3%83%aa%e3%82%a2%e3%82%aa%e3%83%97%e3%82%b7%e3%83%a7%e3%83%b3-4507009209": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-client-partner-enterprise-ai-remote-at-crewlia-4506811171": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-remote-at-crewlia-4506802419": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506891966": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507001473": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 30,
+    "cyclesToday": 31,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
