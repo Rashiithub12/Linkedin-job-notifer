@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/customer-success-team-lead-jb-26819-at-cal-israel-credit-cards-4495493580": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-basis-4355191702": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-sweden-remote-at-grafana-labs-4483188636": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-development-representative-at-egybell-4506649061": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-development-representative-enterprise-remote-at-nooks-4417196517": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/%e9%a1%b9%e7%9b%ae%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88weber%e5%9c%b0%e5%9d%aa%ef%bc%89-at-%e5%9c%a3%e6%88%88%e7%8f%ad%e7%9f%b3%e8%86%8f%e5%bb%ba%e6%9d%90-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505045644": 1,
     "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%881-at-%e6%b5%b7%e5%8d%9a-4505055210": 1,
     "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-%e4%b8%8a%e6%b5%b7%e5%9b%bd%e8%81%94%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505048437": 1,
-    "https://www.linkedin.com/jobs/view/titre%0a-%0a-%0a-responsable-marketing-acquisition-b2b-h-f-cdi-at-citeo-4505037879": 1
+    "https://www.linkedin.com/jobs/view/titre%0a-%0a-%0a-responsable-marketing-acquisition-b2b-h-f-cdi-at-citeo-4505037879": 1,
+    "https://www.linkedin.com/jobs/view/technician-ceramics-casting-at-the-new-school-4493037676": 1,
+    "https://www.linkedin.com/jobs/view/ai-agent%e5%bc%80%e5%8f%91%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%8826%e5%b9%b4%e5%ba%94%e5%b1%8a%e7%94%9f%ef%bc%89-at-%e7%ab%8b%e9%82%a6%e4%b8%ad%e5%9b%bd-4505060043": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 20,
+    "cyclesToday": 21,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
