@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/commercial-systems-manager-london-at-fresha-4490775172": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-remote-us-future-opening-at-directive-4457357830": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-versaterm-4491030075": 1,
     "https://www.linkedin.com/jobs/view/assistant-manager-crm-at-big-pharmacy-4505526380": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-haystack-4505506193": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-keybank-4504043840": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/lead-i-sfdc-gtm-business-analyst-at-ust-4496453469": 1,
     "https://www.linkedin.com/jobs/view/salesforce-cpq-consultant-technical-transformation-sales-service-customer-at-deloitte-4498420422": 1,
     "https://www.linkedin.com/jobs/view/assistant-manager-sustainability-at-lalamove-4507008240": 1,
-    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505084156": 1
+    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505084156": 1,
+    "https://www.linkedin.com/jobs/view/social-media-manager-at-cracku-4505072580": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499497234": 1,
+    "https://www.linkedin.com/jobs/view/data-protection-officer-at-sqlink-group-4505076459": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8826,7 +8826,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 65,
+    "cyclesToday": 66,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
