@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/r-5700-manager-campaign-domestic-marketing-at-klook-4446542211": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-outbound-english-at-rippling-4465362222": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-edge-at-torentify-4506644659": 1,
     "https://www.linkedin.com/jobs/view/salesforce-developer-revenue-cloud-cpq-revenue-systems-at-open-systems-4465807771": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/operational-excellence-manager-at-crh-4501263797": 1,
     "https://www.linkedin.com/jobs/view/technical-production-specialist-at-bci-%e2%80%93-building-chemistry-industry-4505851306": 1,
     "https://www.linkedin.com/jobs/view/manager-modern-infrastructure-customer-solutions-architect-at-softchoice-4497571987": 1,
-    "https://www.linkedin.com/jobs/view/independent-insurance-agent-at-united-india-insurance-co-ltd-4505068214": 1
+    "https://www.linkedin.com/jobs/view/independent-insurance-agent-at-united-india-insurance-co-ltd-4505068214": 1,
+    "https://www.linkedin.com/jobs/view/associate-director-gtm-revenue-operations-at-phonon-automating-outcomes-4505073057": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8822,7 +8822,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 44,
+    "cyclesToday": 45,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
