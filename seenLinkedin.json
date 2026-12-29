@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-executive-amsterdam-at-rightangled-4482876081": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-descartes-systems-group-4474353324": 1,
-    "https://www.linkedin.com/jobs/view/growth-partnership-associate-at-mongers-4505294782": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-specialist-4504743090": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-apryse-4490791360": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-benchling-4491048527": 1,
     "https://www.linkedin.com/jobs/view/888-retail-event-marketing-manager-columbia-mo-at-leaf-home-4436101853": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/environmental-executive-at-evyap-4505039838": 1,
     "https://www.linkedin.com/jobs/view/graduate-hiring-golang-engineer-at-bit-official-4330912749": 1,
     "https://www.linkedin.com/jobs/view/sales-lead-b2b-saas-sales-closing-at-steps-ai-4505030216": 1,
-    "https://www.linkedin.com/jobs/view/principal-software-engineer-at-commandlink-4506868902": 1
+    "https://www.linkedin.com/jobs/view/principal-software-engineer-at-commandlink-4506868902": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-crm-digital-brand-communications-laneige-at-amorepacific-4505819861": 1,
+    "https://www.linkedin.com/jobs/view/junior-executive-at-grapes-worldwide-4496596215": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-lead-growth-analytics-at-hyperiondev-4505057069": 1,
+    "https://www.linkedin.com/jobs/view/junior-middle-user-acquisition-non-game-mobile-at-tech-bridge-solution-4505841080": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 16,
+    "cyclesToday": 17,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
