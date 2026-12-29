@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-edra-4473103079": 1,
-    "https://www.linkedin.com/jobs/view/senior-associate-growth-strategy-operations-experiments-campaigns-at-airwallex-4480077580": 1,
-    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504725789": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-jobsphere-4505518254": 1,
     "https://www.linkedin.com/jobs/view/footjoy-marketing-specialist-for-dach-and-eastern-markets-at-event-marketer-4506644382": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-coordinator-at-living-india-4505298815": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/coordinador-crm-at-smart-fit-colombia-4506889465": 1,
     "https://www.linkedin.com/jobs/view/grupo-quintoandar-senior-platform-engineer-black-people-applicants-only-at-quintoandar-4493954687": 1,
     "https://www.linkedin.com/jobs/view/grupo-quintoandar-senior-platform-engineer-women-applicants-only-at-quintoandar-4430122168": 1,
-    "https://www.linkedin.com/jobs/view/technical-bdr-at-firecrawl-4506857448": 1
+    "https://www.linkedin.com/jobs/view/technical-bdr-at-firecrawl-4506857448": 1,
+    "https://www.linkedin.com/jobs/view/production-team-member-at-clayton-4506871945": 1,
+    "https://www.linkedin.com/jobs/view/epoxy-concrete-flooring-crew-foremen-at-centimark-corporation-4506872985": 1,
+    "https://www.linkedin.com/jobs/view/marketing-liaison-at-suncrest-hospice-4505824628": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 7,
+    "cyclesToday": 8,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
