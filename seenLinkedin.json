@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/nyutdannede-erfarne-r%c3%a5dgivere-og-prosjektledere-at-norconsult-4489578906": 1,
-    "https://www.linkedin.com/jobs/view/materials-science-expert-remote-at-crewlia-4506661955": 1,
-    "https://www.linkedin.com/jobs/view/lead-gtm-engineer-at-jobgether-4505547484": 1,
-    "https://www.linkedin.com/jobs/view/server-cloud-product-marketing-manager-at-zte-thailand-4504764194": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-zeaper-4506655629": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505551349": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-orchid-hospital-4505556089": 1,
     "https://www.linkedin.com/jobs/view/ai-backend-engineer-at-siliconprime-labs-4505542600": 1,
     "https://www.linkedin.com/jobs/view/bcrua-senior-treatment-plant-operator-treatment-plant-operator-at-city-of-round-rock-4505553368": 1,
     "https://www.linkedin.com/jobs/view/field-application-engineer-data-center-solutions-at-nvent-4415282775": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/responsable-du-pilotage-de-la-croissance-et-des-flux-f-h-at-nexecur-4497432307": 1,
     "https://www.linkedin.com/jobs/view/marketing-hubspot-administrator-at-constructconnect-4506232591": 1,
     "https://www.linkedin.com/jobs/view/senior-security-engineer-internet-scanning-detection-at-securityscorecard-4505302632": 1,
-    "https://www.linkedin.com/jobs/view/assistant-geotechnical-engineer-at-aurecon-4499805967": 1
+    "https://www.linkedin.com/jobs/view/assistant-geotechnical-engineer-at-aurecon-4499805967": 1,
+    "https://www.linkedin.com/jobs/view/operador-multifuncional-produ%c3%a7%c3%a3o-2027-at-gdbr-toyoda-gosei-%e8%b1%8a%e7%94%b0%e5%90%88%e6%88%90-4505097961": 1,
+    "https://www.linkedin.com/jobs/view/research-assistant-ii-geology-at-california-academy-of-sciences-4499496748": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-netcraft-4507074314": 1,
+    "https://www.linkedin.com/jobs/view/market-development-specialist-at-eastlink-4506243186": 1,
+    "https://www.linkedin.com/jobs/view/sales-transformation-excellence-lead-vois-at-vois-4495704440": 1,
+    "https://www.linkedin.com/jobs/view/data-analyst-banking-at-smartedge-solutions-4506247092": 1,
+    "https://www.linkedin.com/jobs/view/partnerships-manager-at-early-stage-martech-startup-%c2%a360-80k-at-jumpstart-4507078184": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 110,
+    "cyclesToday": 111,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
