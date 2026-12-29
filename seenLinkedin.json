@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-worxwide-consulting-4498360891": 1,
-    "https://www.linkedin.com/jobs/view/senior-business-development-representative-remote-worcester-at-blacksmith-agency-4506611385": 1,
     "https://www.linkedin.com/jobs/view/enterprise-sales-development-representative-at-halo-ai-yc-s22-4505532084": 1,
     "https://www.linkedin.com/jobs/view/manager-referral-clerk-at-pplsi-4490761389": 1,
     "https://www.linkedin.com/jobs/view/coordinador-comercial-at-universidad-de-las-am%c3%a9ricas-cl-4506644619": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-rooster-beverages-4505859214": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-gentleman-chit-funds-co-india-pvt-ltd-4505858237": 1,
     "https://www.linkedin.com/jobs/view/junior-performance-marketing-executive-at-roipublic-roi-driven-performance-seo-agency-4505064632": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-digital-marketing-specialist-at-bandish-studios-4505067535": 1
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-digital-marketing-specialist-at-bandish-studios-4505067535": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-appliedworkforce-4506880653": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-argentum-ai-4505863032": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8823,7 +8823,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 49,
+    "cyclesToday": 50,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
