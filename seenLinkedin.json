@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/media-buyer-%e2%80%94-%d9%85%d9%8a%d8%af%d9%8a%d8%a7-%d8%a8%d8%a7%d9%8a%d8%b1-4489999988": 1,
-    "https://www.linkedin.com/jobs/view/comet-scientist-v-at-ucar-the-university-corporation-for-atmospheric-research-4505537284": 1,
-    "https://www.linkedin.com/jobs/view/gtm-ai-lead-at-valdera-4504748464": 1,
     "https://www.linkedin.com/jobs/view/operator-at-nestl%c3%a9-4506659765": 1,
     "https://www.linkedin.com/jobs/view/senior-seo-ai-search-specialist-at-capital-dental-clinic-4506642607": 1,
     "https://www.linkedin.com/jobs/view/administrative-assistant-at-cardo-sms-4504754124": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-solarwinds-4507053526": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-lytx-inc-4499444129": 1,
     "https://www.linkedin.com/jobs/view/account-manager-at-arrow-electronics-4496856842": 1,
-    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-pleno-fernand%c3%b3polis-sp-at-cielo-4408426372": 1
+    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-pleno-fernand%c3%b3polis-sp-at-cielo-4408426372": 1,
+    "https://www.linkedin.com/jobs/view/accountant-at-clay-clinic-4504789465": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-honeycomb-io-4483285326": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-confluent-at-ibm-4481459949": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8829,7 +8829,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 96,
+    "cyclesToday": 97,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
