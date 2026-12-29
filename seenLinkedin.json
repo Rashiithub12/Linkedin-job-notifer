@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-manager-i-ii-consumer-%e2%80%93-parkinson%e2%80%99s-disease-at-abbvie-4489834311": 1,
-    "https://www.linkedin.com/jobs/view/customer-lifecycle-campaign-manager-m-w-d-at-crewmeister-4489583374": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-at-start-follow-up-4504749054": 1,
-    "https://www.linkedin.com/jobs/view/network-operations-and-construction-seeking-applicants-for-positions-starting-march-2027%21-%40tokyo-at-rise-for-career-jobs-in-japan-for-foreign-engineers-4504741432": 1,
-    "https://www.linkedin.com/jobs/view/surface-treatment-operator-plasma-at-pratt-whitney-4498826182": 1,
-    "https://www.linkedin.com/jobs/view/vorarbeiter-produktion-m-w-d-at-holcim-germany-4490503475": 1,
-    "https://www.linkedin.com/jobs/view/esha-supervisor-at-clariant-4465630149": 1,
-    "https://www.linkedin.com/jobs/view/lead-sales-engineer-water-utility-at-grundfos-4497732045": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e4%b8%8a%e6%b5%b7%e4%b9%94%e6%b2%bb%e8%b4%b9%e6%ad%87%e5%b0%94%e7%ae%a1%e8%b7%af%e7%b3%bb%e7%bb%9f%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504714660": 1,
     "https://www.linkedin.com/jobs/view/commercial-systems-manager-london-at-fresha-4490775172": 1,
     "https://www.linkedin.com/jobs/view/paid-media-manager-remote-us-future-opening-at-directive-4457357830": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-versaterm-4491030075": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/creative-content-specialist-at-skylink-studio-4507028200": 1,
     "https://www.linkedin.com/jobs/view/system-engineer-at-hacksaw-gaming-4507026251": 1,
     "https://www.linkedin.com/jobs/view/senior-systems-engineer-at-hacksaw-gaming-4507027201": 1,
-    "https://www.linkedin.com/jobs/view/barista-insomnia-gorey-at-insomnia-coffee-4505861909": 1
+    "https://www.linkedin.com/jobs/view/barista-insomnia-gorey-at-insomnia-coffee-4505861909": 1,
+    "https://www.linkedin.com/jobs/view/sales-application-engineer-at-l-%c3%a9tincelle-rh-4505877330": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-manager-4505072440": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-animal-kingdom%c2%ae-4505867751": 1,
+    "https://www.linkedin.com/jobs/view/social-media-performance-marketing-executive-immediate-joining-etl-at-easetolearn-4505852136": 1,
+    "https://www.linkedin.com/jobs/view/marketing-campaign-manager-at-badger-meter-4499479083": 1,
+    "https://www.linkedin.com/jobs/view/lead-i-sfdc-gtm-business-analyst-at-ust-4496453469": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-cpq-consultant-technical-transformation-sales-service-customer-at-deloitte-4498420422": 1,
+    "https://www.linkedin.com/jobs/view/assistant-manager-sustainability-at-lalamove-4507008240": 1,
+    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505084156": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8821,13 +8821,14 @@
     "software engineer, gtm systems|||oscilar": "2026-12-29T06:23:55.724Z",
     "growth operations specialist|||sunflower tech pte. ltd.": "2026-12-29T07:53:24.017Z",
     "marketing manager (m/w/d) performance marketing & b2b lead generation|||erhardt gruppe": "2026-12-29T09:13:09.096Z",
-    "growth marketing manager|||omnea": "2026-12-29T09:42:58.007Z"
+    "growth marketing manager|||omnea": "2026-12-29T09:42:58.007Z",
+    "i - sfdc gtm business analyst|||ust": "2026-12-29T10:33:04.428Z"
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 64,
-    "matchedToday": 6,
-    "sentToday": 6,
+    "cyclesToday": 65,
+    "matchedToday": 7,
+    "sentToday": 7,
     "lastSummaryDate": ""
   }
 }
