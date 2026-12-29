@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/ma%c3%a7on-coffreur-h-f-at-nge-btp-4474764486": 1,
-    "https://www.linkedin.com/jobs/view/sales-strategy-and-operations-manager-emea-at-notion-4490751515": 1,
-    "https://www.linkedin.com/jobs/view/brand-executive-consumer-at-nestl%c3%a9-4506652072": 1,
-    "https://www.linkedin.com/jobs/view/junior-marketing-executive-%e2%80%93-brand-campaigns-at-roylo-partners-4505519454": 1,
-    "https://www.linkedin.com/jobs/view/coordinador-de-marketing-at-global-lubricants-bolivia-4504746068": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-elite-projects-qatar-4504741275": 1,
     "https://www.linkedin.com/jobs/view/marketing-planner-rakuten-all-services-integrated-app-marketing-division-at-rakuten-4474586012": 1,
     "https://www.linkedin.com/jobs/view/paid-advertising-manager-m-w-d-at-mso-digital-gmbh-co-kg-4493843406": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/outreach-executive-at-oak-street-health-part-of-cvs-health-4507010314": 1,
     "https://www.linkedin.com/jobs/view/mensajero-tuxtla-guti%c3%a9rrez-at-smarthire-4505844146": 1,
     "https://www.linkedin.com/jobs/view/mensajero-for%c3%a1neo-cuautitl%c3%a1n-izcalli-at-smarthire-4505846119": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-consafe-logistics-group-4505826933": 1
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-consafe-logistics-group-4505826933": 1,
+    "https://www.linkedin.com/jobs/view/director-of-infrastructure-engineering-remote-at-crewlia-4507005388": 1,
+    "https://www.linkedin.com/jobs/view/commercial-ops-specialist-heavy-industry-at-ge-vernova-4505834019": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-primegroupofhotels-4505001364": 1,
+    "https://www.linkedin.com/jobs/view/communications-and-outreach-manager-ccse-at-kennesaw-state-university-4506897712": 1,
+    "https://www.linkedin.com/jobs/view/crm-commercial-excellence-specialist-at-b-braun-group-4505853006": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8820,7 +8820,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 33,
+    "cyclesToday": 34,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
