@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-engineer-gtm-at-finix-4456604943": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-enablement-program-manager-at-hightouch-4482825098": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-4504747079": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-jobsphere-4505528325": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-fullstory-4472693395": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-manchester-city-centre-hf1385314-at-apprentify-4505290627": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-smb-dach-all-genders-at-shiftmove-4459140834": 1,
     "https://www.linkedin.com/jobs/view/staff-engineer-identity-team-at-ebury-4438267198": 1,
     "https://www.linkedin.com/jobs/view/segment-marketing-manager-at-umb-bank-4416419385": 1,
     "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-specialist-at-deloitte-4474360480": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-archer-4505836969": 1,
     "https://www.linkedin.com/jobs/view/social-media-team-lead-at-rhingle-4504949709": 1,
     "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505805582": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-qc-instrument-calibration-at-apical-4505077099": 1
+    "https://www.linkedin.com/jobs/view/supervisor-qc-instrument-calibration-at-apical-4505077099": 1,
+    "https://www.linkedin.com/jobs/view/treatment-operator-s-assistant-at-jobs-in-council-4505063718": 1,
+    "https://www.linkedin.com/jobs/view/data-centers-field-marketing-specialist-%e2%80%93-apac-at-johnson-controls-4496488711": 1,
+    "https://www.linkedin.com/jobs/view/technical-product-marketing-specialist-m-w-d-at-vace-group-4500252457": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-curd-rice-4505561974": 1,
+    "https://www.linkedin.com/jobs/view/crm-manager-at-mywhoosh-4505874170": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-m-w-d-performance-marketing-b2b-lead-generation-at-erhardt-gruppe-4507020288": 1,
+    "https://www.linkedin.com/jobs/view/team-lead-customer-success-at-%d0%bf%d1%80%d0%b0%d0%b2%d0%b5%d0%bd-%d0%b8%d0%bd%d1%82%d0%b5%d0%bb%d0%b5%d0%ba%d1%82-by-lexroom-4507022203": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,13 +8819,14 @@
     "product marketing manager - go to market|||oblq": "2026-12-29T05:03:57.208Z",
     "nes midwest - outreach specialist i|||franklin energy": "2026-12-29T06:04:03.283Z",
     "software engineer, gtm systems|||oscilar": "2026-12-29T06:23:55.724Z",
-    "growth operations specialist|||sunflower tech pte. ltd.": "2026-12-29T07:53:24.017Z"
+    "growth operations specialist|||sunflower tech pte. ltd.": "2026-12-29T07:53:24.017Z",
+    "marketing manager (m/w/d) performance marketing & b2b lead generation|||erhardt gruppe": "2026-12-29T09:13:09.096Z"
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 56,
-    "matchedToday": 4,
-    "sentToday": 4,
+    "cyclesToday": 57,
+    "matchedToday": 5,
+    "sentToday": 5,
     "lastSummaryDate": ""
   }
 }
