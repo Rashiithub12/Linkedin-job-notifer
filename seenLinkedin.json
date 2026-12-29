@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/management-consultant-manager-director-level-fcc-aml-kyc-at-synpulse-4438589513": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-technical-success-at-airlock-digital-4491055226": 1,
-    "https://www.linkedin.com/jobs/view/head-of-brand-creative-at-tradeline-stores-4506650172": 1,
-    "https://www.linkedin.com/jobs/view/tecnico-di-laboratorio-odontotecnico-%e2%80%93-customer-experience-milano-at-dandy-4490798435": 1,
-    "https://www.linkedin.com/jobs/view/strata-external-claims-adjuster-at-crawford-company-4483321242": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4480044741": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-comcast-4505524556": 1,
-    "https://www.linkedin.com/jobs/view/embedded-software-engineer-m-f-d-at-alpitronic-4385741400": 1,
     "https://www.linkedin.com/jobs/view/senior-security-operations-engineer-at-claroty-4488520962": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-claroty-4488526794": 1,
     "https://www.linkedin.com/jobs/view/territory-manager-fl-sarasota-at-charlie-health-4464127050": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/senior-associate-platform-growth-and-operations-at-lalamove-4225168755": 1,
     "https://www.linkedin.com/jobs/view/international-sales-representative-at-hr-ways-hiring-tech-talent-4505844720": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-zembl-4496309561": 1,
-    "https://www.linkedin.com/jobs/view/gtm-forward-deployed-creative-at-higgsfield-ai-4466454626": 1
+    "https://www.linkedin.com/jobs/view/gtm-forward-deployed-creative-at-higgsfield-ai-4466454626": 1,
+    "https://www.linkedin.com/jobs/view/batching-plant-operator-4505059952": 1,
+    "https://www.linkedin.com/jobs/view/grava%c3%a7%c3%a3o-a-laser-4505062888": 1,
+    "https://www.linkedin.com/jobs/view/product-activation-manager-at-vois-4497401802": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-sun-info-media-4505869439": 1,
+    "https://www.linkedin.com/jobs/view/media-buy-executive-at-monee-4490325044": 1,
+    "https://www.linkedin.com/jobs/view/credit-control-professional-at-atlas-copco-group-4505823444": 1,
+    "https://www.linkedin.com/jobs/view/business-development-manager-spanish-speakers-at-alphax-4499390009": 1,
+    "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-pylon-4506871780": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8826,7 +8826,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 69,
+    "cyclesToday": 70,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
