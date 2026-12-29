@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/water-resources-engineer-river-restoration-at-stantec-4504899503": 1,
-    "https://www.linkedin.com/jobs/view/engineer-2-at-apex-companies-4252846522": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-avetta-4473183106": 1,
-    "https://www.linkedin.com/jobs/view/ai-marketing-builder-at-base44-4506637560": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-techabyte-solutions-4505522277": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-crm-lifecycle-at-camping-world-4480065875": 1,
-    "https://www.linkedin.com/jobs/view/mid-market-account-executive-remote-centurion-at-blacksmith-agency-4506614286": 1,
-    "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-reducto-4457064090": 1,
-    "https://www.linkedin.com/jobs/view/b2b-crm-campaign-manager-at-ote-s-a-hellenic-telekom-4506648165": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-grainset-data-4505523292": 1,
-    "https://www.linkedin.com/jobs/view/assistant-manager-4505518433": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-edra-4473103079": 1,
     "https://www.linkedin.com/jobs/view/senior-associate-growth-strategy-operations-experiments-campaigns-at-airwallex-4480077580": 1,
     "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4504725789": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-saas-at-kanna-4495170822": 1,
     "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505833231": 1,
     "https://www.linkedin.com/jobs/view/director-sales-operations-at-boulevard-4505825514": 1,
-    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4506871169": 1
+    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4506871169": 1,
+    "https://www.linkedin.com/jobs/view/extraction-specialist-at-verano-4502469049": 1,
+    "https://www.linkedin.com/jobs/view/title-coordinator-at-clayton-4506894047": 1,
+    "https://www.linkedin.com/jobs/view/reclamation-specialist-at-kinross-gold-corporation-4506886454": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-chalk-4505046398": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-chalk-4505051271": 1,
+    "https://www.linkedin.com/jobs/view/especialista-de-vendas-canais-digitais-delivery-firehouse-subs-brasil-at-firehouse-subs-4505816958": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-growth-s%c3%aanior-foco-em-neg%c3%b3cios-e-dados-at-maxtrack-4506882705": 1,
+    "https://www.linkedin.com/jobs/view/coordinador-crm-at-smart-fit-colombia-4506889465": 1,
+    "https://www.linkedin.com/jobs/view/grupo-quintoandar-senior-platform-engineer-black-people-applicants-only-at-quintoandar-4493954687": 1,
+    "https://www.linkedin.com/jobs/view/grupo-quintoandar-senior-platform-engineer-women-applicants-only-at-quintoandar-4430122168": 1,
+    "https://www.linkedin.com/jobs/view/technical-bdr-at-firecrawl-4506857448": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 6,
+    "cyclesToday": 7,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
