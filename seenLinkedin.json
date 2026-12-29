@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/events-manager-at-clientearth-4506656088": 1,
-    "https://www.linkedin.com/jobs/view/director-apj-sales-operations-at-tanium-4489831187": 1,
-    "https://www.linkedin.com/jobs/view/german-speaking-performance-marketing-manager-meta-ads-hybrid-at-ignite-4505291950": 1,
-    "https://www.linkedin.com/jobs/view/manager-paid-acquisition-at-stepful-4446876635": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-installers-nordics-at-easee-4505251613": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-worcester-at-blacksmith-agency-4506649832": 1,
-    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-affinity-health-management-4505538085": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-developer-iii-at-mongodb-4465830708": 1,
-    "https://www.linkedin.com/jobs/view/procurement-team-leader-at-abb-4498567167": 1,
-    "https://www.linkedin.com/jobs/view/senior-manufacturing-specialist-at-st-jude-children-s-research-hospital-4465159600": 1,
-    "https://www.linkedin.com/jobs/view/devops%ef%bc%88%e8%8b%b1%e8%af%ad%e5%8f%a3%e8%af%ad%ef%bc%89-at-%e6%9d%b0%e5%88%9b%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504709971": 1,
-    "https://www.linkedin.com/jobs/view/senior-r-d-lab-technician-formulation-at-cambium-4502201792": 1,
-    "https://www.linkedin.com/jobs/view/website-operations-manager-at-creative-circle-4504736829": 1,
-    "https://www.linkedin.com/jobs/view/senior-construction-real-estate-consultant-at-blue-coral-staffing-corp-4506656220": 1,
     "https://www.linkedin.com/jobs/view/concrete-placer-4505512993": 1,
     "https://www.linkedin.com/jobs/view/specialist-lead-channel-sales-servicenow-c-mat-at-deloitte-4482844150": 1,
     "https://www.linkedin.com/jobs/view/executive-manager-strategy-enablement-at-octave-4472552214": 1,
@@ -1999,7 +1985,21 @@
     "https://www.linkedin.com/jobs/view/outbound-sales-representative-software-hf1386473-at-flourish-4507039609": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-apptrove-at-trackier-4507047341": 1,
     "https://www.linkedin.com/jobs/view/instapper-trailermonteur-%e2%80%93-botlek-of-waalhaven-at-recruitment-team-4498611411": 1,
-    "https://www.linkedin.com/jobs/view/associate-solution-analyst-at-appian-4491543676": 1
+    "https://www.linkedin.com/jobs/view/associate-solution-analyst-at-appian-4491543676": 1,
+    "https://www.linkedin.com/jobs/view/associate-data-partnerships-manager-remote-at-crewlia-4507055054": 1,
+    "https://www.linkedin.com/jobs/view/head-of-communications-remote-at-crewlia-4507033999": 1,
+    "https://www.linkedin.com/jobs/view/head-of-communications-remote-at-crewlia-4507051150": 1,
+    "https://www.linkedin.com/jobs/view/gtm-ai-engineer-b2b-saas-fintech-at-landytech-4496492083": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-uk-i-at-vercel-4359404107": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-977477-at-furza-4506213539": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-983481-at-furza-4506213558": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-at-howden-4499858159": 1,
+    "https://www.linkedin.com/jobs/view/deputy-manager-%e2%80%93-philanthropy-campaigns-mumbai-at-ground-zero-4505079884": 1,
+    "https://www.linkedin.com/jobs/view/patient-navigator-at-strive-health-4498639592": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-analyst-at-padcare-4505095219": 1,
+    "https://www.linkedin.com/jobs/view/cluster-manager-two-wheeler-loans-at-skilllabs-4506227027": 1,
+    "https://www.linkedin.com/jobs/view/toledo-leaf-filter-field-canvassing-team-lead-at-leaf-home-4491541587": 1,
+    "https://www.linkedin.com/jobs/view/partnerships-and-alliances-lead-at-the-smartalent-4505072812": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8827,7 +8827,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 83,
+    "cyclesToday": 84,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
