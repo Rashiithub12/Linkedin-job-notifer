@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-marketing-communication-executive-at-samsonite-group-apac-middle-east-4445045962": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-qhrm-4505518847": 1,
-    "https://www.linkedin.com/jobs/view/domestic-marketing-executive-at-universal-music-group-4506655151": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505501700": 1,
-    "https://www.linkedin.com/jobs/view/commerce-operations-activation-lead-at-the-clorox-company-4497724117": 1,
-    "https://www.linkedin.com/jobs/view/director-d2c-and-campaign-management-capitol-music-group-at-universal-music-group-4506653296": 1,
-    "https://www.linkedin.com/jobs/view/svp-marketing-technology-customer-lifecycle-strategy-at-pimco-4472308038": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-south-africa-at-agora-4506655220": 1,
-    "https://www.linkedin.com/jobs/view/entry-level-marketing-representative-at-southern-national-roofing-4506658060": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-orca-security-4505537050": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-sfos-at-addepar-4430147909": 1,
     "https://www.linkedin.com/jobs/view/driver-acquisition-operations-manager-at-eyvar-4506654251": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-global-tech-business-at-apprentify-4507044037": 1,
     "https://www.linkedin.com/jobs/view/brand-manager-at-longbridge-singapore-4483335729": 1,
     "https://www.linkedin.com/jobs/view/program-manager-at-leftfield-solutions-4505075825": 1,
-    "https://www.linkedin.com/jobs/view/director-business-development-spacex-strategic-account-at-qualcomm-4447490522": 1
+    "https://www.linkedin.com/jobs/view/director-business-development-spacex-strategic-account-at-qualcomm-4447490522": 1,
+    "https://www.linkedin.com/jobs/view/fertigungsoperator-m-w-d-at-ehl-ag-a-crh-company-4507033590": 1,
+    "https://www.linkedin.com/jobs/view/reclean-shot-blast-operator-at-sloan-4438807884": 1,
+    "https://www.linkedin.com/jobs/view/produktionsmitarbeiter-steinfertigungsanlage-m-w-d-at-ehl-ag-a-crh-company-4507036552": 1,
+    "https://www.linkedin.com/jobs/view/technical-marketing-egineer-gan-at-stmicroelectronics-italia-4464867883": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-pax8-4491516491": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-global-tech-business-hf1386473-at-apprentify-4507044037": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-m-w-d-at-proalpha-4499276973": 1,
+    "https://www.linkedin.com/jobs/view/business-development-manager-spanish-speakers-at-alphax-4499378883": 1,
+    "https://www.linkedin.com/jobs/view/business-development-manager-ukrainian-speakers-at-alphax-4499397134": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8826,7 +8826,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 75,
+    "cyclesToday": 76,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
