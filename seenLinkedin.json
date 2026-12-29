@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/pg-schduling-and-distribution-ops-manager-at-air-products-4506644886": 1,
-    "https://www.linkedin.com/jobs/view/technical-sales-engineer-at-hydro-tofeer-4504746012": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-montera-infrastructure-4480674647": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-marketing-data-analytics-at-clio-4489589224": 1,
-    "https://www.linkedin.com/jobs/view/sr-specialist-programmatic-operations-at-televisaunivision-4482736759": 1,
-    "https://www.linkedin.com/jobs/view/senior-associate-game-ops-manager-at-gamblingcareers-com-4506619724": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-marketing-data-analytics-at-clio-4489574920": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-talent-mastery-4503659210": 1,
     "https://www.linkedin.com/jobs/view/manager-crm-campaigning-all-genders-genre-fokus-pop-%e2%80%93-marketing-%e2%80%93-universal-music-gmbh-at-universal-music-deutschland-4504741554": 1,
     "https://www.linkedin.com/jobs/view/manager-brands-media-digital-campaigns-all-genders-%e2%80%93-artist-x-brands-partnerships-commerce-revenue-%e2%80%93-universal-music-gmbh-at-universal-music-deutschland-4504750091": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/ai-engineer-at-cornerstone-ondemand-4507031900": 1,
     "https://www.linkedin.com/jobs/view/paralegal-at-apollo-global-management-inc-4437325205": 1,
     "https://www.linkedin.com/jobs/view/lead-software-engineer-%e2%80%94-on-prem-openshift-platform-enterprise-technology-at-archer-4505843663": 1,
-    "https://www.linkedin.com/jobs/view/operational-specialist-at-heypal-4506872960": 1
+    "https://www.linkedin.com/jobs/view/operational-specialist-at-heypal-4506872960": 1,
+    "https://www.linkedin.com/jobs/view/kickstarter-campaign-manager-4505811941": 1,
+    "https://www.linkedin.com/jobs/view/business-analyst-%e2%80%93-ai-product-forward-deployment-at-clarivate-4499467646": 1,
+    "https://www.linkedin.com/jobs/view/senior-business-development-representative-india-region-at-webengage-4506224048": 1,
+    "https://www.linkedin.com/jobs/view/search-engineer-ai-remote-work-at-bairesdev-4505589841": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-iii-cloud-platform-international-community-banking-at-archer-4497397516": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-flashpoint-4498497935": 1,
+    "https://www.linkedin.com/jobs/view/community-and-partners-senior-officer-outsourcing-at-uob-4498682614": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8826,7 +8826,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 79,
+    "cyclesToday": 80,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
