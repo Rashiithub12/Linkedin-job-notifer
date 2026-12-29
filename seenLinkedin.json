@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-brand-buzz-pvt-ltd-4505541003": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-woolworths-group-4493397325": 1,
-    "https://www.linkedin.com/jobs/view/domestic-marketing-executive-at-universal-music-group-4506667160": 1,
-    "https://www.linkedin.com/jobs/view/sdr-appointment-setter-b2b-cold-calling-at-f5-hiring-solutions-f5-global-talent-4505538042": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-pretoria-at-blacksmith-agency-4506666069": 1,
-    "https://www.linkedin.com/jobs/view/channel-solution-engineer-at-avepoint-4472822814": 1,
-    "https://www.linkedin.com/jobs/view/sr-sales-engineer-at-cohesity-4483181459": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-cyber-at-twine-security-4505525316": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-jobsphere-4505539126": 1,
     "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-durbanville-at-blacksmith-agency-4506668070": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-skylyn-infra-industries-4506212548": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-emea-at-launchdarkly-4483557539": 1,
     "https://www.linkedin.com/jobs/view/head-of-gtm-operations-at-steer-4507044693": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-europe-at-cohere-4418826078": 1
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-europe-at-cohere-4418826078": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-remote-work-at-bairesdev-4506217543": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-remote-work-at-bairesdev-4506229179": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-m-w-d-at-edoc-solutions-gmbh-4499297079": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-rep-at-carseer-powered-by-01inventions-ltd-4505303043": 1,
+    "https://www.linkedin.com/jobs/view/pr%c3%a9pos%c3%a9-pr%c3%a9pos%c3%a9e-aux-b%c3%a9n%c3%a9ficiaires-at-jobsmedia-io-4507041213": 1,
+    "https://www.linkedin.com/jobs/view/senior-devops-engineer-at-alpaca-4496872696": 1,
+    "https://www.linkedin.com/jobs/view/director-principal-strategic-finance-at-apollo-global-management-inc-4498613256": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8828,7 +8828,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 89,
+    "cyclesToday": 90,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
