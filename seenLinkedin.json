@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-idp-education-ltd-4497563410": 1,
-    "https://www.linkedin.com/jobs/view/myyntineuvottelijoita-at-if-insurance-4504770775": 1,
-    "https://www.linkedin.com/jobs/view/relocation-seo-marketing-all-level-at-sixmedia-4505551644": 1,
     "https://www.linkedin.com/jobs/view/optical-pattern-operator-at-lockheed-martin-4504781119": 1,
     "https://www.linkedin.com/jobs/view/optical-pattern-operator-at-lockheed-martin-4504777292": 1,
     "https://www.linkedin.com/jobs/view/material-process-engineer-sr-e3-at-lockheed-martin-4504778241": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/sales-manager-at-brick-bolt-4505858981": 1,
     "https://www.linkedin.com/jobs/view/solutions-engineer-central-at-neo4j-4488423148": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-elementz-engineers-guild-pvt-ltd-4507092330": 1,
-    "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-pleo-4507085282": 1
+    "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-pleo-4507085282": 1,
+    "https://www.linkedin.com/jobs/view/associate-general-laborer-at-clayton-home-building-group-4506256215": 1,
+    "https://www.linkedin.com/jobs/view/digital-campaign-search-optimization-manager-at-zones-it-solutions-4507094166": 1,
+    "https://www.linkedin.com/jobs/view/senior-salesforce-admin-analyst-at-cynet-security-4497441552": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 118,
+    "cyclesToday": 119,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
