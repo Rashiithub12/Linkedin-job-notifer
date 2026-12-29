@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/leerling-betontimmerman-omgeving-nieuwerkerk-at-bam-nederland-4481387055": 1,
-    "https://www.linkedin.com/jobs/view/azulejista-ceramista-belo-horizonte-mg-at-mrv-co-4506631569": 1,
-    "https://www.linkedin.com/jobs/view/journeyman-concrete-at-dpr-construction-4464567512": 1,
-    "https://www.linkedin.com/jobs/view/concrete-crew-laborer-at-landmark-paving-4435614239": 1,
-    "https://www.linkedin.com/jobs/view/cdl-driver-at-blythe-development-co-4506623279": 1,
-    "https://www.linkedin.com/jobs/view/director-of-sales-operations-at-convergence-networks-4506606774": 1,
-    "https://www.linkedin.com/jobs/view/director-of-revenue-operations-gtm-performance-at-avepoint-4463557689": 1,
-    "https://www.linkedin.com/jobs/view/staff-revenue-operations-manager-revenue-planning-analytics-at-evenup-4482321784": 1,
-    "https://www.linkedin.com/jobs/view/director-business-operations-digital-marketing-at-palo-alto-networks-4453805032": 1,
-    "https://www.linkedin.com/jobs/view/tiktok%e5%ba%94%e7%94%a8%e5%b9%bf%e5%91%8a%e4%ba%a7%e5%93%81%e7%ad%96%e7%95%a5%e4%b8%8e%e8%bf%90%e8%90%a5%ef%bc%88%e5%87%ba%e6%b5%b7%e4%b8%9a%e5%8a%a1%ef%bc%89-global-business-solutions-at-bytedance-4505505347": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-communication-executive-at-samsonite-group-apac-middle-east-4445045962": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-qhrm-4505518847": 1,
     "https://www.linkedin.com/jobs/view/domestic-marketing-executive-at-universal-music-group-4506655151": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/field-canvassing-team-lead-at-leaf-home-4436422459": 1,
     "https://www.linkedin.com/jobs/view/business-applications-analyst-salesforce-at-cognyte-4507040346": 1,
     "https://www.linkedin.com/jobs/view/customer-support-specialist-at-sportserve-4501320232": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-michael-page-4402097270": 1
+    "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-michael-page-4402097270": 1,
+    "https://www.linkedin.com/jobs/view/manager-at-plug-and-play-4474276061": 1,
+    "https://www.linkedin.com/jobs/view/responsable-commercial-h-f-bretagne-at-charly-la-page-pour-nos-annonces-4507025759": 1,
+    "https://www.linkedin.com/jobs/view/engagement-coordinator-at-comwrap-reply-4499284901": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-at-city-floor-decoration-4507030650": 1,
+    "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-ops-manager-at-talenthop-4505094028": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-palm-outsourcing-4489745220": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-global-tech-business-at-apprentify-4507044037": 1,
+    "https://www.linkedin.com/jobs/view/brand-manager-at-longbridge-singapore-4483335729": 1,
+    "https://www.linkedin.com/jobs/view/program-manager-at-leftfield-solutions-4505075825": 1,
+    "https://www.linkedin.com/jobs/view/director-business-development-spacex-strategic-account-at-qualcomm-4447490522": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8826,7 +8826,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 74,
+    "cyclesToday": 75,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
