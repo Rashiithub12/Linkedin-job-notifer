@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-talent-mastery-4503659210": 1,
-    "https://www.linkedin.com/jobs/view/manager-crm-campaigning-all-genders-genre-fokus-pop-%e2%80%93-marketing-%e2%80%93-universal-music-gmbh-at-universal-music-deutschland-4504741554": 1,
-    "https://www.linkedin.com/jobs/view/manager-brands-media-digital-campaigns-all-genders-%e2%80%93-artist-x-brands-partnerships-commerce-revenue-%e2%80%93-universal-music-gmbh-at-universal-music-deutschland-4504750091": 1,
-    "https://www.linkedin.com/jobs/view/commerce-operations-activation-lead-at-the-clorox-company-4497724115": 1,
-    "https://www.linkedin.com/jobs/view/avp-marketing-strategy-analytics-at-horace-mann-4465110880": 1,
-    "https://www.linkedin.com/jobs/view/insomniac-marketing-technology-specialist-at-insomniac-events-4446974179": 1,
-    "https://www.linkedin.com/jobs/view/segmentation-manager-at-the-university-of-texas-at-austin-4506635158": 1,
-    "https://www.linkedin.com/jobs/view/insomniac-marketing-technology-specialist-at-live-nation-entertainment-4447229836": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4504740624": 1,
     "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-virtustant-4504752027": 1,
     "https://www.linkedin.com/jobs/view/senior-manager-demand-generation-at-questrade-financial-group-4489818745": 1,
     "https://www.linkedin.com/jobs/view/development-and-communications-manager-at-u-s-vets-4473912184": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/search-engineer-ai-remote-work-at-bairesdev-4505589841": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-iii-cloud-platform-international-community-banking-at-archer-4497397516": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-flashpoint-4498497935": 1,
-    "https://www.linkedin.com/jobs/view/community-and-partners-senior-officer-outsourcing-at-uob-4498682614": 1
+    "https://www.linkedin.com/jobs/view/community-and-partners-senior-officer-outsourcing-at-uob-4498682614": 1,
+    "https://www.linkedin.com/jobs/view/operator-kunststofsorteerinstallatie-procesoperator-delfzijl-jouwtechniekbaan-nl-at-jobster-4505876995": 1,
+    "https://www.linkedin.com/jobs/view/mengmeester-procesoperator-jouwtechniekbaan-nl-at-jobster-4505880742": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-engineer-m-w-d-at-mcmakler-4499279392": 1,
+    "https://www.linkedin.com/jobs/view/growth-martech-senior-specialist-at-crypto-com-4481438155": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-security-at-abnormal-ai-4499446204": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-retail-at-revolut-4498650214": 1,
+    "https://www.linkedin.com/jobs/view/crm-martech-email-ops-manager-at-crypto-com-4481402891": 1,
+    "https://www.linkedin.com/jobs/view/crm-martech-email-ops-manager-at-crypto-com-4481412389": 1,
+    "https://www.linkedin.com/jobs/view/ai-engineer-at-cornerstone-ondemand-4507038735": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8826,7 +8826,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 80,
+    "cyclesToday": 81,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
