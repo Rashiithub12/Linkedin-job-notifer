@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/partner-deployed-engineer-europe-at-cognition-4363181038": 1,
-    "https://www.linkedin.com/jobs/view/ai-field-engineer-strategic-partnerships-at-fireworks-ai-4456410145": 1,
-    "https://www.linkedin.com/jobs/view/marketing-specialist-pl-cee-at-aspen-pharma-group-4490758170": 1,
-    "https://www.linkedin.com/jobs/view/manager-cloud-marketplace-growth-marketing-at-aventra-group-4505515594": 1,
-    "https://www.linkedin.com/jobs/view/principal-gtm-automation-revops-at-cloudflare-4480688419": 1,
-    "https://www.linkedin.com/jobs/view/junior-executive-%e2%80%93-digital-remote-at-synctris-4505527062": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-%e2%80%93-fresher-google-ads-meta-ads-at-adstia-agency-4505515557": 1,
     "https://www.linkedin.com/jobs/view/senior-platform-engineer-at-pepperstone-4506637481": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-edge-services-security-at-stubhub-4483140279": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/3d-printing-operations-specialist-at-guidehouse-4506886056": 1,
     "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-nebius-4505037590": 1,
     "https://www.linkedin.com/jobs/view/abm-demand-generation-manager-at-drips-4505831135": 1,
-    "https://www.linkedin.com/jobs/view/hubspot-specialist-at-insidea-4505595860": 1
+    "https://www.linkedin.com/jobs/view/hubspot-specialist-at-insidea-4505595860": 1,
+    "https://www.linkedin.com/jobs/view/asphalt-plant-operator-at-crh-4506882224": 1,
+    "https://www.linkedin.com/jobs/view/museum-exhibition-designer-and-preparator-grinnell-ia-at-grinnell-college-4506878164": 1,
+    "https://www.linkedin.com/jobs/view/social-media-and-design-assistant-at-cleardesk-4505029253": 1,
+    "https://www.linkedin.com/jobs/view/staff-solution-sales-engineer-confluent-at-ibm-4505030873": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-cartesia-4506890103": 1,
+    "https://www.linkedin.com/jobs/view/teleconcertador-a-b2b-%e2%80%93-concertaci%c3%b3n-de-citas-con-empresas-at-conversia-consulting-group-4505827417": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8818,10 +8818,10 @@
     "gtm strategy & market intelligence|||activeprospect": "2026-12-28T22:33:12.484Z"
   },
   "stats": {
-    "date": "2026-12-28",
-    "cyclesToday": 146,
-    "matchedToday": 25,
-    "sentToday": 25,
+    "date": "2026-12-29",
+    "cyclesToday": 1,
+    "matchedToday": 0,
+    "sentToday": 0,
     "lastSummaryDate": ""
   }
 }
