@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/%e9%ab%98%e7%ba%a7%e5%9b%ba%e5%ae%9a%e5%8c%96%e7%a0%94%e7%a9%b6%e5%91%98%ef%bc%88%e7%94%9f%e7%89%a9%e5%82%ac%e5%8c%96-%e6%89%8b%e6%80%a7%e8%8d%af%e7%89%a9%e6%96%b9%e5%90%91%ef%bc%89-j10171-at-%e5%87%af%e7%91%9e%e6%96%af%e5%be%b7%e7%94%9f%e5%8c%96-%e8%8b%8f%e5%b7%9e-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504716492": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-commercial-at-skydio-4474710179": 1,
-    "https://www.linkedin.com/jobs/view/senior-customer-engineer-central-eastern-europe-russian-speaking-at-cloudflare-4480679880": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-gita-enterprises-india-4504747442": 1,
     "https://www.linkedin.com/jobs/view/google-ads-executive-at-orn-journeys-4504745538": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-jeffreys-bay-at-blacksmith-agency-4506666049": 1,
     "https://www.linkedin.com/jobs/view/influencer-and-events-marketing-manager-at-virtustant-4504747304": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/back-end-engineer-credit-sea-labs-at-sea-4506138666": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-at-cohere-4418825092": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-enterprise-instant-messaging-at-sea-4506139617": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-at-keyfactor-4501233492": 1
+    "https://www.linkedin.com/jobs/view/software-engineer-at-keyfactor-4501233492": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-sea-4506154061": 1,
+    "https://www.linkedin.com/jobs/view/senior-solutions-engineer-south-india-at-wiz-a-google-company-4489705718": 1,
+    "https://www.linkedin.com/jobs/view/marketing-growth-project-shopeepay-at-monee-4473265586": 1,
+    "https://www.linkedin.com/jobs/view/assistente-administrativo-e-de-eventos-4506849442": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8828,7 +8828,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 87,
+    "cyclesToday": 88,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
