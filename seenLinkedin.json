@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/%d9%85%d9%88%d8%b8%d9%81%d8%a9-%d8%ae%d8%af%d9%85%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-%d8%a3%d8%ae%d8%b5%d8%a7%d8%a6%d9%8a-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d9%88%d8%aa%d8%b3%d9%88%d9%8a%d9%82-at-medal-of-success-%d9%88%d8%b3%d8%a7%d9%85-%d8%a7%d9%84%d9%86%d8%ac%d8%a7%d8%ad-4506687446": 1,
-    "https://www.linkedin.com/jobs/view/junior-accountant-us-accounting-at-singhal-nitin-associates-4501898941": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-ciberseguridad-cyberark-pam-full-remote-spain-at-joppy-4505555755": 1,
-    "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505557554": 1,
-    "https://www.linkedin.com/jobs/view/heating-air-conditioning-design-and-planning-engineer-4504781373": 1,
     "https://www.linkedin.com/jobs/view/lead-software-engineer-%e2%80%94-product-reliability-engineering-%e2%82%ac50k-%e2%82%ac70k-at-joppy-4505558603": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-advocate-upadhye-associates-4504787358": 1,
     "https://www.linkedin.com/jobs/view/project-delivery-lead-at-crewlogix-technologies-4504785350": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/dye-line-operator-2nd-shift-at-mohawk-industries-4506245828": 1,
     "https://www.linkedin.com/jobs/view/field-research-assistant-at-kelly-science-engineering-technology-telecom-4507305271": 1,
     "https://www.linkedin.com/jobs/view/sr-solutions-engineer-toronto-at-amplitude-4507302393": 1,
-    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505318390": 1
+    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505318390": 1,
+    "https://www.linkedin.com/jobs/view/sr-sales-operations-mgr-crm-at-servicenow-4507303355": 1,
+    "https://www.linkedin.com/jobs/view/digital-media-manager-at-university-of-phoenix-4506260337": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-ii-at-ascent-developer-solutions-4479447693": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-riverside-4505316617": 1,
+    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4506240028": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 137,
+    "cyclesToday": 138,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
