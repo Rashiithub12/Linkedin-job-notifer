@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/ai-marketing-builder-at-base44-4506648086": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-netskope-4490759467": 1,
-    "https://www.linkedin.com/jobs/view/integrated-campaign-manager-at-sentinelone-4474501766": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-dualentry-4456452547": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-leader-ee-cz-sk-pl-at-adi-global-distribution-4463068953": 1,
-    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-specialist-at-deloitte-4474360481": 1,
     "https://www.linkedin.com/jobs/view/water-resources-engineer-river-restoration-at-stantec-4504899503": 1,
     "https://www.linkedin.com/jobs/view/engineer-2-at-apex-companies-4252846522": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-avetta-4473183106": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505812997": 1,
     "https://www.linkedin.com/jobs/view/toner-material-scientist-at-crosslinked-4505819716": 1,
     "https://www.linkedin.com/jobs/view/channel-sales-engineer-at-fortinet-4506874787": 1,
-    "https://www.linkedin.com/jobs/view/gtm-marketing-manager-at-ilabor-4506831298": 1
+    "https://www.linkedin.com/jobs/view/gtm-marketing-manager-at-ilabor-4506831298": 1,
+    "https://www.linkedin.com/jobs/view/sr-manager-revenue-operations-at-ziprecruiter-4441367887": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-maxius-trading-pte-ltd-4505033953": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-saas-at-kanna-4495170822": 1,
+    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505833231": 1,
+    "https://www.linkedin.com/jobs/view/director-sales-operations-at-boulevard-4505825514": 1,
+    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4506871169": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 5,
+    "cyclesToday": 6,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
