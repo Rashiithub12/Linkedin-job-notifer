@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lead-software-engineer-%e2%80%94-product-reliability-engineering-%e2%82%ac50k-%e2%82%ac70k-at-joppy-4505558603": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-advocate-upadhye-associates-4504787358": 1,
-    "https://www.linkedin.com/jobs/view/project-delivery-lead-at-crewlogix-technologies-4504785350": 1,
-    "https://www.linkedin.com/jobs/view/formation-support-m%c3%a9tier-customer-success-manager-logiciel-saas-immobilier-syndic-gestion-locatif-at-katchme-4505549913": 1,
-    "https://www.linkedin.com/jobs/view/gcp-pre-sales-engineer-at-isolution-4506693387": 1,
-    "https://www.linkedin.com/jobs/view/gcp-pre-sales-engineer-at-isolution-4506678735": 1,
-    "https://www.linkedin.com/jobs/view/performance-specialist-crm-ai-at-ab-trav-och-galopp-4498515941": 1,
-    "https://www.linkedin.com/jobs/view/healthcare-partner-outreach-representative-at-outsourcing-to-south-africa-4506684512": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-at-agilegrid-solutions-4506694031": 1,
-    "https://www.linkedin.com/jobs/view/%d8%a3%d8%ae%d8%b5%d8%a7%d8%a6%d9%8a-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d9%88%d8%aa%d8%b3%d9%88%d9%8a%d9%82-at-looppe-design-technology-4504784303": 1,
     "https://www.linkedin.com/jobs/view/business-development-marketing-executive-at-innopas-4505556558": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-puregym-dk-4504990622": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-guesty-4463520622": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/digital-media-manager-at-university-of-phoenix-4506260337": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-ii-at-ascent-developer-solutions-4479447693": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-riverside-4505316617": 1,
-    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4506240028": 1
+    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4506240028": 1,
+    "https://www.linkedin.com/jobs/view/stone-mason-at-edward-s-stone-4507094790": 1,
+    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4507314053": 1,
+    "https://www.linkedin.com/jobs/view/director-of-revenue-operations-at-performyard-4499191419": 1,
+    "https://www.linkedin.com/jobs/view/sr-global-marketing-operations-specialist-at-tsi-incorporated-4507301706": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-cmb-insurance-brokers-4506254716": 1,
+    "https://www.linkedin.com/jobs/view/qualified-business-development-rep-at-salesforce-4507309153": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-shipmonk-4506266057": 1,
+    "https://www.linkedin.com/jobs/view/sdr-at-instituto-isc-4506252591": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-insurance-growth-network-4506261324": 1,
+    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505466959": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 138,
+    "cyclesToday": 139,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
