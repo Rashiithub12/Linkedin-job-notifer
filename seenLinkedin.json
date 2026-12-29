@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/manager-ecosystem-channels-at-exl-4446728200": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-uk-remote-at-grafana-labs-4483184790": 1,
-    "https://www.linkedin.com/jobs/view/lead-web-tag-operations-at-royal-caribbean-group-4475030314": 1,
     "https://www.linkedin.com/jobs/view/analista-de-automatizaci%c3%b3n-y-reporting-i-o-at-inetum-4492055400": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-platform-core-at-fullenrich-4489588323": 1,
     "https://www.linkedin.com/jobs/view/community-liaison-at-oceans-healthcare-4505511927": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-operations-sr-at-torentify-4506898928": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-remote-hunter-4505847530": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-development-representative-m-w-d-at-roger-4505070006": 1,
-    "https://www.linkedin.com/jobs/view/tpld-at-%e6%b5%b7%e5%8a%9b%e8%be%be-4505040892": 1
+    "https://www.linkedin.com/jobs/view/tpld-at-%e6%b5%b7%e5%8a%9b%e8%be%be-4505040892": 1,
+    "https://www.linkedin.com/jobs/view/e-commerce-executive-at-clef-beauty-4505859116": 1,
+    "https://www.linkedin.com/jobs/view/solutions-manager-at-goodwe-4505848447": 1,
+    "https://www.linkedin.com/jobs/view/supervisor-customer-service-and-support-at-apl-logistics-4507020045": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8822,7 +8822,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 42,
+    "cyclesToday": 43,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
