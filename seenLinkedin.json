@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/director-of-infrastructure-engineering-remote-at-crewlia-4506670761": 1,
-    "https://www.linkedin.com/jobs/view/systems-engineer-belgium-luxembourg-at-veeam-software-4446004349": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-marketer-at-reliaquest-4475040821": 1,
-    "https://www.linkedin.com/jobs/view/senior-ai-product-engineer-pre-sale-at-hd-global-career-4505555925": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-edge-business-consultant-4506698088": 1,
-    "https://www.linkedin.com/jobs/view/inside-sales-marketing-coordinator-at-volupe-4506683562": 1,
-    "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-deloitte-4506681675": 1,
-    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-lead-at-agora-talent-4493872587": 1,
-    "https://www.linkedin.com/jobs/view/pricing-manager-at-collibra-4491506089": 1,
-    "https://www.linkedin.com/jobs/view/assistant-product-marketing-manager-at-integra-for-pharmaceutical-industries-4506687499": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-growth-manager-at-kingfisher-hr-solutions-group-4504993026": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-vyohm-ai-4504785342": 1,
-    "https://www.linkedin.com/jobs/view/b2b-sales-development-sales-operations-executive-at-newstel-worldwide-4506684590": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-at-recrew-ai-4506696172": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-fopsai-techstars-26-4504789231": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-core-platform-at-safebreach-4505468225": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/director-de-desarrollo-juvenil-alpha-%24150-000-year-usd-at-alpha-school-4506250847": 1,
     "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-adyen-4418839494": 1,
     "https://www.linkedin.com/jobs/view/developer-as-400-rpg-at-axians-portugal-4506257461": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-rj-young-4507302648": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-rj-young-4507302648": 1,
+    "https://www.linkedin.com/jobs/view/field-sales-engineer-capital-equipment-level-ii-domestic-me2d-at-atlas-copco-4506278004": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-bobyard-4507315431": 1,
+    "https://www.linkedin.com/jobs/view/ingegnere-proposte-at-antal-international-4507017633": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-estero-at-sgb-humangest-holding-4496465613": 1,
+    "https://www.linkedin.com/jobs/view/product-specialist-at-tech-data-apac%e2%80%8b-4505330220": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-growth-at-ativa-loca%c3%a7%c3%a3o-4505331141": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-pr-1565689-tor-at-pareto-usa-4507325052": 1,
+    "https://www.linkedin.com/jobs/view/supervisor-de-mensajer%c3%ada-mexicali-at-smarthire-4505848052": 1,
+    "https://www.linkedin.com/jobs/view/supervisor-de-log%c3%adstica-y-reparto-%e2%80%93-100%25-remoto-%e2%80%93-mexicali-at-smarthire-4506268067": 1,
+    "https://www.linkedin.com/jobs/view/supervisor-de-log%c3%adstica-y-reparto-%e2%80%93-100%25-remoto-%e2%80%93-tuxtla-guti%c3%a9rrez-at-smarthire-4506251865": 1,
+    "https://www.linkedin.com/jobs/view/chofer-repartidor-de-paqueter%c3%ada-%e2%80%93-tuxtla-guti%c3%a9rrez-at-smarthire-4506264265": 1,
+    "https://www.linkedin.com/jobs/view/chofer-repartidor-de-paqueter%c3%ada-%e2%80%93-reynosa-at-smarthire-4506253819": 1,
+    "https://www.linkedin.com/jobs/view/entry-level-brand-representative-at-true-stance-inc-4505332142": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 143,
+    "cyclesToday": 144,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
