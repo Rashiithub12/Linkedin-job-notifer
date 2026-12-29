@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/customer-success-manager-at-claroty-4488535376": 1,
-    "https://www.linkedin.com/jobs/view/staff-revenue-strategy-operations-manager-core-operations-at-horizon3-ai-4489852799": 1,
-    "https://www.linkedin.com/jobs/view/aws-gtm-partnerships-manager-at-automat-it-4506633822": 1,
-    "https://www.linkedin.com/jobs/view/senior-director-global-sales-strategy-and-operations-at-ironclad-4461251783": 1,
-    "https://www.linkedin.com/jobs/view/merchant-service-specialist-at-ienergizer-4504745248": 1,
-    "https://www.linkedin.com/jobs/view/account-manager-at-quick-4504203793": 1,
-    "https://www.linkedin.com/jobs/view/coordenador-produ%c3%a7%c3%a3o-leite-uht-bela-vista-de-goi%c3%a1s-go-at-grupo-piracanjuba-4490762349": 1,
-    "https://www.linkedin.com/jobs/view/marketing-proposal-specialist-at-dlz-corporation-4490764785": 1,
-    "https://www.linkedin.com/jobs/view/chemical-support-engineer-pulp-paper-oklahoma-at-solenis-4488993381": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-at-factory-4483147577": 1,
     "https://www.linkedin.com/jobs/view/staff-engineer-client-ops-at-ebury-4456702674": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-networking-dataplane-at-tailscale-4463919442": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/senior-software-engineer-search-ads-at-nextdoor-4505442628": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-search-ads-at-nextdoor-4505436799": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-manager-at-roima-intelligence-4505061731": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-roima-intelligence-4505066516": 1
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-roima-intelligence-4505066516": 1,
+    "https://www.linkedin.com/jobs/view/chemical-operations-specialist-filler-site-process-at-career-update-4505865190": 1,
+    "https://www.linkedin.com/jobs/view/floriculture-specialist-at-career-craft-consultants-4505851773": 1,
+    "https://www.linkedin.com/jobs/view/senior-functional-analyst-fi-co-multinazionale-packaging-at-clutch-4498506487": 1,
+    "https://www.linkedin.com/jobs/view/ai-automation-engineer-at-navokaar-4507016495": 1,
+    "https://www.linkedin.com/jobs/view/b2b-lead-generation-executive-at-co-purrb-we-build-your-brand-identity-4505060841": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-w-m-d-at-pcg-public-cloud-group-4463196505": 1,
+    "https://www.linkedin.com/jobs/view/business-analyst-at-oocl-4505876113": 1,
+    "https://www.linkedin.com/jobs/view/supervisor-customer-service-and-support-at-apl-logistics-4505863527": 1,
+    "https://www.linkedin.com/jobs/view/cybersecurity-infrastructure-security-operations-manager-%e2%82%ac64k-%e2%82%ac78k-at-joppy-4505858720": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8823,7 +8823,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 53,
+    "cyclesToday": 54,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
