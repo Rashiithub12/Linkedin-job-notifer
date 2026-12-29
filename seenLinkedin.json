@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-agent-developer-platform-at-alpaca-4506657654": 1,
-    "https://www.linkedin.com/jobs/view/laser-operator-1st-shift-at-crenlo-engineered-cabs-4491230937": 1,
-    "https://www.linkedin.com/jobs/view/remote-client-sales-admin-coordinator-%e2%80%93-english-at-1-clean-air-4506651898": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-keybank-4504044826": 1,
-    "https://www.linkedin.com/jobs/view/plant-healthcare-technician-oxford-mi-at-the-davey-tree-expert-company-4506668444": 1,
-    "https://www.linkedin.com/jobs/view/ai-solution-specialist-at-source-ag-4504742710": 1,
-    "https://www.linkedin.com/jobs/view/environmental-technician-1-at-woodard-curran-4506670438": 1,
     "https://www.linkedin.com/jobs/view/climbing-arborist-crew-lead-oxford-mi-at-the-davey-tree-expert-company-4506661612": 1,
     "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4506662569": 1,
     "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4506665475": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/delivery-driver-01308-535-e-3rd-st-at-domino-s-4505305100": 1,
     "https://www.linkedin.com/jobs/view/fraud-operations-administrator-1-year-contract-line-pay-at-line-man-wongnai-4474276464": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-imagimake-4506213706": 1,
-    "https://www.linkedin.com/jobs/view/revenue-analyst-cx-at-pleo-4499411471": 1
+    "https://www.linkedin.com/jobs/view/revenue-analyst-cx-at-pleo-4499411471": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-oh-columbus-at-charlie-health-4270515362": 1,
+    "https://www.linkedin.com/jobs/view/gtm-mis-product-manager-at-hibob-4507048667": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-%e2%80%94-us-market-at-brankit-4505302258": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-for-occasiongenius-at-hostelworld-group-4498638910": 1,
+    "https://www.linkedin.com/jobs/view/patient-navigator-at-strive-health-4498643480": 1,
+    "https://www.linkedin.com/jobs/view/patient-navigator-at-strive-health-4498645365": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-teya-4499855295": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8829,7 +8829,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 94,
+    "cyclesToday": 95,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
