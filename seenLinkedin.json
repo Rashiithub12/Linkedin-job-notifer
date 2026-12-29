@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/analista-de-automatizaci%c3%b3n-y-reporting-i-o-at-inetum-4492055400": 1,
-    "https://www.linkedin.com/jobs/view/backend-engineer-platform-core-at-fullenrich-4489588323": 1,
-    "https://www.linkedin.com/jobs/view/community-liaison-at-oceans-healthcare-4505511927": 1,
-    "https://www.linkedin.com/jobs/view/business-partner-at-apollo-global-management-inc-4427456040": 1,
-    "https://www.linkedin.com/jobs/view/product-specialist-at-neff-automation-4380358954": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-germany-remote-at-grafana-labs-4483197012": 1,
     "https://www.linkedin.com/jobs/view/r-5700-manager-campaign-domestic-marketing-at-klook-4446542211": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-outbound-english-at-rippling-4465362222": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-edge-at-torentify-4506644659": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/tpld-at-%e6%b5%b7%e5%8a%9b%e8%be%be-4505040892": 1,
     "https://www.linkedin.com/jobs/view/e-commerce-executive-at-clef-beauty-4505859116": 1,
     "https://www.linkedin.com/jobs/view/solutions-manager-at-goodwe-4505848447": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-customer-service-and-support-at-apl-logistics-4507020045": 1
+    "https://www.linkedin.com/jobs/view/supervisor-customer-service-and-support-at-apl-logistics-4507020045": 1,
+    "https://www.linkedin.com/jobs/view/3d-printer-operator-at-eod-4505052668": 1,
+    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4507007448": 1,
+    "https://www.linkedin.com/jobs/view/operational-excellence-manager-at-crh-4501263797": 1,
+    "https://www.linkedin.com/jobs/view/technical-production-specialist-at-bci-%e2%80%93-building-chemistry-industry-4505851306": 1,
+    "https://www.linkedin.com/jobs/view/manager-modern-infrastructure-customer-solutions-architect-at-softchoice-4497571987": 1,
+    "https://www.linkedin.com/jobs/view/independent-insurance-agent-at-united-india-insurance-co-ltd-4505068214": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8822,7 +8822,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 43,
+    "cyclesToday": 44,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
