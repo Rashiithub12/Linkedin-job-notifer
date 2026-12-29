@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-especialista-de-sistemas-linux-oracle-tomcat-100%25-remoto-%e2%82%ac30k-%e2%82%ac35k-at-joppy-4505561429": 1,
-    "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-%e2%80%93-tailings-at-klohn-crippen-berger-4482149220": 1,
-    "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-tailings-at-klohn-crippen-berger-4482148266": 1,
     "https://www.linkedin.com/jobs/view/clay-modeler-at-co-worker-technology-ab-4504776617": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-contagem-mg-at-mrv-co-4506690384": 1,
     "https://www.linkedin.com/jobs/view/montador-de-formas-met%c3%a1licas-campos-dos-goytacazes-at-mrv-co-4506681604": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/cs-qa-lead-at-marvelsoft-4505309866": 1,
     "https://www.linkedin.com/jobs/view/account-executive-martech-at-creator-co-4506237865": 1,
     "https://www.linkedin.com/jobs/view/lead-illustrator-graphic-design-manager-at-scrapbook-com-4495436145": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-ozarke-4506250491": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-ozarke-4506250491": 1,
+    "https://www.linkedin.com/jobs/view/materials-specialist-fuel-cladding-and-irradiation-effects-at-blykalla-4487169881": 1,
+    "https://www.linkedin.com/jobs/view/marketing-automation-and-gtm-engineer-at-netsfere-4506261040": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-bdr-%e2%80%93-junior-at-resilientx-security-4507304150": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 129,
+    "cyclesToday": 130,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
