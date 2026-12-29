@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/principal-consultant-workday-student-at-cognizant-4499224014": 1,
-    "https://www.linkedin.com/jobs/view/principal-consultant-workday-student-at-cognizant-4499220130": 1,
-    "https://www.linkedin.com/jobs/view/technical-sales-engineer-at-egy-pump-4506683620": 1,
     "https://www.linkedin.com/jobs/view/senior-product-engineer-fpga-asic-at-mathworks-4399549663": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-top-source-executive-search-4506685595": 1,
     "https://www.linkedin.com/jobs/view/manager-marketing-operations-at-yelp-4475005804": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/gtm-campaign-initiative-manager-at-anz-4507317350": 1,
     "https://www.linkedin.com/jobs/view/%ec%95%84%eb%a7%88%ec%a1%b4%c2%b7%ed%8b%b1%ed%86%a1%ec%83%b5-us-%ec%9a%b4%ec%98%81-%eb%a7%a4%eb%8b%88%ec%a0%80-%ec%8b%a4%eb%ac%b4-3%eb%85%84-%ec%9d%b4%ec%83%81-at-hyperstar-ai-4504943116": 1,
     "https://www.linkedin.com/jobs/view/%e3%83%af%e3%83%b3%e3%83%ab%e3%83%bc%e3%83%a0%e5%af%ae%e5%ae%8c%e5%82%99%ef%bc%8f%e5%87%ba%e5%bc%b5%e6%89%8b%e5%bd%93%e3%81%af%e6%9c%80%e5%a4%a717-600%e5%86%86-%e6%97%a5%ef%bc%81%e3%83%9f%e3%83%89%e3%83%ab%e6%b4%bb%e8%ba%8d%e4%b8%ad%ef%bc%81%e3%80%90%e5%8d%8a%e5%b0%8e%e4%bd%93%e8%a3%85%e7%bd%ae%e3%81%ae%e7%ab%8b%e3%81%a1%e4%b8%8a%e3%81%92%ef%bc%88%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%88%e3%82%a2%e3%83%83%e3%83%97%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2%ef%bc%89%e7%8f%be%e5%a0%b4%e3%81%a7%e3%81%8a%e5%ae%a2%e6%a7%98%e3%81%a8%e5%8d%8a%e5%b0%8e%e4%bd%93%e8%a3%bd%e9%80%a0%e8%a3%85%e7%bd%ae%e3%82%92%e6%94%af%e3%81%88%e3%82%8b%e3%81%8a%e4%bb%95%e4%ba%8b%e3%80%91%e6%9c%88%e5%8f%8e%e4%be%8b68%e4%b8%87%e5%86%86-at-%e6%97%a5%e7%b7%8f%e5%b7%a5%e7%94%a3%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be-4507019257": 1,
-    "https://www.linkedin.com/jobs/view/jefe-a-control-de-calidad-chimbote-at-air-products-4507300902": 1
+    "https://www.linkedin.com/jobs/view/jefe-a-control-de-calidad-chimbote-at-air-products-4507300902": 1,
+    "https://www.linkedin.com/jobs/view/media-manager-at-grocery-outlet-4507308968": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-spoton-4507305914": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-pr-1541960-il-at-pareto-usa-4507329013": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8833,7 +8833,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 145,
+    "cyclesToday": 146,
     "matchedToday": 14,
     "sentToday": 14,
     "lastSummaryDate": ""
