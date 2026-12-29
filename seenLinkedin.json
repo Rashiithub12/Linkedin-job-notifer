@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-workhelix-4489545091": 1,
-    "https://www.linkedin.com/jobs/view/modelling-and-simulation-lead-r4706-at-shield-4491092907": 1,
-    "https://www.linkedin.com/jobs/view/structured-cabling-technician-lead-technician-at-jobot-4497740045": 1,
-    "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-at-alpaca-4506647386": 1,
-    "https://www.linkedin.com/jobs/view/%f0%9f%94%90-it-secops-consultant-firewalls-edr-%e2%82%ac29k-%e2%82%ac40k-at-joppy-4505517424": 1,
-    "https://www.linkedin.com/jobs/view/generative-ai-engineer-at-axon-pulse-4505527115": 1,
     "https://www.linkedin.com/jobs/view/full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505512511": 1,
     "https://www.linkedin.com/jobs/view/senior-manager-scaled-account-management-at-aircall-4482860155": 1,
     "https://www.linkedin.com/jobs/view/sr-analyst-cloud-fp-a-at-paypal-4482719118": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505816052": 1,
     "https://www.linkedin.com/jobs/view/social-media-executive-at-skyy-rider-electric-4504792964": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507008323": 1,
-    "https://www.linkedin.com/jobs/view/campaign-management-sr-analyst-at-accenture-in-india-4506891998": 1
+    "https://www.linkedin.com/jobs/view/campaign-management-sr-analyst-at-accenture-in-india-4506891998": 1,
+    "https://www.linkedin.com/jobs/view/live-chat-agent-remote-at-claire-murphy-consulting-limited-4506889741": 1,
+    "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4506895918": 1,
+    "https://www.linkedin.com/jobs/view/executive-performance-marketing-at-artslab-creatives-4505846292": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505044844": 1,
+    "https://www.linkedin.com/jobs/view/seo-and-geo-lead-at-launch-cycle-4505848104": 1,
+    "https://www.linkedin.com/jobs/view/senior-ecommerce-growth-manager-at-happy-staffy-co-4505850152": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8820,7 +8820,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 36,
+    "cyclesToday": 37,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
