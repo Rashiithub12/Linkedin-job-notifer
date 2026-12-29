@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-at-factory-4483147577": 1,
-    "https://www.linkedin.com/jobs/view/staff-engineer-client-ops-at-ebury-4456702674": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-networking-dataplane-at-tailscale-4463919442": 1,
     "https://www.linkedin.com/jobs/view/ing%c3%a9nieur-de-recherche-stress-biotiques-des-plantes-f-h-at-groupe-roullier-4483101980": 1,
     "https://www.linkedin.com/jobs/view/senior-environmental-engineer-at-burns-mcdonnell-4464834095": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-aspire-4495965818": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-w-m-d-at-pcg-public-cloud-group-4463196505": 1,
     "https://www.linkedin.com/jobs/view/business-analyst-at-oocl-4505876113": 1,
     "https://www.linkedin.com/jobs/view/supervisor-customer-service-and-support-at-apl-logistics-4505863527": 1,
-    "https://www.linkedin.com/jobs/view/cybersecurity-infrastructure-security-operations-manager-%e2%82%ac64k-%e2%82%ac78k-at-joppy-4505858720": 1
+    "https://www.linkedin.com/jobs/view/cybersecurity-infrastructure-security-operations-manager-%e2%82%ac64k-%e2%82%ac78k-at-joppy-4505858720": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-de-marketing-%e2%80%93-crm-y-fidelizaci%c3%b3n-at-construcciones-hispano-germanas-sa-4505075244": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-explore-edventures-sdn-bhd-4505870217": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-growth-manager-north-america-market-at-kingfisher-hr-solutions-group-4504993026": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8823,7 +8823,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 54,
+    "cyclesToday": 55,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
