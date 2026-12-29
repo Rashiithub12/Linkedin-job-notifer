@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505512511": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-scaled-account-management-at-aircall-4482860155": 1,
-    "https://www.linkedin.com/jobs/view/sr-analyst-cloud-fp-a-at-paypal-4482719118": 1,
-    "https://www.linkedin.com/jobs/view/director-business-development-china-at-paypal-4490578446": 1,
-    "https://www.linkedin.com/jobs/view/lead-software-engineer-%e2%80%94-product-reliability-engineering-%e2%82%ac50k-%e2%82%ac70k-at-joppy-4505526054": 1,
-    "https://www.linkedin.com/jobs/view/partner-manager-nordics-at-aircall-4497544384": 1,
-    "https://www.linkedin.com/jobs/view/manager-third-party-risk-at-paypal-4491006387": 1,
     "https://www.linkedin.com/jobs/view/learning-management-coordinator-at-axiom-space-4482182497": 1,
     "https://www.linkedin.com/jobs/view/otc-sales-development-representative-crypto-experience-at-btse-4369463092": 1,
     "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-langford-staffing-4489838117": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/executive-performance-marketing-at-artslab-creatives-4505846292": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505044844": 1,
     "https://www.linkedin.com/jobs/view/seo-and-geo-lead-at-launch-cycle-4505848104": 1,
-    "https://www.linkedin.com/jobs/view/senior-ecommerce-growth-manager-at-happy-staffy-co-4505850152": 1
+    "https://www.linkedin.com/jobs/view/senior-ecommerce-growth-manager-at-happy-staffy-co-4505850152": 1,
+    "https://www.linkedin.com/jobs/view/concrete-laborer-at-clark-construction-group-4482752127": 1,
+    "https://www.linkedin.com/jobs/view/project-supervisor-at-captain-barbershop-4505841137": 1,
+    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-jobgether-4505847293": 1,
+    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-jobgether-4505843429": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-campaign-executive-at-pinnacle-4505045924": 1,
+    "https://www.linkedin.com/jobs/view/nes-midwest-outreach-specialist-i-at-franklin-energy-4507017204": 1,
+    "https://www.linkedin.com/jobs/view/remote-operations-monitoring-specialist-at-united-smart-tech-4505833085": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8816,13 +8816,14 @@
     "gtm strategy & operations manager, emea|||mydigitalwork": "2026-12-28T20:13:43.379Z",
     "gtm specialist (latam, remote)|||growthassistant": "2026-12-28T22:03:16.467Z",
     "gtm strategy & market intelligence|||activeprospect": "2026-12-28T22:33:12.484Z",
-    "product marketing manager - go to market|||oblq": "2026-12-29T05:03:57.208Z"
+    "product marketing manager - go to market|||oblq": "2026-12-29T05:03:57.208Z",
+    "nes midwest - outreach specialist i|||franklin energy": "2026-12-29T06:04:03.283Z"
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 37,
-    "matchedToday": 1,
-    "sentToday": 1,
+    "cyclesToday": 38,
+    "matchedToday": 2,
+    "sentToday": 2,
     "lastSummaryDate": ""
   }
 }
