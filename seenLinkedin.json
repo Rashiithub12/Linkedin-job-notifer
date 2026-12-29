@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/acquisition-marketing-manager-at-crunch-fitness-4488570916": 1,
-    "https://www.linkedin.com/jobs/view/prospecteur-commercial-b2b-sdr-at-inetum-4494879563": 1,
-    "https://www.linkedin.com/jobs/view/lead-developer-at-scott-logic-4467753085": 1,
-    "https://www.linkedin.com/jobs/view/associate-environmental-geologist-engineer-scientist-at-slr-consulting-4456053677": 1,
     "https://www.linkedin.com/jobs/view/ma%c3%a7on-coffreur-h-f-at-nge-btp-4474751871": 1,
     "https://www.linkedin.com/jobs/view/life-sciences-solutions-engineer-senior-commercialization-at-deloitte-4482841436": 1,
     "https://www.linkedin.com/jobs/view/senior-technical-product-marketing-manager-tmm-confluent-at-ibm-4480041827": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-excellence-enablers-private-limited-4505068284": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-clans-machina-4505057751": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-zenox-perfumes-4505849334": 1,
-    "https://www.linkedin.com/jobs/view/accountant-at-24x7stop-in-4505842786": 1
+    "https://www.linkedin.com/jobs/view/accountant-at-24x7stop-in-4505842786": 1,
+    "https://www.linkedin.com/jobs/view/junior-account-executive-at-scrapuncle-4501322469": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-peoplebox-ai-4507014660": 1,
+    "https://www.linkedin.com/jobs/view/ai-engineer-ai-tech-lead-at-freed-4505846472": 1,
+    "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4507015439": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8822,7 +8822,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 46,
+    "cyclesToday": 47,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
