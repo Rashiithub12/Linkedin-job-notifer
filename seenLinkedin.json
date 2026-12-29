@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/ma%c3%a7on-coffreur-h-f-at-nge-btp-4474751871": 1,
-    "https://www.linkedin.com/jobs/view/life-sciences-solutions-engineer-senior-commercialization-at-deloitte-4482841436": 1,
-    "https://www.linkedin.com/jobs/view/senior-technical-product-marketing-manager-tmm-confluent-at-ibm-4480041827": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-versaterm-4491028321": 1,
-    "https://www.linkedin.com/jobs/view/%e6%95%b0%e5%ad%97%e8%90%a5%e9%94%80%e4%b8%93%e5%91%98%ef%bc%88%e4%b8%8a%e6%b5%b7-%e9%bb%84%e6%b5%a6%e5%8c%ba%ef%bc%89-at-%e4%b8%8a%e6%b5%b7%e6%b1%9f%e5%b4%8e%e6%a0%bc%e5%8a%9b%e9%ab%98%e9%a3%9f%e5%93%81%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504713621": 1,
-    "https://www.linkedin.com/jobs/view/store-marketing-coordinator-at-hy-vee-inc-4505500307": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-graphic-design-video-editing-4505507075": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-whizz-hr-4505933910": 1,
     "https://www.linkedin.com/jobs/view/inbox-manager-appointment-setter-%e2%80%94-b2b-outreach-agency-in-office-full-time-at-unicamel-b2b-lead-generation-4506633763": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/junior-account-executive-at-scrapuncle-4501322469": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-peoplebox-ai-4507014660": 1,
     "https://www.linkedin.com/jobs/view/ai-engineer-ai-tech-lead-at-freed-4505846472": 1,
-    "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4507015439": 1
+    "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4507015439": 1,
+    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4507010643": 1,
+    "https://www.linkedin.com/jobs/view/telemarketing-manager-at-hr-ways-hiring-tech-talent-4505844720": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-manager-nbfc-at-chinmay-finlease-limited-4505069196": 1,
+    "https://www.linkedin.com/jobs/view/business-operations-admin-trainee-at-shift-solutions-ltd-4505841824": 1,
+    "https://www.linkedin.com/jobs/view/overseas-compliance-director-a224938-at-alphapai-4507022070": 1,
+    "https://www.linkedin.com/jobs/view/product-manager-at-archer-4505856152": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8822,7 +8822,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 47,
+    "cyclesToday": 48,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
