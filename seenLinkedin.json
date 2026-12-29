@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-marketing-executive-at-innopas-4505556558": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-puregym-dk-4504990622": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-guesty-4463520622": 1,
-    "https://www.linkedin.com/jobs/view/sdr-sales-development-representative-at-bs-cooki-4506689455": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-huzzle-com-4506689462": 1,
-    "https://www.linkedin.com/jobs/view/koordinator-w-m-d-infrastruktur-facility-management-at-apleona-italy-4504786460": 1,
     "https://www.linkedin.com/jobs/view/assistenz-teamassistenz-w-m-d-at-apleona-italy-4504789240": 1,
     "https://www.linkedin.com/jobs/view/cx-director-operations-bgc-at-iopex-technologies-philippines-inc-4504778623": 1,
     "https://www.linkedin.com/jobs/view/regional-partner-programme-operations-specialist-at-iopex-technologies-philippines-inc-4504793056": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-shipmonk-4506266057": 1,
     "https://www.linkedin.com/jobs/view/sdr-at-instituto-isc-4506252591": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-insurance-growth-network-4506261324": 1,
-    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505466959": 1
+    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505466959": 1,
+    "https://www.linkedin.com/jobs/view/remediation-environmental-engineer-iii-pocatello-idaho-at-simplot-company-4506259471": 1,
+    "https://www.linkedin.com/jobs/view/marketing-system-engineer-at-mimecast-4507081613": 1,
+    "https://www.linkedin.com/jobs/view/sdr-at-haiku-4506247865": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-amz-prep%c2%ae-4506240921": 1,
+    "https://www.linkedin.com/jobs/view/ejecutivo-a-de-desarrollo-comercial-at-300-argentina-4505311894": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-b2b-at-vendre-group-4506252760": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 139,
+    "cyclesToday": 140,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
