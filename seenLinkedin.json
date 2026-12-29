@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/junior-digital-marketing-executive-in-mumbai-virar-mira-bhayandar-nala-sopara-bandra-vasai-virar-mumbai-dahisar-at-break-the-code-4506626320": 1,
-    "https://www.linkedin.com/jobs/view/junior-digital-marketing-executive-in-mumbai-virar-mira-bhayandar-nala-sopara-bandra-vasai-virar-mumbai-dahisar-at-break-the-code-4506615676": 1,
-    "https://www.linkedin.com/jobs/view/lead-scientist-at-crosslinked-4505536466": 1,
-    "https://www.linkedin.com/jobs/view/expansion-microscopy-chemist-at-crosslinked-4505540289": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-cooler-master-4504745736": 1,
-    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-25d776d-at-referment-4506669570": 1,
-    "https://www.linkedin.com/jobs/view/product-operations-manager-ads-at-toss-4505531394": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-zyro-logistics-4505506210": 1,
     "https://www.linkedin.com/jobs/view/marketing-coordinator-at-dentaview-dental-radiology-center-4506666592": 1,
     "https://www.linkedin.com/jobs/view/junior-marketing-associate-at-virtus-collective-4505548032": 1,
     "https://www.linkedin.com/jobs/view/business-development-marketing-coordinator-at-my-online-staff-4505529888": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/lead-data-analyst-banking-or-finance-domain-at-smartedge-solutions-4506225384": 1,
     "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-or-finance-domain-at-smartedge-solutions-4506214794": 1,
     "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-or-finance-domain-at-smartedge-solutions-4506223437": 1,
-    "https://www.linkedin.com/jobs/view/production-line-leader-at-bizlink-group-4499862059": 1
+    "https://www.linkedin.com/jobs/view/production-line-leader-at-bizlink-group-4499862059": 1,
+    "https://www.linkedin.com/jobs/view/operator-chemical-at-kemira-4505099558": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-zum-aufbereitungsmechaniker-naturstein-m-w-d-at-knauf-deutschland-4446796666": 1,
+    "https://www.linkedin.com/jobs/view/procurement-category-specialist-construction-ff-e-at-clutch-4507053655": 1,
+    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479728084": 1,
+    "https://www.linkedin.com/jobs/view/ecommerce-specialist-at-healthy-go-4506219583": 1,
+    "https://www.linkedin.com/jobs/view/productivity-services-sales-specialist-anz-at-softwareone-4506216529": 1,
+    "https://www.linkedin.com/jobs/view/senior-programme-manager-gtm-ai-security-at-f5-4490123373": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-attio-4499800489": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8826,13 +8826,14 @@
     "b2b growth marketing manager – industrial/saas|||assetwatch®": "2026-12-29T13:13:37.290Z",
     "industry gtm marketing manager|||talenthop": "2026-12-29T13:53:49.529Z",
     "product gtm activation manager - vois|||vois": "2026-12-29T15:13:01.987Z",
-    "manager, gtm strategy & planning|||opengov inc.": "2026-12-29T15:53:09.102Z"
+    "manager, gtm strategy & planning|||opengov inc.": "2026-12-29T15:53:09.102Z",
+    "programme manager, gtm, ai security|||f5": "2026-12-29T16:03:48.842Z"
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 98,
-    "matchedToday": 11,
-    "sentToday": 11,
+    "cyclesToday": 99,
+    "matchedToday": 12,
+    "sentToday": 12,
     "lastSummaryDate": ""
   }
 }
