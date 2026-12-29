@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/nonprofit-brand-ambassador-at-winning-szn-4505532654": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-field-marketing-manager-at-korea-trade-investment-promotion-agency-4504751347": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-manager-at-waphire-4506672443": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-%e2%80%93-ai-agent-at-nexadept-4505530835": 1,
     "https://www.linkedin.com/jobs/view/bouwkundig-ontwerper-senior-at-geldersche-houtbouw-4506672402": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/campaign-manager-at-publicis-groupe-4507048439": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-remote-hunter-4506227560": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-latam-at-elastic-4499434965": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-executive-at-propstar-technologies-4505095633": 1
+    "https://www.linkedin.com/jobs/view/lead-generation-executive-at-propstar-technologies-4505095633": 1,
+    "https://www.linkedin.com/jobs/view/hpc-ai-technical-solution-engineer-at-viridien-4496477951": 1,
+    "https://www.linkedin.com/jobs/view/creator-marketing-manager-at-high-growth-d2c-consumer-health-startup-%c2%a330-40k-at-jumpstart-4507056599": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 100,
+    "cyclesToday": 101,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
