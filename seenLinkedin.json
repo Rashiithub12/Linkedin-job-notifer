@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-graphic-design-video-editing-4505507075": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-whizz-hr-4505933910": 1,
-    "https://www.linkedin.com/jobs/view/inbox-manager-appointment-setter-%e2%80%94-b2b-outreach-agency-in-office-full-time-at-unicamel-b2b-lead-generation-4506633763": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-at-vacation-saga-4505531179": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-hybrid-at-knowbe4-4489578615": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-australia-remote-at-one-identity-4505511951": 1,
-    "https://www.linkedin.com/jobs/view/b2b-marketing-manager-%e2%80%93-leadgenerierung-m-w-d-at-copago-ag-4504742237": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-worxwide-consulting-4498360891": 1,
     "https://www.linkedin.com/jobs/view/senior-business-development-representative-remote-worcester-at-blacksmith-agency-4506611385": 1,
     "https://www.linkedin.com/jobs/view/enterprise-sales-development-representative-at-halo-ai-yc-s22-4505532084": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/lead-generation-manager-nbfc-at-chinmay-finlease-limited-4505069196": 1,
     "https://www.linkedin.com/jobs/view/business-operations-admin-trainee-at-shift-solutions-ltd-4505841824": 1,
     "https://www.linkedin.com/jobs/view/overseas-compliance-director-a224938-at-alphapai-4507022070": 1,
-    "https://www.linkedin.com/jobs/view/product-manager-at-archer-4505856152": 1
+    "https://www.linkedin.com/jobs/view/product-manager-at-archer-4505856152": 1,
+    "https://www.linkedin.com/jobs/view/r-d-engineer-at-ceal-minerals-4505001514": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-leadway-4507002936": 1,
+    "https://www.linkedin.com/jobs/view/growth-operations-specialist-4500807374": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-rooster-beverages-4505859214": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-gentleman-chit-funds-co-india-pvt-ltd-4505858237": 1,
+    "https://www.linkedin.com/jobs/view/junior-performance-marketing-executive-at-roipublic-roi-driven-performance-seo-agency-4505064632": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-digital-marketing-specialist-at-bandish-studios-4505067535": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8818,13 +8818,14 @@
     "gtm strategy & market intelligence|||activeprospect": "2026-12-28T22:33:12.484Z",
     "product marketing manager - go to market|||oblq": "2026-12-29T05:03:57.208Z",
     "nes midwest - outreach specialist i|||franklin energy": "2026-12-29T06:04:03.283Z",
-    "software engineer, gtm systems|||oscilar": "2026-12-29T06:23:55.724Z"
+    "software engineer, gtm systems|||oscilar": "2026-12-29T06:23:55.724Z",
+    "growth operations specialist|||sunflower tech pte. ltd.": "2026-12-29T07:53:24.017Z"
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 48,
-    "matchedToday": 3,
-    "sentToday": 3,
+    "cyclesToday": 49,
+    "matchedToday": 4,
+    "sentToday": 4,
     "lastSummaryDate": ""
   }
 }
