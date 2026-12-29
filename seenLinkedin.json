@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-workplace-at-verkada-4465832364": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-reliaquest-4482494415": 1,
-    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-tech-alliances-at-obsidian-security-4455534056": 1,
     "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-tech-alliances-at-obsidian-security-4455541004": 1,
     "https://www.linkedin.com/jobs/view/product-sales-marketing-manager-at-computer-ease-limited-4505510579": 1,
     "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-sapezal-mt-at-cielo-4442876782": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/systems-engineer-marketing-cloud-engagement-at-salesforce-4499452023": 1,
     "https://www.linkedin.com/jobs/view/telesales-specialist-at-mbg-corporate-services-qatar-4505073460": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499495346": 1,
-    "https://www.linkedin.com/jobs/view/manager-business-finance-at-instamart-4505867532": 1
+    "https://www.linkedin.com/jobs/view/manager-business-finance-at-instamart-4505867532": 1,
+    "https://www.linkedin.com/jobs/view/palista-escavatorista-at-ali-professional-4505860744": 1,
+    "https://www.linkedin.com/jobs/view/graduate-planner-designer-2027-intake-at-arup-4489750255": 1,
+    "https://www.linkedin.com/jobs/view/marketplace-ads-manager-at-zigsaw-4505875247": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8825,7 +8825,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 61,
+    "cyclesToday": 62,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
