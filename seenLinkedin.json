@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/climbing-arborist-crew-lead-oxford-mi-at-the-davey-tree-expert-company-4506661612": 1,
-    "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4506662569": 1,
-    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4506665475": 1,
-    "https://www.linkedin.com/jobs/view/ai-solution-specialist-data-customer-background-at-source-ag-4504742710": 1,
-    "https://www.linkedin.com/jobs/view/website-operations-manager-at-creative-circle-4504753242": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-at-talentbridge-4506665490": 1,
     "https://www.linkedin.com/jobs/view/media-buyer-%e2%80%94-%d9%85%d9%8a%d8%af%d9%8a%d8%a7-%d8%a8%d8%a7%d9%8a%d8%b1-4489999988": 1,
     "https://www.linkedin.com/jobs/view/comet-scientist-v-at-ucar-the-university-corporation-for-atmospheric-research-4505537284": 1,
     "https://www.linkedin.com/jobs/view/gtm-ai-lead-at-valdera-4504748464": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-for-occasiongenius-at-hostelworld-group-4498638910": 1,
     "https://www.linkedin.com/jobs/view/patient-navigator-at-strive-health-4498643480": 1,
     "https://www.linkedin.com/jobs/view/patient-navigator-at-strive-health-4498645365": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-teya-4499855295": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-teya-4499855295": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-n-able-4489794222": 1,
+    "https://www.linkedin.com/jobs/view/senior-growth-ops-at-pennylane-4499409842": 1,
+    "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-solarwinds-4507053526": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-lytx-inc-4499444129": 1,
+    "https://www.linkedin.com/jobs/view/account-manager-at-arrow-electronics-4496856842": 1,
+    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-pleno-fernand%c3%b3polis-sp-at-cielo-4408426372": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8829,7 +8829,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 95,
+    "cyclesToday": 96,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
