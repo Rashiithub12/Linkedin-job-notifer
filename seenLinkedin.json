@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/google-ads-executive-at-orn-journeys-4504745538": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-jeffreys-bay-at-blacksmith-agency-4506666049": 1,
-    "https://www.linkedin.com/jobs/view/influencer-and-events-marketing-manager-at-virtustant-4504747304": 1,
-    "https://www.linkedin.com/jobs/view/principal-analyst-at-lead-group-4505537153": 1,
-    "https://www.linkedin.com/jobs/view/charg%c3%a9-de-projets-adjoint-au-directeur-des-op%c3%a9rations-h-f-at-achil-4505535273": 1,
-    "https://www.linkedin.com/jobs/view/carpintero-madera-pulimentadores-at-carpinteros-oliver-sl-4506648915": 1,
-    "https://www.linkedin.com/jobs/view/field-sales-engineer-at-analog-devices-4479417252": 1,
-    "https://www.linkedin.com/jobs/view/senior-business-value-engineer-germany-remote-at-grafana-labs-4456727768": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-brand-buzz-pvt-ltd-4505541003": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-woolworths-group-4493397325": 1,
     "https://www.linkedin.com/jobs/view/domestic-marketing-executive-at-universal-music-group-4506667160": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-sea-4506154061": 1,
     "https://www.linkedin.com/jobs/view/senior-solutions-engineer-south-india-at-wiz-a-google-company-4489705718": 1,
     "https://www.linkedin.com/jobs/view/marketing-growth-project-shopeepay-at-monee-4473265586": 1,
-    "https://www.linkedin.com/jobs/view/assistente-administrativo-e-de-eventos-4506849442": 1
+    "https://www.linkedin.com/jobs/view/assistente-administrativo-e-de-eventos-4506849442": 1,
+    "https://www.linkedin.com/jobs/view/technical-staff-member-%e2%80%93-infrastructure-remote-at-crewlia-4507055055": 1,
+    "https://www.linkedin.com/jobs/view/member-of-technical-staff-infrastructure-remote-at-crewlia-4507053118": 1,
+    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-sr-at-torentify-4507045618": 1,
+    "https://www.linkedin.com/jobs/view/sr-staff-field-application-engineer-at-tenstorrent-4498655611": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-skylyn-infra-industries-4506212548": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-emea-at-launchdarkly-4483557539": 1,
+    "https://www.linkedin.com/jobs/view/head-of-gtm-operations-at-steer-4507044693": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-europe-at-cohere-4418826078": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8828,7 +8828,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 88,
+    "cyclesToday": 89,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
