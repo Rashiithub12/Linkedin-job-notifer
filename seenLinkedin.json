@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lead-generation-representative-%e2%80%94-outbound-calling-at-royal-york-property-management-4488958200": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-advance-local-4506641467": 1,
     "https://www.linkedin.com/jobs/view/gtm-associate-apac-at-rogo-4389244607": 1,
     "https://www.linkedin.com/jobs/view/outbound-call-center-representative-at-royal-york-property-management-4488595631": 1,
     "https://www.linkedin.com/jobs/view/founding-process-engineer-at-lotus-matter-4505511707": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/operador-junior-de-planta-de-agua-ptap-campamento-minero-en-trujillo-parcoy-28x14-at-sodexo-4506894356": 1,
     "https://www.linkedin.com/jobs/view/domino-s-pizza-maker-csr-kent-valley-wa-7018-at-domino-s-4505821700": 1,
     "https://www.linkedin.com/jobs/view/domino-s-pizza-maker-csr-hawks-prairie-wa-7019-at-domino-s-4505834178": 1,
-    "https://www.linkedin.com/jobs/view/senior-user-growth-operations-executive-at-dupoin-4503974270": 1
+    "https://www.linkedin.com/jobs/view/senior-user-growth-operations-executive-at-dupoin-4503974270": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-martine-law-pllc-criminal-defense-and-family-attorneys-4505834298": 1,
+    "https://www.linkedin.com/jobs/view/remote-cold-caller-appointment-setter-full-time-latin-america-at-confidential-4506882786": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 12,
+    "cyclesToday": 13,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
