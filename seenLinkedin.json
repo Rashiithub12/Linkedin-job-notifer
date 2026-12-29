@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/learning-management-coordinator-at-axiom-space-4482182497": 1,
-    "https://www.linkedin.com/jobs/view/otc-sales-development-representative-crypto-experience-at-btse-4369463092": 1,
-    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-langford-staffing-4489838117": 1,
-    "https://www.linkedin.com/jobs/view/operadora-or-de-produ%c3%a7%c3%a3o-at-alcoa-4473937253": 1,
-    "https://www.linkedin.com/jobs/view/lab-technician-at-carmeuse-4490742301": 1,
-    "https://www.linkedin.com/jobs/view/staff-geotechnical-engineer-1-at-haley-aldrich-4491003063": 1,
-    "https://www.linkedin.com/jobs/view/senior-hydrogeologist-2-at-haley-aldrich-4465385111": 1,
-    "https://www.linkedin.com/jobs/view/senior-environmental-water-quality-consultant-modelling-at-stantec-4437976934": 1,
-    "https://www.linkedin.com/jobs/view/gtm-operations-specialist-at-cloudforce-4486435118": 1,
     "https://www.linkedin.com/jobs/view/director-partner-operations-at-kong-4498939203": 1,
     "https://www.linkedin.com/jobs/view/sr-manager-of-commercial-strategy-and-operations-at-ceribell-%e2%94%82-ai-powered-point-of-care-eeg-4489538369": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-lead-at-serval-4447222168": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-jobgether-4505843429": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-campaign-executive-at-pinnacle-4505045924": 1,
     "https://www.linkedin.com/jobs/view/nes-midwest-outreach-specialist-i-at-franklin-energy-4507017204": 1,
-    "https://www.linkedin.com/jobs/view/remote-operations-monitoring-specialist-at-united-smart-tech-4505833085": 1
+    "https://www.linkedin.com/jobs/view/remote-operations-monitoring-specialist-at-united-smart-tech-4505833085": 1,
+    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507016208": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4505854153": 1,
+    "https://www.linkedin.com/jobs/view/engineer-product-marketing-automation-controls-at-jubilee-corporation-4505060481": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-rameswara-group-4505046920": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4505060430": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-from-hospitality-industry-at-beyond-border-consultants-4505598745": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-marketincrew-4503573956": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-at-ninedots-io-4505031082": 1,
+    "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-onxmaps-inc-4505830097": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8821,7 +8821,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 38,
+    "cyclesToday": 39,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
