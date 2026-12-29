@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-m-w-d-b2b-akquise-steile-karriere-at-hirelight-eb-consulting-4504774640": 1,
-    "https://www.linkedin.com/jobs/view/audience-generation-generation-executives-at-kestone-4505546907": 1,
-    "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-aupod-4504774658": 1,
     "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-especialista-de-sistemas-linux-oracle-tomcat-100%25-remoto-%e2%82%ac30k-%e2%82%ac35k-at-joppy-4505561429": 1,
     "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-%e2%80%93-tailings-at-klohn-crippen-berger-4482149220": 1,
     "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-tailings-at-klohn-crippen-berger-4482148266": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/operador-de-produ%c3%a7%c3%a3o-at-bortoluzzi-sementes-4507093376": 1,
     "https://www.linkedin.com/jobs/view/source-to-contract-specialist-at-crh-4491186734": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506245144": 1,
-    "https://www.linkedin.com/jobs/view/cs-qa-lead-at-marvelsoft-4505309866": 1
+    "https://www.linkedin.com/jobs/view/cs-qa-lead-at-marvelsoft-4505309866": 1,
+    "https://www.linkedin.com/jobs/view/account-executive-martech-at-creator-co-4506237865": 1,
+    "https://www.linkedin.com/jobs/view/lead-illustrator-graphic-design-manager-at-scrapbook-com-4495436145": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-ozarke-4506250491": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 128,
+    "cyclesToday": 129,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
