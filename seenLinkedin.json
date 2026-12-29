@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/ai%e6%8e%a8%e9%80%b2-%e3%82%a4%e3%83%8d%e3%83%bc%e3%83%96%e3%83%ab%e3%83%a1%e3%83%b3%e3%83%88-%e3%83%aa%e3%83%bc%e3%83%89-at-smartnews-4446017952": 1,
-    "https://www.linkedin.com/jobs/view/technical-implementation-consultant-analyst-at-peloton-consulting-group-4465319367": 1,
-    "https://www.linkedin.com/jobs/view/data-science-engineering-manager-at-alice-formerly-activefence-4478799273": 1,
-    "https://www.linkedin.com/jobs/view/quantum-operations-engineering-manager-at-atom-computing-4486557548": 1,
     "https://www.linkedin.com/jobs/view/customer-success-team-lead-jb-26819-at-cal-israel-credit-cards-4495493580": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-basis-4355191702": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-sweden-remote-at-grafana-labs-4483188636": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/paid-media-lead-growth-analytics-at-hyperiondev-4505054158": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-b2b-tech-at-raw-marketing-4505256939": 1,
     "https://www.linkedin.com/jobs/view/lighting-leader-engineer-at-skillzone-4505055202": 1,
-    "https://www.linkedin.com/jobs/view/timmerman-at-akerbouw-4506884947": 1
+    "https://www.linkedin.com/jobs/view/timmerman-at-akerbouw-4506884947": 1,
+    "https://www.linkedin.com/jobs/view/%e9%a1%b9%e7%9b%ae%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88weber%e5%9c%b0%e5%9d%aa%ef%bc%89-at-%e5%9c%a3%e6%88%88%e7%8f%ad%e7%9f%b3%e8%86%8f%e5%bb%ba%e6%9d%90-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505045644": 1,
+    "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%881-at-%e6%b5%b7%e5%8d%9a-4505055210": 1,
+    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-%e4%b8%8a%e6%b5%b7%e5%9b%bd%e8%81%94%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505048437": 1,
+    "https://www.linkedin.com/jobs/view/titre%0a-%0a-%0a-responsable-marketing-acquisition-b2b-h-f-cdi-at-citeo-4505037879": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 19,
+    "cyclesToday": 20,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
