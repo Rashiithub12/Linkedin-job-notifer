@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-marketing-ops-strategy-analyst-at-risepoint-4463913965": 1,
-    "https://www.linkedin.com/jobs/view/director-mobile-marketing-at-mrbeast-4443633147": 1,
-    "https://www.linkedin.com/jobs/view/ip%e8%90%a5%e9%94%80%e8%bf%90%e8%90%a5%e7%bb%8f%e7%90%86-at-%e8%93%9d%e6%9c%88%e4%ba%ae%ef%bc%88%e4%b8%ad%e5%9b%bd%ef%bc%89%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504709836": 1,
-    "https://www.linkedin.com/jobs/view/architect-i-segmentation-and-activation-at-st-jude-children-s-research-hospital-alsac-4498806613": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-hf1386357-at-apprentify-4505530307": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-hf1386359-at-apprentify-4505523572": 1,
-    "https://www.linkedin.com/jobs/view/crm-admin-analyst-at-al-rasikhoon-real-estate-%d8%a7%d9%84%d8%b1%d8%a7%d8%b3%d8%ae%d9%88%d9%86-%d9%84%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d8%a7%d8%aa-4504739518": 1,
-    "https://www.linkedin.com/jobs/view/head-of-saas-at-leader-investment-group-lig-4504745296": 1,
-    "https://www.linkedin.com/jobs/view/civil-superintendent-at-baker-construction-4473965765": 1,
-    "https://www.linkedin.com/jobs/view/leerling-betontimmerman-omgeving-tiel-at-bam-nederland-4481365978": 1,
-    "https://www.linkedin.com/jobs/view/staff-software-engineer-%e2%80%93-marketplace-growth-at-zipline-4447212993": 1,
-    "https://www.linkedin.com/jobs/view/director-of-product-marketing-at-duplocloud-4488577753": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-workplace-at-verkada-4465832364": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-reliaquest-4482494415": 1,
     "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-tech-alliances-at-obsidian-security-4455534056": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/marketing-manager-%c2%b7-secur0-academy-at-secur0-4507011898": 1,
     "https://www.linkedin.com/jobs/view/lead-data-analyst-banking-finance-domain-at-smartedge-solutions-4505867520": 1,
     "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-finance-domain-at-smartedge-solutions-4505871273": 1,
-    "https://www.linkedin.com/jobs/view/data-analyst-banking-at-smartedge-solutions-4505860723": 1
+    "https://www.linkedin.com/jobs/view/data-analyst-banking-at-smartedge-solutions-4505860723": 1,
+    "https://www.linkedin.com/jobs/view/data-analyst-at-kody-4507030019": 1,
+    "https://www.linkedin.com/jobs/view/data-analyst-hk-at-kody-4507021300": 1,
+    "https://www.linkedin.com/jobs/view/junior-customer-success-customer-activation-representative-at-scaffcalc-4507007906": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-mimecast-4499258352": 1,
+    "https://www.linkedin.com/jobs/view/product-presales-cctv-at-teleios-edge-4505081133": 1,
+    "https://www.linkedin.com/jobs/view/pre-sales-engineer-c4i-systems-at-elbit-systems-israel-4496468632": 1,
+    "https://www.linkedin.com/jobs/view/lead-market-technical-solutions-at-entegris-4499269685": 1,
+    "https://www.linkedin.com/jobs/view/emea-demand-marketing-director-at-trimble-inc-4498488455": 1,
+    "https://www.linkedin.com/jobs/view/systems-engineer-marketing-cloud-engagement-at-salesforce-4499452023": 1,
+    "https://www.linkedin.com/jobs/view/telesales-specialist-at-mbg-corporate-services-qatar-4505073460": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499495346": 1,
+    "https://www.linkedin.com/jobs/view/manager-business-finance-at-instamart-4505867532": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8825,7 +8825,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 60,
+    "cyclesToday": 61,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
