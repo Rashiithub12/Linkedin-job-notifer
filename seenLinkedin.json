@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-umbra-egypt-4503898403": 1,
-    "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88-%e5%8c%bb%e8%8d%af%e5%8c%bb%e7%96%97%e8%a1%8c%e4%b8%9a-%e6%9c%ba%e5%99%a8%e4%ba%ba%e4%b8%9a%e5%8a%a1-at-%e4%b8%8a%e6%b5%b7%e5%8f%91%e9%82%a3%e7%a7%91%e6%9c%ba%e5%99%a8%e4%ba%ba%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504710654": 1,
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-i%cc%87deal-sigorta-4504732804": 1,
-    "https://www.linkedin.com/jobs/view/director-of-sales-technology-remote-at-onedigital-4453708694": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-infrastructure-traffic-at-whatnot-4456033353": 1,
-    "https://www.linkedin.com/jobs/view/manager-crm-category-expansion-at-quince-4473375543": 1,
-    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4506652392": 1,
-    "https://www.linkedin.com/jobs/view/business-development-manager-at-colab-e-commerce-4505537027": 1,
-    "https://www.linkedin.com/jobs/view/cloudops-engineer-ii-at-chegg-india-4494914038": 1,
-    "https://www.linkedin.com/jobs/view/monetization-growth-product-manager-at-classdojo-4318547435": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-us-remote-m-f-d-at-chaos-4490759483": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-small-giant-games-4488941858": 1,
     "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e7%bb%8f%e7%90%86field-marketing-manager-at-%e6%85%a7%e8%80%8c%e7%89%b9%ef%bc%88%e4%b8%ad%e5%9b%bd%ef%bc%89%e9%a4%90%e9%a5%ae%e8%ae%be%e5%a4%87%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504717394": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/applied-ai-engineer-at-twenty-4348883636": 1,
     "https://www.linkedin.com/jobs/view/lead-data-analytics-at-lalamove-4456717872": 1,
     "https://www.linkedin.com/jobs/view/pr%c3%a9pos%c3%a9-pr%c3%a9pos%c3%a9e-aux-b%c3%a9n%c3%a9ficiaires-at-jobsmedia-io-4507022893": 1,
-    "https://www.linkedin.com/jobs/view/digital-affiliate-marketing-executive-work-from-home-4505067870": 1
+    "https://www.linkedin.com/jobs/view/digital-affiliate-marketing-executive-work-from-home-4505067870": 1,
+    "https://www.linkedin.com/jobs/view/operator-helper-at-stepan-oilfield-solutions-4507040227": 1,
+    "https://www.linkedin.com/jobs/view/charg%c3%a9-d-affaires-menuiserie-h-f-grand-est-at-charly-la-page-pour-nos-annonces-4507020983": 1,
+    "https://www.linkedin.com/jobs/view/senior-customer-engineer-enterprise-north-central-at-cloudflare-4496830783": 1,
+    "https://www.linkedin.com/jobs/view/field-application-engineer-ai-software-hardware-at-tenstorrent-4505876562": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-happyrobot-4361752318": 1,
+    "https://www.linkedin.com/jobs/view/campaign-delivery-manager-at-cisco-4507040238": 1,
+    "https://www.linkedin.com/jobs/view/campaign-delivery-manager-at-cisco-4507040237": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-m-w-d-at-falke-kgaa-4502517329": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-resolver-a-kroll-business-4496819420": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-finnish-speaking-at-holvi-4505884270": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8826,7 +8826,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 71,
+    "cyclesToday": 72,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
