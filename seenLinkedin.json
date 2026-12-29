@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-tech-alliances-at-obsidian-security-4455541004": 1,
-    "https://www.linkedin.com/jobs/view/product-sales-marketing-manager-at-computer-ease-limited-4505510579": 1,
-    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-sapezal-mt-at-cielo-4442876782": 1,
-    "https://www.linkedin.com/jobs/view/global-benefits-professional-at-apollo-global-management-inc-4464161925": 1,
-    "https://www.linkedin.com/jobs/view/work-site-stabilization-technician-at-equipmentshare-4482762639": 1,
-    "https://www.linkedin.com/jobs/view/hazardous-waste-specialist-field-chemist-class-3-cdl-at-clean-harbors-4474713010": 1,
-    "https://www.linkedin.com/jobs/view/customer-success-manager-infrastructure-at-dalux-4365351922": 1,
     "https://www.linkedin.com/jobs/view/tax-credits-incentives-advisory-senior-associate-r-d-at-cherry-bekaert-4446513859": 1,
     "https://www.linkedin.com/jobs/view/customer-support-coordinator-entry-level-at-pheedloop-4505523596": 1,
     "https://www.linkedin.com/jobs/view/territory-manager-pa-york-county-at-charlie-health-4446001437": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/manager-business-finance-at-instamart-4505867532": 1,
     "https://www.linkedin.com/jobs/view/palista-escavatorista-at-ali-professional-4505860744": 1,
     "https://www.linkedin.com/jobs/view/graduate-planner-designer-2027-intake-at-arup-4489750255": 1,
-    "https://www.linkedin.com/jobs/view/marketplace-ads-manager-at-zigsaw-4505875247": 1
+    "https://www.linkedin.com/jobs/view/marketplace-ads-manager-at-zigsaw-4505875247": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-cobro-at-holcim-abs-4505828671": 1,
+    "https://www.linkedin.com/jobs/view/tecnico-commerciale-nord-est-at-hexagon-manufacturing-intelligence-4499297525": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-agentforce-for-life-sciences-forward-deployed-engineer-products-and-platforms-at-deloitte-4490912989": 1,
+    "https://www.linkedin.com/jobs/view/presales-solution-engineer-appharbr-at-geoedge-4496457740": 1,
+    "https://www.linkedin.com/jobs/view/pricing-manager-at-collibra-4490134803": 1,
+    "https://www.linkedin.com/jobs/view/graduate-engineer-ground-engineering-at-arup-4489753227": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-korean-english-speaking-seoul-at-a-%2430b-ai-agent-company-at-harper-4505852411": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8825,7 +8825,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 62,
+    "cyclesToday": 63,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
