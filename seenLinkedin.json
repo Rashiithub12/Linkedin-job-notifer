@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-us-remote-m-f-d-at-chaos-4490759483": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-small-giant-games-4488941858": 1,
-    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e7%bb%8f%e7%90%86field-marketing-manager-at-%e6%85%a7%e8%80%8c%e7%89%b9%ef%bc%88%e4%b8%ad%e5%9b%bd%ef%bc%89%e9%a4%90%e9%a5%ae%e8%ae%be%e5%a4%87%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4504717394": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-payments-at-airwallex-4445062503": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-machinify-4410638295": 1,
     "https://www.linkedin.com/jobs/view/director-software-engineer-prisma-access-at-palo-alto-networks-4480686899": 1,
     "https://www.linkedin.com/jobs/view/regional-sales-manager-health-systems-philadelphia-at-cleerly-4465844495": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/campaign-delivery-manager-at-cisco-4507040237": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-m-w-d-at-falke-kgaa-4502517329": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-resolver-a-kroll-business-4496819420": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-finnish-speaking-at-holvi-4505884270": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-finnish-speaking-at-holvi-4505884270": 1,
+    "https://www.linkedin.com/jobs/view/martech-cro-manager-at-mcmakler-4499276497": 1,
+    "https://www.linkedin.com/jobs/view/ad-operations-coordinator-at-kohl-s-4499405767": 1,
+    "https://www.linkedin.com/jobs/view/software-development-genesys-developer-at-devoteam-4505871734": 1,
+    "https://www.linkedin.com/jobs/view/supplier-engagement-specialist-at-rapidratings-4499266805": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8826,7 +8826,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 72,
+    "cyclesToday": 73,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
