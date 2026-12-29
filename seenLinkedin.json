@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/ayudante-obras-de-arte-zona-norte-at-arauco-4475018672": 1,
     "https://www.linkedin.com/jobs/view/ma%c3%a7on-coffreur-h-f-at-nge-btp-4474764486": 1,
     "https://www.linkedin.com/jobs/view/sales-strategy-and-operations-manager-emea-at-notion-4490751515": 1,
     "https://www.linkedin.com/jobs/view/brand-executive-consumer-at-nestl%c3%a9-4506652072": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/business-development-representative-healthcare-at-curri-4506892987": 1,
     "https://www.linkedin.com/jobs/view/outreach-executive-at-oak-street-health-part-of-cvs-health-4507010314": 1,
     "https://www.linkedin.com/jobs/view/mensajero-tuxtla-guti%c3%a9rrez-at-smarthire-4505844146": 1,
-    "https://www.linkedin.com/jobs/view/mensajero-for%c3%a1neo-cuautitl%c3%a1n-izcalli-at-smarthire-4505846119": 1
+    "https://www.linkedin.com/jobs/view/mensajero-for%c3%a1neo-cuautitl%c3%a1n-izcalli-at-smarthire-4505846119": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-consafe-logistics-group-4505826933": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8820,7 +8820,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 32,
+    "cyclesToday": 33,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
