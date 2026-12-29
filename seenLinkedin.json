@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-uplyst-4506697010": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-nice-4488997092": 1,
     "https://www.linkedin.com/jobs/view/retail-banking-acquisition-program-at-pt-bank-smbc-indonesia-tbk-4505565204": 1,
     "https://www.linkedin.com/jobs/view/junior-software-engineer-at-peacock-wholesale-io-4504769947": 1,
     "https://www.linkedin.com/jobs/view/montador-de-forma-juiz-de-fora-at-mrv-co-4506686510": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/materials-lab-technician-at-cricut-4505306928": 1,
     "https://www.linkedin.com/jobs/view/audience-specialist-batch-at-cella-4506250617": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-confidential-4507307158": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-cmb-insurance-brokers-4506243794": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-cmb-insurance-brokers-4506243794": 1,
+    "https://www.linkedin.com/jobs/view/specjalista-specjalistka-npd-4505076175": 1,
+    "https://www.linkedin.com/jobs/view/modellage-specialist-regio-venlo-uitzendbureau-nl-at-jobster-4505897965": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 135,
+    "cyclesToday": 136,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
