@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/paid-media-executive-at-3-dots-design-4504779569": 1,
-    "https://www.linkedin.com/jobs/view/persian-speaking-marketing-executive-at-the-talents-pipeline-leading-talents-acquisition-service-provider-4504787354": 1,
-    "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-radar-4502972220": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-soft-hear-private-limited-4505551799": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-uplyst-4506697010": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-nice-4488997092": 1,
     "https://www.linkedin.com/jobs/view/retail-banking-acquisition-program-at-pt-bank-smbc-indonesia-tbk-4505565204": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/%e3%83%93%e3%82%b8%e3%83%8d%e3%82%b9%e3%83%87%e3%83%99%e3%83%ad%e3%83%83%e3%83%97%e3%83%a1%e3%83%b3%e3%83%88%e3%83%ac%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%82%bf%e3%83%86%e3%82%a3%e3%83%96-at-block-4505315554": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-tenovi-an-inc-5000-company-4506241902": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-hsblco-llc-4506238928": 1,
-    "https://www.linkedin.com/jobs/view/head-of-marketing-operations-at-authority-brands-4498312805": 1
+    "https://www.linkedin.com/jobs/view/head-of-marketing-operations-at-authority-brands-4498312805": 1,
+    "https://www.linkedin.com/jobs/view/materials-lab-technician-at-cricut-4505306928": 1,
+    "https://www.linkedin.com/jobs/view/audience-specialist-batch-at-cella-4506250617": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-confidential-4507307158": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-cmb-insurance-brokers-4506243794": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 134,
+    "cyclesToday": 135,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
