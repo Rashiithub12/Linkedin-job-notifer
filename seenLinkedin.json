@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/crm-business-analyst-at-umanist-na-4505551358": 1,
-    "https://www.linkedin.com/jobs/view/internal-auditor-at-apex-capital-s-a-l-4504740604": 1,
-    "https://www.linkedin.com/jobs/view/mechanical-engineer-at-aop-4505527435": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-platform-engineer-at-avepoint-4387992019": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-manager-at-placer-ai-4504845784": 1,
-    "https://www.linkedin.com/jobs/view/escort-at-air-products-4506681234": 1,
-    "https://www.linkedin.com/jobs/view/consultant-ai-platform-implementation-at-mastercard-4504749892": 1,
-    "https://www.linkedin.com/jobs/view/material-process-engineer-sr-e3-at-lockheed-martin-4504776283": 1,
-    "https://www.linkedin.com/jobs/view/deployment-systems-engineer-at-nominal-4433716306": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-specialist-at-perkinelmer-4455642101": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-xtreamdigital-4505554526": 1,
     "https://www.linkedin.com/jobs/view/associate-marketing-crm-campaigns-at-carousell-group-4504764290": 1,
     "https://www.linkedin.com/jobs/view/social-media-performance-marketing-executive-immediate-etl-at-easetolearn-4505546476": 1,
     "https://www.linkedin.com/jobs/view/us-tax-associate-at-runmap-infotech-private-ltd-4506676714": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/marketing-manager-at-netrolynx-ai-4505320113": 1,
     "https://www.linkedin.com/jobs/view/head-of-global-distribution-content-production-4507071476": 1,
     "https://www.linkedin.com/jobs/view/delivery-driver-01308-535-e-3rd-st-at-domino-s-4506246315": 1,
-    "https://www.linkedin.com/jobs/view/delivery-driver-03231-st-johnsbury-vt-at-domino-s-4505027666": 1
+    "https://www.linkedin.com/jobs/view/delivery-driver-03231-st-johnsbury-vt-at-domino-s-4505027666": 1,
+    "https://www.linkedin.com/jobs/view/associate-general-laborer-at-clayton-4507084694": 1,
+    "https://www.linkedin.com/jobs/view/operations-officer-at-clearpay-solutions-4507080267": 1,
+    "https://www.linkedin.com/jobs/view/field-sales-associate-at-clearpay-solutions-4507082128": 1,
+    "https://www.linkedin.com/jobs/view/quality-manager-at-clayco-4429375290": 1,
+    "https://www.linkedin.com/jobs/view/quality-manager-at-clayco-4429371315": 1,
+    "https://www.linkedin.com/jobs/view/project-engineer-at-clayco-4489025180": 1,
+    "https://www.linkedin.com/jobs/view/technical-gtm-engineer-lead-at-gtm-engineer-online-4505318082": 1,
+    "https://www.linkedin.com/jobs/view/martech-engineer-at-qred-4481862857": 1,
+    "https://www.linkedin.com/jobs/view/llm-applications-engineer-remote-antofagasta-at-blacksmith-agency-4507069996": 1,
+    "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4506247264": 1,
+    "https://www.linkedin.com/jobs/view/domino-s-pizza-maker-csr-sedro-woolley-wa-7052-at-domino-s-4505838817": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 115,
+    "cyclesToday": 116,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
