@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/concrete-placer-4505512993": 1,
-    "https://www.linkedin.com/jobs/view/specialist-lead-channel-sales-servicenow-c-mat-at-deloitte-4482844150": 1,
-    "https://www.linkedin.com/jobs/view/executive-manager-strategy-enablement-at-octave-4472552214": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-ops-strategy-analyst-at-risepoint-4463948103": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-specialist-implants-at-straumann-group-4454657307": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-emerging-mid-market-at-intuit-4466032748": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-small-giant-games-at-zynga-4490740336": 1,
-    "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-centurion-at-blacksmith-agency-4506648710": 1,
-    "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-rustenburg-at-blacksmith-agency-4506662079": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-polokwane-at-blacksmith-agency-4506657287": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-phalaborwa-at-blacksmith-agency-4506664137": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-port-shepstone-at-blacksmith-agency-4506652546": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-randburg-at-blacksmith-agency-4506664075": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-plettenberg-bay-at-blacksmith-agency-4506664191": 1,
     "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-pretoria-at-blacksmith-agency-4506652636": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-edenvale-at-blacksmith-agency-4506647989": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/revenue-operations-analyst-at-padcare-4505095219": 1,
     "https://www.linkedin.com/jobs/view/cluster-manager-two-wheeler-loans-at-skilllabs-4506227027": 1,
     "https://www.linkedin.com/jobs/view/toledo-leaf-filter-field-canvassing-team-lead-at-leaf-home-4491541587": 1,
-    "https://www.linkedin.com/jobs/view/partnerships-and-alliances-lead-at-the-smartalent-4505072812": 1
+    "https://www.linkedin.com/jobs/view/partnerships-and-alliances-lead-at-the-smartalent-4505072812": 1,
+    "https://www.linkedin.com/jobs/view/environmental-scientist-engineer-at-slr-consulting-4490952000": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-client-partner-enterprise-ai-remote-at-crewlia-4507036920": 1,
+    "https://www.linkedin.com/jobs/view/intermediate-geotechnical-engineer-at-mcelhanney-4491244983": 1,
+    "https://www.linkedin.com/jobs/view/domain-researcher-legal-remote-at-crewlia-4507040692": 1,
+    "https://www.linkedin.com/jobs/view/scientist-at-laticrete-4419925741": 1,
+    "https://www.linkedin.com/jobs/view/hovenier-stratenmaker-jobbird-com-at-jobster-4505895893": 1,
+    "https://www.linkedin.com/jobs/view/director-of-engineering-internal-platforms-remote-at-crewlia-4507038910": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-m-w-d-at-sch%c3%bclerhilfe-gmbh-co-kg-4505098174": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-product-campaigns-abm-at-motive-4496499378": 1,
+    "https://www.linkedin.com/jobs/view/b2b-marketing-manager-at-speak-4491277920": 1,
+    "https://www.linkedin.com/jobs/view/regional-digital-marketing-manager-at-crimson-education-4482905945": 1,
+    "https://www.linkedin.com/jobs/view/outreach-specialist-at-ecomwithminhaj-4505085770": 1,
+    "https://www.linkedin.com/jobs/view/procurement-team-leader-at-abb-4498567167": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8827,7 +8827,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 84,
+    "cyclesToday": 85,
     "matchedToday": 8,
     "sentToday": 8,
     "lastSummaryDate": ""
