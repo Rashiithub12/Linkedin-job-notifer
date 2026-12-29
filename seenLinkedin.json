@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lead-delivery-manager-at-scott-logic-4416666878": 1,
     "https://www.linkedin.com/jobs/view/ai%e6%8e%a8%e9%80%b2-%e3%82%a4%e3%83%8d%e3%83%bc%e3%83%96%e3%83%ab%e3%83%a1%e3%83%b3%e3%83%88-%e3%83%aa%e3%83%bc%e3%83%89-at-smartnews-4446017952": 1,
     "https://www.linkedin.com/jobs/view/technical-implementation-consultant-analyst-at-peloton-consulting-group-4465319367": 1,
     "https://www.linkedin.com/jobs/view/data-science-engineering-manager-at-alice-formerly-activefence-4478799273": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-talenthop-4505059072": 1,
     "https://www.linkedin.com/jobs/view/paid-media-lead-growth-analytics-at-hyperiondev-4505054158": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-b2b-tech-at-raw-marketing-4505256939": 1,
-    "https://www.linkedin.com/jobs/view/lighting-leader-engineer-at-skillzone-4505055202": 1
+    "https://www.linkedin.com/jobs/view/lighting-leader-engineer-at-skillzone-4505055202": 1,
+    "https://www.linkedin.com/jobs/view/timmerman-at-akerbouw-4506884947": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8819,7 +8819,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 18,
+    "cyclesToday": 19,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
