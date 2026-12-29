@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-asktalos-4504775499": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-performance-executive-at-chemtech-group-4504783289": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-seo-web-smm-at-professional-institute-of-business-studies-pibs-4505560162": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-le-planteur-restaurants-lounge-4505561316": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-talent-corner-hr-services-pvt-ltd-4504776588": 1,
-    "https://www.linkedin.com/jobs/view/ads-specialist-amazon-flipkart-quick-commerce-at-colors-queen-4505548929": 1,
     "https://www.linkedin.com/jobs/view/logistic-supervisor-for-container-and-bulk-at-asiapalm-4505546858": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-at-klaiya-4505560311": 1,
     "https://www.linkedin.com/jobs/view/cloud-pre-sales-engineer-at-kartaca-4506687433": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/senior-specialist-%e2%80%93monitoring-evaluation-tezpur-assam-at-ground-zero-4505079883": 1,
     "https://www.linkedin.com/jobs/view/site-quality-supervisor-at-solve-industrial-motion-group-4506237164": 1,
     "https://www.linkedin.com/jobs/view/business-development-manager-%e2%80%93-institutional-corporate-partnerships-b2b-at-upskill-campus-4506215055": 1,
-    "https://www.linkedin.com/jobs/view/senior-netsuite-functional-administrator-at-servicechannel-4507077814": 1
+    "https://www.linkedin.com/jobs/view/senior-netsuite-functional-administrator-at-servicechannel-4507077814": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505308667": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-radley-james-4491070614": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-remote-work-at-bairesdev-4506247439": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-remote-work-at-bairesdev-4506256261": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-at-tayseer-pioneers-business-services-4505316277": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-latam-at-visit-orlando-4507095248": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8831,7 +8831,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 124,
+    "cyclesToday": 125,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
