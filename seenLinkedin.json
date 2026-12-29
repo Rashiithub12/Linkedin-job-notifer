@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-dutch-speaking-at-sumup-4488987340": 1,
-    "https://www.linkedin.com/jobs/view/washcoat-operator-at-johnson-matthey-4464221028": 1,
-    "https://www.linkedin.com/jobs/view/flex-operator-at-johnson-matthey-4480052713": 1,
-    "https://www.linkedin.com/jobs/view/principal-geotechnical-engineer-tailings-at-slr-consulting-4464143839": 1,
-    "https://www.linkedin.com/jobs/view/nyutdannede-erfarne-r%c3%a5dgivere-og-prosjektledere-at-norconsult-4489588541": 1,
     "https://www.linkedin.com/jobs/view/customer-success-manager-at-claroty-4488535376": 1,
     "https://www.linkedin.com/jobs/view/staff-revenue-strategy-operations-manager-core-operations-at-horizon3-ai-4489852799": 1,
     "https://www.linkedin.com/jobs/view/aws-gtm-partnerships-manager-at-automat-it-4506633822": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-b2b-software-at-bss-group-4505841929": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-rupeeq-4505845933": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-portuguese-at-bms-performance-4505845980": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-stealth-startup-4505840971": 1
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-stealth-startup-4505840971": 1,
+    "https://www.linkedin.com/jobs/view/chef-de-projet-marketing-digital-at-valhor-4504585225": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-search-ads-at-nextdoor-4505442628": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-search-ads-at-nextdoor-4505436799": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-roima-intelligence-4505061731": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-roima-intelligence-4505066516": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8823,7 +8823,7 @@
   },
   "stats": {
     "date": "2026-12-29",
-    "cyclesToday": 52,
+    "cyclesToday": 53,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
