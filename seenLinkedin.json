@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-at-cardlytics-4436859070": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-assistant-north-america-at-onclusive-4496397817": 1,
-    "https://www.linkedin.com/jobs/view/sr-sales-development-representative-at-veeam-software-4473834291": 1,
-    "https://www.linkedin.com/jobs/view/key-account-manager-at-capalo-ai-4506682807": 1,
-    "https://www.linkedin.com/jobs/view/desarrollador-a-oracle-apex-sevilla-at-apiux-tech-4496355509": 1,
-    "https://www.linkedin.com/jobs/view/project-manager-at-air-products-4475036397": 1,
-    "https://www.linkedin.com/jobs/view/disaster-continuity-advisor-at-alpiq-4504794396": 1,
-    "https://www.linkedin.com/jobs/view/sachbearbeiter-naturschutzbezirk-heide-und-klosterwasser-m-w-d-at-bautzen-der-landkreis-4506692597": 1,
-    "https://www.linkedin.com/jobs/view/expert-bodemsanering-at-sedgwick-4494548713": 1,
     "https://www.linkedin.com/jobs/view/geotechnical-engineer-at-klohn-crippen-berger-4506696325": 1,
     "https://www.linkedin.com/jobs/view/geotechnical-engineer-at-klohn-crippen-berger-4506689659": 1,
     "https://www.linkedin.com/jobs/view/environmental-project-engineer-%e2%80%93-remediation-design-at-woodard-curran-4457521733": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d8%a7%d9%84-%d9%88%d8%ae%d8%af%d9%85%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-4505325500": 1,
     "https://www.linkedin.com/jobs/view/application-consultant-d365-project-operations-at-cegeka-4129449645": 1,
     "https://www.linkedin.com/jobs/view/sales-engineer-at-evona-4487186582": 1,
-    "https://www.linkedin.com/jobs/view/brand-marketing-executive-at-pubrio-4507316966": 1
+    "https://www.linkedin.com/jobs/view/brand-marketing-executive-at-pubrio-4507316966": 1,
+    "https://www.linkedin.com/jobs/view/lab-research-analyst-i-at-duke-university-4506284421": 1,
+    "https://www.linkedin.com/jobs/view/lead-laboratory-technician-at-spl-4505336204": 1,
+    "https://www.linkedin.com/jobs/view/carpenter-laborer-arizona-at-ledcor-4507309972": 1,
+    "https://www.linkedin.com/jobs/view/senior-executive-marketing-at-olympus-corporation-4506292108": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-junoxen-4505318772": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-at-revenue-flip-4500746809": 1,
+    "https://www.linkedin.com/jobs/view/b2b-growth-demand-generation-manager-at-welabs-4506274774": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-rep-01323-2308-cleveland-ave-at-domino-s-4505317878": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-rep-01301-3100-grand-central-ave-at-domino-s-4505331425": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 15,
+    "cyclesToday": 16,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
