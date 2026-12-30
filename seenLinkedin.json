@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/outreach-coordinator-at-venture-forthe-inc-4506863727": 1,
-    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505042299": 1,
-    "https://www.linkedin.com/jobs/view/outreach-coordinator-at-indian-rivers-behavioral-health-4505817571": 1,
     "https://www.linkedin.com/jobs/view/director-accounting-at-american-electric-power-4505043380": 1,
     "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4506804412": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-at-propstar-technologies-4505050094": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-valparaiso-at-blacksmith-agency-4507397779": 1,
     "https://www.linkedin.com/jobs/view/charg%c3%a9%c2%b7e-de-d%c3%a9veloppement-d-affaires-at-empreinte-humaine-4506559472": 1,
     "https://www.linkedin.com/jobs/view/operador-muestrero-rubro-minero-residencia-calama-at-sgs-4505702276": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-shippypro-4505384988": 1
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-shippypro-4505384988": 1,
+    "https://www.linkedin.com/jobs/view/remote-account-development-executive-at-task-buddie-virtual-assistance-services-4505386943": 1,
+    "https://www.linkedin.com/jobs/view/crm-solutions-sales-engineer-at-harris-computer-4507515200": 1,
+    "https://www.linkedin.com/jobs/view/security-analyst-at-simplelogix-4505393054": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 121,
+    "cyclesToday": 122,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
