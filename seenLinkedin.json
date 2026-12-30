@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-indigital-4505036225": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-urgent-care-remote-umhlanga-at-blacksmith-agency-4506841626": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-ramsey-solutions-4503077459": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-ii-brazil-at-sezzle-4506836962": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-2-at-oracle-4505015996": 1,
-    "https://www.linkedin.com/jobs/view/senior-engineer-gtm-tech-at-mongodb-4457048331": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-marketing-h%c3%adbrido-belo-horizonte-mg-at-aiko-4505802686": 1,
-    "https://www.linkedin.com/jobs/view/director-political-engagement-%e2%80%93-southwest-region-at-aipac-4369960701": 1,
-    "https://www.linkedin.com/jobs/view/production-officer-at-holcim-latinoam%c3%a9rica-4505814042": 1,
     "https://www.linkedin.com/jobs/view/batch-maker-1st-shift-at-behr-paint-company-4506858034": 1,
     "https://www.linkedin.com/jobs/view/customer-service-representative-4505019906": 1,
     "https://www.linkedin.com/jobs/view/fulfillment-specialist-at-brass-check-4506846614": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/manager-exposure-vulnerability-management-at-anaplan-4500252448": 1,
     "https://www.linkedin.com/jobs/view/senior-data-engineer-growth-intelligence-at-pleo-4507367493": 1,
     "https://www.linkedin.com/jobs/view/cluster-collections-manager-barpeta-assam-at-phonepe-4497947807": 1,
-    "https://www.linkedin.com/jobs/view/global-sales-lead-cocoa-solutions-f-m-d-at-planet-a-foods-4491176663": 1
+    "https://www.linkedin.com/jobs/view/global-sales-lead-cocoa-solutions-f-m-d-at-planet-a-foods-4491176663": 1,
+    "https://www.linkedin.com/jobs/view/stahlbetonbauer-m-w-d-at-dre%c3%9fler-bau-gmbh-4458189886": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-at-riverbed-technology-4505337890": 1,
+    "https://www.linkedin.com/jobs/view/pre-sales-systems-engineer-commercial-al-tn-ga-at-everpure-4499000676": 1,
+    "https://www.linkedin.com/jobs/view/pre-post-sales-engineer-at-zutacore-4507079357": 1,
+    "https://www.linkedin.com/jobs/view/sales-strategy-operations-manager-wemea-cee-at-okta-4497960304": 1,
+    "https://www.linkedin.com/jobs/view/strategic-program-manager-gtm-growth-at-dropbox-4500424044": 1,
+    "https://www.linkedin.com/jobs/view/program-management-senior-specialist-dome-activation-cloud-next-programs-at-google-operations-center-4491122161": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-uk-public-sector-at-cohere-4456859442": 1,
+    "https://www.linkedin.com/jobs/view/call-center-agent-at-snai-4507384897": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8837,13 +8837,14 @@
     "marketing engineer, gtm|||figma": "2026-12-30T12:15:08.808Z",
     "product marketing & go-to-market manager|||circle k": "2026-12-30T14:04:39.771Z",
     "growth marketing manager|||scale army careers": "2026-12-30T16:24:56.431Z",
-    "go-to-market manager:in (d/m/w)|||haufe": "2026-12-30T16:44:59.656Z"
+    "go-to-market manager:in (d/m/w)|||haufe": "2026-12-30T16:44:59.656Z",
+    "strategic program manager, gtm growth|||dropbox": "2026-12-30T16:54:46.380Z"
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 102,
-    "matchedToday": 8,
-    "sentToday": 8,
+    "cyclesToday": 103,
+    "matchedToday": 9,
+    "sentToday": 9,
     "lastSummaryDate": ""
   }
 }
