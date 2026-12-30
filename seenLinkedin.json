@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sdr-b2b-outbound-us-market-at-atica-global-4504984471": 1,
-    "https://www.linkedin.com/jobs/view/founding-bdr-at-mito-ai-4506820320": 1,
-    "https://www.linkedin.com/jobs/view/hubspot-crm-administrator-at-solvo-global-4505597167": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-analyst-at-ciklum-india-4439088860": 1,
-    "https://www.linkedin.com/jobs/view/marketing-intelligence-campaign-planning-manager-at-latcha-4506823288": 1,
-    "https://www.linkedin.com/jobs/view/pie-assistant-manager-at-bizlink-group-4462166343": 1,
-    "https://www.linkedin.com/jobs/view/analista-operacion-transporte-at-ypf-4505012652": 1,
-    "https://www.linkedin.com/jobs/view/director-a-produ%c3%a7%c3%a3o-at-michael-page-4505016533": 1,
     "https://www.linkedin.com/jobs/view/iris2-head-of-service-and-operations-at-eutelsat-4488217037": 1,
     "https://www.linkedin.com/jobs/view/analista-de-responsabilidade-socioambiental-feria-de-santana-ba-at-klabin-4506677268": 1,
     "https://www.linkedin.com/jobs/view/analista-de-responsabilidade-socioambiental-lages-sc-at-klabin-4506673530": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/marketing-sales-enablement-specialist-at-n-side-4499027203": 1,
     "https://www.linkedin.com/jobs/view/growth-operations-analyst-at-united-media-4507363690": 1,
     "https://www.linkedin.com/jobs/view/inbound-sales-representative-sme-growth-at-airwallex-4399518300": 1,
-    "https://www.linkedin.com/jobs/view/telemarketing-executive-at-dhl-express-4503493592": 1
+    "https://www.linkedin.com/jobs/view/telemarketing-executive-at-dhl-express-4503493592": 1,
+    "https://www.linkedin.com/jobs/view/outbound-operations-specialist-at-comfy-4507376497": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-exon-financial-services-4506520610": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-revenue-systems-automation-at-workmotion-4505383164": 1,
+    "https://www.linkedin.com/jobs/view/go-to-market-gtm-growth-manager-at-trsb-inc-4485118250": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-ryze-sporting-club-4507370760": 1,
+    "https://www.linkedin.com/jobs/view/usa-manager-marketing-planning-and-strategy-at-walmart-4481820353": 1,
+    "https://www.linkedin.com/jobs/view/geotechnical-engineer-at-wsp-in-the-u-s-4411638555": 1,
+    "https://www.linkedin.com/jobs/view/geotechnical-engineer-at-wsp-in-the-u-s-4411644515": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8838,7 +8838,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 82,
+    "cyclesToday": 83,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
