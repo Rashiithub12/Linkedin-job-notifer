@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-specialist-at-lamdax-4506697559": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-lead-lifecycle-automation-at-ladders-4504798335": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-us-remote-at-grafana-labs-4483190529": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-lead-at-factory-4475069985": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-engineer-at-ladders-4505007081": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/manager-demand-operations-ai-enablement-at-adp-4505357162": 1,
     "https://www.linkedin.com/jobs/view/locker-location-sales-lead-at-instabee-4506292858": 1,
     "https://www.linkedin.com/jobs/view/%e8%b7%a8%e5%a2%83%e7%94%b5%e5%95%86%e8%bf%90%e8%90%a5%e5%8a%a9%e7%90%86-at-%e5%8c%97%e4%ba%ac%e6%9c%aa%e7%9f%a5%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505344100": 1,
-    "https://www.linkedin.com/jobs/view/%e5%86%85%e5%ae%b9%e8%bf%90%e8%90%a5-at-%e4%b8%8a%e6%b5%b7%e4%b8%89%e5%bf%ab%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505339371": 1
+    "https://www.linkedin.com/jobs/view/%e5%86%85%e5%ae%b9%e8%bf%90%e8%90%a5-at-%e4%b8%8a%e6%b5%b7%e4%b8%89%e5%bf%ab%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505339371": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-engineer-hybrid-at-smartsheet-4505875723": 1,
+    "https://www.linkedin.com/jobs/view/tire-technician-at-love-s-travel-stops-4505345224": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 44,
+    "cyclesToday": 45,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
