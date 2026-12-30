@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/praticien-masseur-4506858052": 1,
-    "https://www.linkedin.com/jobs/view/territory-manager-at-elanco-4456582172": 1,
-    "https://www.linkedin.com/jobs/view/laboratorista-i%2bd-at-sika-4505024842": 1,
-    "https://www.linkedin.com/jobs/view/oklahoma-construction-materials-testing-leader-at-kleinfelder-4505821086": 1,
-    "https://www.linkedin.com/jobs/view/project-superintendent-at-baker-construction-4506836502": 1,
-    "https://www.linkedin.com/jobs/view/concrete-polishing-coatings-technician-4505592847": 1,
-    "https://www.linkedin.com/jobs/view/concrete-finisher-parisi-at-walbec-group-4506832483": 1,
-    "https://www.linkedin.com/jobs/view/ausbildung-2027-4505812106": 1,
-    "https://www.linkedin.com/jobs/view/senior-systems-engineer-texas-hybrid-cloud-storage-at-qumulo-4502956069": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-manufacturing-professional-services-at-emagia-4506862080": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-reachdesk-4505823012": 1,
     "https://www.linkedin.com/jobs/view/technolog-betonu-technolo%c5%bcka-betonu-at-praca-pl-4506853372": 1,
     "https://www.linkedin.com/jobs/view/residente-de-obra-senior-acabados-santa-marta-cartagena-at-constructora-bol%c3%advar-s-a-4506829080": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/senior-backend-engineer-community-and-engagement-at-bsport-4462232161": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-staffing-agency-at-virtustant-4505384673": 1,
     "https://www.linkedin.com/jobs/view/sdr-at-martech-startup-%c2%a335-50k-at-jumpstart-4507372571": 1,
-    "https://www.linkedin.com/jobs/view/marketing-outreach-lead-at-spectrum-eval-4506552035": 1
+    "https://www.linkedin.com/jobs/view/marketing-outreach-lead-at-spectrum-eval-4506552035": 1,
+    "https://www.linkedin.com/jobs/view/laboratory-technician-at-civvision-4506547287": 1,
+    "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-platform-at-huntress-4507504290": 1,
+    "https://www.linkedin.com/jobs/view/process-delivery-specialist-marketing-operations-at-ibm-4497949841": 1,
+    "https://www.linkedin.com/jobs/view/remote-sales-development-lead-generation-representative-%e2%80%93-b2b-outbound-calls-us-market-egypt-at-%23twiceasnice-recruiting-4506551518": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-institutional-financing-at-coinbase-4500049788": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-administrator-okc-office-at-american-fidelity-4491508719": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-administrator-at-goodlord-4506550373": 1,
+    "https://www.linkedin.com/jobs/view/revops-systems-lead-m-f-d-at-ptv-logistics-4497304060": 1,
+    "https://www.linkedin.com/jobs/view/diretor-de-resid%c3%aancia-lisboa-at-michael-page-4505384725": 1,
+    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4507357689": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 109,
+    "cyclesToday": 110,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
