@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505812997": 1,
-    "https://www.linkedin.com/jobs/view/toner-material-scientist-at-crosslinked-4505819716": 1,
-    "https://www.linkedin.com/jobs/view/channel-sales-engineer-at-fortinet-4506874787": 1,
-    "https://www.linkedin.com/jobs/view/gtm-marketing-manager-at-ilabor-4506831298": 1,
-    "https://www.linkedin.com/jobs/view/sr-manager-revenue-operations-at-ziprecruiter-4441367887": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-maxius-trading-pte-ltd-4505033953": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-saas-at-kanna-4495170822": 1,
     "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505833231": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/direct-labor-at-kerr-dental-4474603235": 1,
     "https://www.linkedin.com/jobs/view/%c3%a7evre-m%c3%bchendisi-at-albedo-karbon-e%c4%9fitim-ve-dan%c4%b1%c5%9fmanl%c4%b1k-hizmetleri-limited-%c5%9firketi-4505395715": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-cdi-at-wiztrust-4506572333": 1,
-    "https://www.linkedin.com/jobs/view/asistente-comercial-junior-at-alpa-4507533014": 1
+    "https://www.linkedin.com/jobs/view/asistente-comercial-junior-at-alpa-4507533014": 1,
+    "https://www.linkedin.com/jobs/view/analista-t%c3%a9cnico-a-de-calidad-y-laboratorio-morteros-y-concretos-at-impermeabilizantes-pasa%c2%ae-4506575285": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-unframe-4507523332": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-unframe-4507526290": 1,
+    "https://www.linkedin.com/jobs/view/staff-growth-technology-manager-at-intuit-4491498576": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-cmb-insurance-brokers-4506246846": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 132,
+    "cyclesToday": 133,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
