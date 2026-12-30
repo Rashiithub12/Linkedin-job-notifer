@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-sales-development-representative-at-egybell-4506859324": 1,
-    "https://www.linkedin.com/jobs/view/creative-project-manager-sk-32837-at-skill-4504790921": 1,
-    "https://www.linkedin.com/jobs/view/senior-academic-specialist-%e2%80%93-literacy-new-delhi-at-ground-zero-4503509119": 1,
-    "https://www.linkedin.com/jobs/view/%e8%b2%a1%e6%9c%83%e4%b8%bb%e7%ae%a1%ef%bc%88%e8%b6%8a%e5%8d%97%ef%bc%89-at-bizlink-group-4408908122": 1,
-    "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505594857": 1,
-    "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505593967": 1,
-    "https://www.linkedin.com/jobs/view/onsite-lead-at-balance-staffing-company-4505810072": 1,
-    "https://www.linkedin.com/jobs/view/revenue-systems-and-integrations-engineer-at-reachdesk-4505815277": 1,
     "https://www.linkedin.com/jobs/view/exhibits-communications-coordinator-4506865191": 1,
     "https://www.linkedin.com/jobs/view/senior-b2b-cold-caller-%e2%80%93-outbound-appointment-setter-200%e2%80%93250-dials-day-at-brokerpartnerz-4505815273": 1,
     "https://www.linkedin.com/jobs/view/real-estate-cold-caller-remote-full-time-at-mpower-sourcing-4505805825": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/product-operations-manager-ii-gtm-strategy-at-axon-4475582617": 1,
     "https://www.linkedin.com/jobs/view/senior-revenue-operations-analyst-brightflag-at-wolters-kluwer-4499049563": 1,
     "https://www.linkedin.com/jobs/view/head-of-gtm-operations-at-ladders-4505397148": 1,
-    "https://www.linkedin.com/jobs/view/analyste-d-exploitation-dataops-h-f-at-free-work-4505389451": 1
+    "https://www.linkedin.com/jobs/view/analyste-d-exploitation-dataops-h-f-at-free-work-4505389451": 1,
+    "https://www.linkedin.com/jobs/view/shared-laboratory-resource-specialist-i-pre-clinical-tumor-core-at-cleveland-clinic-4506543714": 1,
+    "https://www.linkedin.com/jobs/view/quality-manager-at-clayco-4229270611": 1,
+    "https://www.linkedin.com/jobs/view/junior-sales-engineer-%e2%80%93-hvac-at-kinetics-group-4505375941": 1,
+    "https://www.linkedin.com/jobs/view/process-delivery-specialist-marketing-operations-at-ibm-4497960246": 1,
+    "https://www.linkedin.com/jobs/view/go-engineer-remote-work-ref%23308540-at-bairesdev-4487018694": 1,
+    "https://www.linkedin.com/jobs/view/go-engineer-remote-work-ref%23308539-at-bairesdev-4487015888": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-institutional-financing-at-coinbase-4500056322": 1,
+    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507380882": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 111,
+    "cyclesToday": 112,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
