@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-reachdesk-4505823012": 1,
-    "https://www.linkedin.com/jobs/view/technolog-betonu-technolo%c5%bcka-betonu-at-praca-pl-4506853372": 1,
-    "https://www.linkedin.com/jobs/view/residente-de-obra-senior-acabados-santa-marta-cartagena-at-constructora-bol%c3%advar-s-a-4506829080": 1,
-    "https://www.linkedin.com/jobs/view/ausbildung-maurer-m-w-d-ab-01-08-2027-at-dre%c3%9fler-bau-gmbh-4457317927": 1,
-    "https://www.linkedin.com/jobs/view/auxiliar-de-bomba-cuenca-at-holcim-ecuador-4506849218": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-springs-window-fashions-4506854404": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-reachdesk-4505814294": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-development-representative-at-egybell-4506859324": 1,
     "https://www.linkedin.com/jobs/view/creative-project-manager-sk-32837-at-skill-4504790921": 1,
     "https://www.linkedin.com/jobs/view/senior-academic-specialist-%e2%80%93-literacy-new-delhi-at-ground-zero-4503509119": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/salesforce-administrator-at-goodlord-4506550373": 1,
     "https://www.linkedin.com/jobs/view/revops-systems-lead-m-f-d-at-ptv-logistics-4497304060": 1,
     "https://www.linkedin.com/jobs/view/diretor-de-resid%c3%aancia-lisboa-at-michael-page-4505384725": 1,
-    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4507357689": 1
+    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4507357689": 1,
+    "https://www.linkedin.com/jobs/view/head-of-data-engineering-at-screencloud-4506554260": 1,
+    "https://www.linkedin.com/jobs/view/head-of-data-engineering-at-screencloud-4506552435": 1,
+    "https://www.linkedin.com/jobs/view/director-of-quality-continuous-improvement-at-clopay-corporation-4498303300": 1,
+    "https://www.linkedin.com/jobs/view/product-operations-manager-ii-gtm-strategy-at-axon-4475582617": 1,
+    "https://www.linkedin.com/jobs/view/senior-revenue-operations-analyst-brightflag-at-wolters-kluwer-4499049563": 1,
+    "https://www.linkedin.com/jobs/view/head-of-gtm-operations-at-ladders-4505397148": 1,
+    "https://www.linkedin.com/jobs/view/analyste-d-exploitation-dataops-h-f-at-free-work-4505389451": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 110,
+    "cyclesToday": 111,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
