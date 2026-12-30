@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/video-producer-at-air-apps-4481675495": 1,
-    "https://www.linkedin.com/jobs/view/financial-analyst-at-air-apps-4479422953": 1,
-    "https://www.linkedin.com/jobs/view/social-and-engagement-coordinator-at-apostle-4505801305": 1,
-    "https://www.linkedin.com/jobs/view/people-operations-specialist-at-air-apps-4501194889": 1,
-    "https://www.linkedin.com/jobs/view/human-capital-business-partner-associate-director-at-apollo-global-management-inc-4464882907": 1,
-    "https://www.linkedin.com/jobs/view/senior-gl-accountant-at-apleona-italy-4504795059": 1,
-    "https://www.linkedin.com/jobs/view/qa-engineer-at-air-apps-4501684649": 1,
     "https://www.linkedin.com/jobs/view/quality-assurance-analyst-lisbon-at-air-apps-4480065413": 1,
     "https://www.linkedin.com/jobs/view/site-reliability-engineer-4-to-8-years-azure-at-phonepe-4496427789": 1,
     "https://www.linkedin.com/jobs/view/site-reliability-engineer-4-to-8-years-azure-at-phonepe-4496443025": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/field-marketing-manager-at-remodel-health-4492027902": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-manager-at-erie-home-4505391393": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-crm-at-university-of-bath-4499381091": 1,
-    "https://www.linkedin.com/jobs/view/jefe-de-operaciones-y-servicios-cts-at-atlas-copco-4506547381": 1
+    "https://www.linkedin.com/jobs/view/jefe-de-operaciones-y-servicios-cts-at-atlas-copco-4506547381": 1,
+    "https://www.linkedin.com/jobs/view/brand-media-manager-planning-buying-at-f%c3%a9lix-4491557954": 1,
+    "https://www.linkedin.com/jobs/view/saas-sales-development-representative-sdr-for-us-payment-solutions-company-at-paired-4505393372": 1,
+    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4505386597": 1,
+    "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505391314": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-bdr-locadora-at-grupo-barigui-4507501379": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506546219": 1,
+    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507379910": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 107,
+    "cyclesToday": 108,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
