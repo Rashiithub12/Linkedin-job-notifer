@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/regional-sales-lead-at-loop-4506806644": 1,
-    "https://www.linkedin.com/jobs/view/assistant-manager-finance-at-leadsquared-4498988162": 1,
-    "https://www.linkedin.com/jobs/view/lead-finance-at-leadsquared-4498971544": 1,
-    "https://www.linkedin.com/jobs/view/global-vp-of-new-bd-partnerships-4505582439": 1,
     "https://www.linkedin.com/jobs/view/senior-power-bi-lead-at-arrowhead-programs-4466405806": 1,
     "https://www.linkedin.com/jobs/view/sales-associates-all-shifts-franchise-3535-at-holiday-stationstores-3955604261": 1,
     "https://www.linkedin.com/jobs/view/us-tax-preparer-at-isupport-worldwide-4505581467": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/sustainer-program-manager-at-paralyzed-veterans-of-america-pva-4483706549": 1,
     "https://www.linkedin.com/jobs/view/crm-manager-%e2%80%93-marketing-automation-demand-generation-at-the-university-of-texas-at-dallas-4490685954": 1,
     "https://www.linkedin.com/jobs/view/junior-business-development-representative-f-m-d-at-awin-global-4469974343": 1,
-    "https://www.linkedin.com/jobs/view/customer-retention-manager-at-movesmart-rentals-4491707817": 1
+    "https://www.linkedin.com/jobs/view/customer-retention-manager-at-movesmart-rentals-4491707817": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-operations-manager-at-emerson-4507367361": 1,
+    "https://www.linkedin.com/jobs/view/manager-enterprise-strategy-gtm-cn-at-airwallex-4497963072": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-lorum-4496880206": 1,
+    "https://www.linkedin.com/jobs/view/senior-technical-recruiter-hybrid-san-francisco-at-apollo-io-4499028883": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8832,13 +8832,14 @@
     "gtm campaign initiative manager|||anz": "2026-12-29T23:44:07.769Z",
     "gtm engineer|||mendable": "2026-12-30T01:14:24.609Z",
     "gtm enablement lead|||aikido security": "2026-12-30T11:14:44.101Z",
-    "gtm systems manager|||metantz": "2026-12-30T11:26:08.367Z"
+    "gtm systems manager|||metantz": "2026-12-30T11:26:08.367Z",
+    "manager, enterprise strategy & gtm, cn|||airwallex": "2026-12-30T11:54:07.035Z"
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 72,
-    "matchedToday": 3,
-    "sentToday": 3,
+    "cyclesToday": 73,
+    "matchedToday": 4,
+    "sentToday": 4,
     "lastSummaryDate": ""
   }
 }
