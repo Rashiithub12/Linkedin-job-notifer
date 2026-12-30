@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/deployment-strategist-at-tessera-labs-4434172603": 1,
-    "https://www.linkedin.com/jobs/view/%f0%9f%8c%90-care-ops-at-alan-4501919541": 1,
-    "https://www.linkedin.com/jobs/view/senior-go-to-market-manager-in-d-m-w-at-haufe-4490747253": 1,
-    "https://www.linkedin.com/jobs/view/asst-manager-outreach-4505562690": 1,
-    "https://www.linkedin.com/jobs/view/lead-game-developer-unity-c%23-at-skylink-studio-4506677978": 1,
-    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4504788643": 1,
-    "https://www.linkedin.com/jobs/view/ielts-pte-instructor-at-sathijob-com-your-sathi-for-jobs-4505567331": 1,
     "https://www.linkedin.com/jobs/view/agronom-in%c5%beenjer-poljoprivrede-at-adecco-4504785783": 1,
     "https://www.linkedin.com/jobs/view/materials-engineer-at-rivan-industries-4506677970": 1,
     "https://www.linkedin.com/jobs/view/ai-field-engineer-strategic-partnerships-at-fireworks-ai-4456404944": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5-%e5%88%86%e6%9c%9f-at-%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505320980": 1,
     "https://www.linkedin.com/jobs/view/%e6%96%b0%e5%ae%a2%e8%bf%90%e8%90%a5-%e6%8b%89%e6%96%b0%e8%a3%82%e5%8f%98-at-%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505327705": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-at-propstar-technologies-4505330202": 1,
-    "https://www.linkedin.com/jobs/view/representante-de-desenvolvimento-de-vendas-at-mcf-capital-4505324785": 1
+    "https://www.linkedin.com/jobs/view/representante-de-desenvolvimento-de-vendas-at-mcf-capital-4505324785": 1,
+    "https://www.linkedin.com/jobs/view/graduate-sales-engineer-at-%e4%b8%8a%e6%b5%b7%e6%81%a9%e8%89%be%e4%bb%aa%e5%99%a8%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505335511": 1,
+    "https://www.linkedin.com/jobs/view/%e4%ba%a7%e5%93%81%e4%b8%8e%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5%e4%b8%93%e5%ae%b6%ef%bc%88%e6%b5%b7%e5%a4%96%e5%b8%82%e5%9c%ba%ef%bc%89-at-didi-4497146096": 1,
+    "https://www.linkedin.com/jobs/view/senior-sdr-at-fintech-startup-%c2%a345-60k-at-jumpstart-4507062625": 1,
+    "https://www.linkedin.com/jobs/view/telemarketing-coordinator-at-greenpeace-east-asia-4507023313": 1,
+    "https://www.linkedin.com/jobs/view/associate-lead-cost-management-mep-global-capability-centre-at-linesight-4506269990": 1,
+    "https://www.linkedin.com/jobs/view/lead-retail-sales-associate-at-ablelight-4505321674": 1,
+    "https://www.linkedin.com/jobs/view/associate-lead-cost-management-mep-global-capability-centre-at-linesight-4506270996": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 19,
+    "cyclesToday": 20,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
