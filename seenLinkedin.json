@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/system-support-till-tickster-at-tickster-4505808860": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-processo-j%c3%banior-at-alcoa-4506848879": 1,
-    "https://www.linkedin.com/jobs/view/especialista-en-din%c3%a1mica-y-control-rob%c3%b3tico-at-alpha-builders-4506865312": 1,
-    "https://www.linkedin.com/jobs/view/operai-operaie-produzione-sett-ceramico-at-archimede-agenzia-per-il-lavoro-filiale-di-udine-4506868025": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506853921": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506872129": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506873051": 1,
-    "https://www.linkedin.com/jobs/view/sales-generalist-at-real-estate-bees-4506864749": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-enterprise-at-keeper-security-inc-4505034751": 1,
-    "https://www.linkedin.com/jobs/view/marketing-campaign-manager-at-ssp-innovations-llc-4506854860": 1,
-    "https://www.linkedin.com/jobs/view/jefe-a-de-campa%c3%b1as-at-metlife-chile-4505427092": 1,
-    "https://www.linkedin.com/jobs/view/outreach-representative-adolescent-mental-health-at-havenrise-academy-4506874107": 1,
-    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505476273": 1,
-    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505825191": 1,
     "https://www.linkedin.com/jobs/view/consultor-a-%c3%a1gua-e-efluentes-at-arauco-brasil-4506867106": 1,
     "https://www.linkedin.com/jobs/view/research-technician-ii-biologics-program-antibody-discovery-at-cleveland-clinic-4505829155": 1,
     "https://www.linkedin.com/jobs/view/research-technician-ii-biologics-program-protein-design-at-cleveland-clinic-4505828180": 1,
@@ -1999,7 +1985,21 @@
     "https://www.linkedin.com/jobs/view/llm-applications-engineer-remote-cusco-at-blacksmith-agency-4507396851": 1,
     "https://www.linkedin.com/jobs/view/llm-engineer-remote-cusco-at-blacksmith-agency-4507514095": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-abm-government-vertical-at-ladders-4505383783": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-fourways-at-blacksmith-agency-4507071836": 1
+    "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-fourways-at-blacksmith-agency-4507071836": 1,
+    "https://www.linkedin.com/jobs/view/shared-laboratory-resource-specialist-ii-at-cleveland-clinic-4506555426": 1,
+    "https://www.linkedin.com/jobs/view/water-treatment-specialist-at-asrc-federal-4482155826": 1,
+    "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-4507502804": 1,
+    "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-4507508581": 1,
+    "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-4507509617": 1,
+    "https://www.linkedin.com/jobs/view/senior-ii-platform-cloud-engineer-at-preply-4499043709": 1,
+    "https://www.linkedin.com/jobs/view/sales-e-marketing-specialist-at-metodohr-4504691000": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-data-centers-at-planon-4499308884": 1,
+    "https://www.linkedin.com/jobs/view/trading-marketing-executive-fmcg-at-manpower-malaysia-4506294009": 1,
+    "https://www.linkedin.com/jobs/view/executive-planning-at-wpp-media-4419665811": 1,
+    "https://www.linkedin.com/jobs/view/sales-specialist-at-workbetternow-4502709518": 1,
+    "https://www.linkedin.com/jobs/view/bilingual-community-outreach-representative-at-personal-touch-home-care-4506546799": 1,
+    "https://www.linkedin.com/jobs/view/data-analyst-banking-at-smartedge-solutions-4506537706": 1,
+    "https://www.linkedin.com/jobs/view/software-development-engineer-apps-enterprise-technology-services-at-apple-4456890136": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 116,
+    "cyclesToday": 117,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
