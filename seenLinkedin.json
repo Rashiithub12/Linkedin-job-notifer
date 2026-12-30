@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/member-of-technical-staff-model-training-infra-platform-at-crewlia-4506697760": 1,
-    "https://www.linkedin.com/jobs/view/technical-marketing-at-stmicroelectronics-italia-4444590292": 1,
-    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-arcadia-4457040595": 1,
-    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-emea-at-n8n-4505009403": 1,
-    "https://www.linkedin.com/jobs/view/ai-revenue-operations-specialist-human-at-neura-robotics-4499227985": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-remote-us-future-opening-at-directive-4457373790": 1,
-    "https://www.linkedin.com/jobs/view/sr-sales-development-representative-lead-generation-at-egybell-facility-management-solutions-4506820069": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-outreach-executive-at-hive-studio-creative-agency-4506699945": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-mena-saudi-arabia-at-bitgo-4408915887": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-withme-inc-4506807495": 1,
-    "https://www.linkedin.com/jobs/view/crm-agentic-specialist-f-m-d-at-allianz-global-investors-4502724940": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-verkada-4447726180": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-at-club-feast-4410734474": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-sales-development-representative-at-loop-4506819188": 1,
     "https://www.linkedin.com/jobs/view/crm-and-sales-operations-at-cartrack-portugal-4497199788": 1,
     "https://www.linkedin.com/jobs/view/arts-of-apotheker-specialist-in-de-klinische-biologie-%e2%80%93-dienst-klinische-biologie-at-chu-brugmann-4505582485": 1,
     "https://www.linkedin.com/jobs/view/ai-specialist-at-capital-on-tap-4480586663": 1,
@@ -1999,7 +1985,21 @@
     "https://www.linkedin.com/jobs/view/cloud-business-development-representative-at-randstad-malaysia-4505371211": 1,
     "https://www.linkedin.com/jobs/view/delivery-driver-at-unity-star-import-and-export-fze-llc-4506504987": 1,
     "https://www.linkedin.com/jobs/view/client-relationship-manager-at-movesmart-rentals-4491713600": 1,
-    "https://www.linkedin.com/jobs/view/senior-data-scientist-growth-at-apollo-io-4499030720": 1
+    "https://www.linkedin.com/jobs/view/senior-data-scientist-growth-at-apollo-io-4499030720": 1,
+    "https://www.linkedin.com/jobs/view/waste-water-operator-1-at-darling-ingredients-4500016021": 1,
+    "https://www.linkedin.com/jobs/view/infrastructure-materials-specialist-at-arup-4489762230": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-at-clay-4490959207": 1,
+    "https://www.linkedin.com/jobs/view/pre-sales-engineer-radio-systems-at-elbit-systems-israel-4497426545": 1,
+    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-coram-ai-4500041266": 1,
+    "https://www.linkedin.com/jobs/view/gtm-enablement-lead-at-aikido-security-4504868068": 1,
+    "https://www.linkedin.com/jobs/view/growth-operations-analyst-at-cfo-insights-4507359794": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-backend-at-hyperlayer-4497453988": 1,
+    "https://www.linkedin.com/jobs/view/multi-cloud-cdn-scheduling-platform-engineer-graduate-cdn-platform-2027-start-at-bytedance-4475523199": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-backend-at-duffel-4420282897": 1,
+    "https://www.linkedin.com/jobs/view/outbound-growth-coordinator-associate-manager-at-open-health-4482953046": 1,
+    "https://www.linkedin.com/jobs/view/outreach-specialist-at-aftermath-services%c2%ae-4483183973": 1,
+    "https://www.linkedin.com/jobs/view/customer-advocate-at-apollo-io-4499032681": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-hybrid-san-francisco-at-apollo-io-4499043166": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8830,13 +8830,14 @@
     "programme manager, gtm, ai security|||f5": "2026-12-29T16:03:48.842Z",
     "growth marketing manager|||bave design studio": "2026-12-29T23:44:06.114Z",
     "gtm campaign initiative manager|||anz": "2026-12-29T23:44:07.769Z",
-    "gtm engineer|||mendable": "2026-12-30T01:14:24.609Z"
+    "gtm engineer|||mendable": "2026-12-30T01:14:24.609Z",
+    "gtm enablement lead|||aikido security": "2026-12-30T11:14:44.101Z"
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 68,
-    "matchedToday": 1,
-    "sentToday": 1,
+    "cyclesToday": 69,
+    "matchedToday": 2,
+    "sentToday": 2,
     "lastSummaryDate": ""
   }
 }
