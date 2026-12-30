@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/geotechnical-engineer-at-klohn-crippen-berger-4506696325": 1,
     "https://www.linkedin.com/jobs/view/geotechnical-engineer-at-klohn-crippen-berger-4506689659": 1,
     "https://www.linkedin.com/jobs/view/environmental-project-engineer-%e2%80%93-remediation-design-at-woodard-curran-4457521733": 1,
     "https://www.linkedin.com/jobs/view/emie-calg-veg-wetland-ecologist-at-klohn-crippen-berger-4506686810": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/business-development-executive-at-revenue-flip-4500746809": 1,
     "https://www.linkedin.com/jobs/view/b2b-growth-demand-generation-manager-at-welabs-4506274774": 1,
     "https://www.linkedin.com/jobs/view/customer-service-rep-01323-2308-cleveland-ave-at-domino-s-4505317878": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-rep-01301-3100-grand-central-ave-at-domino-s-4505331425": 1
+    "https://www.linkedin.com/jobs/view/customer-service-rep-01301-3100-grand-central-ave-at-domino-s-4505331425": 1,
+    "https://www.linkedin.com/jobs/view/technical-analyst-java-ai-development-at-oocl-4499629990": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 16,
+    "cyclesToday": 17,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
