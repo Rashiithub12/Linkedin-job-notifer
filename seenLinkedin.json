@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-bihar-setu-4504793703": 1,
-    "https://www.linkedin.com/jobs/view/product-specialist-southern-area-at-dr-reddy-s-laboratories-4506679940": 1,
-    "https://www.linkedin.com/jobs/view/data-exchange-operations-at-gainwell-technologies-4502003864": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-ladders-4504789799": 1,
     "https://www.linkedin.com/jobs/view/senior-campaign-operations-specialist-at-emerson-4506808071": 1,
     "https://www.linkedin.com/jobs/view/senior-campaign-operations-specialist-at-emerson-4506803235": 1,
     "https://www.linkedin.com/jobs/view/campaign-management-specialist-at-accenture-in-india-4499210823": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/social-media-the-performance-marketing-executive-immediate-joining-etl-at-easetolearn-4506293691": 1,
     "https://www.linkedin.com/jobs/view/b2b-audience-generation-executive-at-kestone-4506295733": 1,
     "https://www.linkedin.com/jobs/view/team-lead-sales-onsite-gurugram-3-5-yrs-exp-2026-123-at-skill-arbitrage-4506293792": 1,
-    "https://www.linkedin.com/jobs/view/qu%e1%ba%a3n-tr%e1%bb%8b-vi%c3%aan-h%e1%bb%87-th%e1%bb%91ng-at-apollo-solutions-vn-4506508241": 1
+    "https://www.linkedin.com/jobs/view/qu%e1%ba%a3n-tr%e1%bb%8b-vi%c3%aan-h%e1%bb%87-th%e1%bb%91ng-at-apollo-solutions-vn-4506508241": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-luxury-google-ads-and-meta-ads-4506502544": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-performance-manager-in-m-w-d-at-dorotheum-gmbh-co-kg-4505570638": 1,
+    "https://www.linkedin.com/jobs/view/forward-integration-engineer-fie-at-aleph-formerly-red-alpha-cyber-4505358317": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-leadtech-group-4506502614": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 48,
+    "cyclesToday": 49,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
