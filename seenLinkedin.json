@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-coordinator-at-intercare-therapy-inc-4505050141": 1,
     "https://www.linkedin.com/jobs/view/business-development-coordinator-at-intercare-therapy-inc-4505038651": 1,
     "https://www.linkedin.com/jobs/view/consultant-senior-salesforce-revenue-cloud-service-cloud-f-h-at-kpmg-france-4502770943": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-gambit-security-4506867684": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/crm-lead-operations-manager-4507505480": 1,
     "https://www.linkedin.com/jobs/view/area-manager-detroit-mi-at-stake-center-locating-4507524095": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-specialist-at-propstar-technologies-4505710032": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-specialist-at-propstar-technologies-4505393683": 1
+    "https://www.linkedin.com/jobs/view/lead-generation-specialist-at-propstar-technologies-4505393683": 1,
+    "https://www.linkedin.com/jobs/view/business-development-associate-at-withcoverage-4450119027": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 125,
+    "cyclesToday": 126,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
