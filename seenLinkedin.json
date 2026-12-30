@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-campaign-operations-specialist-at-emerson-4506803235": 1,
-    "https://www.linkedin.com/jobs/view/campaign-management-specialist-at-accenture-in-india-4499210823": 1,
-    "https://www.linkedin.com/jobs/view/finansavimo-projekt%c5%b3-vadovas-%c4%97-at-people-link-4505010030": 1,
-    "https://www.linkedin.com/jobs/view/senior-engineering-manager-autonomy-r5683-at-shield-4491205376": 1,
-    "https://www.linkedin.com/jobs/view/delivery-manager-at-sqlink-group-4504799384": 1,
-    "https://www.linkedin.com/jobs/view/office-manager-at-stridecare-4474793983": 1,
-    "https://www.linkedin.com/jobs/view/r-d-quality-engineer-scientist-iko-research-at-crosslinked-4505573674": 1,
-    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-at-ladders-4504784998": 1,
     "https://www.linkedin.com/jobs/view/director-product-marketing-at-ladders-4504793650": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-curd-rice-4505563778": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-outbox-creative-4505580416": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-performance-manager-in-m-w-d-at-dorotheum-gmbh-co-kg-4505570638": 1,
     "https://www.linkedin.com/jobs/view/forward-integration-engineer-fie-at-aleph-formerly-red-alpha-cyber-4505358317": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-leadtech-group-4506502614": 1,
-    "https://www.linkedin.com/jobs/view/shi-cte-specialist-at-sealaska-4504615278": 1
+    "https://www.linkedin.com/jobs/view/shi-cte-specialist-at-sealaska-4504615278": 1,
+    "https://www.linkedin.com/jobs/view/concrete-plant-operator-at-b%c3%a9ton-adam-inc-4507345809": 1,
+    "https://www.linkedin.com/jobs/view/chemical-operations-specialist-filler-site-process-at-career-update-4505851852": 1,
+    "https://www.linkedin.com/jobs/view/b2b-marketing-and-sales-specialist-at-cg-4506298826": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-gene-solutions-4505356364": 1,
+    "https://www.linkedin.com/jobs/view/analyst-cross-border-payments-travel-esim-at-tng-digital-4507353346": 1,
+    "https://www.linkedin.com/jobs/view/community-specialist-whaler-s-village-at-lululemon-4505333975": 1,
+    "https://www.linkedin.com/jobs/view/customer-support-specialist-at-sportserve-4501326085": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-de-estacionamento-intermitente-casa-gourmet-at-park-indigo-brasil-4507336864": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 50,
+    "cyclesToday": 51,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
