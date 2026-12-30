@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-gtm-strategy-market-intelligence-at-activeprospect-4505036671": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-partners-at-karta-4506876000": 1,
-    "https://www.linkedin.com/jobs/view/growth-specialist-crm-marketing-automation-%f0%9f%91%a9%f0%9f%8f%bb%e2%80%8d%f0%9f%92%bb-espa%c3%b1a-at-product-hackers-4505814548": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-specialist-marketing-operations-at-abroadworks-4506868140": 1,
-    "https://www.linkedin.com/jobs/view/lifecycle-marketing-operations-specialist-braze-latam-remote-at-growthassistant-4506866424": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-deepjudge-4506855954": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-analyst-remote-at-access-information-management-4505996920": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-flowgen-labs-4506867569": 1,
     "https://www.linkedin.com/jobs/view/system-support-till-tickster-at-tickster-4505808860": 1,
     "https://www.linkedin.com/jobs/view/analista-de-processo-j%c3%banior-at-alcoa-4506848879": 1,
     "https://www.linkedin.com/jobs/view/especialista-en-din%c3%a1mica-y-control-rob%c3%b3tico-at-alpha-builders-4506865312": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/principal-engineer-segment-marketing-%e2%80%93-power-solutions-at-analog-devices-4497972274": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-san-salvador-at-blacksmith-agency-4507391996": 1,
     "https://www.linkedin.com/jobs/view/junior-software-engineer-at-alarm-com-4474080344": 1,
-    "https://www.linkedin.com/jobs/view/japan-broker-dealer-compliance-associate-at-alpaca-4490173586": 1
+    "https://www.linkedin.com/jobs/view/japan-broker-dealer-compliance-associate-at-alpaca-4490173586": 1,
+    "https://www.linkedin.com/jobs/view/senior-staff-solutions-engineer-at-vantor-4445202984": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-martech-at-infotech-4500099226": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-remote-at-workbetternow-4499888414": 1,
+    "https://www.linkedin.com/jobs/view/cold-calling-specialist-at-provelopers-4505397324": 1,
+    "https://www.linkedin.com/jobs/view/llm-applications-engineer-remote-cusco-at-blacksmith-agency-4507396851": 1,
+    "https://www.linkedin.com/jobs/view/llm-engineer-remote-cusco-at-blacksmith-agency-4507514095": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-abm-government-vertical-at-ladders-4505383783": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-fourways-at-blacksmith-agency-4507071836": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 115,
+    "cyclesToday": 116,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
