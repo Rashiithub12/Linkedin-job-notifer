@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/consultor-a-%c3%a1gua-e-efluentes-at-arauco-brasil-4506867106": 1,
-    "https://www.linkedin.com/jobs/view/research-technician-ii-biologics-program-antibody-discovery-at-cleveland-clinic-4505829155": 1,
-    "https://www.linkedin.com/jobs/view/research-technician-ii-biologics-program-protein-design-at-cleveland-clinic-4505828180": 1,
-    "https://www.linkedin.com/jobs/view/plant-health-care-specialist-at-savatree-4506847908": 1,
-    "https://www.linkedin.com/jobs/view/lead-sales-systems-engineer-at-veeam-software-4505813623": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-slide-4506858835": 1,
     "https://www.linkedin.com/jobs/view/revops-solutions-architect-at-go-nimbly-4506873105": 1,
     "https://www.linkedin.com/jobs/view/revops-solutions-architect-at-go-nimbly-4506859812": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4506864576": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/sales-specialist-at-workbetternow-4502709518": 1,
     "https://www.linkedin.com/jobs/view/bilingual-community-outreach-representative-at-personal-touch-home-care-4506546799": 1,
     "https://www.linkedin.com/jobs/view/data-analyst-banking-at-smartedge-solutions-4506537706": 1,
-    "https://www.linkedin.com/jobs/view/software-development-engineer-apps-enterprise-technology-services-at-apple-4456890136": 1
+    "https://www.linkedin.com/jobs/view/software-development-engineer-apps-enterprise-technology-services-at-apple-4456890136": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-produ%c3%a7%c3%a3o-de-etanol-at-cocal-4506561291": 1,
+    "https://www.linkedin.com/jobs/view/postdoctoral-fellow-christine-mcdonald-lab-at-cleveland-clinic-4506546707": 1,
+    "https://www.linkedin.com/jobs/view/postdoctoral-fellow-vijay-krishna-lab-at-cleveland-clinic-4506553473": 1,
+    "https://www.linkedin.com/jobs/view/manager-solutions-growth-enablement-at-mastercard-4473671338": 1,
+    "https://www.linkedin.com/jobs/view/senior-manager-gtm-strategy-operations-square-at-square-4490903932": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-director-at-cla-cliftonlarsonallen-4506565120": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8838,13 +8838,14 @@
     "product marketing & go-to-market manager|||circle k": "2026-12-30T14:04:39.771Z",
     "growth marketing manager|||scale army careers": "2026-12-30T16:24:56.431Z",
     "go-to-market manager:in (d/m/w)|||haufe": "2026-12-30T16:44:59.656Z",
-    "strategic program manager, gtm growth|||dropbox": "2026-12-30T16:54:46.380Z"
+    "strategic program manager, gtm growth|||dropbox": "2026-12-30T16:54:46.380Z",
+    "manager, gtm strategy & operations, square|||square": "2026-12-30T19:14:27.161Z"
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 117,
-    "matchedToday": 9,
-    "sentToday": 9,
+    "cyclesToday": 118,
+    "matchedToday": 10,
+    "sentToday": 10,
     "lastSummaryDate": ""
   }
 }
