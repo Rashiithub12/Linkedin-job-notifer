@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/ai-marketing-campaign-manager-m-f-d-at-qunosuite-powered-by-qunomedical-4505009622": 1,
-    "https://www.linkedin.com/jobs/view/sales-agent-inbound-outbound-at-wellbytes-4505596084": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-at-convin-4505577896": 1,
-    "https://www.linkedin.com/jobs/view/ai-platform-engineer-inference-pipeline-at-toss-4498422027": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-golang-remote-at-kake-4494563581": 1,
-    "https://www.linkedin.com/jobs/view/head-of-engineering-ai-legal-tech-at-cornerstone-global-partners-cgp-group-4498462645": 1,
-    "https://www.linkedin.com/jobs/view/media-buyer-at-shinycatch-4505003288": 1,
-    "https://www.linkedin.com/jobs/view/%cf%84%ce%b5%cf%87%ce%bd%ce%b9%ce%ba%cf%8c%cf%82-%cf%83%cf%85%ce%bd%cf%84%ce%ae%cf%81%ce%b7%cf%83%ce%b7%cf%82-%e2%80%93-%ce%be%ce%b5%ce%bd%ce%bf%ce%b4%ce%bf%cf%87%ce%b5%ce%af%ce%b1-%ce%b4%ce%b9%ce%b1%ce%bc%ce%b5%cf%81%ce%af%cf%83%ce%bc%ce%b1%cf%84%ce%b1-at-stay-u-nique-4505005789": 1,
-    "https://www.linkedin.com/jobs/view/it-help-desk-engineer-at-shipin-systems-4505582575": 1,
-    "https://www.linkedin.com/jobs/view/addetto-a-esercizio-e-conduzione-impianto-fanghi-at-a2a-4505012657": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-sig-at-cial-dun-bradstreet-4495530519": 1,
-    "https://www.linkedin.com/jobs/view/fliesenleger-m-w-d-4505582647": 1,
-    "https://www.linkedin.com/jobs/view/maler-und-lackierer-m-w-d-4505588371": 1,
     "https://www.linkedin.com/jobs/view/sales-engineer-settore-impiantistico-at-maw-4505026000": 1,
     "https://www.linkedin.com/jobs/view/technical-marketing-engineer-%e2%80%93-rack-scale-infrastructure-customer-demonstrations-at-dell-technologies-4505589323": 1,
     "https://www.linkedin.com/jobs/view/digital-sales-engineer-market-development-manager-automation-flygt-at-xylem-4503513019": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-systems-automation-m-f-d-at-buynomics-4497752645": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-2648-408482-at-levelup-4495615371": 1,
     "https://www.linkedin.com/jobs/view/principal-product-builder-data-at-apollo-io-4499024978": 1,
-    "https://www.linkedin.com/jobs/view/associate-sales-reporting-at-apollo-global-management-inc-4499025385": 1
+    "https://www.linkedin.com/jobs/view/associate-sales-reporting-at-apollo-global-management-inc-4499025385": 1,
+    "https://www.linkedin.com/jobs/view/helfer-m-w-d-betoninstandhaltung-korrosionsschutz-at-hwp-handwerkspartner-gmbh-4505354455": 1,
+    "https://www.linkedin.com/jobs/view/montador-de-forma-juiz-de-fora-at-mrv-co-4507340994": 1,
+    "https://www.linkedin.com/jobs/view/bauhelfer-m-w-d-mach-bauwerke-wieder-stark%21-at-hwp-handwerkspartner-gmbh-4505351623": 1,
+    "https://www.linkedin.com/jobs/view/maurer-betonbauer-m-w-d-ab-19%e2%82%ac-std-berlin-betoninstandsetzung-at-hwp-handwerkspartner-gmbh-4505347785": 1,
+    "https://www.linkedin.com/jobs/view/stahlbetonbauer-quereinsteiger-mit-erfahrung-m-w-d-at-hwp-handwerkspartner-gmbh-4505348740": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-systems-automation-m-f-d-at-buynomics-4497748762": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-specialist-at-litmos-4502235320": 1,
+    "https://www.linkedin.com/jobs/view/manager-revenue-strategy-operations-dach-at-airwallex-4490478180": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-construction-at-hover-4500241056": 1,
+    "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-cognite-4491501896": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-remote-work-at-indi-staffing-services-4507371570": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-remote-work-at-indi-staffing-services-4507365735": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-propeller-4506507982": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8838,7 +8838,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 79,
+    "cyclesToday": 80,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
