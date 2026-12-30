@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/associate-forward-deployed-engineer-afde-remote-at-crewlia-4506663906": 1,
-    "https://www.linkedin.com/jobs/view/team-lead-technical-account-manager-at-coralogix-4495258990": 1,
-    "https://www.linkedin.com/jobs/view/technical-staff-member-%e2%80%93-coding-research-remote-at-crewlia-4506671668": 1,
-    "https://www.linkedin.com/jobs/view/revenue-strategy-operations-manager-at-selfwealth-by-syfe-4498530348": 1,
-    "https://www.linkedin.com/jobs/view/manager-marketing-insights-operations-%e2%80%94-emea-at-databricks-4473602997": 1,
-    "https://www.linkedin.com/jobs/view/b2b-campagne-performance-manager-at-gitp-4506689725": 1,
-    "https://www.linkedin.com/jobs/view/sr-demand-generation-manager-at-otava%c2%ae-4483629293": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-erie-home-4443638402": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-navan-4216566630": 1,
-    "https://www.linkedin.com/jobs/view/sheetfed-printer-at-al-ghurair-4505561878": 1,
-    "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-tailings-at-klohn-crippen-berger-4506683798": 1,
-    "https://www.linkedin.com/jobs/view/tailings-engineer-at-klohn-crippen-berger-4506691645": 1,
     "https://www.linkedin.com/jobs/view/baumaschinenmechaniker-in-efz-im-aussendienst-at-claym-kommunikation-gmbh-4506694550": 1,
     "https://www.linkedin.com/jobs/view/business-development-associate-at-codingal-4505004000": 1,
     "https://www.linkedin.com/jobs/view/business-development-associate-at-codingal-4504797236": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505352039": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-associate-at-phonon-automating-outcomes-4505329977": 1,
     "https://www.linkedin.com/jobs/view/revenue-marketeer-at-aareon-nl-4506222957": 1,
-    "https://www.linkedin.com/jobs/view/lead-consultant-integration-dev-311-at-apex-it-4507338751": 1
+    "https://www.linkedin.com/jobs/view/lead-consultant-integration-dev-311-at-apex-it-4507338751": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4505345523": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-dwp-group-4506502169": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-esimify-global-private-limited-4505343381": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-suiro-teas-pvt-ltd-4506296297": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-haris-co-4506296246": 1,
+    "https://www.linkedin.com/jobs/view/manager-%e2%80%93-marketing-automation-lifecycle-marketing-at-epiq-4497404744": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-dach-market-at-smartness-4506210954": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505354024": 1,
+    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-virtustant-4505346401": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-outmarket-ai-4507331830": 1,
+    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505486093": 1,
+    "https://www.linkedin.com/jobs/view/avp-sales-technology-lead-at-metlife-4491755531": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 34,
+    "cyclesToday": 35,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
