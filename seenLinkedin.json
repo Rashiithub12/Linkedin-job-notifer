@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/manager-performance-marketing-at-swiggy-4505584253": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-sales-development-representative-at-loop-4505571817": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-go-remote-work-at-bairesdev-4505569772": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-go-remote-work-at-bairesdev-4505587067": 1,
     "https://www.linkedin.com/jobs/view/sr-software-engineer-3%2b-years-golang-event-driven-at-pismo-4506695777": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/senior-sales-engineer-vietnam-at-cohesity-4483536635": 1,
     "https://www.linkedin.com/jobs/view/senior-application-engineer-pre-sales-engineer-at-markforged-4505312406": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-asean-market-at-datadog-4499844971": 1,
-    "https://www.linkedin.com/jobs/view/hris-analyst-jnr-at-alec-holdings-4505350884": 1
+    "https://www.linkedin.com/jobs/view/hris-analyst-jnr-at-alec-holdings-4505350884": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499800227": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499484911": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 62,
+    "cyclesToday": 63,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
