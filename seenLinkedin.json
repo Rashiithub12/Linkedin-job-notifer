@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/exhibits-communications-coordinator-4506865191": 1,
-    "https://www.linkedin.com/jobs/view/senior-b2b-cold-caller-%e2%80%93-outbound-appointment-setter-200%e2%80%93250-dials-day-at-brokerpartnerz-4505815273": 1,
-    "https://www.linkedin.com/jobs/view/real-estate-cold-caller-remote-full-time-at-mpower-sourcing-4505805825": 1,
-    "https://www.linkedin.com/jobs/view/professional-ai-builder-assistant-at-0xai-4505038368": 1,
-    "https://www.linkedin.com/jobs/view/land-application-scientist-at-brown-and-caldwell-4505030607": 1,
-    "https://www.linkedin.com/jobs/view/director-of-sales-operations-at-marco-technologies-4492129296": 1,
-    "https://www.linkedin.com/jobs/view/compensation-hr-reporting-analyst-at-aoi-4497043112": 1,
     "https://www.linkedin.com/jobs/view/hr-benefits-and-payroll-manager-at-aoi-4496797886": 1,
     "https://www.linkedin.com/jobs/view/sc-pls-regional-survey-manager-at-mckim-creed-inc-4485022350": 1,
     "https://www.linkedin.com/jobs/view/finish-application-process-specialist-at-comlux-america-4506860280": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/go-engineer-remote-work-ref%23308540-at-bairesdev-4487018694": 1,
     "https://www.linkedin.com/jobs/view/go-engineer-remote-work-ref%23308539-at-bairesdev-4487015888": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-institutional-financing-at-coinbase-4500056322": 1,
-    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507380882": 1
+    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507380882": 1,
+    "https://www.linkedin.com/jobs/view/iv-marketing-application-engineer-at-leybold-4479973835": 1,
+    "https://www.linkedin.com/jobs/view/principal-engineer-segment-marketing-%e2%80%93-power-solutions-at-analog-devices-4497970300": 1,
+    "https://www.linkedin.com/jobs/view/marketing-engineer-b-e-b-tech-b-sc-physics-chemistry-3%2b-yrs-industry-ex-japanese-l1-2-passion-for-engr-intl-trade-at-4valency-4506547719": 1,
+    "https://www.linkedin.com/jobs/view/product-engineer-at-siemens-eda-siemens-digital-industries-software-4506542652": 1,
+    "https://www.linkedin.com/jobs/view/integrated-marketing-operation-manager-global-payment-at-bytedance-4506555561": 1,
+    "https://www.linkedin.com/jobs/view/director-lifecycle-technology-operations-at-crunchyroll-4474671476": 1,
+    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4506555548": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 112,
+    "cyclesToday": 113,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
