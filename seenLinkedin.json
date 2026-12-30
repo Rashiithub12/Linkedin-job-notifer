@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/backend-engineer-go-remote-work-at-bairesdev-4505569772": 1,
-    "https://www.linkedin.com/jobs/view/backend-engineer-go-remote-work-at-bairesdev-4505587067": 1,
-    "https://www.linkedin.com/jobs/view/sr-software-engineer-3%2b-years-golang-event-driven-at-pismo-4506695777": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-edge-services-security-at-stubhub-4483140280": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-kairos-ai-talent-4505563958": 1,
-    "https://www.linkedin.com/jobs/view/outreach-digital-marketing-manager-at-higher-education-4505551216": 1,
-    "https://www.linkedin.com/jobs/view/regional-sales-lead-at-loop-4505576695": 1,
     "https://www.linkedin.com/jobs/view/senior-power-bi-lead-at-arrowhead-programs-4466403839": 1,
     "https://www.linkedin.com/jobs/view/crm-lifecycle-manager-m-f-x-at-tipico-4505012238": 1,
     "https://www.linkedin.com/jobs/view/product-analyst-at-air-apps-4477067818": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-asean-market-at-datadog-4499844971": 1,
     "https://www.linkedin.com/jobs/view/hris-analyst-jnr-at-alec-holdings-4505350884": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499800227": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499484911": 1
+    "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499484911": 1,
+    "https://www.linkedin.com/jobs/view/%c3%bcr%c3%bcn-tan%c4%b1t%c4%b1m-uzman%c4%b1-gaziantep-%c5%9fanl%c4%b1urfa-at-opella-4507068108": 1,
+    "https://www.linkedin.com/jobs/view/manager-creative-operations-media-at-omd-4490156591": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-leadtech-group-4505357700": 1,
+    "https://www.linkedin.com/jobs/view/managing-director-ceo-4505349944": 1,
+    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505354848": 1,
+    "https://www.linkedin.com/jobs/view/us-tax-associate-at-runmap-infotech-private-ltd-4507353432": 1,
+    "https://www.linkedin.com/jobs/view/ingeniero-de-ventas-acu%c3%adcola-puerto-montt-at-air-products-4490052075": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 63,
+    "cyclesToday": 64,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
