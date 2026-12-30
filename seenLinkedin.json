@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/titre%0a-%0a-%0a-responsable-marketing-acquisition-b2b-h-f-cdi-at-citeo-4505037879": 1,
-    "https://www.linkedin.com/jobs/view/technician-ceramics-casting-at-the-new-school-4493037676": 1,
-    "https://www.linkedin.com/jobs/view/ai-agent%e5%bc%80%e5%8f%91%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%8826%e5%b9%b4%e5%ba%94%e5%b1%8a%e7%94%9f%ef%bc%89-at-%e7%ab%8b%e9%82%a6%e4%b8%ad%e5%9b%bd-4505060043": 1,
-    "https://www.linkedin.com/jobs/view/account-manager-at-clarivate-4505840171": 1,
-    "https://www.linkedin.com/jobs/view/global-campaigns-lead-at-secretlab-4505830631": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-oromiya-transportation-service-4506835270": 1,
     "https://www.linkedin.com/jobs/view/commercial-marketing-specialist-americas-avs-nbd-at-talenthop-4505043815": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-globalsweb-digital-marketing-agency-4505032614": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/integrated-stormwater-leader-at-apex-companies-4507395502": 1,
     "https://www.linkedin.com/jobs/view/integrated-stormwater-leader-at-apex-companies-4507399319": 1,
     "https://www.linkedin.com/jobs/view/marketing-engineer-at-outmarket-ai-4507515906": 1,
-    "https://www.linkedin.com/jobs/view/community-outreach-engagement-representative-entry-level-at-gem-4506569615": 1
+    "https://www.linkedin.com/jobs/view/community-outreach-engagement-representative-entry-level-at-gem-4506569615": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-bpo-at-pipefy-4506579252": 1,
+    "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-student-visionaries-of-the-year-montgomery-county-at-blood-cancer-united-4457572784": 1,
+    "https://www.linkedin.com/jobs/view/daycare-team-lead-at-learning-care-4499856882": 1,
+    "https://www.linkedin.com/jobs/view/technical-product-manager-at-stealth-startup-4506532519": 1,
+    "https://www.linkedin.com/jobs/view/implementation-manager-at-alight-solutions-4506526195": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8844,7 +8844,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 142,
+    "cyclesToday": 143,
     "matchedToday": 11,
     "sentToday": 11,
     "lastSummaryDate": ""
