@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/software-engineer-graduate-data-management-suite-traffic-infrastructure-2027-start-at-bytedance-4475064116": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-at-cardlytics-4436859070": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-assistant-north-america-at-onclusive-4496397817": 1,
     "https://www.linkedin.com/jobs/view/sr-sales-development-representative-at-veeam-software-4473834291": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/customer-service-rep-01319-1631-washington-st-e-at-domino-s-4505320792": 1,
     "https://www.linkedin.com/jobs/view/%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d8%a7%d9%84-%d9%88%d8%ae%d8%af%d9%85%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-4505325500": 1,
     "https://www.linkedin.com/jobs/view/application-consultant-d365-project-operations-at-cegeka-4129449645": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-evona-4487186582": 1
+    "https://www.linkedin.com/jobs/view/sales-engineer-at-evona-4487186582": 1,
+    "https://www.linkedin.com/jobs/view/brand-marketing-executive-at-pubrio-4507316966": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 14,
+    "cyclesToday": 15,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
