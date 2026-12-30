@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/account-executive-at-mytab-powered-by-tapitab-4505533745": 1,
-    "https://www.linkedin.com/jobs/view/human-resources-lead-at-speedioo-4505009134": 1,
-    "https://www.linkedin.com/jobs/view/ausbildung-industriekaufmann-m-w-d-at-dyckerhoff-4496449541": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-mypursu-4505000545": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-real-time-applications-center-rtac-4505584295": 1,
-    "https://www.linkedin.com/jobs/view/process-innovation-professional-marketing-operations-at-ibm-4504796381": 1,
-    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-phalaborwa-at-blacksmith-agency-4506648779": 1,
-    "https://www.linkedin.com/jobs/view/customer-success-engineer-at-callbook-ai-yc-s26-4506807520": 1,
-    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4506800548": 1,
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4506697764": 1,
-    "https://www.linkedin.com/jobs/view/marketer-at-nexus-hubs-4506815187": 1,
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-9-at-altay-yaz%c4%b1l%c4%b1m-savunma-end%c3%bcstriyel-sanayi-ve-ticaret-anonim-%c5%9firketi-4505012272": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505007325": 1,
-    "https://www.linkedin.com/jobs/view/adobe-experience-platform%c2%a0with-ajo-cja-at-allime-tech-solutions-4506805635": 1,
     "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-competitive-at-gitlab-4474363639": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-microsourcing-4475541380": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-singularis-software-technologies-4504796897": 1,
@@ -1999,7 +1985,21 @@
     "https://www.linkedin.com/jobs/view/biomedical-sales-engineer-at-medical-vision-aesthetics-4507347953": 1,
     "https://www.linkedin.com/jobs/view/senior-solutions-engineer-at-sumo-logic-4505353812": 1,
     "https://www.linkedin.com/jobs/view/revops-gtm-engineer-at-aquablu-4506508805": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-street-group-4497320640": 1
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-street-group-4497320640": 1,
+    "https://www.linkedin.com/jobs/view/quartz-mold-line-1-operator-b-shift-at-mohawk-industries-4499003620": 1,
+    "https://www.linkedin.com/jobs/view/doppellehre-hoch-und-betonbauer-in-at-strabag-4507365199": 1,
+    "https://www.linkedin.com/jobs/view/lehre-hochbauer-in-oder-betonbauer-in-at-strabag-4507358625": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-snapwill-legaplan-sdn-bhd-4506510688": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-datadog-4499866016": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-london-hybrid-at-firstup-4499048313": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-automotive-at-podium-4493061224": 1,
+    "https://www.linkedin.com/jobs/view/account-development-representative-at-octave-4498674961": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-leadgenerierung-crm-m-w-d-at-adcologne-gmbh-4507344959": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-reducto-4369411628": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-lorum-4496874302": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-administrator-at-dataiku-4497468132": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-creative-specialist-at-recrew-ai-4507354173": 1,
+    "https://www.linkedin.com/jobs/view/senior-director-of-engineering-native-data-at-apollo-io-4499033681": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 65,
+    "cyclesToday": 66,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
