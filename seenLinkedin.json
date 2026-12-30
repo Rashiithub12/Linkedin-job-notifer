@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/multicultural-social-media-ads-specialist-at-hireends-llc-4505801838": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-full-time-at-clube-finan%c3%a7as-4506837988": 1,
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-gooa-global-office-of-architecture-4506847572": 1,
-    "https://www.linkedin.com/jobs/view/senior-salesforce-administrator-gtm-at-qumulo-4486542735": 1,
-    "https://www.linkedin.com/jobs/view/senior-salesforce-administrator-at-qumulo-4492187686": 1,
-    "https://www.linkedin.com/jobs/view/web-specialist-at-crh-4502474606": 1,
-    "https://www.linkedin.com/jobs/view/inbound-sdr-at-buk-4499360829": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-vintti-4505800888": 1,
     "https://www.linkedin.com/jobs/view/video-producer-at-air-apps-4481675495": 1,
     "https://www.linkedin.com/jobs/view/financial-analyst-at-air-apps-4479422953": 1,
     "https://www.linkedin.com/jobs/view/social-and-engagement-coordinator-at-apostle-4505801305": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/german-speaking-sales-development-representative-remote-at-juucy-4505392303": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-palo-alto-networks-4490813640": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-nordics-at-chainguard-4497981615": 1,
-    "https://www.linkedin.com/jobs/view/hubspot-crm-administrator-at-solvo-global-4506556044": 1
+    "https://www.linkedin.com/jobs/view/hubspot-crm-administrator-at-solvo-global-4506556044": 1,
+    "https://www.linkedin.com/jobs/view/sr-staff-product-marketing-engineer-mcu-ai-datacenter-infrastructure-at-renesas-electronics-4470693513": 1,
+    "https://www.linkedin.com/jobs/view/sr-staff-product-marketing-engineer-mcu-ai-datacenter-infrastructure-at-renesas-electronics-4470903115": 1,
+    "https://www.linkedin.com/jobs/view/strategic-program-manager-gtm-growth-at-dropbox-4500404906": 1,
+    "https://www.linkedin.com/jobs/view/customer-engagement-executive-at-unum-uk-4507389656": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-remodel-health-4492027902": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-erie-home-4505391393": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-crm-at-university-of-bath-4499381091": 1,
+    "https://www.linkedin.com/jobs/view/jefe-de-operaciones-y-servicios-cts-at-atlas-copco-4506547381": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 106,
+    "cyclesToday": 107,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
