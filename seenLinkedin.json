@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/factory-manager-%e2%80%93-beverage-manufacturing-at-nextstep-smart-solutions-4505569513": 1,
-    "https://www.linkedin.com/jobs/view/milj%c3%b6specialist-inom-vattenverksamhet-till-halmstad-och-g%c3%b6teborg-at-sweco-4504793740": 1,
-    "https://www.linkedin.com/jobs/view/escalation-specialist-at-curefit-4505009002": 1,
     "https://www.linkedin.com/jobs/view/product-data-specialist-at-plyform-studio-4505560951": 1,
     "https://www.linkedin.com/jobs/view/scientist-large-libraries-at-cradle-4399653564": 1,
     "https://www.linkedin.com/jobs/view/immediate-hiring-%e2%80%93-urgently-required%21-at-leaf-fa%c3%a7ade-llc-4504780982": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507348244": 1,
     "https://www.linkedin.com/jobs/view/prospecteur-commercial-b2b-sdr-at-inetum-4494879563": 1,
     "https://www.linkedin.com/jobs/view/people-operations-manager-at-acloud-4506507116": 1,
-    "https://www.linkedin.com/jobs/view/grant-financial-and-billing-consultant-at-american-electric-power-4500354124": 1
+    "https://www.linkedin.com/jobs/view/grant-financial-and-billing-consultant-at-american-electric-power-4500354124": 1,
+    "https://www.linkedin.com/jobs/view/sr-research-development-lab-technician-at-mohawk-industries-4498637961": 1,
+    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507335969": 1,
+    "https://www.linkedin.com/jobs/view/sr-backend-engineer-charlotte-ai-hybrid-toronto-at-crowdstrike-4505359013": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 41,
+    "cyclesToday": 42,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
