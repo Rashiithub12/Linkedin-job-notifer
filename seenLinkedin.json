@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/software-engineer-new-grad-remote-at-crewlia-4506660976": 1,
-    "https://www.linkedin.com/jobs/view/sales-marketing-in-decarbonization-projects-junior-at-step-tech-park-innovation-hub-4506692610": 1,
-    "https://www.linkedin.com/jobs/view/branch-marketing-specialist-chinese%e2%80%91language-requirement-at-glodon-company-limited-4504797296": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-kalani-group-4505566635": 1,
     "https://www.linkedin.com/jobs/view/it-sales-marketing-manager-gtm-at-careerbloc-%7e-4505575258": 1,
     "https://www.linkedin.com/jobs/view/meta-ads-executive-at-genix-entertainment-4505559860": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-from-hospitality-industry-at-krwizard-4505559915": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/backend-engineer-python-kafka-remote-work-at-bairesdev-4506222203": 1,
     "https://www.linkedin.com/jobs/view/sr-gtm-systems-architect-at-meridianlink-4499478131": 1,
     "https://www.linkedin.com/jobs/view/%e6%b5%8b%e8%af%95%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e9%98%bf%e6%b3%a2%e7%bd%97-%e4%b8%ad%e5%9b%bd-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505343080": 1,
-    "https://www.linkedin.com/jobs/view/facilitador-a-de-bienestar-socioemocional-y-aprendizaje-para-j%c3%b3venes-at-clap-4506290271": 1
+    "https://www.linkedin.com/jobs/view/facilitador-a-de-bienestar-socioemocional-y-aprendizaje-para-j%c3%b3venes-at-clap-4506290271": 1,
+    "https://www.linkedin.com/jobs/view/ecommerce-campaign-executive-at-con-cung-corporation-concung-com-4506296048": 1,
+    "https://www.linkedin.com/jobs/view/%e8%bf%90%e8%90%a5%e7%ae%a1%e5%9f%b9%e7%94%9f%e6%8b%9b%e8%81%98-at-%e4%b8%8a%e6%b5%b7%e7%82%b9%e7%be%8e%e6%8a%95%e8%b5%84%e5%92%a8%e8%af%a2%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505329804": 1,
+    "https://www.linkedin.com/jobs/view/%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5%e6%80%bb%e7%9b%91-at-momenta-4505327737": 1,
+    "https://www.linkedin.com/jobs/view/director-channel-sales-at-appiron-4506293071": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 24,
+    "cyclesToday": 25,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
