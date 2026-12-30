@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-sales-engineer-cbs-at-grundfos-4437051952": 1,
-    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-analyst-at-docusign-4446934804": 1,
-    "https://www.linkedin.com/jobs/view/ejecutivo-a-de-prospecci%c3%b3n-comercial-sdr-at-kc-rentas-4505800546": 1,
-    "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505028215": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-at-cleardesk-4505036133": 1,
-    "https://www.linkedin.com/jobs/view/r%c3%a9f%c3%a9rent-travaux-neufs-espaces-verts-h-f-at-mairie-de-saint-cloud-4505019729": 1,
-    "https://www.linkedin.com/jobs/view/block-and-plaster-mason-at-automech-dewatering-land-draining-llc-4505806249": 1,
-    "https://www.linkedin.com/jobs/view/senior-revenue-ops-at-alan-4506830454": 1,
-    "https://www.linkedin.com/jobs/view/senior-global-marketing-manager-digital-solutions-at-livanova-4505032104": 1,
-    "https://www.linkedin.com/jobs/view/community-liaison-%e2%80%93-be-the-face-of-caretech-in-wichita-kansas-at-caretech-4506833475": 1,
-    "https://www.linkedin.com/jobs/view/gtm-associate-at-techtree-4505024288": 1,
-    "https://www.linkedin.com/jobs/view/monitor-de-produ%c3%a7%c3%a3o-at-aurora-coop-4505032160": 1,
     "https://www.linkedin.com/jobs/view/dwm-watershed-plant-operator-south-river-at-city-of-atlanta-4505806217": 1,
     "https://www.linkedin.com/jobs/view/operador-de-secador-de-milho-at-fazenda-s%c3%a3o-paulo-4505035080": 1,
     "https://www.linkedin.com/jobs/view/production-operator-staff-at-umicore-4505032107": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/business-development-representative-at-advanced-recovery-systems-llc-4507375792": 1,
     "https://www.linkedin.com/jobs/view/advisor-lead-generation-specialist-at-farther-4491575333": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-advanced-recovery-systems-llc-4507379789": 1,
-    "https://www.linkedin.com/jobs/view/advisor-business-development-representative-at-farther-4475821845": 1
+    "https://www.linkedin.com/jobs/view/advisor-business-development-representative-at-farther-4475821845": 1,
+    "https://www.linkedin.com/jobs/view/domain-researcher-legal-remote-at-crewlia-4507378678": 1,
+    "https://www.linkedin.com/jobs/view/lead-builder-growth-at-alt-4462483135": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-confluent-at-ibm-4481470498": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-south-bank-qld-at-flight-centre-travel-group-4484007549": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-brightspot-4498821205": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-confluent-at-ibm-4481462820": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-honeycomb-io-4483279429": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-b2b-saas-at-tophat-hr-4506540228": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-analyst-ai-enabled-gtm-builder-at-aimms-4507392092": 1,
+    "https://www.linkedin.com/jobs/view/business-operations-analyst-at-haystack-4506528827": 1,
+    "https://www.linkedin.com/jobs/view/salesops-business-analytics-specialist-remote-at-crewlia-4507393023": 1,
+    "https://www.linkedin.com/jobs/view/pre-sales-manager-at-keyloop-4491712164": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8839,7 +8839,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 94,
+    "cyclesToday": 95,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
