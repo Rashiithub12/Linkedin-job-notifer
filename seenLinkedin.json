@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/revops-solutions-architect-at-go-nimbly-4506873105": 1,
-    "https://www.linkedin.com/jobs/view/revops-solutions-architect-at-go-nimbly-4506859812": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4506864576": 1,
     "https://www.linkedin.com/jobs/view/ajudante-de-obras-at-jobbol-4506874057": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-priority-software-4499592604": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/postdoctoral-fellow-vijay-krishna-lab-at-cleveland-clinic-4506553473": 1,
     "https://www.linkedin.com/jobs/view/manager-solutions-growth-enablement-at-mastercard-4473671338": 1,
     "https://www.linkedin.com/jobs/view/senior-manager-gtm-strategy-operations-square-at-square-4490903932": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-director-at-cla-cliftonlarsonallen-4506565120": 1
+    "https://www.linkedin.com/jobs/view/revenue-operations-director-at-cla-cliftonlarsonallen-4506565120": 1,
+    "https://www.linkedin.com/jobs/view/manager-media-investments-programmatic-at-havas-edge-4487003361": 1,
+    "https://www.linkedin.com/jobs/view/planning-team-leader-at-liteway-4507363752": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 118,
+    "cyclesToday": 119,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
