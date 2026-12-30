@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/teknisk-chef-tidaholms-kommun-at-chefspoolen-i-sverige-ab-4506689557": 1,
-    "https://www.linkedin.com/jobs/view/commis1chef-urgent-parttime-at-stay-4504790655": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-mrv-co-4506678697": 1,
-    "https://www.linkedin.com/jobs/view/snickare-s%c3%b6dert%c3%a4lje-at-caverion-4505574206": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-us-at-astelia-4506689782": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-wiit-the-premium-cloud-4506696440": 1,
     "https://www.linkedin.com/jobs/view/global-solution-marketing-specialist-commercial-pc-at-asus-4402838619": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/operational-excellence-lead-continuous-improvement-at-castlery-4501925971": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-shift-group-4507339243": 1,
     "https://www.linkedin.com/jobs/view/lead-revenue-operations-specialist-at-homebase-4447560283": 1,
-    "https://www.linkedin.com/jobs/view/enablement-tower-lead-at-lancesoft-inc-4506295017": 1
+    "https://www.linkedin.com/jobs/view/enablement-tower-lead-at-lancesoft-inc-4506295017": 1,
+    "https://www.linkedin.com/jobs/view/structural-restoration-engineer-consultant-at-walker-consultants-4506278992": 1,
+    "https://www.linkedin.com/jobs/view/executive-marketing-activation-at-plaza-premium-group-4497257975": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-cp-group-4506286477": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-snapsheet-inc-4507300403": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 28,
+    "cyclesToday": 29,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
