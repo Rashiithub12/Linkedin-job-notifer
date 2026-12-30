@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/formulation-engineer-at-crosslinked-4505569711": 1,
-    "https://www.linkedin.com/jobs/view/senior-staff-surface-process-engineer-surface-chemist-at-san-diego-stealth-startup-4466566960": 1,
-    "https://www.linkedin.com/jobs/view/territory-sales-manager-edtech-2-7-years-at-face-prep-4505575493": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-talenthop-4505012036": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-growth-at-gorgias-4483106734": 1,
     "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479726138": 1,
     "https://www.linkedin.com/jobs/view/solutions-engineer-enterprise-west-at-factory-4475085281": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/construction-worker-4505355617": 1,
     "https://www.linkedin.com/jobs/view/carpenter-apprentice-for-concrete-construction-nashville-tn-at-ceco-concrete-construction-l-l-c-4429381001": 1,
     "https://www.linkedin.com/jobs/view/senior-customer-engineer-enterprise-north-central-at-cloudflare-4496831724": 1,
-    "https://www.linkedin.com/jobs/view/presales-solutions-architect-at-aistrike-4506509531": 1
+    "https://www.linkedin.com/jobs/view/presales-solutions-architect-at-aistrike-4506509531": 1,
+    "https://www.linkedin.com/jobs/view/batcher-plant-operator-at-boral-4496873402": 1,
+    "https://www.linkedin.com/jobs/view/spezialist-f%c3%bcr-ki-anwendungen-und-prompt-engineering-m-w-d-at-dre%c3%9fler-bau-gmbh-4499895619": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-experts-at-inspizone-india-pvt-ltd-4506299862": 1,
+    "https://www.linkedin.com/jobs/view/property-administration-analyst-iii-at-nasa-jet-propulsion-laboratory-4507301471": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 57,
+    "cyclesToday": 58,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
