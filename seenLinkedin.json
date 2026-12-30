@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/project-coordinator-at-air-apps-4501605441": 1,
-    "https://www.linkedin.com/jobs/view/technical-operations-coordinator-at-air-apps-4476479896": 1,
-    "https://www.linkedin.com/jobs/view/productiemedewerker-beton-westerduin-at-jobster-4505579479": 1,
-    "https://www.linkedin.com/jobs/view/kautschuktechnologe-einrichter-m-w-d-at-boyd-4410725596": 1,
     "https://www.linkedin.com/jobs/view/formulation-engineer-at-crosslinked-4505569711": 1,
     "https://www.linkedin.com/jobs/view/senior-staff-surface-process-engineer-surface-chemist-at-san-diego-stealth-startup-4466566960": 1,
     "https://www.linkedin.com/jobs/view/territory-sales-manager-edtech-2-7-years-at-face-prep-4505575493": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/cloud-manager-at-sqlink-group-4505353589": 1,
     "https://www.linkedin.com/jobs/view/salesforce-manager-sales-data-analyst-h-f-at-easyvista-4503485154": 1,
     "https://www.linkedin.com/jobs/view/waiter-waitress-at-unity-star-import-and-export-fze-llc-4506511484": 1,
-    "https://www.linkedin.com/jobs/view/customer-advisor-at-team-hospitality-recruitment-4505353557": 1
+    "https://www.linkedin.com/jobs/view/customer-advisor-at-team-hospitality-recruitment-4505353557": 1,
+    "https://www.linkedin.com/jobs/view/construction-worker-4505355617": 1,
+    "https://www.linkedin.com/jobs/view/carpenter-apprentice-for-concrete-construction-nashville-tn-at-ceco-concrete-construction-l-l-c-4429381001": 1,
+    "https://www.linkedin.com/jobs/view/senior-customer-engineer-enterprise-north-central-at-cloudflare-4496831724": 1,
+    "https://www.linkedin.com/jobs/view/presales-solutions-architect-at-aistrike-4506509531": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 56,
+    "cyclesToday": 57,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
