@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/especialista-de-vendas-canais-digitais-delivery-firehouse-subs-brasil-at-firehouse-subs-4505816958": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-growth-s%c3%aanior-foco-em-neg%c3%b3cios-e-dados-at-maxtrack-4506882705": 1,
-    "https://www.linkedin.com/jobs/view/coordinador-crm-at-smart-fit-colombia-4506889465": 1,
-    "https://www.linkedin.com/jobs/view/grupo-quintoandar-senior-platform-engineer-black-people-applicants-only-at-quintoandar-4493954687": 1,
     "https://www.linkedin.com/jobs/view/grupo-quintoandar-senior-platform-engineer-women-applicants-only-at-quintoandar-4430122168": 1,
     "https://www.linkedin.com/jobs/view/technical-bdr-at-firecrawl-4506857448": 1,
     "https://www.linkedin.com/jobs/view/production-team-member-at-clayton-4506871945": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-english-speaker-new-at-undelucram-ro-4506577357": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-senior-at-wherex-4507512957": 1,
     "https://www.linkedin.com/jobs/view/business-development-rep-associate-at-block-4418549552": 1,
-    "https://www.linkedin.com/jobs/view/sales-enablement-trainer-at-glow-4507523257": 1
+    "https://www.linkedin.com/jobs/view/sales-enablement-trainer-at-glow-4507523257": 1,
+    "https://www.linkedin.com/jobs/view/ai-revenue-operations-manager-m-w-d-at-vamo-4505703371": 1,
+    "https://www.linkedin.com/jobs/view/area-manager-ann-harbor-mi-at-stake-center-locating-4507522163": 1,
+    "https://www.linkedin.com/jobs/view/area-manager-grand-rapids-mi-at-stake-center-locating-4507506900": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-at-spacelink-4506511742": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 137,
+    "cyclesToday": 138,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
