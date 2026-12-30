@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-fireworks-ai-4456407390": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-process-engineer-at-ladders-4504799287": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-outdoor-segment-at-pet-world-nutritions-sdn-bhd-4505586021": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-exeutive-at-haris-co-4505006162": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-fmcg-at-pet-world-nutritions-sdn-bhd-4505564889": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-performance-manager-in-m-w-d-at-dorotheum-gmbh-co-kg-4505570638": 1,
     "https://www.linkedin.com/jobs/view/sales-representative-at-latchform-4505563729": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/investor-relations-manager-at-michael-page-4503076379": 1,
     "https://www.linkedin.com/jobs/view/non-financial-regulatory-reporting-manager-at-alpaca-4499493268": 1,
     "https://www.linkedin.com/jobs/view/site-reliability-engineer-big-data-1-to-3-years-at-phonepe-4497415058": 1,
-    "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505869184": 1
+    "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505869184": 1,
+    "https://www.linkedin.com/jobs/view/project-sales-engineer-at-arab-union-glass-4507356240": 1,
+    "https://www.linkedin.com/jobs/view/gtm-specialist-at-almashines-inc-4504251887": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-connecteam-4507342872": 1,
+    "https://www.linkedin.com/jobs/view/head-of-commercial-electronic-saudi-market-at-leader-investment-group-lig-4507347605": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 46,
+    "cyclesToday": 47,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
