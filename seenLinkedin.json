@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gtm-engineer-growth-at-gorgias-4483106734": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479726138": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-enterprise-west-at-factory-4475085281": 1,
-    "https://www.linkedin.com/jobs/view/deployment-strategist-at-tessera-labs-4434173641": 1,
-    "https://www.linkedin.com/jobs/view/commercial-strategy-operations-manager-amer-field-operations-at-ladders-4504789795": 1,
-    "https://www.linkedin.com/jobs/view/product-campaign-marketing-expert-at-mobifone-digital-payment-4505007149": 1,
-    "https://www.linkedin.com/jobs/view/director-of-product-marketing-at-commit-4506805362": 1,
-    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-sse-at-cato-networks-4480669973": 1,
-    "https://www.linkedin.com/jobs/view/vp-of-product-marketing-at-factory-4475087222": 1,
-    "https://www.linkedin.com/jobs/view/senior-executive-%e2%80%93-programmatic-at-dentsu-india-4505575539": 1,
-    "https://www.linkedin.com/jobs/view/global-performance-marketing-manager-at-sova-4495825269": 1,
-    "https://www.linkedin.com/jobs/view/user-acquisition-specialist-at-air-apps-4481686224": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-lead-nurture-at-ladders-4504799260": 1,
     "https://www.linkedin.com/jobs/view/junior-business-developer-at-shakers-4493647930": 1,
     "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-at-master-the-monster-4506801487": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-manager-at-avantor-4499232086": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/batcher-plant-operator-at-boral-4496873402": 1,
     "https://www.linkedin.com/jobs/view/spezialist-f%c3%bcr-ki-anwendungen-und-prompt-engineering-m-w-d-at-dre%c3%9fler-bau-gmbh-4499895619": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-experts-at-inspizone-india-pvt-ltd-4506299862": 1,
-    "https://www.linkedin.com/jobs/view/property-administration-analyst-iii-at-nasa-jet-propulsion-laboratory-4507301471": 1
+    "https://www.linkedin.com/jobs/view/property-administration-analyst-iii-at-nasa-jet-propulsion-laboratory-4507301471": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-finance-optimization-customer-outcome-manager-at-crowe-4456469251": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-finance-optimization-customer-outcome-manager-at-crowe-4456469250": 1,
+    "https://www.linkedin.com/jobs/view/senior-adhesives-scientist-at-click-bond-4507308801": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-m-f-at-j-j-louro-pereira-4507350722": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4506511481": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-aistrike-4506518119": 1,
+    "https://www.linkedin.com/jobs/view/product-specialist-%e2%80%93-surgical-products-speciality-at-visole-pharma-medical-trading-llc-4506299968": 1,
+    "https://www.linkedin.com/jobs/view/senior-campaign-operations-manager-%e2%80%93-casino-at-fanatics-4497461934": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-xylem-4475845278": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-europe-at-nxp-semiconductors-4499085382": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506502933": 1,
+    "https://www.linkedin.com/jobs/view/deputy-manager-market-outreach-admission-at-amity-university-4505556897": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-german-speaking-all-genders-at-kertos-4507362220": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 58,
+    "cyclesToday": 59,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
