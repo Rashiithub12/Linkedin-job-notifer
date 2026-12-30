@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/limnologiste-sp%c3%a9cialiste-qualit%c3%a9-de-l%e2%80%99eau-de-surface-et-s%c3%a9diment-at-wsp-in-canada-4473376930": 1,
-    "https://www.linkedin.com/jobs/view/tannpleier-4506825848": 1,
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-global-ambalaj-global-flexible-4505016209": 1,
-    "https://www.linkedin.com/jobs/view/gtm-associate-paris-at-legora-4505027571": 1,
-    "https://www.linkedin.com/jobs/view/product-specialist-at-smith%2bnephew-4505812038": 1,
-    "https://www.linkedin.com/jobs/view/senior-executive-digital-growth-at-income-insurance-limited-4438616573": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-potchefstroom-at-blacksmith-agency-4506825887": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-alberton-at-blacksmith-agency-4506828894": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-mahikeng-at-blacksmith-agency-4506827917": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/operador-maquinas-florestais-ii-at-klabin-4507388379": 1,
     "https://www.linkedin.com/jobs/view/sp%c3%a9cialiste-en-marketing-et-ventes-4505391072": 1,
     "https://www.linkedin.com/jobs/view/central-sales-strategy-operations-lead-at-notion-4499066255": 1,
-    "https://www.linkedin.com/jobs/view/advertising-promotions-a-p-executive-at-knight-frank-4420287924": 1
+    "https://www.linkedin.com/jobs/view/advertising-promotions-a-p-executive-at-knight-frank-4420287924": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4506522973": 1,
+    "https://www.linkedin.com/jobs/view/marketing-lead-generation-executive-specialist-4506524973": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-digital-health-m-w-x-at-opta-data-4505388343": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-talentpluto-4507394171": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-at-cohere-4418823250": 1,
+    "https://www.linkedin.com/jobs/view/product-growth-engineer-at-tailscale-4497904461": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8839,7 +8839,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 98,
+    "cyclesToday": 99,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
