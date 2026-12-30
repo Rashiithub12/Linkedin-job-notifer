@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-operations-at-alan-4506832378": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-at-alan-4506831461": 1,
-    "https://www.linkedin.com/jobs/view/partner-marketing-manager-at-avepoint-4496414938": 1,
-    "https://www.linkedin.com/jobs/view/high-ticket-sales-closer-tv-media-remote-at-inside-success-tv-network-4505016961": 1,
     "https://www.linkedin.com/jobs/view/limnologiste-sp%c3%a9cialiste-qualit%c3%a9-de-l%e2%80%99eau-de-surface-et-s%c3%a9diment-at-wsp-in-canada-4473376930": 1,
     "https://www.linkedin.com/jobs/view/tannpleier-4506825848": 1,
     "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-global-ambalaj-global-flexible-4505016209": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-or-finance-domain-at-smartedge-solutions-4506536497": 1,
     "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-finance-domain-at-smartedge-solutions-4506540309": 1,
     "https://www.linkedin.com/jobs/view/sales-closer-reality-tv-200k-ote-remote-at-inside-success-tv-network-4505374755": 1,
-    "https://www.linkedin.com/jobs/view/inside-sales-closer-media-advertising-200k-ote-remote-at-inside-success-tv-network-4505376636": 1
+    "https://www.linkedin.com/jobs/view/inside-sales-closer-media-advertising-200k-ote-remote-at-inside-success-tv-network-4505376636": 1,
+    "https://www.linkedin.com/jobs/view/operador-maquinas-florestais-ii-at-klabin-4507388379": 1,
+    "https://www.linkedin.com/jobs/view/sp%c3%a9cialiste-en-marketing-et-ventes-4505391072": 1,
+    "https://www.linkedin.com/jobs/view/central-sales-strategy-operations-lead-at-notion-4499066255": 1,
+    "https://www.linkedin.com/jobs/view/advertising-promotions-a-p-executive-at-knight-frank-4420287924": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8839,7 +8839,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 97,
+    "cyclesToday": 98,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
