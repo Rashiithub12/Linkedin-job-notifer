@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-power-bi-lead-at-arrowhead-programs-4466403839": 1,
-    "https://www.linkedin.com/jobs/view/crm-lifecycle-manager-m-f-x-at-tipico-4505012238": 1,
-    "https://www.linkedin.com/jobs/view/product-analyst-at-air-apps-4477067818": 1,
-    "https://www.linkedin.com/jobs/view/talent-acquisition-hr-operations-at-autopilot-offices-4505003314": 1,
-    "https://www.linkedin.com/jobs/view/operador-processos-florestais-ii-jaguaria%c3%adva-pr-at-klabin-4506113282": 1,
-    "https://www.linkedin.com/jobs/view/environmental-jobs-approvals-contaminated-sites-ecology-at-gather-recruitment-4493592371": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-harness-4463053118": 1,
-    "https://www.linkedin.com/jobs/view/graduate-product-manager-picnic-app-at-picnic-technologies-4331347194": 1,
     "https://www.linkedin.com/jobs/view/account-executive-at-mytab-powered-by-tapitab-4505533745": 1,
     "https://www.linkedin.com/jobs/view/human-resources-lead-at-speedioo-4505009134": 1,
     "https://www.linkedin.com/jobs/view/ausbildung-industriekaufmann-m-w-d-at-dyckerhoff-4496449541": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/managing-director-ceo-4505349944": 1,
     "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505354848": 1,
     "https://www.linkedin.com/jobs/view/us-tax-associate-at-runmap-infotech-private-ltd-4507353432": 1,
-    "https://www.linkedin.com/jobs/view/ingeniero-de-ventas-acu%c3%adcola-puerto-montt-at-air-products-4490052075": 1
+    "https://www.linkedin.com/jobs/view/ingeniero-de-ventas-acu%c3%adcola-puerto-montt-at-air-products-4490052075": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-mistura-ensaque-ii-%e2%80%93-sorriso-mt-at-the-mosaic-company-4491189422": 1,
+    "https://www.linkedin.com/jobs/view/ejecutiva-de-operaciones-marketplace-at-cloe-4506515496": 1,
+    "https://www.linkedin.com/jobs/view/benefits-administrator-at-clipboard-4505359071": 1,
+    "https://www.linkedin.com/jobs/view/sales-application-engineer-at-critical-energy-4506296102": 1,
+    "https://www.linkedin.com/jobs/view/biomedical-sales-engineer-at-medical-vision-aesthetics-4507347953": 1,
+    "https://www.linkedin.com/jobs/view/senior-solutions-engineer-at-sumo-logic-4505353812": 1,
+    "https://www.linkedin.com/jobs/view/revops-gtm-engineer-at-aquablu-4506508805": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-street-group-4497320640": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 64,
+    "cyclesToday": 65,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
