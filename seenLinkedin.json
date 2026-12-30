@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-marketing-engineer-at-ishan-powertech-private-limited-4505588529": 1,
-    "https://www.linkedin.com/jobs/view/customer-industry-solutions-go-to-market-specialist-at-caterpillar-inc-4503220640": 1,
-    "https://www.linkedin.com/jobs/view/data-analytics-engineer-middle-at-convery-4506823294": 1,
-    "https://www.linkedin.com/jobs/view/marketing-growth-mitra-shopee-at-monee-4494603934": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-unity-4494929590": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-4505591405": 1,
-    "https://www.linkedin.com/jobs/view/junior-digital-marketing-executive-at-nextjobz-4505008835": 1,
-    "https://www.linkedin.com/jobs/view/manager-programmatic-at-wpp-media-4501605975": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-4505584870": 1,
     "https://www.linkedin.com/jobs/view/security-operations-specialist-at-palo-alto-networks-4505010993": 1,
     "https://www.linkedin.com/jobs/view/analista-de-suporte-t%c3%a9cnico-at-iponia-4505008634": 1,
     "https://www.linkedin.com/jobs/view/batch-plant-operator-at-adbri-4458085596": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-consumer-brands-startup-%c2%a350-60k-at-jumpstart-4507379531": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507386077": 1,
     "https://www.linkedin.com/jobs/view/program-management-senior-specialist-dome-activation-cloud-next-programs-at-google-operations-center-4491101934": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-sales-development-representative-at-peakmetrics-4495423476": 1
+    "https://www.linkedin.com/jobs/view/enterprise-sales-development-representative-at-peakmetrics-4495423476": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-ballito-at-blacksmith-agency-4507069823": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-umlazi-at-blacksmith-agency-4507082357": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-rustenburg-at-blacksmith-agency-4507071844": 1,
+    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-rustenburg-at-blacksmith-agency-4507073632": 1,
+    "https://www.linkedin.com/jobs/view/inside-sales-account-executive-remote-centurion-at-blacksmith-agency-4507089200": 1,
+    "https://www.linkedin.com/jobs/view/abm-manager-at-jungle-scout-4499016116": 1,
+    "https://www.linkedin.com/jobs/view/responsable-socis-i-donants-a-equitat-org-%f0%9f%8e%93-at-candee-4507387069": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-blinqx-4507388063": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-administrator-at-innovid-by-mediaocean-4496109041": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8839,7 +8839,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 87,
+    "cyclesToday": 88,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
