@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-affiliates-referral-operations-apac-based-at-binance-4498439047": 1,
     "https://www.linkedin.com/jobs/view/ad-operations-manager-at-olive-4505588158": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-remote-at-club-feast-4506811624": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-remote-at-club-feast-4506807684": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/performance-ads-marketing-executive-at-yugen-consultting-4505364008": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-shyamoli-shyamoli-paribahan-private-limited-4505353983": 1,
     "https://www.linkedin.com/jobs/view/general-manager-at-sciplay-4507381022": 1,
-    "https://www.linkedin.com/jobs/view/assistant-4506521405": 1
+    "https://www.linkedin.com/jobs/view/assistant-4506521405": 1,
+    "https://www.linkedin.com/jobs/view/global-solutions-senior-associate-cross-measurement-activation-at-google-4498698387": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8838,7 +8838,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 77,
+    "cyclesToday": 78,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
