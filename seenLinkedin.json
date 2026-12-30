@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-%f0%9f%87%a7%f0%9f%87%aa-at-alan-4506682734": 1,
-    "https://www.linkedin.com/jobs/view/community-mobilizer-at-hirekarma-4504780604": 1,
-    "https://www.linkedin.com/jobs/view/health-community-engagement-specialist-at-make-the-road-new-york-4506681761": 1,
-    "https://www.linkedin.com/jobs/view/outreach-specialist-4505562454": 1,
-    "https://www.linkedin.com/jobs/view/training-supervisor-at-4level1-4506678814": 1,
-    "https://www.linkedin.com/jobs/view/lms-executive-at-skill-college-4504780745": 1,
-    "https://www.linkedin.com/jobs/view/quickbooks-online-accounting-expert-at-runmap-infotech-private-ltd-4506696176": 1,
-    "https://www.linkedin.com/jobs/view/projektleiter-in-umwelt-mit-schwerpunkt-boden-und-bodenschutz-60%e2%80%93100%e2%80%af%25-at-e-selection-ag-4506691398": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-ando-ai-4503451608": 1,
     "https://www.linkedin.com/jobs/view/salesforce-cpq-senior-consultant-functional-transformation-at-deloitte-4420408695": 1,
     "https://www.linkedin.com/jobs/view/salesforce-cpq-experlogix-at-novbliss-4505552950": 1,
     "https://www.linkedin.com/jobs/view/apac-growth-manager-app-delivery-at-chagee-4505566370": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-peerspace-4504402122": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-umbra-4494465278": 1,
     "https://www.linkedin.com/jobs/view/solutions-marketing-manager-product-marketing-manager-at-assent-4506241313": 1,
-    "https://www.linkedin.com/jobs/view/legal-assistant-at-clyde-co-4506270212": 1
+    "https://www.linkedin.com/jobs/view/legal-assistant-at-clyde-co-4506270212": 1,
+    "https://www.linkedin.com/jobs/view/oper-retroescavadeira-i-brusque-sc-at-aegea-saneamento-4506271197": 1,
+    "https://www.linkedin.com/jobs/view/operador-refinaria-iii-at-louis-dreyfus-company-4505315889": 1,
+    "https://www.linkedin.com/jobs/view/stukadoor-beton-cir%c3%a9-in-opheusden-axtreno-at-jobster-4506282036": 1,
+    "https://www.linkedin.com/jobs/view/dakdekker-in-breda-axtreno-at-jobster-4506281109": 1,
+    "https://www.linkedin.com/jobs/view/muratore-idraulico-piastrellista-4505335034": 1,
+    "https://www.linkedin.com/jobs/view/experienced-construction-operators-at-markham-contracting-co-inc-4506262116": 1,
+    "https://www.linkedin.com/jobs/view/founding-business-development-representative-at-wisdomate-4507015739": 1,
+    "https://www.linkedin.com/jobs/view/assistente-de-prospec%c3%a7%c3%a3o-rela%c3%a7%c3%b5es-internacionais-senior-sdr-latam-at-ibs-international-business-school-americas-4505318611": 1,
+    "https://www.linkedin.com/jobs/view/lead-retail-sales-associate-at-ablelight-4505319677": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8833,7 +8833,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 2,
+    "cyclesToday": 3,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
