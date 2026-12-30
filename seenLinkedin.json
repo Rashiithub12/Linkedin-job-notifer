@@ -1,20 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-potchefstroom-at-blacksmith-agency-4506825887": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-alberton-at-blacksmith-agency-4506828894": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-mahikeng-at-blacksmith-agency-4506827917": 1,
-    "https://www.linkedin.com/jobs/view/senior-account-executive-remote-centurion-at-blacksmith-agency-4506850092": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-durbanville-at-blacksmith-agency-4506845377": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-mthatha-at-blacksmith-agency-4506848106": 1,
-    "https://www.linkedin.com/jobs/view/inside-sales-account-executive-remote-rustenburg-at-blacksmith-agency-4506846244": 1,
-    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-knysna-at-blacksmith-agency-4506839684": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-krugersdorp-at-blacksmith-agency-4506833818": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-roodepoort-at-blacksmith-agency-4506831881": 1,
-    "https://www.linkedin.com/jobs/view/sdr-sales-development-representative-hybrid-at-enova-international-4429986686": 1,
-    "https://www.linkedin.com/jobs/view/ai-integration-engineer-remote-chiclayo-at-blacksmith-agency-4506846415": 1,
-    "https://www.linkedin.com/jobs/view/ai-agent-engineer-remote-cusco-at-blacksmith-agency-4506841474": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-2-at-oracle-4505037031": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-centurion-at-blacksmith-agency-4506844391": 1,
     "https://www.linkedin.com/jobs/view/creative-director-copy-at-klick-4498469557": 1,
     "https://www.linkedin.com/jobs/view/medior-senior-adviseur-geohydrologie-at-stantec-4505418555": 1,
     "https://www.linkedin.com/jobs/view/expression-of-interest-environmental-scientists-engineers-contaminated-land-at-stantec-4505487203": 1,
@@ -1999,7 +1984,22 @@
     "https://www.linkedin.com/jobs/view/marketing-manager-digital-health-m-w-x-at-opta-data-4505388343": 1,
     "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-talentpluto-4507394171": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-at-cohere-4418823250": 1,
-    "https://www.linkedin.com/jobs/view/product-growth-engineer-at-tailscale-4497904461": 1
+    "https://www.linkedin.com/jobs/view/product-growth-engineer-at-tailscale-4497904461": 1,
+    "https://www.linkedin.com/jobs/view/mlops-field-engineer-at-canonical-4310163301": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-wonder-world-4507386455": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-solix-electronics-nepal-pvt-ltd-4506545025": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-hightouch-4499067206": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-remote-hunter-4506537439": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507380579": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-mid-market-at-jet-hr-4507397021": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-hybrid-at-jet-hr-4507387364": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-europe-at-cohere-4418826079": 1,
+    "https://www.linkedin.com/jobs/view/manager-fundraising-campaigns-volunteer-engagement-at-crohn-s-colitis-foundation-4495428970": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-ai-startup-%c2%a355-65k-at-jumpstart-4507365840": 1,
+    "https://www.linkedin.com/jobs/view/responsable-socis-i-donants-a-equitat-org-%f0%9f%8e%93-at-candee-4506534694": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-scale-army-careers-4497331505": 1,
+    "https://www.linkedin.com/jobs/view/enrollment-development-specialist-i-in-la-county-at-altamed-health-services-4370842367": 1,
+    "https://www.linkedin.com/jobs/view/enrollment-development-specialist-i-in-la-county-at-altamed-health-services-4370848187": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8835,13 +8835,14 @@
     "gtm systems manager|||metantz": "2026-12-30T11:26:08.367Z",
     "manager, enterprise strategy & gtm, cn|||airwallex": "2026-12-30T11:54:07.035Z",
     "marketing engineer, gtm|||figma": "2026-12-30T12:15:08.808Z",
-    "product marketing & go-to-market manager|||circle k": "2026-12-30T14:04:39.771Z"
+    "product marketing & go-to-market manager|||circle k": "2026-12-30T14:04:39.771Z",
+    "growth marketing manager|||scale army careers": "2026-12-30T16:24:56.431Z"
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 99,
-    "matchedToday": 6,
-    "sentToday": 6,
+    "cyclesToday": 100,
+    "matchedToday": 7,
+    "sentToday": 7,
     "lastSummaryDate": ""
   }
 }
