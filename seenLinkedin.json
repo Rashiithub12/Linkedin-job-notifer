@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/it-sales-marketing-manager-gtm-at-careerbloc-%7e-4505575258": 1,
-    "https://www.linkedin.com/jobs/view/meta-ads-executive-at-genix-entertainment-4505559860": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-from-hospitality-industry-at-krwizard-4505559915": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-from-hospitality-industry-at-krwizard-4505571443": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-club21-4498705217": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-trawill-4503193551": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-4504776968": 1,
     "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-rosslin-media-4506687875": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/ecommerce-campaign-executive-at-con-cung-corporation-concung-com-4506296048": 1,
     "https://www.linkedin.com/jobs/view/%e8%bf%90%e8%90%a5%e7%ae%a1%e5%9f%b9%e7%94%9f%e6%8b%9b%e8%81%98-at-%e4%b8%8a%e6%b5%b7%e7%82%b9%e7%be%8e%e6%8a%95%e8%b5%84%e5%92%a8%e8%af%a2%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505329804": 1,
     "https://www.linkedin.com/jobs/view/%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5%e6%80%bb%e7%9b%91-at-momenta-4505327737": 1,
-    "https://www.linkedin.com/jobs/view/director-channel-sales-at-appiron-4506293071": 1
+    "https://www.linkedin.com/jobs/view/director-channel-sales-at-appiron-4506293071": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-specialist-anz-at-bentley-systems-4501467227": 1,
+    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e4%b8%93%e5%91%98-at-%e4%b8%8a%e6%b5%b7%e9%b8%bf%e6%b6%a6%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505342178": 1,
+    "https://www.linkedin.com/jobs/view/assistant-manager-regional-ecommerce-operations-excellence-at-nexroar-services-sdn-bhd-4506288435": 1,
+    "https://www.linkedin.com/jobs/view/0971em-%e5%b9%b3%e5%8f%b0%e8%bf%90%e8%90%a5%e5%b2%97-at-%e5%b9%b3%e5%ae%89%e5%81%a5%e5%ba%b7%e4%bf%9d%e9%99%a9%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505339370": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-polish-speaker-at-bentley-systems-4502302161": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 25,
+    "cyclesToday": 26,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
