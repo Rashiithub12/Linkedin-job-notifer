@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-oromiya-transportation-service-4506835270": 1,
-    "https://www.linkedin.com/jobs/view/commercial-marketing-specialist-americas-avs-nbd-at-talenthop-4505043815": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-globalsweb-digital-marketing-agency-4505032614": 1,
     "https://www.linkedin.com/jobs/view/senior-executive-ecommerce-digital-marketing-at-lotus-s-malaysia-4505843066": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-manager-at-planhub-4507006048": 1,
     "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4505037446": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-student-visionaries-of-the-year-montgomery-county-at-blood-cancer-united-4457572784": 1,
     "https://www.linkedin.com/jobs/view/daycare-team-lead-at-learning-care-4499856882": 1,
     "https://www.linkedin.com/jobs/view/technical-product-manager-at-stealth-startup-4506532519": 1,
-    "https://www.linkedin.com/jobs/view/implementation-manager-at-alight-solutions-4506526195": 1
+    "https://www.linkedin.com/jobs/view/implementation-manager-at-alight-solutions-4506526195": 1,
+    "https://www.linkedin.com/jobs/view/pf-mines-ops-geology-pphrt-at-ultratech-cement-4500265511": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4505704499": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-strategic-accounts-italian-speaker-at-undelucram-ro-4506569507": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8844,7 +8844,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 143,
+    "cyclesToday": 144,
     "matchedToday": 11,
     "sentToday": 11,
     "lastSummaryDate": ""
