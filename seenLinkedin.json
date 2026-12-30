@@ -1,20 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/representante-de-desenvolvimento-de-neg%c3%b3cios-at-jobbol-4506821591": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-motorola-solutions-4506816862": 1,
-    "https://www.linkedin.com/jobs/view/customer-lifecycle-marketing-manager-at-dot-compliance-4505586742": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-deshit-bd-4505803202": 1,
-    "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-federal-at-nexthink-4506811980": 1,
-    "https://www.linkedin.com/jobs/view/representante-de-desenvolvimento-de-vendas-at-abc-fitness-4464811645": 1,
-    "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-strategic-accounts-at-muck-rack-4505590553": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-payhawk-4499247460": 1,
-    "https://www.linkedin.com/jobs/view/community-liaison-philadelphia-at-ennoble-care-4474781216": 1,
-    "https://www.linkedin.com/jobs/view/senior-care-community-outreach-liaison-at-trinity-health-4506835047": 1,
-    "https://www.linkedin.com/jobs/view/housecall-community-liaison-hillsborough-county-fl-at-ennoble-care-4505021533": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-revenue-cloud-sr-associate-at-pwc-acceleration-center-india-4454105996": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-em-eletr%c3%b4nica-at-continental-industry-4505586714": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506831104": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-de-acabamento-at-jobbol-4506820597": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506811995": 1,
     "https://www.linkedin.com/jobs/view/armador-at-jobbol-4506828198": 1,
     "https://www.linkedin.com/jobs/view/el-product-marketing-specialist-at-abb-4506832081": 1,
@@ -1999,7 +1984,22 @@
     "https://www.linkedin.com/jobs/view/integration-engineer-at-remarcable-4474469245": 1,
     "https://www.linkedin.com/jobs/view/commercial-sales-development-representative-italian-speaking-at-opentext-4497946451": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-brand-retailer-at-faire-4491438679": 1,
-    "https://www.linkedin.com/jobs/view/outreach-specialist-homeless-services-nashville-tn-at-mental-health-cooperative-4492700728": 1
+    "https://www.linkedin.com/jobs/view/outreach-specialist-homeless-services-nashville-tn-at-mental-health-cooperative-4492700728": 1,
+    "https://www.linkedin.com/jobs/view/provincial-engineer-at-ducks-unlimited-canada-4500081310": 1,
+    "https://www.linkedin.com/jobs/view/territory-manager-nc-fayetteville-at-charlie-health-4490121514": 1,
+    "https://www.linkedin.com/jobs/view/chief-of-staff-gtm-at-tenstorrent-4490913014": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-perk-4505366932": 1,
+    "https://www.linkedin.com/jobs/view/central-sales-strategy-operations-lead-at-notion-4499057675": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-r-g-kaveri-enterprises-4505375612": 1,
+    "https://www.linkedin.com/jobs/view/regional-marketing-executive-at-luxasia-4499878697": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-kunyo-gears-tech-pvt-ltd-4501465235": 1,
+    "https://www.linkedin.com/jobs/view/senior-executive-digital-marketing-at-agewell-care-4505355214": 1,
+    "https://www.linkedin.com/jobs/view/crm-executive-retention-lifecycle-marketing-at-remdesk-4506540137": 1,
+    "https://www.linkedin.com/jobs/view/chofer-repartidor-de-paqueter%c3%ada-%e2%80%93-celaya-at-smarthire-4506266172": 1,
+    "https://www.linkedin.com/jobs/view/pmo-at-%e6%9d%b0%e5%88%9b%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505329817": 1,
+    "https://www.linkedin.com/jobs/view/tech-lead-sre-at-smartping-4506207173": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-at-smart-techlodge-4505377147": 1,
+    "https://www.linkedin.com/jobs/view/analyst-talent-acquisition-coordinator-at-apollo-global-management-inc-4489894631": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8839,7 +8839,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 89,
+    "cyclesToday": 90,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
