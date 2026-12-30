@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-data-specialist-at-plyform-studio-4505560951": 1,
-    "https://www.linkedin.com/jobs/view/scientist-large-libraries-at-cradle-4399653564": 1,
-    "https://www.linkedin.com/jobs/view/immediate-hiring-%e2%80%93-urgently-required%21-at-leaf-fa%c3%a7ade-llc-4504780982": 1,
-    "https://www.linkedin.com/jobs/view/technisch-hersteller-beton-schelfhout-at-crh-4419448127": 1,
-    "https://www.linkedin.com/jobs/view/technisch-hersteller-beton-schelfhout-at-crh-4419437299": 1,
-    "https://www.linkedin.com/jobs/view/migration-engineer-gitlab-dedicated-at-gitlab-4457538642": 1,
     "https://www.linkedin.com/jobs/view/marketing-specialist-at-lamdax-4506697559": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-operations-lead-lifecycle-automation-at-ladders-4504798335": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-us-remote-at-grafana-labs-4483190529": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/grant-financial-and-billing-consultant-at-american-electric-power-4500354124": 1,
     "https://www.linkedin.com/jobs/view/sr-research-development-lab-technician-at-mohawk-industries-4498637961": 1,
     "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507335969": 1,
-    "https://www.linkedin.com/jobs/view/sr-backend-engineer-charlotte-ai-hybrid-toronto-at-crowdstrike-4505359013": 1
+    "https://www.linkedin.com/jobs/view/sr-backend-engineer-charlotte-ai-hybrid-toronto-at-crowdstrike-4505359013": 1,
+    "https://www.linkedin.com/jobs/view/machine-operator-at-oldcastle-apg-4505361030": 1,
+    "https://www.linkedin.com/jobs/view/incoming-quality-control-engineer-at-channelplay-limited-4506297537": 1,
+    "https://www.linkedin.com/jobs/view/manager-demand-operations-ai-enablement-at-adp-4505357162": 1,
+    "https://www.linkedin.com/jobs/view/locker-location-sales-lead-at-instabee-4506292858": 1,
+    "https://www.linkedin.com/jobs/view/%e8%b7%a8%e5%a2%83%e7%94%b5%e5%95%86%e8%bf%90%e8%90%a5%e5%8a%a9%e7%90%86-at-%e5%8c%97%e4%ba%ac%e6%9c%aa%e7%9f%a5%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505344100": 1,
+    "https://www.linkedin.com/jobs/view/%e5%86%85%e5%ae%b9%e8%bf%90%e8%90%a5-at-%e4%b8%8a%e6%b5%b7%e4%b8%89%e5%bf%ab%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505339371": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 43,
+    "cyclesToday": 44,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
