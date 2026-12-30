@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/head-of-strategy-and-operations-apac-product-gtm-at-google-4505581551": 1,
-    "https://www.linkedin.com/jobs/view/head-of-revenue-enablement-at-hyperexponential-4473810036": 1,
-    "https://www.linkedin.com/jobs/view/founding-operations-builder-ai-native-at-easypeasyfluent-4506804792": 1,
-    "https://www.linkedin.com/jobs/view/ad-operations-manager-at-olive-4505573904": 1,
-    "https://www.linkedin.com/jobs/view/senior-affiliates-referral-operations-apac-based-at-binance-4498097888": 1,
-    "https://www.linkedin.com/jobs/view/growth-strategy-leader-ai-automation-at-easypeasyfluent-4506816457": 1,
-    "https://www.linkedin.com/jobs/view/sale-and-marketing-executive-at-bureau-veritas-cambodia-limited-4505596021": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-fortra-4455458794": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-4505585374": 1,
     "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-honeywell-technologies-4490779862": 1,
     "https://www.linkedin.com/jobs/view/paid-media-manager-at-unbound-ia-4506813536": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/inside-sales-business-development-representative-at-ptc-4458180302": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-nl-at-aquablu-4506507827": 1,
     "https://www.linkedin.com/jobs/view/associate-software-engineer-at-proofpoint-4507370252": 1,
-    "https://www.linkedin.com/jobs/view/backend-engineer-ai-at-currence-4507369414": 1
+    "https://www.linkedin.com/jobs/view/backend-engineer-ai-at-currence-4507369414": 1,
+    "https://www.linkedin.com/jobs/view/operator-leerling-vaprobanen-at-jobster-4506267611": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-at-freshpaint-4499058416": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-pleo-4507371398": 1,
+    "https://www.linkedin.com/jobs/view/commercial-excellence-manager-at-bolt-4465711417": 1,
+    "https://www.linkedin.com/jobs/view/go-to-market-gtm-associate-at-uno-infotech-systems-4506516636": 1,
+    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506250131": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-construction-tenders-at-timescapes-4486932523": 1,
+    "https://www.linkedin.com/jobs/view/membership-sales-manager-at-isprout-managed-office-space-4506513619": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8838,7 +8838,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 75,
+    "cyclesToday": 76,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
