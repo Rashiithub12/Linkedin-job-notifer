@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-%e2%80%93%c2%a0enterprise-at-mind-detect-4503848257": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-sona-4506690928": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-at-mch-international-llc-4505573470": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-mena-south-africa-or-kenya-at-bitgo-4408915885": 1,
     "https://www.linkedin.com/jobs/view/telecallers-m-w-d-sales-business-development-at-exzellent-at-exzellent-4503070162": 1,
     "https://www.linkedin.com/jobs/view/salesforce-manager-sales-data-analyst-h-f-at-easyvista-4503485154": 1,
     "https://www.linkedin.com/jobs/view/service-technician-%e2%80%93-warehouse-automation-at-lexit-group-sweden-ab-4506686484": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/e-b2b-growth-manager-digital-sales-rtc-at-heineken-vietnam-4506292966": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-f-b-at-gf-culinary-4506515234": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-skillit-academy-4505354491": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506500687": 1
+    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506500687": 1,
+    "https://www.linkedin.com/jobs/view/product-specialist-hematology-at-arabian-ethicals-4505353506": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-nutreco-4506293703": 1,
+    "https://www.linkedin.com/jobs/view/brand-activation-executive-at-the-body-shop-vietnam-4506500670": 1,
+    "https://www.linkedin.com/jobs/view/crm-customer-campaigns-and-interaction-manager-at-teb-4505348805": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 52,
+    "cyclesToday": 53,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
