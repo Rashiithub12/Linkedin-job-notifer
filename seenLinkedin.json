@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4506864576": 1,
-    "https://www.linkedin.com/jobs/view/ajudante-de-obras-at-jobbol-4506874057": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-priority-software-4499592604": 1,
     "https://www.linkedin.com/jobs/view/media-manager-at-reckitt-4506866734": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-enterprise-emea-at-keeper-security-inc-4505037567": 1,
     "https://www.linkedin.com/jobs/view/outreach-coordinator-at-venture-forthe-inc-4506863727": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/senior-manager-gtm-strategy-operations-square-at-square-4490903932": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-director-at-cla-cliftonlarsonallen-4506565120": 1,
     "https://www.linkedin.com/jobs/view/manager-media-investments-programmatic-at-havas-edge-4487003361": 1,
-    "https://www.linkedin.com/jobs/view/planning-team-leader-at-liteway-4507363752": 1
+    "https://www.linkedin.com/jobs/view/planning-team-leader-at-liteway-4507363752": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-director-at-cla-cliftonlarsonallen-4506558445": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-valparaiso-at-blacksmith-agency-4507397779": 1,
+    "https://www.linkedin.com/jobs/view/charg%c3%a9%c2%b7e-de-d%c3%a9veloppement-d-affaires-at-empreinte-humaine-4506559472": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 119,
+    "cyclesToday": 120,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
