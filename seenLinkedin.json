@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-wiit-the-premium-cloud-4506696440": 1,
-    "https://www.linkedin.com/jobs/view/global-solution-marketing-specialist-commercial-pc-at-asus-4402838619": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-cadd-solis-at-icu-medical-4489170294": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-euphoric-4499700503": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-convin-4505561875": 1,
     "https://www.linkedin.com/jobs/view/future-opportunity-sales-development-representative-meta-arabic-speaker-at-sentinelone-4390809386": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-at-others-limited-4505549934": 1,
     "https://www.linkedin.com/jobs/view/salesforce-administrator-at-house-of-covebo-4506699386": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/executive-marketing-activation-at-plaza-premium-group-4497257975": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-cp-group-4506286477": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-snapsheet-inc-4507300403": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-bomba-de-concreto-at-jobbol-4507007279": 1
+    "https://www.linkedin.com/jobs/view/operador-de-bomba-de-concreto-at-jobbol-4507007279": 1,
+    "https://www.linkedin.com/jobs/view/building-envelope-consultant-at-walker-consultants-4501862907": 1,
+    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4507044213": 1,
+    "https://www.linkedin.com/jobs/view/concrete-finisher-at-scull-construction-service-inc-4507337386": 1,
+    "https://www.linkedin.com/jobs/view/production-team-member-at-oldcastle-infrastructure-4505343262": 1,
+    "https://www.linkedin.com/jobs/view/senior-specialist-field-application-engineering-at-globalfoundries-4506298193": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 30,
+    "cyclesToday": 31,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
