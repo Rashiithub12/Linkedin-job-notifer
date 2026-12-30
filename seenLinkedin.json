@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/asphalt-plant-operator-at-crh-4506882224": 1,
-    "https://www.linkedin.com/jobs/view/museum-exhibition-designer-and-preparator-grinnell-ia-at-grinnell-college-4506878164": 1,
-    "https://www.linkedin.com/jobs/view/social-media-and-design-assistant-at-cleardesk-4505029253": 1,
-    "https://www.linkedin.com/jobs/view/staff-solution-sales-engineer-confluent-at-ibm-4505030873": 1,
     "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-cartesia-4506890103": 1,
     "https://www.linkedin.com/jobs/view/teleconcertador-a-b2b-%e2%80%93-concertaci%c3%b3n-de-citas-con-empresas-at-conversia-consulting-group-4505827417": 1,
     "https://www.linkedin.com/jobs/view/vice-president-water-resources-p-e-at-crafton-tull-4505826467": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/growth-engineer-at-socure-4507504751": 1,
     "https://www.linkedin.com/jobs/view/presales-engineer-at-descasio-4505393701": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-stellar-ai-4506577196": 1,
-    "https://www.linkedin.com/jobs/view/email-acquisition-lead-at-boost-mobile-4506540800": 1
+    "https://www.linkedin.com/jobs/view/email-acquisition-lead-at-boost-mobile-4506540800": 1,
+    "https://www.linkedin.com/jobs/view/business-development-manager-at-carlson-construction-group-4506577155": 1,
+    "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-home-building-group-4506561438": 1,
+    "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-home-building-group-4506550823": 1,
+    "https://www.linkedin.com/jobs/view/coordinaci%c3%b3n-de-marketing-b2b-operaci%c3%b3n-multimarca-ai-first-at-spot2-mx-4506565591": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 129,
+    "cyclesToday": 130,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
