@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4490671051": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-a-de-calidad-rmx-at-holcim-colombia-4506854094": 1,
-    "https://www.linkedin.com/jobs/view/auxiliar-de-laborat%c3%b3rio-%e2%80%93-campo-at-keller-ambiental-4505026621": 1,
-    "https://www.linkedin.com/jobs/view/senior-revenue-ops-at-mydigitalwork-4506849374": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-growth-marketing-pleno-at-condoconta-4505803692": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-technology-operations-manager-at-quanex-4506857028": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-and-project-coordinator-at-robert-half-4505800847": 1,
     "https://www.linkedin.com/jobs/view/senior-campaign-management-at-bread-financial-4506858008": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-fever-4505377927": 1,
     "https://www.linkedin.com/jobs/view/cloud-business-development-representative-at-randstad-malaysia-4507397258": 1,
     "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507385669": 1,
-    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507394173": 1
+    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507394173": 1,
+    "https://www.linkedin.com/jobs/view/cuber-operator-at-oldcastle-apg-4505384547": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-de-produ%c3%a7%c3%a3o-iii-vaga-afirmativa-para-pcd-pessoa-com-defici%c3%aancia-an%c3%a1polis-go-at-cargill-4473452353": 1,
+    "https://www.linkedin.com/jobs/view/crm-automation-manager-at-fever-4505384659": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketeer-leadgen-ai-at-aca-group-4497641674": 1,
+    "https://www.linkedin.com/jobs/view/ai-gtm-systems-engineer-at-itential-4507302445": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 104,
+    "cyclesToday": 105,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
