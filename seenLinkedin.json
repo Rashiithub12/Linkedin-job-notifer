@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-royal-york-property-management-4488942932": 1,
-    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-langford-staffing-4489820906": 1,
-    "https://www.linkedin.com/jobs/view/sales-associate-at-latchform-4505561884": 1,
-    "https://www.linkedin.com/jobs/view/osp-engineer-at-pearce-services-4331180610": 1,
     "https://www.linkedin.com/jobs/view/senior-backend-engineer-entities-at-evenup-4446008230": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-manager-at-avantor-4499224359": 1,
     "https://www.linkedin.com/jobs/view/senior-salesforce-implementer-at-innova-4504788877": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/junior-marketing-executive-at-virtus-collective-4506508006": 1,
     "https://www.linkedin.com/jobs/view/director-of-partnerships-at-clera-hq-4506288813": 1,
     "https://www.linkedin.com/jobs/view/senior-business-operations-manager-at-bobyard-4507351217": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-representative-jp-at-eteam-4507348395": 1
+    "https://www.linkedin.com/jobs/view/customer-service-representative-jp-at-eteam-4507348395": 1,
+    "https://www.linkedin.com/jobs/view/%e6%96%bd%e5%b7%a5%e5%91%98-at-%e5%a5%94%e6%ad%a5%e7%a7%91%e6%8a%80-4505337538": 1,
+    "https://www.linkedin.com/jobs/view/field-sales-engineer-north-spain-at-hach-4507358137": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4506293516": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-specialist-at-nokia-4505332869": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 38,
+    "cyclesToday": 39,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
