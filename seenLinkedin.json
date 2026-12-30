@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/batch-maker-1st-shift-at-behr-paint-company-4506858034": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-representative-4505019906": 1,
-    "https://www.linkedin.com/jobs/view/fulfillment-specialist-at-brass-check-4506846614": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-%e2%80%94-funnel-lifecycle-at-justworks-4506836894": 1,
-    "https://www.linkedin.com/jobs/view/campaign-operation-specialist-at-tiktok-usds-joint-venture-4506843667": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-flex-h-f-at-hello-watt-4505818055": 1,
     "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4490671051": 1,
     "https://www.linkedin.com/jobs/view/supervisor-a-de-calidad-rmx-at-holcim-colombia-4506854094": 1,
     "https://www.linkedin.com/jobs/view/auxiliar-de-laborat%c3%b3rio-%e2%80%93-campo-at-keller-ambiental-4505026621": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/strategic-program-manager-gtm-growth-at-dropbox-4500424044": 1,
     "https://www.linkedin.com/jobs/view/program-management-senior-specialist-dome-activation-cloud-next-programs-at-google-operations-center-4491122161": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-uk-public-sector-at-cohere-4456859442": 1,
-    "https://www.linkedin.com/jobs/view/call-center-agent-at-snai-4507384897": 1
+    "https://www.linkedin.com/jobs/view/call-center-agent-at-snai-4507384897": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-manager-social-at-homeserve-usa-4506526960": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-supervisor-at-x-rite-4490645887": 1,
+    "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-fever-4505377927": 1,
+    "https://www.linkedin.com/jobs/view/cloud-business-development-representative-at-randstad-malaysia-4507397258": 1,
+    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507385669": 1,
+    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507394173": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,7 +8842,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 103,
+    "cyclesToday": 104,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
