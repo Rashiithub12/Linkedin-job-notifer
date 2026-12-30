@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-growth-manager-at-pt-dfi-retail-nusantara-tbk-4505559838": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-global-innovations-finance-4505561710": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-emami-ltd-4505561697": 1,
-    "https://www.linkedin.com/jobs/view/campaign-marketing-manager-at-raiqa-4504788486": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-english-speaking-at-prelude-4496822086": 1,
-    "https://www.linkedin.com/jobs/view/associate-sales-at-foodpanda-4490255962": 1,
     "https://www.linkedin.com/jobs/view/multi-cloud-cdn-scheduling-platform-engineer-graduate-cdn-platform-2027-start-at-bytedance-4475050712": 1,
     "https://www.linkedin.com/jobs/view/sr-software-engineer-at-proofpoint-4483106508": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-graduate-data-management-suite-traffic-infrastructure-2027-start-at-bytedance-4475064116": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/area-collection-manager-commercial-vehicle-loans-soft-bkt-at-skilllabs-4506291081": 1,
     "https://www.linkedin.com/jobs/view/pizza-makers-all-shifts%21-03902-at-domino-s-4505318714": 1,
     "https://www.linkedin.com/jobs/view/customer-service-rep-07332-10580-w-state-st-unit-104-at-domino-s-4505318736": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-rep-03700-907-sumner-ave-at-domino-s-4505329413": 1
+    "https://www.linkedin.com/jobs/view/customer-service-rep-03700-907-sumner-ave-at-domino-s-4505329413": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-foundhex-4506271790": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-nexuzhealth-at-nexuzhealth-4480670039": 1,
+    "https://www.linkedin.com/jobs/view/perfomance-marketing-manager-perfomance-marketing-at-brokoli-digital-4506269878": 1,
+    "https://www.linkedin.com/jobs/view/sales-manager-two-wheeler-loans-at-skilllabs-4506291082": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-rep-01319-1631-washington-st-e-at-domino-s-4505320792": 1,
+    "https://www.linkedin.com/jobs/view/%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d8%a7%d9%84-%d9%88%d8%ae%d8%af%d9%85%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-4505325500": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 12,
+    "cyclesToday": 13,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
