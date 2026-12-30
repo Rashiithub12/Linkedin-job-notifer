@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-manager-at-dentsu-4497512648": 1,
-    "https://www.linkedin.com/jobs/view/campaign-manager-social-at-omnicom-media-4489885817": 1,
     "https://www.linkedin.com/jobs/view/digital-growth-manager-at-pt-dfi-retail-nusantara-tbk-4505559838": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-global-innovations-finance-4505561710": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-emami-ltd-4505561697": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/construction-laborer-installer-chittenango-ny-at-clayton-home-building-group-4506276778": 1,
     "https://www.linkedin.com/jobs/view/lead-qualification-telesales-agent-english-at-callindo-4506272793": 1,
     "https://www.linkedin.com/jobs/view/area-collection-manager-commercial-vehicle-loans-soft-bkt-at-skilllabs-4506291081": 1,
-    "https://www.linkedin.com/jobs/view/pizza-makers-all-shifts%21-03902-at-domino-s-4505318714": 1
+    "https://www.linkedin.com/jobs/view/pizza-makers-all-shifts%21-03902-at-domino-s-4505318714": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-rep-07332-10580-w-state-st-unit-104-at-domino-s-4505318736": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-rep-03700-907-sumner-ave-at-domino-s-4505329413": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 11,
+    "cyclesToday": 12,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
