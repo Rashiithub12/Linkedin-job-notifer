@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/creative-director-copy-at-klick-4498469557": 1,
-    "https://www.linkedin.com/jobs/view/medior-senior-adviseur-geohydrologie-at-stantec-4505418555": 1,
-    "https://www.linkedin.com/jobs/view/expression-of-interest-environmental-scientists-engineers-contaminated-land-at-stantec-4505487203": 1,
-    "https://www.linkedin.com/jobs/view/geowissenschaftler-grundwasser-umweltingenieur-hydrogeologie-at-luxsearch%c2%ae-4506348238": 1,
     "https://www.linkedin.com/jobs/view/research-specialist-at-chemanager-international-4505808180": 1,
     "https://www.linkedin.com/jobs/view/bouw-hulp-at-booston-io-4505592912": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-lead-at-aim-4506837903": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/responsable-socis-i-donants-a-equitat-org-%f0%9f%8e%93-at-candee-4506534694": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-scale-army-careers-4497331505": 1,
     "https://www.linkedin.com/jobs/view/enrollment-development-specialist-i-in-la-county-at-altamed-health-services-4370842367": 1,
-    "https://www.linkedin.com/jobs/view/enrollment-development-specialist-i-in-la-county-at-altamed-health-services-4370848187": 1
+    "https://www.linkedin.com/jobs/view/enrollment-development-specialist-i-in-la-county-at-altamed-health-services-4370848187": 1,
+    "https://www.linkedin.com/jobs/view/sr-solutions-engineer-channels-hong-kong-at-f5-4492008996": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-manager-m-w-d-at-hans-segm%c3%bcller-polsterm%c3%b6belfabrik-4497465231": 1,
+    "https://www.linkedin.com/jobs/view/gestor-a-de-tr%c3%a1fego-pago-at-my-farm-agro-educa%c3%a7%c3%a3o-4500337008": 1,
+    "https://www.linkedin.com/jobs/view/team-lead-kam-at-smartbox-group-4507396041": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8840,7 +8840,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 100,
+    "cyclesToday": 101,
     "matchedToday": 7,
     "sentToday": 7,
     "lastSummaryDate": ""
