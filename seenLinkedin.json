@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-maxius-trading-pte-ltd-4505033953": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-saas-at-kanna-4495170822": 1,
     "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505833231": 1,
     "https://www.linkedin.com/jobs/view/director-sales-operations-at-boulevard-4505825514": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-unframe-4507523332": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-unframe-4507526290": 1,
     "https://www.linkedin.com/jobs/view/staff-growth-technology-manager-at-intuit-4491498576": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-cmb-insurance-brokers-4506246846": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-cmb-insurance-brokers-4506246846": 1,
+    "https://www.linkedin.com/jobs/view/research-specialist-at-chemanager-international-4506552337": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 133,
+    "cyclesToday": 134,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
