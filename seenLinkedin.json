@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/salesforce-cpq-senior-consultant-functional-transformation-at-deloitte-4420408695": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-cpq-experlogix-at-novbliss-4505552950": 1,
-    "https://www.linkedin.com/jobs/view/apac-growth-manager-app-delivery-at-chagee-4505566370": 1,
-    "https://www.linkedin.com/jobs/view/conversion-and-growth-specialist-at-convx-asia-4505566381": 1,
     "https://www.linkedin.com/jobs/view/team-lead-funding-at-bridgefund-4506699061": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-veeam-software-4481950318": 1,
     "https://www.linkedin.com/jobs/view/offer-marketing-channel-development-specialist-at-persol-career-brs-bilingual-recruitment-solutions-4504415022": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/experienced-construction-operators-at-markham-contracting-co-inc-4506262116": 1,
     "https://www.linkedin.com/jobs/view/founding-business-development-representative-at-wisdomate-4507015739": 1,
     "https://www.linkedin.com/jobs/view/assistente-de-prospec%c3%a7%c3%a3o-rela%c3%a7%c3%b5es-internacionais-senior-sdr-latam-at-ibs-international-business-school-americas-4505318611": 1,
-    "https://www.linkedin.com/jobs/view/lead-retail-sales-associate-at-ablelight-4505319677": 1
+    "https://www.linkedin.com/jobs/view/lead-retail-sales-associate-at-ablelight-4505319677": 1,
+    "https://www.linkedin.com/jobs/view/leerling-betontimmerman-funderingswerker-%e2%80%93-dordrecht-axtreno-at-jobster-4506283298": 1,
+    "https://www.linkedin.com/jobs/view/leerling-stratenmaker-in-leeuwarden-axtreno-at-jobster-4506272263": 1,
+    "https://www.linkedin.com/jobs/view/betonwerker-in-monster-axtreno-at-jobster-4506263596": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-business-analyst-senior-associate-at-pwc-acceleration-center-india-4496487752": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8833,7 +8833,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 3,
+    "cyclesToday": 4,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
