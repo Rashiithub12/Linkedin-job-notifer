@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/baumaschinenmechaniker-in-efz-im-aussendienst-at-claym-kommunikation-gmbh-4506694550": 1,
     "https://www.linkedin.com/jobs/view/business-development-associate-at-codingal-4505004000": 1,
     "https://www.linkedin.com/jobs/view/business-development-associate-at-codingal-4504797236": 1,
     "https://www.linkedin.com/jobs/view/sr-field-marketing-manager-se-asia-oceania-r5941-at-shield-4491210171": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-virtustant-4505346401": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-outmarket-ai-4507331830": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-representative-at-curaleaf-4505486093": 1,
-    "https://www.linkedin.com/jobs/view/avp-sales-technology-lead-at-metlife-4491755531": 1
+    "https://www.linkedin.com/jobs/view/avp-sales-technology-lead-at-metlife-4491755531": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-client-partner-enterprise-ai-remote-at-crewlia-4507030825": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 35,
+    "cyclesToday": 36,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
