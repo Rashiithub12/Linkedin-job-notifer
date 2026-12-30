@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-4505585374": 1,
-    "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-honeywell-technologies-4490779862": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-unbound-ia-4506813536": 1,
-    "https://www.linkedin.com/jobs/view/network-software-engineer-at-toss-4498413343": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-outbound-emea-at-justt-4505586379": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-dach-m-w-d-public-sector-at-sosafe-4447081321": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-japan-at-opswat-4466306246": 1,
-    "https://www.linkedin.com/jobs/view/housecall-community-liaison-hillsborough-county-fl-at-ennoble-care-4504798985": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-analyst-at-bluehost-4499245308": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-security-at-paxocean-4499254525": 1,
-    "https://www.linkedin.com/jobs/view/middleware-engineer-hubspot-ai-integration-specialist-hybrid-at-link37-4506823055": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-m-w-d-at-caya-4505006669": 1,
     "https://www.linkedin.com/jobs/view/senior-affiliates-referral-operations-apac-based-at-binance-4498439047": 1,
     "https://www.linkedin.com/jobs/view/ad-operations-manager-at-olive-4505588158": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-remote-at-club-feast-4506811624": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/go-to-market-gtm-associate-at-uno-infotech-systems-4506516636": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506250131": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-construction-tenders-at-timescapes-4486932523": 1,
-    "https://www.linkedin.com/jobs/view/membership-sales-manager-at-isprout-managed-office-space-4506513619": 1
+    "https://www.linkedin.com/jobs/view/membership-sales-manager-at-isprout-managed-office-space-4506513619": 1,
+    "https://www.linkedin.com/jobs/view/marketing-engineer-gtm-at-figma-4499057331": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-harness-4465245734": 1,
+    "https://www.linkedin.com/jobs/view/global-solutions-senior-associate-cross-measurement-activation-at-google-4499000281": 1,
+    "https://www.linkedin.com/jobs/view/pre-sales-solutions-engineer-hyperscaler-at-cisco-4500240143": 1,
+    "https://www.linkedin.com/jobs/view/pre-sales-solutions-engineer-hyperscaler-at-cisco-4500225726": 1,
+    "https://www.linkedin.com/jobs/view/growth-martech-senior-specialist-at-crypto-com-4481427734": 1,
+    "https://www.linkedin.com/jobs/view/operational-excellence-specialist-at-cabify-4507379180": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-associate-at-archer-4490407261": 1,
+    "https://www.linkedin.com/jobs/view/performance-ads-marketing-executive-at-yugen-consultting-4505364008": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-shyamoli-shyamoli-paribahan-private-limited-4505353983": 1,
+    "https://www.linkedin.com/jobs/view/general-manager-at-sciplay-4507381022": 1,
+    "https://www.linkedin.com/jobs/view/assistant-4506521405": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8838,7 +8838,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 76,
+    "cyclesToday": 77,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
