@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/quality-director-at-michael-page-4504775953": 1,
-    "https://www.linkedin.com/jobs/view/data-analyst-at-air-apps-4481671535": 1,
-    "https://www.linkedin.com/jobs/view/data-engineer-at-air-apps-4501600601": 1,
-    "https://www.linkedin.com/jobs/view/excavator-operator-gruyere-at-thiess-4466439698": 1,
-    "https://www.linkedin.com/jobs/view/laboratory-technician-sustainable-constructions-at-imerys-4498973562": 1,
-    "https://www.linkedin.com/jobs/view/leerling-betontimmerman-at-dura-vermeer-4473155205": 1,
-    "https://www.linkedin.com/jobs/view/maurer-stahlbetonbauer-m-w-d-at-schwalbe-baugesellschaft-4504793346": 1,
-    "https://www.linkedin.com/jobs/view/field-assistant-superintendent-at-the-beck-group-4464526874": 1,
-    "https://www.linkedin.com/jobs/view/leadership-role-digital-email-marketing-gcc-client-at-people-konnect-4501678522": 1,
-    "https://www.linkedin.com/jobs/view/m%c5%82odszy-operator-m%c5%82odsza-operatorka-proces%c3%b3w-galwanicznych-bez-do%c5%9bwiadczenia-zapewniamy-szkolenie-at-collins-aerospace-4474787040": 1,
     "https://www.linkedin.com/jobs/view/kwp-extruder-operator-at-kw-plastics-4504773564": 1,
     "https://www.linkedin.com/jobs/view/engineering-geologist-at-lead-consult-4505536990": 1,
     "https://www.linkedin.com/jobs/view/sales-engineer-at-united-for-engineering-4504775940": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/community-and-partnership-specialist-at-axcel-learning-4506289098": 1,
     "https://www.linkedin.com/jobs/view/domino-s-pizza-maker-csr-selah-wa-7096-at-domino-s-4505315897": 1,
     "https://www.linkedin.com/jobs/view/field-patient-experience-specialist-at-duo-health-4507328363": 1,
-    "https://www.linkedin.com/jobs/view/community-health-worker-at-duo-health-4497823298": 1
+    "https://www.linkedin.com/jobs/view/community-health-worker-at-duo-health-4497823298": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-de-proyectos-de-i%2bd-en-microalgas-y-biomasas-acu%c3%a1ticas-at-ainia-4505065972": 1,
+    "https://www.linkedin.com/jobs/view/mud-crab-aquaculture-specialist-at-nextjobz-4505072560": 1,
+    "https://www.linkedin.com/jobs/view/communications-specialist-project-phoenix-at-crh-4491889117": 1,
+    "https://www.linkedin.com/jobs/view/r-d-formulation-scientist-at-crosslinked-4506279621": 1,
+    "https://www.linkedin.com/jobs/view/dakdekker-leerling-dakdekker-of-projectleider-dakwerken-%e2%80%93-rotterdam-axtreno-at-jobster-4506278463": 1,
+    "https://www.linkedin.com/jobs/view/dakdekker-leerling-dakdekker-of-projectleider-dakwerken-%e2%80%93-roosendaal-axtreno-at-jobster-4506279196": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-mendable-4506289148": 1,
+    "https://www.linkedin.com/jobs/view/everestdx-senior-apigee-engineer-at-everestdx-inc-4507335046": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-us-at-aiprise-4506271810": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-4506251308": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8829,13 +8829,14 @@
     "manager, gtm strategy & planning|||opengov inc.": "2026-12-29T15:53:09.102Z",
     "programme manager, gtm, ai security|||f5": "2026-12-29T16:03:48.842Z",
     "growth marketing manager|||bave design studio": "2026-12-29T23:44:06.114Z",
-    "gtm campaign initiative manager|||anz": "2026-12-29T23:44:07.769Z"
+    "gtm campaign initiative manager|||anz": "2026-12-29T23:44:07.769Z",
+    "gtm engineer|||mendable": "2026-12-30T01:14:24.609Z"
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 7,
-    "matchedToday": 0,
-    "sentToday": 0,
+    "cyclesToday": 8,
+    "matchedToday": 1,
+    "sentToday": 1,
     "lastSummaryDate": ""
   }
 }
