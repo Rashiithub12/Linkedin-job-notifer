@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-nebius-4505037590": 1,
-    "https://www.linkedin.com/jobs/view/abm-demand-generation-manager-at-drips-4505831135": 1,
-    "https://www.linkedin.com/jobs/view/hubspot-specialist-at-insidea-4505595860": 1,
     "https://www.linkedin.com/jobs/view/asphalt-plant-operator-at-crh-4506882224": 1,
     "https://www.linkedin.com/jobs/view/museum-exhibition-designer-and-preparator-grinnell-ia-at-grinnell-college-4506878164": 1,
     "https://www.linkedin.com/jobs/view/social-media-and-design-assistant-at-cleardesk-4505029253": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/maurer-stahlbetonbauer-m-w-d-at-schwalbe-baugesellschaft-4505351794": 1,
     "https://www.linkedin.com/jobs/view/lead-hand-%e2%80%93-outdoor-construction-general-labor-at-black-label-built-4507309252": 1,
     "https://www.linkedin.com/jobs/view/sr-pre-sales-engineer-at-neo4j-4500029967": 1,
-    "https://www.linkedin.com/jobs/view/growth-engineer-at-socure-4507504751": 1
+    "https://www.linkedin.com/jobs/view/growth-engineer-at-socure-4507504751": 1,
+    "https://www.linkedin.com/jobs/view/presales-engineer-at-descasio-4505393701": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-stellar-ai-4506577196": 1,
+    "https://www.linkedin.com/jobs/view/email-acquisition-lead-at-boost-mobile-4506540800": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 128,
+    "cyclesToday": 129,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
