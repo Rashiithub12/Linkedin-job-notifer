@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/carpentry-crew-leader-at-red-branch-outdoor-living-4505584871": 1,
-    "https://www.linkedin.com/jobs/view/ingeniero-a-de-preventa-cloud-infrastructure-at-izertis-4506820814": 1,
-    "https://www.linkedin.com/jobs/view/staff-product-marketing-specialist-at-renesas-electronics-4498998873": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-at-alan-4506821936": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-at-alan-4506820973": 1,
     "https://www.linkedin.com/jobs/view/crm-manager-at-holywater-tech-4506827375": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/senior-software-engineer-at-n-able-4417939691": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-ai-solutions-at-bauer-media-group-4505303594": 1,
     "https://www.linkedin.com/jobs/view/robo%e8%b0%83%e5%ba%a6%e7%ae%97%e6%b3%95-at-momenta-4505335440": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-analyst-at-coda-4500257537": 1
+    "https://www.linkedin.com/jobs/view/revenue-operations-analyst-at-coda-4500257537": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-native-product-london-at-sosafe-4499893799": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-cision-4500243067": 1,
+    "https://www.linkedin.com/jobs/view/saas-business-development-representative-m-f-d-at-buynomics-4497763036": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8839,7 +8839,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 92,
+    "cyclesToday": 93,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
