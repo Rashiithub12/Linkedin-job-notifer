@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/telecallers-m-w-d-sales-business-development-at-exzellent-at-exzellent-4503070162": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-manager-sales-data-analyst-h-f-at-easyvista-4503485154": 1,
-    "https://www.linkedin.com/jobs/view/service-technician-%e2%80%93-warehouse-automation-at-lexit-group-sweden-ab-4506686484": 1,
-    "https://www.linkedin.com/jobs/view/full-stack-developer-at-fireblaze-ai-school-4505550776": 1,
-    "https://www.linkedin.com/jobs/view/creative-strategy-lead-newsroom-at-the-smart-local-tsl-media-group-4505536285": 1,
     "https://www.linkedin.com/jobs/view/corporate-ehs-manager-at-bizlink-group-4506673444": 1,
     "https://www.linkedin.com/jobs/view/french-team-leader-centre-d-appels-porto-at-cloudheight-solutions-4505529690": 1,
     "https://www.linkedin.com/jobs/view/junior-social-media-associate-at-air-apps-4501694144": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/product-specialist-hematology-at-arabian-ethicals-4505353506": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-nutreco-4506293703": 1,
     "https://www.linkedin.com/jobs/view/brand-activation-executive-at-the-body-shop-vietnam-4506500670": 1,
-    "https://www.linkedin.com/jobs/view/crm-customer-campaigns-and-interaction-manager-at-teb-4505348805": 1
+    "https://www.linkedin.com/jobs/view/crm-customer-campaigns-and-interaction-manager-at-teb-4505348805": 1,
+    "https://www.linkedin.com/jobs/view/lab-specialist-at-qnity-4507018895": 1,
+    "https://www.linkedin.com/jobs/view/shi-archivist-at-sealaska-4504606628": 1,
+    "https://www.linkedin.com/jobs/view/sr-global-marketing-operations-specialist-at-%e7%be%8e%e5%9b%bdtsi%e9%9b%86%e5%9b%a2%e4%b8%ad%e5%9b%bd%e5%85%ac%e5%8f%b8-4507346815": 1,
+    "https://www.linkedin.com/jobs/view/sap-fi-mm-team-lead-at-sqlink-group-4505353572": 1,
+    "https://www.linkedin.com/jobs/view/cloud-manager-at-sqlink-group-4505353589": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8834,7 +8834,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 53,
+    "cyclesToday": 54,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
