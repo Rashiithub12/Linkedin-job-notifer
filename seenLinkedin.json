@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-saas-at-kanna-4495170822": 1,
-    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4505833231": 1,
     "https://www.linkedin.com/jobs/view/director-sales-operations-at-boulevard-4505825514": 1,
     "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4506871169": 1,
     "https://www.linkedin.com/jobs/view/extraction-specialist-at-verano-4502469049": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-unframe-4507526290": 1,
     "https://www.linkedin.com/jobs/view/staff-growth-technology-manager-at-intuit-4491498576": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-cmb-insurance-brokers-4506246846": 1,
-    "https://www.linkedin.com/jobs/view/research-specialist-at-chemanager-international-4506552337": 1
+    "https://www.linkedin.com/jobs/view/research-specialist-at-chemanager-international-4506552337": 1,
+    "https://www.linkedin.com/jobs/view/auxiliar-de-operador-de-gr%c3%a3os-santa-mariana-pr-at-cocamar-cooperativa-agrindustrial-4506580237": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-ai-fintech-startup-%c2%a340-50k-%2b-commission-at-jumpstart-4507381296": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,7 +8843,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 134,
+    "cyclesToday": 135,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
