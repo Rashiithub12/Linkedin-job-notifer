@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-b2b-tech-at-raw-marketing-4505256939": 1,
-    "https://www.linkedin.com/jobs/view/lighting-leader-engineer-at-skillzone-4505055202": 1,
-    "https://www.linkedin.com/jobs/view/timmerman-at-akerbouw-4506884947": 1,
-    "https://www.linkedin.com/jobs/view/%e9%a1%b9%e7%9b%ae%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88weber%e5%9c%b0%e5%9d%aa%ef%bc%89-at-%e5%9c%a3%e6%88%88%e7%8f%ad%e7%9f%b3%e8%86%8f%e5%bb%ba%e6%9d%90-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505045644": 1,
-    "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%881-at-%e6%b5%b7%e5%8d%9a-4505055210": 1,
-    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-%e4%b8%8a%e6%b5%b7%e5%9b%bd%e8%81%94%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505048437": 1,
     "https://www.linkedin.com/jobs/view/titre%0a-%0a-%0a-responsable-marketing-acquisition-b2b-h-f-cdi-at-citeo-4505037879": 1,
     "https://www.linkedin.com/jobs/view/technician-ceramics-casting-at-the-new-school-4493037676": 1,
     "https://www.linkedin.com/jobs/view/ai-agent%e5%bc%80%e5%8f%91%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%8826%e5%b9%b4%e5%ba%94%e5%b1%8a%e7%94%9f%ef%bc%89-at-%e7%ab%8b%e9%82%a6%e4%b8%ad%e5%9b%bd-4505060043": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/marketing-automation-sales-operations-administrator-at-orr-protection-4507523719": 1,
     "https://www.linkedin.com/jobs/view/senior-data-automation-marketing-ops-lead-digital-marketing-at-palo-alto-networks-4505701558": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-anagram-4507533448": 1,
-    "https://www.linkedin.com/jobs/view/assistente-de-customer-success-at-alpe-4505395837": 1
+    "https://www.linkedin.com/jobs/view/assistente-de-customer-success-at-alpe-4505395837": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-de-etar-at-universidade-do-porto-4506587053": 1,
+    "https://www.linkedin.com/jobs/view/labeling-artwork-controller-consultant-at-clinchoice-4390750681": 1,
+    "https://www.linkedin.com/jobs/view/integrated-stormwater-leader-at-apex-companies-4507395502": 1,
+    "https://www.linkedin.com/jobs/view/integrated-stormwater-leader-at-apex-companies-4507399319": 1,
+    "https://www.linkedin.com/jobs/view/marketing-engineer-at-outmarket-ai-4507515906": 1,
+    "https://www.linkedin.com/jobs/view/community-outreach-engagement-representative-entry-level-at-gem-4506569615": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8844,7 +8844,7 @@
   },
   "stats": {
     "date": "2026-12-30",
-    "cyclesToday": 141,
+    "cyclesToday": 142,
     "matchedToday": 11,
     "sentToday": 11,
     "lastSummaryDate": ""
