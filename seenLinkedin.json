@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operator-betoncentrale-vaprobanen-at-jobster-4506276279": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-netherlands-at-tekst-4507024402": 1,
     "https://www.linkedin.com/jobs/view/community-and-partnership-specialist-at-axcel-learning-4506289098": 1,
     "https://www.linkedin.com/jobs/view/domino-s-pizza-maker-csr-selah-wa-7096-at-domino-s-4505315897": 1,
     "https://www.linkedin.com/jobs/view/field-patient-experience-specialist-at-duo-health-4507328363": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/business-development-representative-at-sojo-4506760339": 1,
     "https://www.linkedin.com/jobs/view/general-manager-new-ventures-at-the-flex-4507834117": 1,
     "https://www.linkedin.com/jobs/view/general-manager-new-ventures-at-the-flex-4507822689": 1,
-    "https://www.linkedin.com/jobs/view/general-manager-new-ventures-at-the-flex-4507833107": 1
+    "https://www.linkedin.com/jobs/view/general-manager-new-ventures-at-the-flex-4507833107": 1,
+    "https://www.linkedin.com/jobs/view/application-specialist-prairieland-fs-kinderhook-il-at-prairieland-fs-inc-4506756669": 1,
+    "https://www.linkedin.com/jobs/view/general-manager-new-ventures-at-the-flex-4507815896": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 143,
+    "cyclesToday": 144,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
