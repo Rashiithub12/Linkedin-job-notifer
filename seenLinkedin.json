@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/creative-content-specialist-at-skylink-studio-4507028200": 1,
-    "https://www.linkedin.com/jobs/view/system-engineer-at-hacksaw-gaming-4507026251": 1,
-    "https://www.linkedin.com/jobs/view/senior-systems-engineer-at-hacksaw-gaming-4507027201": 1,
-    "https://www.linkedin.com/jobs/view/barista-insomnia-gorey-at-insomnia-coffee-4505861909": 1,
     "https://www.linkedin.com/jobs/view/sales-application-engineer-at-l-%c3%a9tincelle-rh-4505877330": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-manager-4505072440": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-animal-kingdom%c2%ae-4505867751": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/partner-alliances-solutions-engineer-remote-us-at-dynatrace-4500260773": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-sales-search-partners-4506714169": 1,
     "https://www.linkedin.com/jobs/view/direct-acquisition-manager%e2%80%8b-at-marsh-4490445399": 1,
-    "https://www.linkedin.com/jobs/view/direct-acquisition-manager%e2%80%8b-at-marsh-4490447405": 1
+    "https://www.linkedin.com/jobs/view/direct-acquisition-manager%e2%80%8b-at-marsh-4490447405": 1,
+    "https://www.linkedin.com/jobs/view/paid-search-manager-at-omnicom-media-4483666730": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-specialist-at-exame-4498304293": 1,
+    "https://www.linkedin.com/jobs/view/sales-ops-consultant-at-deloitte-4475182300": 1,
+    "https://www.linkedin.com/jobs/view/sales-ops-consultant-at-deloitte-4475177472": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8848,7 +8848,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 57,
+    "cyclesToday": 58,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
