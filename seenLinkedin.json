@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lead-chemical-engineer-at-nalco-water-an-ecolab-company-4499807562": 1,
-    "https://www.linkedin.com/jobs/view/waterbased-wood-coatings-chemist-at-cps-inc-4464894489": 1,
-    "https://www.linkedin.com/jobs/view/formulation-scientist-at-cps-inc-4498497554": 1,
-    "https://www.linkedin.com/jobs/view/couvreur-h-f-at-on-recrute-en-aveyron-4506224327": 1,
-    "https://www.linkedin.com/jobs/view/couvreur-h-f-at-on-recrute-en-aveyron-4506211828": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4494340534": 1,
     "https://www.linkedin.com/jobs/view/senior-commercial-revenue-lead-at-temenos-4491545908": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-quinstreet-4498622468": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-quinstreet-4498627280": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/development-manager-at-american-lung-association-4463132475": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-attentive-4484763198": 1,
     "https://www.linkedin.com/jobs/view/ai-evangelist-at-leap-legal-software-4498366462": 1,
-    "https://www.linkedin.com/jobs/view/coordinating-producer-latam-prime-video-live-sports-at-prime-video-amazon-mgm-studios-4477893396": 1
+    "https://www.linkedin.com/jobs/view/coordinating-producer-latam-prime-video-live-sports-at-prime-video-amazon-mgm-studios-4477893396": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-venn-4491778591": 1,
+    "https://www.linkedin.com/jobs/view/executive-b2b-paid-media-at-ethinos-4506733058": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-4506728376": 1,
+    "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-at-microsourcing-4500678819": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-all-genders-benelux-brussels-at-seeburger-4497979824": 1,
+    "https://www.linkedin.com/jobs/view/sdr-at-social-impact-startup-%c2%a335-50k-%2b-commission-at-jumpstart-4507377644": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8860,7 +8860,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 82,
+    "cyclesToday": 83,
     "matchedToday": 16,
     "sentToday": 16,
     "lastSummaryDate": ""
