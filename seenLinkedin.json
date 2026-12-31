@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/commercial-ops-specialist-heavy-industry-at-ge-vernova-4505834019": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-primegroupofhotels-4505001364": 1,
-    "https://www.linkedin.com/jobs/view/communications-and-outreach-manager-ccse-at-kennesaw-state-university-4506897712": 1,
-    "https://www.linkedin.com/jobs/view/crm-commercial-excellence-specialist-at-b-braun-group-4505853006": 1,
-    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4506894942": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-chalk-4505837454": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-chalk-4505831776": 1,
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507006426": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-%e2%80%93-ia-software-engineering-h-f-at-engradar-4507003509": 1,
     "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505816052": 1,
     "https://www.linkedin.com/jobs/view/social-media-executive-at-skyy-rider-electric-4504792964": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507008323": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/agile-delivery-lead-qa-engineer-at-luxoft-4507373805": 1,
     "https://www.linkedin.com/jobs/view/agile-delivery-lead-qa-engineer-at-luxoft-4507387138": 1,
     "https://www.linkedin.com/jobs/view/ingeniero-a-de-aplicaci%c3%b3n-miner%c3%ada-copiap%c3%b3-at-ecolab-4389434229": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-rep-09191-3100-west-iles-ave-at-domino-s-4505378899": 1
+    "https://www.linkedin.com/jobs/view/customer-service-rep-09191-3100-west-iles-ave-at-domino-s-4505378899": 1,
+    "https://www.linkedin.com/jobs/view/m%c5%82odszy-specjalista-m%c5%82odsza-specjalistka-at-top-100-kancelarii-4506585617": 1,
+    "https://www.linkedin.com/jobs/view/assistant-chemist-at-mining-remediation-authority-4507542635": 1,
+    "https://www.linkedin.com/jobs/view/consultant-data-digital-junior-paris-at-cartelis-4506573826": 1,
+    "https://www.linkedin.com/jobs/view/sr-product-marketing-mgr-go-to-market-at-oblq-4506581686": 1,
+    "https://www.linkedin.com/jobs/view/junior-growth-marketing-manager-at-twid-4506511783": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-bdr-at-cosaporto-gifting-catering-4507360866": 1,
+    "https://www.linkedin.com/jobs/view/client-development-specialist-at-vertical-insure-4507519614": 1,
+    "https://www.linkedin.com/jobs/view/communications-assistant-at-great-lakes-outreach-wisconsin-4506502370": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-rep-02785-at-domino-s-4505399877": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8841,13 +8841,14 @@
     "strategic program manager, gtm growth|||dropbox": "2026-12-30T16:54:46.380Z",
     "manager, gtm strategy & operations, square|||square": "2026-12-30T19:14:27.161Z",
     "regional gtm manager, monday service (nam)|||monday.com": "2026-12-30T22:54:46.072Z",
-    "research outreach specialist - interviewer_ jackson medical mall | jackson heart study|||university of mississippi medical center": "2026-12-31T00:34:30.720Z"
+    "research outreach specialist - interviewer_ jackson medical mall | jackson heart study|||university of mississippi medical center": "2026-12-31T00:34:30.720Z",
+    "product marketing mgr - go to market|||oblq": "2026-12-31T02:24:53.423Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 14,
-    "matchedToday": 1,
-    "sentToday": 1,
+    "cyclesToday": 15,
+    "matchedToday": 2,
+    "sentToday": 2,
     "lastSummaryDate": ""
   }
 }
