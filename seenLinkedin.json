@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/analista-de-cobro-at-holcim-abs-4505828671": 1,
-    "https://www.linkedin.com/jobs/view/tecnico-commerciale-nord-est-at-hexagon-manufacturing-intelligence-4499297525": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-agentforce-for-life-sciences-forward-deployed-engineer-products-and-platforms-at-deloitte-4490912989": 1,
-    "https://www.linkedin.com/jobs/view/presales-solution-engineer-appharbr-at-geoedge-4496457740": 1,
     "https://www.linkedin.com/jobs/view/pricing-manager-at-collibra-4490134803": 1,
     "https://www.linkedin.com/jobs/view/graduate-engineer-ground-engineering-at-arup-4489753227": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-korean-english-speaking-seoul-at-a-%2430b-ai-agent-company-at-harper-4505852411": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/senior-growth-operations-manager-at-jobgether-4506701683": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-operations-ii-at-navokaar-4507568803": 1,
     "https://www.linkedin.com/jobs/view/bdr-sdr-north-america-at-naboo-4507574659": 1,
-    "https://www.linkedin.com/jobs/view/outbound-telecalling-linkedin-outreach-specialist-at-bizntl-4505733516": 1
+    "https://www.linkedin.com/jobs/view/outbound-telecalling-linkedin-outreach-specialist-at-bizntl-4505733516": 1,
+    "https://www.linkedin.com/jobs/view/lead-crm-at-paisabazaar-4507565934": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-sk-jewellery-sdn-bhd-4506596882": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-haris-co-4505727763": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4507569897": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8848,7 +8848,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 53,
+    "cyclesToday": 54,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
