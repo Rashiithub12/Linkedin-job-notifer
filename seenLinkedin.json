@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/project-supervisor-at-captain-barbershop-4505841137": 1,
     "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-jobgether-4505847293": 1,
     "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-jobgether-4505843429": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-campaign-executive-at-pinnacle-4505045924": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/%e9%a1%b9%e7%9b%ae%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88weber%e5%9c%b0%e5%9d%aa%ef%bc%89-at-%e5%9c%a3%e6%88%88%e7%8f%ad%e7%9f%b3%e8%86%8f%e5%bb%ba%e6%9d%90-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505711589": 1,
     "https://www.linkedin.com/jobs/view/%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e5%b8%83%e7%90%85%e8%bd%b2%e9%94%b6%e7%89%b9-%e4%b8%8a%e6%b5%b7-%e6%b5%8b%e9%87%8f%e8%ae%be%e5%a4%87%e8%b4%b8%e6%98%93%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505715336": 1,
     "https://www.linkedin.com/jobs/view/vice-president-of-revenue-operations-at-kharon-4485021778": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-thousands-of-years-media-sdn-bhd-4506586580": 1
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-thousands-of-years-media-sdn-bhd-4506586580": 1,
+    "https://www.linkedin.com/jobs/view/remote-sales-development-specialist-%241-500-guarantee-at-spinwheel-sales-llc-4506598068": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8846,7 +8846,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 20,
+    "cyclesToday": 21,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
