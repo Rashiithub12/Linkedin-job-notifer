@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4507012140": 1,
-    "https://www.linkedin.com/jobs/view/provenfluence-campaign-operations-analytics-associate-agadir-at-endeavouron-4506897560": 1,
-    "https://www.linkedin.com/jobs/view/tele-marketing-manager-at-kheewa-incorporation-4505842309": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-and-member-specialist-at-24-hour-fitness-4505825946": 1,
     "https://www.linkedin.com/jobs/view/sales-ops-manager-at-waste-solution-services-4506891974": 1,
     "https://www.linkedin.com/jobs/view/manager-assistant-manager-sustainability-at-lalamove-4507008240": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4507544329": 1,
     "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4507540477": 1,
     "https://www.linkedin.com/jobs/view/research-outreach-specialist-interviewer-jackson-medical-mall-jackson-heart-study-at-university-of-mississippi-medical-center-4505708514": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-specialist-at-socure-4507553068": 1
+    "https://www.linkedin.com/jobs/view/field-marketing-specialist-at-socure-4507553068": 1,
+    "https://www.linkedin.com/jobs/view/representante-de-desenvolvimento-de-vendas-at-stay4you-4505713294": 1,
+    "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4507549318": 1,
+    "https://www.linkedin.com/jobs/view/care-manager-at-apollo-care-alliance-4507548207": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8845,7 +8845,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 5,
+    "cyclesToday": 6,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
