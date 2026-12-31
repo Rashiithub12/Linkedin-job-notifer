@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/heavy-equipment-operator-at-mcgill-environmental-systems-mcgill-compost-4506239028": 1,
-    "https://www.linkedin.com/jobs/view/coater-operator-d-shift-at-mohawk-industries-4506226608": 1,
-    "https://www.linkedin.com/jobs/view/industrial-design-manager-at-clark-schaefer-hackett-4505300669": 1,
-    "https://www.linkedin.com/jobs/view/sr-staff-engineer-product-marketing-segment-marketing-at-renesas-electronics-4422337477": 1,
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-kurmak-yap%c4%b1-concept-4505313097": 1,
-    "https://www.linkedin.com/jobs/view/product-promotion-specialist-at-opella-4507068108": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-niyantara-supply-chain-management-pvt-ltd-4506212948": 1,
-    "https://www.linkedin.com/jobs/view/abm-and-field-marketing-specialist-us-remote-at-perfectserve-4507069308": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-enterprise-at-mekari-4505303420": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-at-p-louise-4507054997": 1,
-    "https://www.linkedin.com/jobs/view/performance-media-manager-paid-search-%2b-paid-social-at-collective-measures-media-analytics-4499292737": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506229688": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-at-cohere-4418854672": 1,
     "https://www.linkedin.com/jobs/view/operador-a-iii-vaga-afirmativa-para-pcd-pessoa-com-defici%c3%aancia-maring%c3%a1-pr-at-cargill-4473447555": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-cerby-4483780114": 1,
     "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-tech-aws-marketing-amazon-at-amazon-web-services-aws-4455906543": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-overland-ai-4474714861": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-pharmaceuticals-medical-devices-at-emagia-4507597788": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-pharmaceuticals-medical-devices-at-emagia-4507597788": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-xaventis-technologies-4506722610": 1,
+    "https://www.linkedin.com/jobs/view/gtm-sales-operations-planning-manager-at-bell-integration-4482206495": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-manager-at-motorola-solutions-4500474776": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-atlas-copco-group-4497488758": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-exclaimer-4495197480": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-ai-at-undisclosed-4505757141": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-connecteam-4484956685": 1,
+    "https://www.linkedin.com/jobs/view/nonprofit-engagement-coordinator-at-scion-staffing-4491578803": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-talentpluto-4507391223": 1,
+    "https://www.linkedin.com/jobs/view/residential-outreach-specialist-ii-at-franklin-energy-4483723096": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-manager-m-f-salesforce-crm-revenue-operations-commercial-excellence-%e2%80%93-esam-region-at-rib-software-4491596128": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8864,13 +8864,14 @@
     "gtm engineer|||atlas - the recruitment platform": "2026-12-31T14:54:44.796Z",
     "go-to-market specialist|||verisure": "2026-12-31T15:05:03.668Z",
     "housing outreach specialist|||rosecrance behavioral health": "2026-12-31T15:05:06.874Z",
-    "growth marketing manager (social & programmatic)|||capital one": "2026-12-31T15:24:49.586Z"
+    "growth marketing manager (social & programmatic)|||capital one": "2026-12-31T15:24:49.586Z",
+    "residential - outreach specialist ii|||franklin energy": "2026-12-31T15:54:37.417Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 95,
-    "matchedToday": 24,
-    "sentToday": 24,
+    "cyclesToday": 96,
+    "matchedToday": 25,
+    "sentToday": 25,
     "lastSummaryDate": ""
   }
 }
