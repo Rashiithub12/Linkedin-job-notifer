@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-gn-paris-at-unite-4500250743": 1,
-    "https://www.linkedin.com/jobs/view/outbound-business-development-representative-at-relativity-4457397137": 1,
-    "https://www.linkedin.com/jobs/view/outbound-business-development-representative-at-relativity-4457385213": 1,
-    "https://www.linkedin.com/jobs/view/plant-operator-quarries-at-boral-4499471360": 1,
-    "https://www.linkedin.com/jobs/view/buying-manager-luxury-packaging-paper-at-clutch-4507027078": 1,
-    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-supply-chain-management-optimization-customer-outcome-senior-consultant-at-crowe-4457524974": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-mavnixit-and-marketing-services-pvt-ltd-4505068573": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-4505053801": 1,
     "https://www.linkedin.com/jobs/view/paid-media-manager-at-allied-global-marketing-4485210712": 1,
     "https://www.linkedin.com/jobs/view/manager-enterprise-paid-media-at-covista-4496838029": 1,
     "https://www.linkedin.com/jobs/view/manager-enterprise-paid-media-at-covista-4496820787": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/marketing-executive-sales-executive-at-simufact-engineering-by-hexagon-4506708359": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506711100": 1,
     "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-jobgether-4506713127": 1,
-    "https://www.linkedin.com/jobs/view/tl-sales-revenue-founder-s-office-onsite-gurugram-sector-48-311226-001-3-5-yr-exp-at-skill-arbitrage-4506590813": 1
+    "https://www.linkedin.com/jobs/view/tl-sales-revenue-founder-s-office-onsite-gurugram-sector-48-311226-001-3-5-yr-exp-at-skill-arbitrage-4506590813": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-at-boodai-trading-company-4505724714": 1,
+    "https://www.linkedin.com/jobs/view/customer-experience-ecommerce-assistant-manager-at-givenchy-4506580966": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-devx-4505729482": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-super-ai-academy-4507567905": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-mookie-4506700698": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-zuno-4467061560": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-in-vollzeit-m-w-d-at-freiheit-media-gmbh-4507352936": 1,
+    "https://www.linkedin.com/jobs/view/b2b-sales-specialist-virtual-assistant-at-cloud-rexpo-4505723633": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 48,
+    "cyclesToday": 49,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
