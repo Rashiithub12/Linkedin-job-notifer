@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4506891966": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507001473": 1,
     "https://www.linkedin.com/jobs/view/ajudante-de-pedreiro-at-jobbol-4507004364": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507002431": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-specialist-at-nti-nanofilm-4507004413": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-zetta%c2%b2-4507531443": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-specialist-at-socure-4507552155": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-associate-in-noida-at-viable-outsource-solution-4507551138": 1,
-    "https://www.linkedin.com/jobs/view/operator-intersnack-at-start-people-4506590228": 1
+    "https://www.linkedin.com/jobs/view/operator-intersnack-at-start-people-4506590228": 1,
+    "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-at-arup-4489747615": 1,
+    "https://www.linkedin.com/jobs/view/r-d-process-engineer-at-carlisle-construction-materials-4483642402": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8845,7 +8845,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 7,
+    "cyclesToday": 8,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
