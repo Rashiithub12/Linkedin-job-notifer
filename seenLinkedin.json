@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/creator-marketing-manager-at-high-growth-d2c-consumer-health-startup-%c2%a330-40k-at-jumpstart-4507056599": 1,
-    "https://www.linkedin.com/jobs/view/customer-success-manager-at-claroty-4505098668": 1,
-    "https://www.linkedin.com/jobs/view/logistics-coordinator-entry-level-at-pheedloop-4506213975": 1,
-    "https://www.linkedin.com/jobs/view/helpdesk-it-operations-manager-at-claroty-4505091931": 1,
-    "https://www.linkedin.com/jobs/view/technical-design-promotion-specialist-at-abb-4507065389": 1,
-    "https://www.linkedin.com/jobs/view/director-of-gtm-engineering-ops-at-tractian-4498668385": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-tailscale-4496823656": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-tailscale-4496836075": 1,
-    "https://www.linkedin.com/jobs/view/gtm-manager-remote-work-at-bairesdev-4506222738": 1,
-    "https://www.linkedin.com/jobs/view/revenue-marketeer-at-aareon-nl-4506235177": 1,
     "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-confidentiel-4486540252": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-innoscripta-group-4507044868": 1,
     "https://www.linkedin.com/jobs/view/senior-backend-engineer-b2b-ai-payments-card-experience-start-up-london-hybrid-2-days-up-to-%c2%a3130-000-%2bbenefits-equity-at-owen-thomas-b-corp%e2%84%a2-4507064360": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/go-to-market-specialist-at-verisure-4505742805": 1,
     "https://www.linkedin.com/jobs/view/sr-gtm-specialist-hybrid-edge-portfolio-north-america-wwso-hybrid-edge-at-amazon-web-services-aws-4500440747": 1,
     "https://www.linkedin.com/jobs/view/housing-outreach-specialist-at-rosecrance-behavioral-health-4505303303": 1,
-    "https://www.linkedin.com/jobs/view/programming-manager-live-sports-live-sports-programming-at-prime-video-amazon-mgm-studios-4500603523": 1
+    "https://www.linkedin.com/jobs/view/programming-manager-live-sports-live-sports-programming-at-prime-video-amazon-mgm-studios-4500603523": 1,
+    "https://www.linkedin.com/jobs/view/executive-i-sales-engineering-at-asian-paints-4507808186": 1,
+    "https://www.linkedin.com/jobs/view/senior-pre-sales-engineer-building-automation-at-honeywell-technologies-4498129604": 1,
+    "https://www.linkedin.com/jobs/view/field-sales-engineer-at-legrand-4507521788": 1,
+    "https://www.linkedin.com/jobs/view/technical-marketing-engineering-technical-leader-at-cisco-4484749727": 1,
+    "https://www.linkedin.com/jobs/view/gtm-strategy-and-sales-operations-lead-security-specialists-specialist-team-at-amazon-web-services-aws-4500450225": 1,
+    "https://www.linkedin.com/jobs/view/gtm-strategy-and-sales-operations-lead-security-specialists-specialist-team-at-amazon-web-services-aws-4500432895": 1,
+    "https://www.linkedin.com/jobs/view/senior-technical-product-marketing-manager-ai-gateway-at-cdata-4499379697": 1,
+    "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-at-gong-4421327058": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-content-executive-at-saharamind-4506705885": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-pro-los-angeles-at-crexi-4354241589": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8867,7 +8867,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 91,
+    "cyclesToday": 92,
     "matchedToday": 23,
     "sentToday": 23,
     "lastSummaryDate": ""
