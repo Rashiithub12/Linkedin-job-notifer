@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-cloud-technology-services-at-infra360-4506218159": 1,
-    "https://www.linkedin.com/jobs/view/industry-gtm-marketing-manager-at-talenthop-4505091519": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-retail-at-revolut-4498642531": 1,
-    "https://www.linkedin.com/jobs/view/ai-infrastructure-go-to-market-director-%e2%80%94-data-center-at-axelera-ai-4507057009": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-clean-crafted-foods-4505085727": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-cellbell-4505098091": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-team-pumpkin-4507039878": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-social-media-executive-at-valuemize-services-4506223060": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/software-engineer-r2-gateway-at-cloudflare-4459979621": 1,
     "https://www.linkedin.com/jobs/view/senior-engineer-shopper-backend-at-shipt-4447586944": 1,
     "https://www.linkedin.com/jobs/view/product-growth-engineer-at-tailscale-4497493999": 1,
-    "https://www.linkedin.com/jobs/view/ai-engineer-forward-deployment-pod-transformation-office-at-viewsonic-4485405380": 1
+    "https://www.linkedin.com/jobs/view/ai-engineer-forward-deployment-pod-transformation-office-at-viewsonic-4485405380": 1,
+    "https://www.linkedin.com/jobs/view/water-quality-technician-at-slr-consulting-4410417144": 1,
+    "https://www.linkedin.com/jobs/view/senior-tool-and-die-technician-at-boyd-4467411147": 1,
+    "https://www.linkedin.com/jobs/view/microbiology-laboratory-analyst-at-colgate-palmolive-4505749337": 1,
+    "https://www.linkedin.com/jobs/view/plg-lifecycle-manager-at-cato-networks-4498381230": 1,
+    "https://www.linkedin.com/jobs/view/community-outreach-specialist-job-%e2%80%93-rochester-mn-at-momentum-behavior-services-4507801220": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8857,7 +8857,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 78,
+    "cyclesToday": 79,
     "matchedToday": 13,
     "sentToday": 13,
     "lastSummaryDate": ""
