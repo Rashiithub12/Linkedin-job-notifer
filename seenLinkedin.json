@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-pr-1541960-il-at-pareto-usa-4507329013": 1,
     "https://www.linkedin.com/jobs/view/additive-manufacturing-engineer-specialist-at-aarkel-tooling-technologies-4506252476": 1,
     "https://www.linkedin.com/jobs/view/documentation-specialist-cad-pharma-geel-at-belgie-vacature-4507091749": 1,
     "https://www.linkedin.com/jobs/view/dakdekker-in-apeldoorn-axtreno-at-jobster-4506258899": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/business-operations-specialist-at-stealth-startup-healthtech-4506718534": 1,
     "https://www.linkedin.com/jobs/view/analista-de-sales-partners-operations-planejamento-comercial-canais-e-parcerias-at-eccox-technology-4505754274": 1,
     "https://www.linkedin.com/jobs/view/consumer-education-engagement-coordinator-at-american-electric-power-4501618535": 1,
-    "https://www.linkedin.com/jobs/view/operations-manager-leo-network-operations-center-at-amazon-4498148797": 1
+    "https://www.linkedin.com/jobs/view/operations-manager-leo-network-operations-center-at-amazon-4498148797": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-industries-%e2%80%93-public-sector-at-box-4507824914": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 130,
+    "cyclesToday": 131,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
