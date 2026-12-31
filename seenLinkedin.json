@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/consulting-partner-data-analytics-west-coast-region-at-clifyx-4500038575": 1,
-    "https://www.linkedin.com/jobs/view/environmental-manager-at-caddick-construction-limited-4412146701": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479730008": 1,
-    "https://www.linkedin.com/jobs/view/operator-elaborare-turnare-at-schaeffler-4484039075": 1,
-    "https://www.linkedin.com/jobs/view/operador-a-iii-de-armaz%c3%a9m-caarap%c3%b3-ms-at-cargill-4496882286": 1,
-    "https://www.linkedin.com/jobs/view/product-manager-at-roche-4490686970": 1,
-    "https://www.linkedin.com/jobs/view/marketing-technology-lead-developer-at-1-800-got-junk%3f-4481805731": 1,
-    "https://www.linkedin.com/jobs/view/revenue-marketing-manager-tola-missouri-valley-at-abnormal-ai-4499437687": 1,
     "https://www.linkedin.com/jobs/view/paid-media-executive-at-team-pumpkin-4507039946": 1,
     "https://www.linkedin.com/jobs/view/paid-media-manager-lookfantastic-at-thg-4490641020": 1,
     "https://www.linkedin.com/jobs/view/lead-acquisition-executive-at-propstar-technologies-4505033787": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-cresta-4505760057": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-%e2%80%93-international-sales-at-shankom-4506731157": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-zaphyre-4505752331": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506735064": 1
+    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506735064": 1,
+    "https://www.linkedin.com/jobs/view/tiles-siter-4505736982": 1,
+    "https://www.linkedin.com/jobs/view/betonbauer-azubi%e2%80%a8-m-w-d-at-f-winkler-gmbh-co-kg-bauunternehmen-4507591645": 1,
+    "https://www.linkedin.com/jobs/view/pre-sales-solutions-engineer-hyperscaler-at-cisco-4500238183": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-pleo-4507803181": 1,
+    "https://www.linkedin.com/jobs/view/principal-gtm-planning-operations-at-intuit-4484292217": 1,
+    "https://www.linkedin.com/jobs/view/senior-manager-gtm-operations-at-absorb-software-4490826165": 1,
+    "https://www.linkedin.com/jobs/view/media-manager-at-liquid-i-v-4500469470": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-anaplan-4459047638": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8861,7 +8861,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 84,
+    "cyclesToday": 85,
     "matchedToday": 17,
     "sentToday": 17,
     "lastSummaryDate": ""
