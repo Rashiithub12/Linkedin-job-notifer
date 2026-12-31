@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/campaign-manager-remote-work-at-bairesdev-4506243567": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-salesforce-lead-life-sciences-startup-at-kp-recruiting-group-4507081891": 1,
-    "https://www.linkedin.com/jobs/view/pre-sales-team-lead-at-revspot-4506207718": 1,
-    "https://www.linkedin.com/jobs/view/director-of-customer-success-at-hidden-level-4507045865": 1,
-    "https://www.linkedin.com/jobs/view/project-assistant-manager-power-solution-at-bizlink-group-4446725755": 1,
     "https://www.linkedin.com/jobs/view/security-professional-at-lagosmart-networks-limited-4507033165": 1,
     "https://www.linkedin.com/jobs/view/senior-specialist-%e2%80%93monitoring-evaluation-tezpur-assam-at-ground-zero-4505079883": 1,
     "https://www.linkedin.com/jobs/view/site-quality-supervisor-at-solve-industrial-motion-group-4506237164": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/graphic-designer-creative-visualizer-at-leadspace-4507580398": 1,
     "https://www.linkedin.com/jobs/view/safety-director-at-master-class-lietuva-4507572769": 1,
     "https://www.linkedin.com/jobs/view/industry-lead-robotics-and-amr-at-cornerstone-global-partners-cgp-group-4498379371": 1,
-    "https://www.linkedin.com/jobs/view/cofounder-angel-advisor-with-investment-at-zipbolt-innovations-4506561947": 1
+    "https://www.linkedin.com/jobs/view/cofounder-angel-advisor-with-investment-at-zipbolt-innovations-4506561947": 1,
+    "https://www.linkedin.com/jobs/view/marketing-communication-executive-at-kerakoll-group-4500800484": 1,
+    "https://www.linkedin.com/jobs/view/water-wastewater-project-manager-at-carollo-engineers-4506740447": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-hybrid-at-enova-international-4371499629": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-raydar-4507829572": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-rustenburg-at-blacksmith-agency-4507821586": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8872,7 +8872,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 112,
+    "cyclesToday": 113,
     "matchedToday": 28,
     "sentToday": 28,
     "lastSummaryDate": ""
