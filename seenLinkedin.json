@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-product-campaigns-abm-at-motive-4496499378": 1,
-    "https://www.linkedin.com/jobs/view/b2b-marketing-manager-at-speak-4491277920": 1,
-    "https://www.linkedin.com/jobs/view/regional-digital-marketing-manager-at-crimson-education-4482905945": 1,
-    "https://www.linkedin.com/jobs/view/outreach-specialist-at-ecomwithminhaj-4505085770": 1,
-    "https://www.linkedin.com/jobs/view/procurement-team-leader-at-abb-4498567167": 1,
-    "https://www.linkedin.com/jobs/view/plant-operator-excavator-at-townsville-city-council-4496876422": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-produ%c3%a7%c3%a3o-extra%c3%a7%c3%a3o-simbiose-at-cogny-4506213549": 1,
-    "https://www.linkedin.com/jobs/view/excavator-operator-at-marwar-cement-limited-4506201931": 1,
-    "https://www.linkedin.com/jobs/view/op%c3%a9rateur-trice-production-semaine-soir-at-colibrium-additive-a-ge-aerospace-company-4490673518": 1,
-    "https://www.linkedin.com/jobs/view/apec-datacenter-technical-marketing-senior-engineer-at-stmicroelectronics-4430406615": 1,
-    "https://www.linkedin.com/jobs/view/senior-lead-product-marketing-manager-at-carta-4454661465": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-frontify-4496482770": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-cloud-technology-services-at-infra360-4506218159": 1,
     "https://www.linkedin.com/jobs/view/industry-gtm-marketing-manager-at-talenthop-4505091519": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-retail-at-revolut-4498642531": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505717565": 1,
     "https://www.linkedin.com/jobs/view/account-based-marketing-manager-americas-at-mendix-4480423296": 1,
     "https://www.linkedin.com/jobs/view/partner-development-representative-accounting-at-warp-4498331005": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-program-lead-at-braze-4500474075": 1
+    "https://www.linkedin.com/jobs/view/sales-operations-program-lead-at-braze-4500474075": 1,
+    "https://www.linkedin.com/jobs/view/director-of-customer-service-at-clever-real-estate-4499629312": 1,
+    "https://www.linkedin.com/jobs/view/gtm-program-manager-at-vertex-inc-4491385097": 1,
+    "https://www.linkedin.com/jobs/view/head-of-sales-enablement-and-intelligence-apac-go-to-market-operations-at-google-4499374657": 1,
+    "https://www.linkedin.com/jobs/view/manager-revenue-operations-sg-at-airwallex-4353262228": 1,
+    "https://www.linkedin.com/jobs/view/head-of-sales-enablement-and-intelligence-apac-go-to-market-operations-at-google-4499385351": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-wispr-flow-4474000548": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-programmatic-advertising-amazon-autos-at-amazon-4487749518": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-aircall-4491468148": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-r2-gateway-at-cloudflare-4459979621": 1,
+    "https://www.linkedin.com/jobs/view/senior-engineer-shopper-backend-at-shipt-4447586944": 1,
+    "https://www.linkedin.com/jobs/view/product-growth-engineer-at-tailscale-4497493999": 1,
+    "https://www.linkedin.com/jobs/view/ai-engineer-forward-deployment-pod-transformation-office-at-viewsonic-4485405380": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8851,13 +8851,15 @@
     "principal, gtm planning & operations|||intuit": "2026-12-31T11:45:18.657Z",
     "worldwide gtm specialist - storage, data & ai gtm|||amazon web services (aws)": "2026-12-31T12:04:57.807Z",
     "ai lead generation & gtm automation specialist|||komtora": "2026-12-31T12:04:59.495Z",
-    "manager, gtm operations|||absorb software": "2026-12-31T12:24:10.790Z"
+    "manager, gtm operations|||absorb software": "2026-12-31T12:24:10.790Z",
+    "gtm program manager|||vertex inc.": "2026-12-31T12:54:41.508Z",
+    "gtm engineer|||wispr flow": "2026-12-31T12:54:44.357Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 77,
-    "matchedToday": 11,
-    "sentToday": 11,
+    "cyclesToday": 78,
+    "matchedToday": 13,
+    "sentToday": 13,
     "lastSummaryDate": ""
   }
 }
