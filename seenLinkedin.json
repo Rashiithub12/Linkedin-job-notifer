@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-healthcare-at-curri-4506892987": 1,
     "https://www.linkedin.com/jobs/view/outreach-executive-at-oak-street-health-part-of-cvs-health-4507010314": 1,
     "https://www.linkedin.com/jobs/view/mensajero-tuxtla-guti%c3%a9rrez-at-smarthire-4505844146": 1,
     "https://www.linkedin.com/jobs/view/mensajero-for%c3%a1neo-cuautitl%c3%a1n-izcalli-at-smarthire-4505846119": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/wastewater-treatment-operator-at-rust-oleum-corporation-4507535348": 1,
     "https://www.linkedin.com/jobs/view/production-operator-multiple-openings-available-at-charter-casting-4505396901": 1,
     "https://www.linkedin.com/jobs/view/betontimmerman-effect-personeelsdiensten-b-v-at-jobster-4506583438": 1,
-    "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-energywell-4506592173": 1
+    "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-energywell-4506592173": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-medinsight-at-milliman-medinsight-4427873512": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8845,7 +8845,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 10,
+    "cyclesToday": 11,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
