@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-jobgether-4505847293": 1,
-    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-jobgether-4505843429": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-campaign-executive-at-pinnacle-4505045924": 1,
-    "https://www.linkedin.com/jobs/view/nes-midwest-outreach-specialist-i-at-franklin-energy-4507017204": 1,
-    "https://www.linkedin.com/jobs/view/remote-operations-monitoring-specialist-at-united-smart-tech-4505833085": 1,
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507016208": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4505854153": 1,
     "https://www.linkedin.com/jobs/view/engineer-product-marketing-automation-controls-at-jubilee-corporation-4505060481": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-rameswara-group-4505046920": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4505060430": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e5%b8%83%e7%90%85%e8%bd%b2%e9%94%b6%e7%89%b9-%e4%b8%8a%e6%b5%b7-%e6%b5%8b%e9%87%8f%e8%ae%be%e5%a4%87%e8%b4%b8%e6%98%93%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505715336": 1,
     "https://www.linkedin.com/jobs/view/vice-president-of-revenue-operations-at-kharon-4485021778": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-thousands-of-years-media-sdn-bhd-4506586580": 1,
-    "https://www.linkedin.com/jobs/view/remote-sales-development-specialist-%241-500-guarantee-at-spinwheel-sales-llc-4506598068": 1
+    "https://www.linkedin.com/jobs/view/remote-sales-development-specialist-%241-500-guarantee-at-spinwheel-sales-llc-4506598068": 1,
+    "https://www.linkedin.com/jobs/view/%e5%8d%8a%e5%af%bc%e4%bd%93%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e5%9f%83%e5%9c%b0%e6%b2%83%e5%85%b9%e8%b4%b8%e6%98%93-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505709747": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-atica-4507551078": 1,
+    "https://www.linkedin.com/jobs/view/sales-support-specialist-at-%e7%bd%97%e6%8a%80%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505718357": 1,
+    "https://www.linkedin.com/jobs/view/ai-agent-workflow-%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e7%a6%8f%e5%b7%9e%e5%91%88%e5%85%83%e7%bd%91%e7%bb%9c%e6%8a%80%e6%9c%af%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505719295": 1,
+    "https://www.linkedin.com/jobs/view/bms-lead-engineer-at-skillzone-4505709760": 1,
+    "https://www.linkedin.com/jobs/view/%e2%98%86joining-in-january-february-2015%e2%98%86%e3%80%90infrastructure-engineer%e3%80%91aws-design-4-days-a-week-remote-work-at-rise-for-career-jobs-in-japan-for-foreign-engineers-4505716490": 1,
+    "https://www.linkedin.com/jobs/view/%e5%ae%a0%e7%89%a9%e7%be%8e%e5%ae%b9%e5%8a%a9%e7%90%86-at-%e8%b5%b7%e7%82%b9-4505726082": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8846,7 +8846,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 21,
+    "cyclesToday": 22,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
