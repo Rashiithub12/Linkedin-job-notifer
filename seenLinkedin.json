@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-b2b-software-at-bss-group-4505841929": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-rupeeq-4505845933": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-portuguese-at-bms-performance-4505845980": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-stealth-startup-4505840971": 1,
-    "https://www.linkedin.com/jobs/view/chef-de-projet-marketing-digital-at-valhor-4504585225": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-search-ads-at-nextdoor-4505442628": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-search-ads-at-nextdoor-4505436799": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-roima-intelligence-4505061731": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-roima-intelligence-4505066516": 1,
-    "https://www.linkedin.com/jobs/view/chemical-operations-specialist-filler-site-process-at-career-update-4505865190": 1,
     "https://www.linkedin.com/jobs/view/floriculture-specialist-at-career-craft-consultants-4505851773": 1,
     "https://www.linkedin.com/jobs/view/senior-functional-analyst-fi-co-multinazionale-packaging-at-clutch-4498506487": 1,
     "https://www.linkedin.com/jobs/view/ai-automation-engineer-at-navokaar-4507016495": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/senior-strategy-operations-manager-zapp%2b-at-zapp-4506705011": 1,
     "https://www.linkedin.com/jobs/view/social-media-and-sales-coordinator-at-virtustant-4505732030": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505729133": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507559350": 1
+    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507559350": 1,
+    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4507549938": 1,
+    "https://www.linkedin.com/jobs/view/senior-admission-counsellor-at-face-prep-campus-4506596354": 1,
+    "https://www.linkedin.com/jobs/view/assurance-manager-or-director-manufacturing-at-cla-cliftonlarsonallen-4474996358": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507554791": 1,
+    "https://www.linkedin.com/jobs/view/ajudante-de-obras-at-jobbol-4507573001": 1,
+    "https://www.linkedin.com/jobs/view/oficial-pedreiro-at-jobbol-4507559422": 1,
+    "https://www.linkedin.com/jobs/view/montador-de-drywall-at-jobbol-4507572014": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-remote-at-tecta-america-commercial-roofing-4507564367": 1,
+    "https://www.linkedin.com/jobs/view/team-lead-tech-hr-systems-at-coolblue-4507567380": 1,
+    "https://www.linkedin.com/jobs/view/japanese-customer-service-representative-full-visa-support-at-eteam-4498298122": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 36,
+    "cyclesToday": 37,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
