@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-confidentiel-4486540252": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-innoscripta-group-4507044868": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-b2b-ai-payments-card-experience-start-up-london-hybrid-2-days-up-to-%c2%a3130-000-%2bbenefits-equity-at-owen-thomas-b-corp%e2%84%a2-4507064360": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-german-speaking-all-genders-at-kertos-4507058718": 1,
-    "https://www.linkedin.com/jobs/view/sales-enablement-delegate-sales-at-assemble-4496229796": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-administrator-cpq-flow-automation-at-talent-harbor-4507059525": 1,
-    "https://www.linkedin.com/jobs/view/auxiliar-de-pedreiro-at-jobbol-4507059645": 1,
-    "https://www.linkedin.com/jobs/view/sales-application-engineer-at-l-%c3%a9tincelle-rh-4506226634": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-growth-at-gorgias-4507057758": 1,
-    "https://www.linkedin.com/jobs/view/senior-specialist-global-product-marketing-at-ormco-4499499983": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-narrative-labs-4505091891": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-b2b-saas-startup-%c2%a355-65k-at-jumpstart-4507054716": 1,
     "https://www.linkedin.com/jobs/view/b2b-marketing-manager-at-speak-4497409967": 1,
     "https://www.linkedin.com/jobs/view/responsable-marketing-acquisition-conversion-at-assurances-mutuelles-de-picardie-amp-4499233472": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-proptech-startup-%c2%a355-65k-at-jumpstart-4507047882": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/senior-technical-product-marketing-manager-ai-gateway-at-cdata-4499379697": 1,
     "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-at-gong-4421327058": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-content-executive-at-saharamind-4506705885": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-pro-los-angeles-at-crexi-4354241589": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-pro-los-angeles-at-crexi-4354241589": 1,
+    "https://www.linkedin.com/jobs/view/environmental-engineer-in-training-hybrid-at-barr-engineering-co-4465218552": 1,
+    "https://www.linkedin.com/jobs/view/compliance-analyst-at-clark-construction-group-4500477000": 1,
+    "https://www.linkedin.com/jobs/view/onboarding-documents-associate-at-clipboard-4454745367": 1,
+    "https://www.linkedin.com/jobs/view/engagement-operations-specialist-at-preply-4474287097": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-manager-social-programmatic-at-capital-one-4500471244": 1,
+    "https://www.linkedin.com/jobs/view/strategic-marketing-manager-at-evara-health-4471504676": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-smb-at-deel-4498341120": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-opentable-4498719210": 1,
+    "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-api-cpaas-at-vonage-4492419325": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-coforge-4497342048": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-3-kubernetes-at-mongodb-4491724476": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-connecteam-4484958588": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8863,13 +8863,14 @@
     "gtm specialist (salesrio select)|||salesrio": "2026-12-31T14:24:12.992Z",
     "gtm engineer|||atlas - the recruitment platform": "2026-12-31T14:54:44.796Z",
     "go-to-market specialist|||verisure": "2026-12-31T15:05:03.668Z",
-    "housing outreach specialist|||rosecrance behavioral health": "2026-12-31T15:05:06.874Z"
+    "housing outreach specialist|||rosecrance behavioral health": "2026-12-31T15:05:06.874Z",
+    "growth marketing manager (social & programmatic)|||capital one": "2026-12-31T15:24:49.586Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 92,
-    "matchedToday": 23,
-    "sentToday": 23,
+    "cyclesToday": 93,
+    "matchedToday": 24,
+    "sentToday": 24,
     "lastSummaryDate": ""
   }
 }
