@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-operations-admin-trainee-at-shift-solutions-ltd-4505841824": 1,
-    "https://www.linkedin.com/jobs/view/overseas-compliance-director-a224938-at-alphapai-4507022070": 1,
-    "https://www.linkedin.com/jobs/view/product-manager-at-archer-4505856152": 1,
     "https://www.linkedin.com/jobs/view/r-d-engineer-at-ceal-minerals-4505001514": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-leadway-4507002936": 1,
     "https://www.linkedin.com/jobs/view/growth-operations-specialist-4500807374": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507551918": 1,
     "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507554620": 1,
     "https://www.linkedin.com/jobs/view/principal-at-learning-care-4490968762": 1,
-    "https://www.linkedin.com/jobs/view/system-engineer-at-apollo-solutions-vn-4506588688": 1
+    "https://www.linkedin.com/jobs/view/system-engineer-at-apollo-solutions-vn-4506588688": 1,
+    "https://www.linkedin.com/jobs/view/additive-design-technician-at-clark-schaefer-hackett-4505729128": 1,
+    "https://www.linkedin.com/jobs/view/lead-production-technician-at-clark-schaefer-hackett-4505720453": 1,
+    "https://www.linkedin.com/jobs/view/community-health-navigator-at-reema-health-4507565248": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 31,
+    "cyclesToday": 32,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
