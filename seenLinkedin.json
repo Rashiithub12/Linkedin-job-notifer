@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506245405": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506249201": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506252273": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506249290": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506252188": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506245260": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-durban-at-blacksmith-agency-4507086447": 1,
-    "https://www.linkedin.com/jobs/view/llm-applications-engineer-remote-chiclayo-at-blacksmith-agency-4507076644": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-at-netrolynx-ai-4505320113": 1,
-    "https://www.linkedin.com/jobs/view/head-of-global-distribution-content-production-4507071476": 1,
-    "https://www.linkedin.com/jobs/view/delivery-driver-01308-535-e-3rd-st-at-domino-s-4506246315": 1,
-    "https://www.linkedin.com/jobs/view/delivery-driver-03231-st-johnsbury-vt-at-domino-s-4505027666": 1,
     "https://www.linkedin.com/jobs/view/associate-general-laborer-at-clayton-4507084694": 1,
     "https://www.linkedin.com/jobs/view/operations-officer-at-clearpay-solutions-4507080267": 1,
     "https://www.linkedin.com/jobs/view/field-sales-associate-at-clearpay-solutions-4507082128": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/revenue-ops-manager-at-coreweave-4505745904": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-agent-experiences-at-alpaca-4492416009": 1,
     "https://www.linkedin.com/jobs/view/systems-development-engineer-lab-operations-platform-amazon-leo-devops-at-amazon-4479236148": 1,
-    "https://www.linkedin.com/jobs/view/support-engineer-italian-amazon-leo-enterprise-customer-support-at-amazon-4482741283": 1
+    "https://www.linkedin.com/jobs/view/support-engineer-italian-amazon-leo-enterprise-customer-support-at-amazon-4482741283": 1,
+    "https://www.linkedin.com/jobs/view/senior-platform-quality-engineer-india-at-cast-ai-4507813043": 1,
+    "https://www.linkedin.com/jobs/view/marketing-engineer-at-ladders-4505766049": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-technologist-customer-data-platform-at-zillow-4476160455": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4505746893": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-dhl-express-4507556308": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-cpl-4486183934": 1,
+    "https://www.linkedin.com/jobs/view/social-media-executive-at-moshi-moshi-the-communication-company-4507580650": 1,
+    "https://www.linkedin.com/jobs/view/food-ventures-afh-marketing-coordinator-at-pepsico-4498303509": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-band-it-idex-4500654285": 1,
+    "https://www.linkedin.com/jobs/view/social-media-and-sales-coordinator-at-virtustant-4505761310": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-director-at-mashura-4507812579": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-specialist-at-hsp-group-4507816152": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8870,7 +8870,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 106,
+    "cyclesToday": 107,
     "matchedToday": 26,
     "sentToday": 26,
     "lastSummaryDate": ""
