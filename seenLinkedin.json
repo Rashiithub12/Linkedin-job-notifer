@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/leerling-betontimmerman-funderingswerker-%e2%80%93-dordrecht-axtreno-at-jobster-4506283298": 1,
     "https://www.linkedin.com/jobs/view/leerling-stratenmaker-in-leeuwarden-axtreno-at-jobster-4506272263": 1,
     "https://www.linkedin.com/jobs/view/betonwerker-in-monster-axtreno-at-jobster-4506263596": 1,
     "https://www.linkedin.com/jobs/view/salesforce-business-analyst-senior-associate-at-pwc-acceleration-center-india-4496487752": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/customer-service-representative-at-u-haul-4507842326": 1,
     "https://www.linkedin.com/jobs/view/ai-revenue-operations-manager-m-w-d-at-vamo-4505767303": 1,
     "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4507848176": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-lead-mexico-city-hybrid-at-clara-4507853149": 1
+    "https://www.linkedin.com/jobs/view/product-marketing-lead-mexico-city-hybrid-at-clara-4507853149": 1,
+    "https://www.linkedin.com/jobs/view/representande-de-desenvolvimento-de-vendas-at-jobbol-4507531397": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 139,
+    "cyclesToday": 140,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
