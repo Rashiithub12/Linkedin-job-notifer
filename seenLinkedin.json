@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/director-de-desarrollo-estudiantil-alpha-%24150-000-year-usd-at-alpha-school-4506256778": 1,
-    "https://www.linkedin.com/jobs/view/director-de-desarrollo-juvenil-alpha-%24150-000-year-usd-at-alpha-school-4506267181": 1,
     "https://www.linkedin.com/jobs/view/director-de-desarrollo-juvenil-alpha-%24150-000-year-usd-at-alpha-school-4506250847": 1,
     "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-adyen-4418839494": 1,
     "https://www.linkedin.com/jobs/view/developer-as-400-rpg-at-axians-portugal-4506257461": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/ahs-compliance-specialist-english-polish-account-health-support-at-amazon-4482463828": 1,
     "https://www.linkedin.com/jobs/view/director-of-demand-generation-at-leo-ai-4507593941": 1,
     "https://www.linkedin.com/jobs/view/site-reliabilitly-engineer-ase-security-at-apple-4498356146": 1,
-    "https://www.linkedin.com/jobs/view/ai-security-engineer-at-alpaca-4507538068": 1
+    "https://www.linkedin.com/jobs/view/ai-security-engineer-at-alpaca-4507538068": 1,
+    "https://www.linkedin.com/jobs/view/sr-sales-operations-analyst-at-samsara-4507828789": 1,
+    "https://www.linkedin.com/jobs/view/hubspot-crm-administrator-at-solvo-global-4506756391": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 121,
+    "cyclesToday": 122,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
