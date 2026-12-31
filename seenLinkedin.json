@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/live-chat-agent-remote-at-claire-murphy-consulting-limited-4506889741": 1,
-    "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4506895918": 1,
-    "https://www.linkedin.com/jobs/view/executive-performance-marketing-at-artslab-creatives-4505846292": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505044844": 1,
     "https://www.linkedin.com/jobs/view/seo-and-geo-lead-at-launch-cycle-4505848104": 1,
     "https://www.linkedin.com/jobs/view/senior-ecommerce-growth-manager-at-happy-staffy-co-4505850152": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506594013": 1,
     "https://www.linkedin.com/jobs/view/domain-researcher-finance-remote-at-crewlia-4507385516": 1,
     "https://www.linkedin.com/jobs/view/%e7%9b%92%e9%a9%ac%e8%b6%85%e7%9b%92%e7%ae%97nb-%e7%94%a8%e6%88%b7%e4%ba%a7%e5%93%81%e8%bf%90%e8%90%a5-%e6%80%bb%e9%83%a8-at-%e4%b8%8a%e6%b5%b7%e7%9b%92%e9%a9%ac%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8%e6%99%ae%e9%99%80%e5%88%86%e5%85%ac%e5%8f%b8-4505719303": 1,
-    "https://www.linkedin.com/jobs/view/%e5%b5%8c%e5%85%a5%e5%bc%8f%e8%bd%af%e4%bb%b6%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e9%98%bf%e6%b3%a2%e7%bd%97-%e4%b8%ad%e5%9b%bd-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505707825": 1
+    "https://www.linkedin.com/jobs/view/%e5%b5%8c%e5%85%a5%e5%bc%8f%e8%bd%af%e4%bb%b6%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e9%98%bf%e6%b3%a2%e7%bd%97-%e4%b8%ad%e5%9b%bd-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505707825": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-at-vishwamitri-engineering-corporation-4505368496": 1,
+    "https://www.linkedin.com/jobs/view/revenue-marketeer-at-aareon-nl-4506513429": 1,
+    "https://www.linkedin.com/jobs/view/lead-teacher-4863-at-learning-care-4483724673": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8846,7 +8846,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 18,
+    "cyclesToday": 19,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
