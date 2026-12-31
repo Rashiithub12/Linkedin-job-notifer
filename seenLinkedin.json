@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-and-gtm-lead-at-prestige-oss-4505008452": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-b2b-software-at-bss-group-4505841929": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-rupeeq-4505845933": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-portuguese-at-bms-performance-4505845980": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/manager-crm-at-k11-concepts-limited-4506594112": 1,
     "https://www.linkedin.com/jobs/view/senior-strategy-operations-manager-zapp%2b-at-zapp-4506705011": 1,
     "https://www.linkedin.com/jobs/view/social-media-and-sales-coordinator-at-virtustant-4505732030": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505729133": 1
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505729133": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507559350": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 35,
+    "cyclesToday": 36,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
