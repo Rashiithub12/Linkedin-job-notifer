@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/tpld-at-%e6%b5%b7%e5%8a%9b%e8%be%be-4505040892": 1,
-    "https://www.linkedin.com/jobs/view/e-commerce-executive-at-clef-beauty-4505859116": 1,
-    "https://www.linkedin.com/jobs/view/solutions-manager-at-goodwe-4505848447": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-customer-service-and-support-at-apl-logistics-4507020045": 1,
-    "https://www.linkedin.com/jobs/view/3d-printer-operator-at-eod-4505052668": 1,
-    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4507007448": 1,
-    "https://www.linkedin.com/jobs/view/operational-excellence-manager-at-crh-4501263797": 1,
-    "https://www.linkedin.com/jobs/view/technical-production-specialist-at-bci-%e2%80%93-building-chemistry-industry-4505851306": 1,
-    "https://www.linkedin.com/jobs/view/manager-modern-infrastructure-customer-solutions-architect-at-softchoice-4497571987": 1,
     "https://www.linkedin.com/jobs/view/independent-insurance-agent-at-united-india-insurance-co-ltd-4505068214": 1,
     "https://www.linkedin.com/jobs/view/associate-director-gtm-revenue-operations-at-phonon-automating-outcomes-4505073057": 1,
     "https://www.linkedin.com/jobs/view/kategori-uzman%c4%b1-at-distribution-group-4505048889": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/manager-media-planning-cvs-media-exchange-cmx-at-cvs-health-4493695568": 1,
     "https://www.linkedin.com/jobs/view/public-sector-sales-lead-at-progression-search-4506581827": 1,
     "https://www.linkedin.com/jobs/view/crm-automations-specialist-at-iron-software-4505727089": 1,
-    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4507551974": 1
+    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4507551974": 1,
+    "https://www.linkedin.com/jobs/view/assurance-manager-or-director-manufacturing-at-cla-cliftonlarsonallen-4475100198": 1,
+    "https://www.linkedin.com/jobs/view/entry-level-geotechnical-engineer-at-schnabel-engineering-4505383566": 1,
+    "https://www.linkedin.com/jobs/view/consultant-assurance-de-st%c3%a9rilit%c3%a9-h-f-at-cophaclean-4507531876": 1,
+    "https://www.linkedin.com/jobs/view/digital-ads-executive-at-ecentric-4506272929": 1,
+    "https://www.linkedin.com/jobs/view/%e2%81%a0digital-marketing-client-servicing-executive-seo-social-media-at-nexus-fullcircle-4507358999": 1,
+    "https://www.linkedin.com/jobs/view/influencer-marketing-executive-at-mad-men-marketing-india-4507363269": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-euro-car-parts-ltd-4500007353": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4507564095": 1,
+    "https://www.linkedin.com/jobs/view/outreach-specialist-miami-at-dynamic-workforce-solutions-4505723227": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8842,13 +8842,14 @@
     "manager, gtm strategy & operations, square|||square": "2026-12-30T19:14:27.161Z",
     "regional gtm manager, monday service (nam)|||monday.com": "2026-12-30T22:54:46.072Z",
     "research outreach specialist - interviewer_ jackson medical mall | jackson heart study|||university of mississippi medical center": "2026-12-31T00:34:30.720Z",
-    "product marketing mgr - go to market|||oblq": "2026-12-31T02:24:53.423Z"
+    "product marketing mgr - go to market|||oblq": "2026-12-31T02:24:53.423Z",
+    "outreach specialist - miami|||dynamic workforce solutions": "2026-12-31T04:34:45.493Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 27,
-    "matchedToday": 2,
-    "sentToday": 2,
+    "cyclesToday": 28,
+    "matchedToday": 3,
+    "sentToday": 3,
     "lastSummaryDate": ""
   }
 }
