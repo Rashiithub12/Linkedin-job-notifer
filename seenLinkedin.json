@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operadora-operador-de-produ%c3%a7%c3%a3o-i-salas-fornos-at-cba-companhia-brasileira-de-alum%c3%adnio-4505312998": 1,
-    "https://www.linkedin.com/jobs/view/operadora-operador-produ%c3%a7%c3%a3o-i-salas-fornos-at-cba-companhia-brasileira-de-alum%c3%adnio-4505321644": 1,
-    "https://www.linkedin.com/jobs/view/behavioral-health-consultant-multiple-openings-at-clackamas-county-4507305669": 1,
-    "https://www.linkedin.com/jobs/view/senior-director-sales-strategy-operations-at-ethos-4507305576": 1,
-    "https://www.linkedin.com/jobs/view/senior-specialist-conversion-crm-at-tyr-sport-4505313999": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-absencesoft-4506256978": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-bave-design-studio-4505311963": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-optum-4507319219": 1,
     "https://www.linkedin.com/jobs/view/gtm-campaign-initiative-manager-at-anz-4507317350": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/founding-data-analytics-lead-at-realplay-4506756318": 1,
     "https://www.linkedin.com/jobs/view/chemist-4505746666": 1,
     "https://www.linkedin.com/jobs/view/fresh-graduates-at-dream-pillar-construction-4505755748": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-for-voxvpn-net-4505760582": 1
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-for-voxvpn-net-4505760582": 1,
+    "https://www.linkedin.com/jobs/view/specjalistka-specjalista-ds-ochrony-%c5%9brodowiska-at-praca-pl-4507843003": 1,
+    "https://www.linkedin.com/jobs/view/cash-application-specialist-at-carter-lumber-4505752804": 1,
+    "https://www.linkedin.com/jobs/view/specjalista-specjalistka-ds-diagnostyki-laboratoryjnej-at-praca-pl-4507839216": 1,
+    "https://www.linkedin.com/jobs/view/vp-of-robotics-research-remote-at-crewlia-4507809058": 1,
+    "https://www.linkedin.com/jobs/view/sr-campaign-manager-at-esri-4500464023": 1,
+    "https://www.linkedin.com/jobs/view/financial-services-marketing-manager-at-clients-blackbox-inc-4507836332": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 125,
+    "cyclesToday": 126,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
