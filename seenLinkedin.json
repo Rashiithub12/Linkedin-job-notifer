@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/cybersecurity-infrastructure-security-operations-manager-%e2%82%ac64k-%e2%82%ac78k-at-joppy-4505858720": 1,
-    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-de-marketing-%e2%80%93-crm-y-fidelizaci%c3%b3n-at-construcciones-hispano-germanas-sa-4505075244": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-explore-edventures-sdn-bhd-4505870217": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-growth-manager-north-america-market-at-kingfisher-hr-solutions-group-4504993026": 1,
-    "https://www.linkedin.com/jobs/view/cloud-engineer-at-redeploy-4401908679": 1,
     "https://www.linkedin.com/jobs/view/sales-engineer-at-glolicense-solutions-4505841534": 1,
     "https://www.linkedin.com/jobs/view/junior-forward-deployed-engineer-applied-ai-at-hibob-4507006963": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-archer-4505836969": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/analista-senior-monetizaci%c3%b3n-at-claro-chile-s-a-4507366607": 1,
     "https://www.linkedin.com/jobs/view/director-journey-automation-marketing-data-operations-ajo-preferred-at-universal-orlando-resort-4506584978": 1,
     "https://www.linkedin.com/jobs/view/senior-building-envelope-consultant-at-walker-consultants-4503327639": 1,
-    "https://www.linkedin.com/jobs/view/maschinenf%c3%bchrer-m-w-d-at-system-print-hitpa%c3%9f-gmbh-4507568636": 1
+    "https://www.linkedin.com/jobs/view/maschinenf%c3%bchrer-m-w-d-at-system-print-hitpa%c3%9f-gmbh-4507568636": 1,
+    "https://www.linkedin.com/jobs/view/operator-3-ploegendienst-effect-personeelsdiensten-b-v-at-jobster-4506575784": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-skyy-rider-electric-4505718697": 1,
+    "https://www.linkedin.com/jobs/view/marketing-campaign-manager-at-qcred-4505722323": 1,
+    "https://www.linkedin.com/jobs/view/senior-technical-recruiter-at-apex-4507573050": 1,
+    "https://www.linkedin.com/jobs/view/r2r-intercompany-accountant-m-f-at-air-liquide-4480503635": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 40,
+    "cyclesToday": 41,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
