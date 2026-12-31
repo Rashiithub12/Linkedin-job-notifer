@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/associate-general-laborer-at-clayton-4507084694": 1,
-    "https://www.linkedin.com/jobs/view/operations-officer-at-clearpay-solutions-4507080267": 1,
-    "https://www.linkedin.com/jobs/view/field-sales-associate-at-clearpay-solutions-4507082128": 1,
     "https://www.linkedin.com/jobs/view/quality-manager-at-clayco-4429375290": 1,
     "https://www.linkedin.com/jobs/view/quality-manager-at-clayco-4429371315": 1,
     "https://www.linkedin.com/jobs/view/project-engineer-at-clayco-4489025180": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-band-it-idex-4500654285": 1,
     "https://www.linkedin.com/jobs/view/social-media-and-sales-coordinator-at-virtustant-4505761310": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-director-at-mashura-4507812579": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-specialist-at-hsp-group-4507816152": 1
+    "https://www.linkedin.com/jobs/view/sales-operations-specialist-at-hsp-group-4507816152": 1,
+    "https://www.linkedin.com/jobs/view/innovation-r-d-engineering-at-ecolab-4500427443": 1,
+    "https://www.linkedin.com/jobs/view/sr-product-marketing-mgr-go-to-market-at-oblq-4506739563": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-the-institute-of-internal-auditors-4484269672": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8866,13 +8866,14 @@
     "housing outreach specialist|||rosecrance behavioral health": "2026-12-31T15:05:06.874Z",
     "growth marketing manager (social & programmatic)|||capital one": "2026-12-31T15:24:49.586Z",
     "residential - outreach specialist ii|||franklin energy": "2026-12-31T15:54:37.417Z",
-    "growth marketing manager|||delphi group": "2026-12-31T16:35:22.932Z"
+    "growth marketing manager|||delphi group": "2026-12-31T16:35:22.932Z",
+    "product marketing mgr. - go to market|||oblq": "2026-12-31T17:54:47.492Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 107,
-    "matchedToday": 26,
-    "sentToday": 26,
+    "cyclesToday": 108,
+    "matchedToday": 27,
+    "sentToday": 27,
     "lastSummaryDate": ""
   }
 }
