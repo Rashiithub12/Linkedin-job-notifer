@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-global-tech-business-at-apprentify-4507044037": 1,
-    "https://www.linkedin.com/jobs/view/brand-manager-at-longbridge-singapore-4483335729": 1,
-    "https://www.linkedin.com/jobs/view/program-manager-at-leftfield-solutions-4505075825": 1,
-    "https://www.linkedin.com/jobs/view/director-business-development-spacex-strategic-account-at-qualcomm-4447490522": 1,
-    "https://www.linkedin.com/jobs/view/fertigungsoperator-m-w-d-at-ehl-ag-a-crh-company-4507033590": 1,
-    "https://www.linkedin.com/jobs/view/reclean-shot-blast-operator-at-sloan-4438807884": 1,
-    "https://www.linkedin.com/jobs/view/produktionsmitarbeiter-steinfertigungsanlage-m-w-d-at-ehl-ag-a-crh-company-4507036552": 1,
-    "https://www.linkedin.com/jobs/view/technical-marketing-egineer-gan-at-stmicroelectronics-italia-4464867883": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-pax8-4491516491": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-global-tech-business-hf1386473-at-apprentify-4507044037": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-m-w-d-at-proalpha-4499276973": 1,
-    "https://www.linkedin.com/jobs/view/business-development-manager-spanish-speakers-at-alphax-4499378883": 1,
-    "https://www.linkedin.com/jobs/view/business-development-manager-ukrainian-speakers-at-alphax-4499397134": 1,
     "https://www.linkedin.com/jobs/view/principal-scientist-engineer-geologist-at-slr-consulting-4465180268": 1,
     "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4507029910": 1,
     "https://www.linkedin.com/jobs/view/principal-hydrogeologist-principal-geologist-at-slr-consulting-4465177307": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/manager-direct-mail-marketing-at-design-within-reach-4438321517": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-juo-4507589185": 1,
     "https://www.linkedin.com/jobs/view/marketing-growth-staff-engineer-at-courtyard-4478926429": 1,
-    "https://www.linkedin.com/jobs/view/paid-growth-manager-at-olx-4490318824": 1
+    "https://www.linkedin.com/jobs/view/paid-growth-manager-at-olx-4490318824": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-sales-assist-at-clay-4499625472": 1,
+    "https://www.linkedin.com/jobs/view/production-chemist-at-clean-science-and-technology-ltd-4505399247": 1,
+    "https://www.linkedin.com/jobs/view/senior-engineer-ii-packaging-at-great-lakes-cheese-4432102322": 1,
+    "https://www.linkedin.com/jobs/view/marketing-engineer-at-gradial-4491865924": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-at-nilemed-4505388870": 1,
+    "https://www.linkedin.com/jobs/view/go-to-market-product-specialist-otomoto-at-otomoto-4492026089": 1,
+    "https://www.linkedin.com/jobs/view/marketing-engineer-at-diligent-4498304970": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-ads-executive-at-nextjobz-4500694104": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-impact-com-4491651666": 1,
+    "https://www.linkedin.com/jobs/view/driver-operations-lead-at-lalamove-4475180967": 1,
+    "https://www.linkedin.com/jobs/view/%e3%82%b7%e3%83%8b%e3%82%a2%e3%83%90%e3%83%83%e3%82%af%e3%82%a8%e3%83%b3%e3%83%89%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2-at-michael-page-4457559292": 1,
+    "https://www.linkedin.com/jobs/view/product-analytics-manager-at-olx-4502722433": 1,
+    "https://www.linkedin.com/jobs/view/data-analytics-bi-manager-at-abb-4507552920": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8846,13 +8846,14 @@
     "outreach specialist - miami|||dynamic workforce solutions": "2026-12-31T04:34:45.493Z",
     "outbound telecalling & linkedin outreach specialist|||bizntl": "2026-12-31T08:44:57.338Z",
     "gtm engineer|||speakup": "2026-12-31T10:14:47.957Z",
-    "gtm systems|||legora": "2026-12-31T10:44:48.037Z"
+    "gtm systems|||legora": "2026-12-31T10:44:48.037Z",
+    "gtm engineer (sales assist)|||clay": "2026-12-31T11:24:52.763Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 68,
-    "matchedToday": 6,
-    "sentToday": 6,
+    "cyclesToday": 69,
+    "matchedToday": 7,
+    "sentToday": 7,
     "lastSummaryDate": ""
   }
 }
