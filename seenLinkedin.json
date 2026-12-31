@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/additive-manufacturing-engineer-specialist-at-aarkel-tooling-technologies-4506252476": 1,
-    "https://www.linkedin.com/jobs/view/documentation-specialist-cad-pharma-geel-at-belgie-vacature-4507091749": 1,
-    "https://www.linkedin.com/jobs/view/dakdekker-in-apeldoorn-axtreno-at-jobster-4506258899": 1,
-    "https://www.linkedin.com/jobs/view/junior-logistics-specialist-%e2%80%93-last-mile-delivery-at-clickshare-4506267347": 1,
-    "https://www.linkedin.com/jobs/view/consultor-t%c3%a9cnico-campo-pl-at-ght-grupo-hidrau-torque-4505323635": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-ai-at-aiven-4506251364": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-peerspace-4504402122": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-umbra-4494465278": 1,
     "https://www.linkedin.com/jobs/view/solutions-marketing-manager-product-marketing-manager-at-assent-4506241313": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/analista-de-sales-partners-operations-planejamento-comercial-canais-e-parcerias-at-eccox-technology-4505754274": 1,
     "https://www.linkedin.com/jobs/view/consumer-education-engagement-coordinator-at-american-electric-power-4501618535": 1,
     "https://www.linkedin.com/jobs/view/operations-manager-leo-network-operations-center-at-amazon-4498148797": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-industries-%e2%80%93-public-sector-at-box-4507824914": 1
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-industries-%e2%80%93-public-sector-at-box-4507824914": 1,
+    "https://www.linkedin.com/jobs/view/construction-helpers-at-m-m-group-of-companies-4507844182": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-and-growth-manager-at-zeebugs-4505749988": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-specialist-at-ldp-logistics-inc-4505764365": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506740537": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-the-flex-4507826607": 1,
+    "https://www.linkedin.com/jobs/view/head-of-growth-at-the-flex-4507822638": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 131,
+    "cyclesToday": 132,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
