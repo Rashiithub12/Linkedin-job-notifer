@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-cloudbees-4496853585": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-doctify-4395432842": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-gn-paris-at-unite-4500250743": 1,
     "https://www.linkedin.com/jobs/view/outbound-business-development-representative-at-relativity-4457397137": 1,
     "https://www.linkedin.com/jobs/view/outbound-business-development-representative-at-relativity-4457385213": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/engineering-lead-cto-track-at-clicr-4507000703": 1,
     "https://www.linkedin.com/jobs/view/customer-success-manager-allplan-france-at-allplan-4484041825": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-sales-executive-at-simufact-engineering-by-hexagon-4506708359": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506711100": 1
+    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506711100": 1,
+    "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-jobgether-4506713127": 1,
+    "https://www.linkedin.com/jobs/view/tl-sales-revenue-founder-s-office-onsite-gurugram-sector-48-311226-001-3-5-yr-exp-at-skill-arbitrage-4506590813": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 47,
+    "cyclesToday": 48,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
