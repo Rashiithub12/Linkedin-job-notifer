@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/linkedin-ads-abm-manager-at-scaleway-4496464473": 1,
-    "https://www.linkedin.com/jobs/view/field-canvassing-team-lead-at-leaf-home-4436422459": 1,
-    "https://www.linkedin.com/jobs/view/business-applications-analyst-salesforce-at-cognyte-4507040346": 1,
-    "https://www.linkedin.com/jobs/view/customer-support-specialist-at-sportserve-4501320232": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-michael-page-4402097270": 1,
-    "https://www.linkedin.com/jobs/view/manager-at-plug-and-play-4474276061": 1,
-    "https://www.linkedin.com/jobs/view/responsable-commercial-h-f-bretagne-at-charly-la-page-pour-nos-annonces-4507025759": 1,
-    "https://www.linkedin.com/jobs/view/engagement-coordinator-at-comwrap-reply-4499284901": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-city-floor-decoration-4507030650": 1,
     "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-ops-manager-at-talenthop-4505094028": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-palm-outsourcing-4489745220": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-global-tech-business-at-apprentify-4507044037": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/channel-solutions-engineer-at-netskope-4500276050": 1,
     "https://www.linkedin.com/jobs/view/associate-marketplace-dashpass-s-o-at-doordash-4491327924": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-nars-at-shiseido-4490838191": 1,
-    "https://www.linkedin.com/jobs/view/cloud-generation-specialist-1-at-pax8-4500421074": 1
+    "https://www.linkedin.com/jobs/view/cloud-generation-specialist-1-at-pax8-4500421074": 1,
+    "https://www.linkedin.com/jobs/view/t%c3%a9cnico-a-especialista-medioambiente-at-dogfy-diet-4507579837": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-denver-at-datadog-4507539259": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-1-at-restaurant365-4429977972": 1,
+    "https://www.linkedin.com/jobs/view/marketing-campaign-manager-at-phenom-4500416627": 1,
+    "https://www.linkedin.com/jobs/view/leads-manager-h-f-at-groupama-paris-val-de-loire-4500481244": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-program-manager-emea-fire-security-at-johnson-controls-4498330344": 1,
+    "https://www.linkedin.com/jobs/view/senior-demand-generation-and-abm-manager-americas-at-sentinelone-4492046564": 1,
+    "https://www.linkedin.com/jobs/view/manager-direct-mail-marketing-at-design-within-reach-4438321517": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-juo-4507589185": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8850,7 +8850,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 66,
+    "cyclesToday": 67,
     "matchedToday": 6,
     "sentToday": 6,
     "lastSummaryDate": ""
