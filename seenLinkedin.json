@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/diretor-de-obra-constru%c3%a7%c3%a3o-civil-possibilidade-de-alojamento-at-buildingclass-4507065812": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-central-at-neo4j-4488418222": 1,
-    "https://www.linkedin.com/jobs/view/technical-sales-engineer-at-velan-abv-4507087541": 1,
-    "https://www.linkedin.com/jobs/view/equipment-sales-engineer-at-trane-technologies-4506226847": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-techdext-engineering-private-limited-4505309624": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-eventi-for-congress-organization-3905083548": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-maalexi-4505519939": 1,
-    "https://www.linkedin.com/jobs/view/paid-media-manager-urgent-care-remote-santiago-at-blacksmith-agency-4507084422": 1,
-    "https://www.linkedin.com/jobs/view/digital-advertising-manager-remote-santiago-at-blacksmith-agency-4507067916": 1,
     "https://www.linkedin.com/jobs/view/sdr-at-retail-tech-startup-%c2%a335-50k-%2b-commission-at-jumpstart-4507063800": 1,
     "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-pleo-4507081345": 1,
     "https://www.linkedin.com/jobs/view/sde-platform-engineer-at-loadshare-networks-4507090459": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/manobrista-at-estapar-4507538224": 1,
     "https://www.linkedin.com/jobs/view/ads-monetization-specialist-at-skylink-studio-4507573906": 1,
     "https://www.linkedin.com/jobs/view/cashiers-and-porters-all-shifts-hiring-now-at-lv-petroleum-llc-4507510601": 1,
-    "https://www.linkedin.com/jobs/view/accettazione-centro-riparazioni-smartphone-perugia-at-team-opportunity-4506586043": 1
+    "https://www.linkedin.com/jobs/view/accettazione-centro-riparazioni-smartphone-perugia-at-team-opportunity-4506586043": 1,
+    "https://www.linkedin.com/jobs/view/repr%c3%a9sentant-e-commercial-e-caen-at-salonkee-4481895697": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-at-ladders-4505748818": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-coreweave-4505745904": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-e-commerce-at-sport-club-internacional-4507813583": 1,
+    "https://www.linkedin.com/jobs/view/manager-customer-engagement-partnership-at-hong-leong-bank-berhad-4364961074": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-singapore-at-memoryblue-4465784335": 1,
+    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4505765083": 1,
+    "https://www.linkedin.com/jobs/view/lead-development-representative-asia-pacific-at-lenovo-4492155380": 1,
+    "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505759364": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8872,7 +8872,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 109,
+    "cyclesToday": 110,
     "matchedToday": 28,
     "sentToday": 28,
     "lastSummaryDate": ""
