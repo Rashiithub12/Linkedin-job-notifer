@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-pleo-4507073604": 1,
-    "https://www.linkedin.com/jobs/view/rpa-controller-at-paysafe-4491160163": 1,
-    "https://www.linkedin.com/jobs/view/limnologiste-sp%c3%a9cialiste-qualit%c3%a9-de-l%e2%80%99eau-de-surface-et-s%c3%a9diment-at-wsp-in-canada-4473191146": 1,
-    "https://www.linkedin.com/jobs/view/limnologiste-sp%c3%a9cialiste-qualit%c3%a9-de-l%e2%80%99eau-de-surface-et-s%c3%a9diment-at-wsp-in-canada-4473190161": 1,
-    "https://www.linkedin.com/jobs/view/betontimmerman-in-bakkeveen-axtreno-at-jobster-4506236649": 1,
-    "https://www.linkedin.com/jobs/view/dakdekker-leerling-dakdekker-of-projectleider-dakwerken-%e2%80%93-nieuwegein-axtreno-at-jobster-4506242383": 1,
-    "https://www.linkedin.com/jobs/view/senior-marketing-technology-engineer-at-servicechannel-4507078830": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506245405": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506249201": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506252273": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-north-4478708102": 1,
     "https://www.linkedin.com/jobs/view/junior-digital-marketing-manager-at-deep-media-technologies-gmbh-4506722019": 1,
     "https://www.linkedin.com/jobs/view/manager-services-manager-at-visa-4507587573": 1,
-    "https://www.linkedin.com/jobs/view/gestionnaire-de-campagnes-num%c3%a9riques-at-omnicom-media-4491407209": 1
+    "https://www.linkedin.com/jobs/view/gestionnaire-de-campagnes-num%c3%a9riques-at-omnicom-media-4491407209": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-manager-social-programmatic-at-capital-one-4500456870": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-team-lead-at-calix-4498714439": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-spanish-market-at-bizaway-4402700801": 1,
+    "https://www.linkedin.com/jobs/view/revenue-ops-manager-at-coreweave-4505745904": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-%e2%80%93-agent-experiences-at-alpaca-4492416009": 1,
+    "https://www.linkedin.com/jobs/view/systems-development-engineer-lab-operations-platform-amazon-leo-devops-at-amazon-4479236148": 1,
+    "https://www.linkedin.com/jobs/view/support-engineer-italian-amazon-leo-enterprise-customer-support-at-amazon-4482741283": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8870,7 +8870,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 105,
+    "cyclesToday": 106,
     "matchedToday": 26,
     "sentToday": 26,
     "lastSummaryDate": ""
