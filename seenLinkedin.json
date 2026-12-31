@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/treatment-operator-s-assistant-at-jobs-in-council-4505063718": 1,
     "https://www.linkedin.com/jobs/view/data-centers-field-marketing-specialist-%e2%80%93-apac-at-johnson-controls-4496488711": 1,
     "https://www.linkedin.com/jobs/view/technical-product-marketing-specialist-m-w-d-at-vace-group-4500252457": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-curd-rice-4505561974": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/e-commerce-campaign-manager-at-prow-services-4505714929": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-mentorque-4505352954": 1,
     "https://www.linkedin.com/jobs/view/partner-development-representative-german-undutchables-at-jobster-4506702469": 1,
-    "https://www.linkedin.com/jobs/view/partner-development-representative-french-undutchables-at-jobster-4506709141": 1
+    "https://www.linkedin.com/jobs/view/partner-development-representative-french-undutchables-at-jobster-4506709141": 1,
+    "https://www.linkedin.com/jobs/view/senior-specialist-marketing-at-canon-emea-4490663109": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 42,
+    "cyclesToday": 43,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
