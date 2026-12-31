@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-manager-premier-elite-at-hsbc-4499828280": 1,
-    "https://www.linkedin.com/jobs/view/senior-elixir-engineer-at-driftrock-4507047656": 1,
-    "https://www.linkedin.com/jobs/view/community-outreach-specialist-at-deep-centered-mental-health-4507032871": 1,
-    "https://www.linkedin.com/jobs/view/housing-outreach-specialist-at-rosecrance-behavioral-health-4505303303": 1,
-    "https://www.linkedin.com/jobs/view/microsoft-dynamics-crm-system-administrator-at-chain-iq-group-ag-4491162166": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-associate-at-rho-4496839885": 1,
-    "https://www.linkedin.com/jobs/view/head-of-ai-transformation-at-link-group-4507063186": 1,
-    "https://www.linkedin.com/jobs/view/head-of-artificial-intelligence-at-link-group-4507060309": 1,
     "https://www.linkedin.com/jobs/view/lead-data-analyst-banking-or-finance-domain-at-smartedge-solutions-4506225384": 1,
     "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-or-finance-domain-at-smartedge-solutions-4506214794": 1,
     "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-or-finance-domain-at-smartedge-solutions-4506223437": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/marketing-services-manager-at-visa-4507583763": 1,
     "https://www.linkedin.com/jobs/view/outbound-sales-representative-french-market-at-keynest-4505751450": 1,
     "https://www.linkedin.com/jobs/view/event-development-specialist-at-n-able-4498310920": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-rethinkbh-at-rethinkfirst-4378087471": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-rethinkbh-at-rethinkfirst-4378087471": 1,
+    "https://www.linkedin.com/jobs/view/technical-marketing-engineering-technical-leader-at-cisco-4484755599": 1,
+    "https://www.linkedin.com/jobs/view/binance-wallet-senior-operation-at-binance-4484165521": 1,
+    "https://www.linkedin.com/jobs/view/salesops-business-analytics-specialist-remote-at-crewlia-4507591949": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-rep-at-edb-4467455092": 1,
+    "https://www.linkedin.com/jobs/view/senior-business-development-representative-at-insightsoftware-4491760876": 1,
+    "https://www.linkedin.com/jobs/view/commercial-sales-development-representative-at-opentext-4482233858": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-monday-com-4465904079": 1,
+    "https://www.linkedin.com/jobs/view/bdr-italian-market-at-reveni-4505466796": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8864,7 +8864,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 88,
+    "cyclesToday": 89,
     "matchedToday": 20,
     "sentToday": 20,
     "lastSummaryDate": ""
