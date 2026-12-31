@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/quality-manager-at-clayco-4429375290": 1,
-    "https://www.linkedin.com/jobs/view/quality-manager-at-clayco-4429371315": 1,
-    "https://www.linkedin.com/jobs/view/project-engineer-at-clayco-4489025180": 1,
-    "https://www.linkedin.com/jobs/view/technical-gtm-engineer-lead-at-gtm-engineer-online-4505318082": 1,
-    "https://www.linkedin.com/jobs/view/martech-engineer-at-qred-4481862857": 1,
-    "https://www.linkedin.com/jobs/view/llm-applications-engineer-remote-antofagasta-at-blacksmith-agency-4507069996": 1,
-    "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4506247264": 1,
-    "https://www.linkedin.com/jobs/view/domino-s-pizza-maker-csr-sedro-woolley-wa-7052-at-domino-s-4505838817": 1,
-    "https://www.linkedin.com/jobs/view/proje-sat%c4%b1%c5%9f-uzman%c4%b1-at-dekorlim-4504736892": 1,
-    "https://www.linkedin.com/jobs/view/shipping-manager-allocator-at-clayton-4507090321": 1,
-    "https://www.linkedin.com/jobs/view/freedom-homes-home-consultant-jasper-al-at-clayton-4507072957": 1,
-    "https://www.linkedin.com/jobs/view/superintendent-at-bartley-corporation-4507069122": 1,
     "https://www.linkedin.com/jobs/view/diretor-de-obra-constru%c3%a7%c3%a3o-civil-possibilidade-de-alojamento-at-buildingclass-4507065812": 1,
     "https://www.linkedin.com/jobs/view/solutions-engineer-central-at-neo4j-4488418222": 1,
     "https://www.linkedin.com/jobs/view/technical-sales-engineer-at-velan-abv-4507087541": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/sales-operations-specialist-at-hsp-group-4507816152": 1,
     "https://www.linkedin.com/jobs/view/innovation-r-d-engineering-at-ecolab-4500427443": 1,
     "https://www.linkedin.com/jobs/view/sr-product-marketing-mgr-go-to-market-at-oblq-4506739563": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-the-institute-of-internal-auditors-4484269672": 1
+    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-the-institute-of-internal-auditors-4484269672": 1,
+    "https://www.linkedin.com/jobs/view/r-d-packaging-scientist-1-recent-grad-starting-in-2027-at-the-clorox-company-4484253908": 1,
+    "https://www.linkedin.com/jobs/view/principal-materials-process-chemist-laboratory-lead-thermal-protection-systems-at-true-anomaly-4498356522": 1,
+    "https://www.linkedin.com/jobs/view/market-development-manager-at-oldcastle-apg-4505750645": 1,
+    "https://www.linkedin.com/jobs/view/senior-growth-operations-manager-at-ladders-4505758440": 1,
+    "https://www.linkedin.com/jobs/view/director-gtm-product-marketing-at-salesforce-4500488017": 1,
+    "https://www.linkedin.com/jobs/view/inbound-sales-development-representative-at-plutus21-partners-4506749086": 1,
+    "https://www.linkedin.com/jobs/view/lead-alarm-technician-at-firstlink-service-team-4506737734": 1,
+    "https://www.linkedin.com/jobs/view/ai-music-youtube-scriptwriter-english-at-techznap-innovative-solutions-4505746928": 1,
+    "https://www.linkedin.com/jobs/view/manobrista-at-estapar-4507538224": 1,
+    "https://www.linkedin.com/jobs/view/ads-monetization-specialist-at-skylink-studio-4507573906": 1,
+    "https://www.linkedin.com/jobs/view/cashiers-and-porters-all-shifts-hiring-now-at-lv-petroleum-llc-4507510601": 1,
+    "https://www.linkedin.com/jobs/view/accettazione-centro-riparazioni-smartphone-perugia-at-team-opportunity-4506586043": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8867,13 +8867,14 @@
     "growth marketing manager (social & programmatic)|||capital one": "2026-12-31T15:24:49.586Z",
     "residential - outreach specialist ii|||franklin energy": "2026-12-31T15:54:37.417Z",
     "growth marketing manager|||delphi group": "2026-12-31T16:35:22.932Z",
-    "product marketing mgr. - go to market|||oblq": "2026-12-31T17:54:47.492Z"
+    "product marketing mgr. - go to market|||oblq": "2026-12-31T17:54:47.492Z",
+    "director, gtm product marketing|||salesforce": "2026-12-31T18:04:46.348Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 108,
-    "matchedToday": 27,
-    "sentToday": 27,
+    "cyclesToday": 109,
+    "matchedToday": 28,
+    "sentToday": 28,
     "lastSummaryDate": ""
   }
 }
