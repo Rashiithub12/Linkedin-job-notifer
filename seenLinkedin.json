@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-clans-machina-4505057751": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-zenox-perfumes-4505849334": 1,
-    "https://www.linkedin.com/jobs/view/accountant-at-24x7stop-in-4505842786": 1,
-    "https://www.linkedin.com/jobs/view/junior-account-executive-at-scrapuncle-4501322469": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-peoplebox-ai-4507014660": 1,
     "https://www.linkedin.com/jobs/view/ai-engineer-ai-tech-lead-at-freed-4505846472": 1,
     "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4507015439": 1,
     "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4507010643": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/service-sales-marketing-specialist-at-hitachi-energy-4458185155": 1,
     "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4507564224": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-at-comc-4505398498": 1,
-    "https://www.linkedin.com/jobs/view/food-counter-attendant-canada-at-hirez-manpower-solutions-inc-4506702209": 1
+    "https://www.linkedin.com/jobs/view/food-counter-attendant-canada-at-hirez-manpower-solutions-inc-4506702209": 1,
+    "https://www.linkedin.com/jobs/view/marketing-specification-executive-manager-hong-kong-at-dyntek-pte-ltd-4506517146": 1,
+    "https://www.linkedin.com/jobs/view/optimisation-activation-senior-specialist-germany-at-just-eat-takeaway-com-4505720340": 1,
+    "https://www.linkedin.com/jobs/view/growth-planning-operations-principal-germany-at-just-eat-takeaway-com-4505723231": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-coordinator-at-simufact-engineering-by-hexagon-4507560323": 1,
+    "https://www.linkedin.com/jobs/view/generaci%c3%b3n-de-demanda-lead-generator-at-areait-4505705005": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 29,
+    "cyclesToday": 30,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
