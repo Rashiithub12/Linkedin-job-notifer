@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/engineer-product-marketing-automation-controls-at-jubilee-corporation-4505060481": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-rameswara-group-4505046920": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4505060430": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-from-hospitality-industry-at-beyond-border-consultants-4505598745": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-marketincrew-4503573956": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-at-ninedots-io-4505031082": 1,
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-onxmaps-inc-4505830097": 1,
-    "https://www.linkedin.com/jobs/view/senior-executive-digital-growth-martech-and-customer-journey-at-income-insurance-limited-4506896928": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-m-w-d-at-hausverwalter-ai-4506898743": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-gtm-systems-at-oscilar-4506889125": 1,
     "https://www.linkedin.com/jobs/view/b2b-marketing-and-demand-generation-manager-at-arna-softech-4505837564": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/ai-agent-workflow-%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e7%a6%8f%e5%b7%9e%e5%91%88%e5%85%83%e7%bd%91%e7%bb%9c%e6%8a%80%e6%9c%af%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505719295": 1,
     "https://www.linkedin.com/jobs/view/bms-lead-engineer-at-skillzone-4505709760": 1,
     "https://www.linkedin.com/jobs/view/%e2%98%86joining-in-january-february-2015%e2%98%86%e3%80%90infrastructure-engineer%e3%80%91aws-design-4-days-a-week-remote-work-at-rise-for-career-jobs-in-japan-for-foreign-engineers-4505716490": 1,
-    "https://www.linkedin.com/jobs/view/%e5%ae%a0%e7%89%a9%e7%be%8e%e5%ae%b9%e5%8a%a9%e7%90%86-at-%e8%b5%b7%e7%82%b9-4505726082": 1
+    "https://www.linkedin.com/jobs/view/%e5%ae%a0%e7%89%a9%e7%be%8e%e5%ae%b9%e5%8a%a9%e7%90%86-at-%e8%b5%b7%e7%82%b9-4505726082": 1,
+    "https://www.linkedin.com/jobs/view/werkplaatstimmerman-prefab-effect-personeelsdiensten-b-v-at-jobster-4506578698": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-tech-partner-program-at-brivo-4497853242": 1,
+    "https://www.linkedin.com/jobs/view/%e7%9b%92%e9%a9%ac%e8%b6%85%e7%9b%92%e7%ae%97nb-%e4%ba%a7%e5%93%81%e8%bf%90%e8%90%a5%e4%b8%93%e5%ae%b6-%e6%80%bb%e9%83%a8-at-%e4%b8%8a%e6%b5%b7%e7%9b%92%e9%a9%ac%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8%e6%99%ae%e9%99%80%e5%88%86%e5%85%ac%e5%8f%b8-4505715316": 1,
+    "https://www.linkedin.com/jobs/view/%e7%94%a8%e6%88%b7%e5%a2%9e%e9%95%bf%e8%b4%9f%e8%b4%a3%e4%ba%ba-at-neocrm-4505704877": 1,
+    "https://www.linkedin.com/jobs/view/%e6%b5%81%e9%87%8f%e8%bf%90%e8%90%a5%e4%b8%93%e5%ae%b6%ef%bc%88%e4%ba%a7%e5%93%81%e7%bb%8f%e7%90%86%ef%bc%89-at-%e9%a1%be%e5%ae%b6%e5%ae%b6%e5%b1%85%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505706777": 1,
+    "https://www.linkedin.com/jobs/view/manager-shopper-marketing-at-georgia-pacific-llc-4481822405": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-remote-work-at-indi-staffing-services-4507376371": 1,
+    "https://www.linkedin.com/jobs/view/assistant-manager-%e2%80%93-landside-operations-analysis-at-oocl-4506589336": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8846,7 +8846,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 22,
+    "cyclesToday": 23,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
