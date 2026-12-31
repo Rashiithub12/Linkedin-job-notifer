@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/analista-de-automa%c3%a7%c3%b5es-e-ia-at-igni%c3%a7%c3%a3o-digital-4505304623": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-mavnixit-and-marketing-services-pvt-ltd-4506231890": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-bairesdev-4506254033": 1,
-    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-rustenburg-at-blacksmith-agency-4507067986": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-nelspruit-at-blacksmith-agency-4507088185": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-centurion-at-blacksmith-agency-4507092004": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-krugersdorp-at-blacksmith-agency-4507087153": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/agentic-qa-lead-at-coderound-ai-4507562981": 1,
     "https://www.linkedin.com/jobs/view/lead-principal-google-workspace-consultant-%e2%80%93-practice-lead-full-time-at-digile-4481882317": 1,
     "https://www.linkedin.com/jobs/view/customer-service-rep-02770-at-domino-s-4505703725": 1,
-    "https://www.linkedin.com/jobs/view/people-programs-specialist-at-alpaca-4507808500": 1
+    "https://www.linkedin.com/jobs/view/people-programs-specialist-at-alpaca-4507808500": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-produ%c3%a7%c3%a3o-olaria-gesso-aveiro-at-grupo-serlima-4507815077": 1,
+    "https://www.linkedin.com/jobs/view/backend-engineer-data-ingestion-at-scribe-4484251156": 1,
+    "https://www.linkedin.com/jobs/view/deflection-specialist-at-treatment-alternatives-for-stronger-communities-4507811392": 1,
+    "https://www.linkedin.com/jobs/view/senior-business-development-representative-at-savvy-4354230950": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8870,7 +8870,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 101,
+    "cyclesToday": 102,
     "matchedToday": 26,
     "sentToday": 26,
     "lastSummaryDate": ""
