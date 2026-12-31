@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/manager-programmatic-mensch-at-wpp-media-4496487198": 1,
-    "https://www.linkedin.com/jobs/view/campaign-manager-at-publicis-groupe-4507048439": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-remote-hunter-4506227560": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-latam-at-elastic-4499434965": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-executive-at-propstar-technologies-4505095633": 1,
-    "https://www.linkedin.com/jobs/view/hpc-ai-technical-solution-engineer-at-viridien-4496477951": 1,
     "https://www.linkedin.com/jobs/view/creator-marketing-manager-at-high-growth-d2c-consumer-health-startup-%c2%a330-40k-at-jumpstart-4507056599": 1,
     "https://www.linkedin.com/jobs/view/customer-success-manager-at-claroty-4505098668": 1,
     "https://www.linkedin.com/jobs/view/logistics-coordinator-entry-level-at-pheedloop-4506213975": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/email-marketing-manager-amazon-autos-at-amazon-4497251614": 1,
     "https://www.linkedin.com/jobs/view/general-manager-category-at-lead-group-4507572123": 1,
     "https://www.linkedin.com/jobs/view/partnerships-lead-banking-capital-markets-at-chainlink-labs-4484068138": 1,
-    "https://www.linkedin.com/jobs/view/it-service-desk-team-leader-europe-%0ailava-at-bizlink-group-4446743513": 1
+    "https://www.linkedin.com/jobs/view/it-service-desk-team-leader-europe-%0ailava-at-bizlink-group-4446743513": 1,
+    "https://www.linkedin.com/jobs/view/seo-specialist-at-skrap-ai-4506723570": 1,
+    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479728084": 1,
+    "https://www.linkedin.com/jobs/view/go-to-market-specialist-at-verisure-4505742805": 1,
+    "https://www.linkedin.com/jobs/view/sr-gtm-specialist-hybrid-edge-portfolio-north-america-wwso-hybrid-edge-at-amazon-web-services-aws-4500440747": 1,
+    "https://www.linkedin.com/jobs/view/housing-outreach-specialist-at-rosecrance-behavioral-health-4505303303": 1,
+    "https://www.linkedin.com/jobs/view/programming-manager-live-sports-live-sports-programming-at-prime-video-amazon-mgm-studios-4500603523": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8861,13 +8861,15 @@
     "gtm engineer|||savvy": "2026-12-31T14:14:40.859Z",
     "gtm specialist, agentic infra, startup, wwso sup namer gtm|||amazon web services (aws)": "2026-12-31T14:24:09.751Z",
     "gtm specialist (salesrio select)|||salesrio": "2026-12-31T14:24:12.992Z",
-    "gtm engineer|||atlas - the recruitment platform": "2026-12-31T14:54:44.796Z"
+    "gtm engineer|||atlas - the recruitment platform": "2026-12-31T14:54:44.796Z",
+    "go-to-market specialist|||verisure": "2026-12-31T15:05:03.668Z",
+    "housing outreach specialist|||rosecrance behavioral health": "2026-12-31T15:05:06.874Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 90,
-    "matchedToday": 21,
-    "sentToday": 21,
+    "cyclesToday": 91,
+    "matchedToday": 23,
+    "sentToday": 23,
     "lastSummaryDate": ""
   }
 }
