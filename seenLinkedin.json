@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-glolicense-solutions-4505841534": 1,
-    "https://www.linkedin.com/jobs/view/junior-forward-deployed-engineer-applied-ai-at-hibob-4507006963": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-operations-analyst-at-archer-4505836969": 1,
-    "https://www.linkedin.com/jobs/view/social-media-team-lead-at-rhingle-4504949709": 1,
-    "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505805582": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-qc-instrument-calibration-at-apical-4505077099": 1,
     "https://www.linkedin.com/jobs/view/treatment-operator-s-assistant-at-jobs-in-council-4505063718": 1,
     "https://www.linkedin.com/jobs/view/data-centers-field-marketing-specialist-%e2%80%93-apac-at-johnson-controls-4496488711": 1,
     "https://www.linkedin.com/jobs/view/technical-product-marketing-specialist-m-w-d-at-vace-group-4500252457": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-skyy-rider-electric-4505718697": 1,
     "https://www.linkedin.com/jobs/view/marketing-campaign-manager-at-qcred-4505722323": 1,
     "https://www.linkedin.com/jobs/view/senior-technical-recruiter-at-apex-4507573050": 1,
-    "https://www.linkedin.com/jobs/view/r2r-intercompany-accountant-m-f-at-air-liquide-4480503635": 1
+    "https://www.linkedin.com/jobs/view/r2r-intercompany-accountant-m-f-at-air-liquide-4480503635": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-lombardia-edilizia-e-costruzioni-at-lhh-4507577117": 1,
+    "https://www.linkedin.com/jobs/view/sr-mgr-product-marketing-at-renesas-electronics-4488121670": 1,
+    "https://www.linkedin.com/jobs/view/e-commerce-campaign-manager-at-prow-services-4505714929": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-mentorque-4505352954": 1,
+    "https://www.linkedin.com/jobs/view/partner-development-representative-german-undutchables-at-jobster-4506702469": 1,
+    "https://www.linkedin.com/jobs/view/partner-development-representative-french-undutchables-at-jobster-4506709141": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 41,
+    "cyclesToday": 42,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
