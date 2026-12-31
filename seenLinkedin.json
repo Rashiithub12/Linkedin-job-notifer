@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/processoperat%c3%b6r-at-thomas-betong-ab-4505075202": 1,
-    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-gm-technology-4505070231": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-pine-labs-4505065585": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-and-gtm-lead-at-prestige-oss-4505008452": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-b2b-software-at-bss-group-4505841929": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-rupeeq-4505845933": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/marketing-executive-jagermeister-at-alchemy-wines-spirits-asia-4507551975": 1,
     "https://www.linkedin.com/jobs/view/marketing-partnerships-executive-at-studyportals-4507391452": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-maa-althahab-4505351792": 1,
-    "https://www.linkedin.com/jobs/view/manager-crm-at-k11-concepts-limited-4506594112": 1
+    "https://www.linkedin.com/jobs/view/manager-crm-at-k11-concepts-limited-4506594112": 1,
+    "https://www.linkedin.com/jobs/view/senior-strategy-operations-manager-zapp%2b-at-zapp-4506705011": 1,
+    "https://www.linkedin.com/jobs/view/social-media-and-sales-coordinator-at-virtustant-4505732030": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505729133": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 34,
+    "cyclesToday": 35,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
