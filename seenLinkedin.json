@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/crm-martech-email-ops-manager-at-crypto-com-4481412389": 1,
-    "https://www.linkedin.com/jobs/view/ai-engineer-at-cornerstone-ondemand-4507038735": 1,
-    "https://www.linkedin.com/jobs/view/ip-recordals-analyst-entry-level-at-clarivate-4490100999": 1,
-    "https://www.linkedin.com/jobs/view/productiemedewerker-betonelementen-start-people-at-jobster-4506210342": 1,
-    "https://www.linkedin.com/jobs/view/territory-manager-oh-akron-at-charlie-health-4418541136": 1,
-    "https://www.linkedin.com/jobs/view/sales-marketing-executive-at-kangaro-tech-4506210512": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-book-market-4505087541": 1,
     "https://www.linkedin.com/jobs/view/marketing-gtm-engineer-at-lansweeper-4507038748": 1,
     "https://www.linkedin.com/jobs/view/b2b-growth-marketing-manager-%e2%80%93-industrial-saas-at-assetwatch%c2%ae-4498623535": 1,
     "https://www.linkedin.com/jobs/view/technical-marketing-manager-m-w-d-at-mcmakler-4499284317": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/partner-development-representative-accounting-at-warp-4498316641": 1,
     "https://www.linkedin.com/jobs/view/head-of-marketing-at-strategic-staffing-solutions-4507571967": 1,
     "https://www.linkedin.com/jobs/view/senior-agentic-developer-line-manager-at-engineering-software-lab-serbia-4505734596": 1,
-    "https://www.linkedin.com/jobs/view/program-manager-greece-at-iceye-4475829077": 1
+    "https://www.linkedin.com/jobs/view/program-manager-greece-at-iceye-4475829077": 1,
+    "https://www.linkedin.com/jobs/view/head-of-growth-operations-at-qonto-4500810047": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-campaigns-coordinator-at-architectural-fabrication-inc-4500413436": 1,
+    "https://www.linkedin.com/jobs/view/marketing-%2b-communications-applied-technologist-at-harris-4497998061": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-associate-direct-marketing-at-stubhub-4484777979": 1,
+    "https://www.linkedin.com/jobs/view/product-group-team-lead-architect-at-sourceability-4436260090": 1,
+    "https://www.linkedin.com/jobs/view/technology-risk-control-manager-at-longbridge-singapore-4500262719": 1,
+    "https://www.linkedin.com/jobs/view/lead-teacher-at-learning-care-4491733310": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8854,7 +8854,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 73,
+    "cyclesToday": 74,
     "matchedToday": 10,
     "sentToday": 10,
     "lastSummaryDate": ""
