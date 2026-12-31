@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/crm-marketing-manager-m-w-d-at-arnulf-betzold-gmbh-4507004766": 1,
-    "https://www.linkedin.com/jobs/view/grupo-quintoandar-especialista-de-performance-at-quintoandar-4474554600": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-operations-sr-at-torentify-4506898928": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-remote-hunter-4505847530": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-development-representative-m-w-d-at-roger-4505070006": 1,
     "https://www.linkedin.com/jobs/view/tpld-at-%e6%b5%b7%e5%8a%9b%e8%be%be-4505040892": 1,
     "https://www.linkedin.com/jobs/view/e-commerce-executive-at-clef-beauty-4505859116": 1,
     "https://www.linkedin.com/jobs/view/solutions-manager-at-goodwe-4505848447": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/especialista-de-processos-e-projetos-at-studio-z-4505385801": 1,
     "https://www.linkedin.com/jobs/view/chemical-operator-printer-4506595134": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-mid-market-at-jet-hr-4507561244": 1,
-    "https://www.linkedin.com/jobs/view/seo-aeo-growth-manager-at-sleekflow-4505718441": 1
+    "https://www.linkedin.com/jobs/view/seo-aeo-growth-manager-at-sleekflow-4505718441": 1,
+    "https://www.linkedin.com/jobs/view/executive-digital-marketing-growth-intelligence-at-eco-world-development-group-berhad-4505712696": 1,
+    "https://www.linkedin.com/jobs/view/manager-media-planning-cvs-media-exchange-cmx-at-cvs-health-4493695568": 1,
+    "https://www.linkedin.com/jobs/view/public-sector-sales-lead-at-progression-search-4506581827": 1,
+    "https://www.linkedin.com/jobs/view/crm-automations-specialist-at-iron-software-4505727089": 1,
+    "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4507551974": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8846,7 +8846,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 26,
+    "cyclesToday": 27,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
