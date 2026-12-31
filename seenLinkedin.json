@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/central-fc-head-third-party-logistics-at-globelance-4505816052": 1,
     "https://www.linkedin.com/jobs/view/social-media-executive-at-skyy-rider-electric-4504792964": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507008323": 1,
     "https://www.linkedin.com/jobs/view/campaign-management-sr-analyst-at-accenture-in-india-4506891998": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/business-development-representative-bdr-at-cosaporto-gifting-catering-4507360866": 1,
     "https://www.linkedin.com/jobs/view/client-development-specialist-at-vertical-insure-4507519614": 1,
     "https://www.linkedin.com/jobs/view/communications-assistant-at-great-lakes-outreach-wisconsin-4506502370": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-rep-02785-at-domino-s-4505399877": 1
+    "https://www.linkedin.com/jobs/view/customer-service-rep-02785-at-domino-s-4505399877": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506594013": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8846,7 +8846,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 16,
+    "cyclesToday": 17,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
