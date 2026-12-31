@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/ai-growth-leader-at-senior-helpers-4507028359": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-abm-nurture-at-thatch-4497343965": 1,
-    "https://www.linkedin.com/jobs/view/telesales-executive-at-enterslice-4505865690": 1,
-    "https://www.linkedin.com/jobs/view/cashier-hiring-now-jonathan-at-lv-petroleum-llc-4506805694": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-de-turno-producci%c3%b3n-at-air-products-4482717054": 1,
-    "https://www.linkedin.com/jobs/view/commercial-account-manager-at-aloplay-4507024541": 1,
-    "https://www.linkedin.com/jobs/view/especialista-de-growth-analytics-at-claro-brasil-4507040174": 1,
-    "https://www.linkedin.com/jobs/view/senior-gtm-technologist-revops-at-cloudflare-4481468272": 1,
     "https://www.linkedin.com/jobs/view/channel-sales-engineer-at-eset-4435954295": 1,
     "https://www.linkedin.com/jobs/view/business-promotion-executive-at-nexora-dynamics-pvt-ltd-4505858978": 1,
     "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-go-design-4505079232": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/operations-engineer-starship-at-spacex-4500089040": 1,
     "https://www.linkedin.com/jobs/view/user-operation-and-growth-manager-remittance-at-worldfirst-4468099497": 1,
     "https://www.linkedin.com/jobs/view/system-engineer-at-hacksaw-gaming-4507589075": 1,
-    "https://www.linkedin.com/jobs/view/supply-chain-manager-at-alfa-ai-4505729357": 1
+    "https://www.linkedin.com/jobs/view/supply-chain-manager-at-alfa-ai-4505729357": 1,
+    "https://www.linkedin.com/jobs/view/manager-marketing-operations-ai-at-flywheel-4474604269": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-mimecast-4492076674": 1,
+    "https://www.linkedin.com/jobs/view/senior-director-gtm-enablement-at-fin-4476310335": 1,
+    "https://www.linkedin.com/jobs/view/cold-calling-experts-business-development-executives-experienced-at-keystone-medics-4505735554": 1,
+    "https://www.linkedin.com/jobs/view/abm-manager-at-doubletick-4505727901": 1,
+    "https://www.linkedin.com/jobs/view/avp-sales-technology-lead-at-metlife-4491751645": 1,
+    "https://www.linkedin.com/jobs/view/sales-team-leader-kolkata-at-skillcircle%e2%84%a2-4506705337": 1,
+    "https://www.linkedin.com/jobs/view/platform-engineer-developer-tools-at-personio-4500292053": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8849,7 +8849,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 62,
+    "cyclesToday": 63,
     "matchedToday": 5,
     "sentToday": 5,
     "lastSummaryDate": ""
