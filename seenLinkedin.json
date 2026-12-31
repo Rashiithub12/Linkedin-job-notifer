@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/independent-insurance-agent-at-united-india-insurance-co-ltd-4505068214": 1,
-    "https://www.linkedin.com/jobs/view/associate-director-gtm-revenue-operations-at-phonon-automating-outcomes-4505073057": 1,
-    "https://www.linkedin.com/jobs/view/kategori-uzman%c4%b1-at-distribution-group-4505048889": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-b2b-saas-at-topdesk-4505847622": 1,
-    "https://www.linkedin.com/jobs/view/ai-advisory-product-marketing-at-hcltech-4507010678": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-bolt-academy-4505858153": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-flipsoft-technologies-4505054833": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-excellence-enablers-private-limited-4505068284": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-clans-machina-4505057751": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-zenox-perfumes-4505849334": 1,
     "https://www.linkedin.com/jobs/view/accountant-at-24x7stop-in-4505842786": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/influencer-marketing-executive-at-mad-men-marketing-india-4507363269": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-euro-car-parts-ltd-4500007353": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4507564095": 1,
-    "https://www.linkedin.com/jobs/view/outreach-specialist-miami-at-dynamic-workforce-solutions-4505723227": 1
+    "https://www.linkedin.com/jobs/view/outreach-specialist-miami-at-dynamic-workforce-solutions-4505723227": 1,
+    "https://www.linkedin.com/jobs/view/ai-content-geo-specialist-at-sellcord-4493239952": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-mimaki-indonesia-4506704005": 1,
+    "https://www.linkedin.com/jobs/view/el-product-marketing-specialist-at-abb-4507564249": 1,
+    "https://www.linkedin.com/jobs/view/specjalistka-specjalista-ds-rozwoju-produktu-at-totalizator-sportowy-4507549506": 1,
+    "https://www.linkedin.com/jobs/view/service-sales-marketing-specialist-at-hitachi-energy-4458185155": 1,
+    "https://www.linkedin.com/jobs/view/global-marketing-operations-lead-at-abb-4507564224": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-at-comc-4505398498": 1,
+    "https://www.linkedin.com/jobs/view/food-counter-attendant-canada-at-hirez-manpower-solutions-inc-4506702209": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 28,
+    "cyclesToday": 29,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
