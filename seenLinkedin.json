@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-technology-manager-at-kilpatrick-townsend-stockton-llp-4499267769": 1,
-    "https://www.linkedin.com/jobs/view/manager-creative-operations-media-at-omd-4490159473": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-iii-cloud-dublin-hybrid-at-crowdstrike-4496451881": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-backend-at-duffel-4417617785": 1,
-    "https://www.linkedin.com/jobs/view/android-engineer-graduate-global-payment-2027-start-at-bytedance-4475524311": 1,
-    "https://www.linkedin.com/jobs/view/telefundraising-officer-coordinator-at-greenpeace-east-asia-4507023313": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-team-lead-remote-work-at-denave-4505869441": 1,
-    "https://www.linkedin.com/jobs/view/immediate-joinig-growth-marketing-automation-manager-at-mudrabiz-it-takes-money-to-make-money-4505077388": 1,
-    "https://www.linkedin.com/jobs/view/supporter-loyalty-development-manager-at-greenpeace-east-asia-4507016742": 1,
     "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-pinnacle-4505080205": 1,
     "https://www.linkedin.com/jobs/view/program-manager-marketing-admissions-at-mesa-school-of-business-4507016955": 1,
     "https://www.linkedin.com/jobs/view/founding-sales-representative-remote-at-clera-us-4505878435": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/final-mile-driver-at-sleep-outfitters-usa-4505730122": 1,
     "https://www.linkedin.com/jobs/view/rent-a-center-delivery-driver-customer-accounts-at-impact-rto-holdings-4507521189": 1,
     "https://www.linkedin.com/jobs/view/ecommerce-performance-marketing-manager-at-sweat-pants-agency-4507552825": 1,
-    "https://www.linkedin.com/jobs/view/technical-writer-at-people-design-4499343599": 1
+    "https://www.linkedin.com/jobs/view/technical-writer-at-people-design-4499343599": 1,
+    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-milan-i%cc%87skele-ve-kal%c4%b1p-sistemleri-4505732609": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-leadway-4507590006": 1,
+    "https://www.linkedin.com/jobs/view/manager-marketing-operations-ai-at-flywheel-4474294521": 1,
+    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-funding-circle-uk-4483701966": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-haystack-4506526818": 1,
+    "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-firefly-at-adobe-4499388402": 1,
+    "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-first-horizon-bank-4500426480": 1,
+    "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-calgary-at-lightspeed-commerce-4490817264": 1,
+    "https://www.linkedin.com/jobs/view/customer-support-associate-at-hirednex-edutech-private-limited-4505729523": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8848,7 +8848,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 59,
+    "cyclesToday": 60,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
