@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/social-media-executive-at-skyy-rider-electric-4504792964": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507008323": 1,
-    "https://www.linkedin.com/jobs/view/campaign-management-sr-analyst-at-accenture-in-india-4506891998": 1,
     "https://www.linkedin.com/jobs/view/live-chat-agent-remote-at-claire-murphy-consulting-limited-4506889741": 1,
     "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4506895918": 1,
     "https://www.linkedin.com/jobs/view/executive-performance-marketing-at-artslab-creatives-4505846292": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/client-development-specialist-at-vertical-insure-4507519614": 1,
     "https://www.linkedin.com/jobs/view/communications-assistant-at-great-lakes-outreach-wisconsin-4506502370": 1,
     "https://www.linkedin.com/jobs/view/customer-service-rep-02785-at-domino-s-4505399877": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506594013": 1
+    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506594013": 1,
+    "https://www.linkedin.com/jobs/view/domain-researcher-finance-remote-at-crewlia-4507385516": 1,
+    "https://www.linkedin.com/jobs/view/%e7%9b%92%e9%a9%ac%e8%b6%85%e7%9b%92%e7%ae%97nb-%e7%94%a8%e6%88%b7%e4%ba%a7%e5%93%81%e8%bf%90%e8%90%a5-%e6%80%bb%e9%83%a8-at-%e4%b8%8a%e6%b5%b7%e7%9b%92%e9%a9%ac%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8%e6%99%ae%e9%99%80%e5%88%86%e5%85%ac%e5%8f%b8-4505719303": 1,
+    "https://www.linkedin.com/jobs/view/%e5%b5%8c%e5%85%a5%e5%bc%8f%e8%bd%af%e4%bb%b6%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e9%98%bf%e6%b3%a2%e7%bd%97-%e4%b8%ad%e5%9b%bd-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505707825": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8846,7 +8846,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 17,
+    "cyclesToday": 18,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
