@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-flow-engineering-4361828540": 1,
-    "https://www.linkedin.com/jobs/view/head-of-gtm-operations-at-heidi-4499480947": 1,
-    "https://www.linkedin.com/jobs/view/head-of-gtm-operations-at-heidi-4499488316": 1,
-    "https://www.linkedin.com/jobs/view/revenue-marketing-manager-base44-at-base44-4506171962": 1,
-    "https://www.linkedin.com/jobs/view/senior-manager-of-revenue-operations-remote-at-totem-market-valuations-4507023481": 1,
     "https://www.linkedin.com/jobs/view/ai-growth-leader-at-senior-helpers-4507028359": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-abm-nurture-at-thatch-4497343965": 1,
     "https://www.linkedin.com/jobs/view/telesales-executive-at-enterslice-4505865690": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/java-engineer-affirmative-action-for-women-at-adyen-4277924111": 1,
     "https://www.linkedin.com/jobs/view/sr-engineer-falcon-ng-siem-global-serverless-platform-hybrid-at-crowdstrike-4497975036": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-f-m-x-claim-me-at-seven-senders-4507579643": 1,
-    "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4506594634": 1
+    "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4506594634": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-speakup-4507574832": 1,
+    "https://www.linkedin.com/jobs/view/operations-engineer-starship-at-spacex-4500089040": 1,
+    "https://www.linkedin.com/jobs/view/user-operation-and-growth-manager-remittance-at-worldfirst-4468099497": 1,
+    "https://www.linkedin.com/jobs/view/system-engineer-at-hacksaw-gaming-4507589075": 1,
+    "https://www.linkedin.com/jobs/view/supply-chain-manager-at-alfa-ai-4505729357": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8844,13 +8844,14 @@
     "research outreach specialist - interviewer_ jackson medical mall | jackson heart study|||university of mississippi medical center": "2026-12-31T00:34:30.720Z",
     "product marketing mgr - go to market|||oblq": "2026-12-31T02:24:53.423Z",
     "outreach specialist - miami|||dynamic workforce solutions": "2026-12-31T04:34:45.493Z",
-    "outbound telecalling & linkedin outreach specialist|||bizntl": "2026-12-31T08:44:57.338Z"
+    "outbound telecalling & linkedin outreach specialist|||bizntl": "2026-12-31T08:44:57.338Z",
+    "gtm engineer|||speakup": "2026-12-31T10:14:47.957Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 61,
-    "matchedToday": 4,
-    "sentToday": 4,
+    "cyclesToday": 62,
+    "matchedToday": 5,
+    "sentToday": 5,
     "lastSummaryDate": ""
   }
 }
