@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-pinnacle-4505080205": 1,
-    "https://www.linkedin.com/jobs/view/program-manager-marketing-admissions-at-mesa-school-of-business-4507016955": 1,
-    "https://www.linkedin.com/jobs/view/founding-sales-representative-remote-at-clera-us-4505878435": 1,
-    "https://www.linkedin.com/jobs/view/team-lead-customer-success-bulgarian-market-at-lexroom-4507018868": 1,
-    "https://www.linkedin.com/jobs/view/network-team-leader-at-sqlink-group-4505083221": 1,
-    "https://www.linkedin.com/jobs/view/excavator-operator-memphis-stone-gravel-at-granite-construction-4498626461": 1,
-    "https://www.linkedin.com/jobs/view/umweltingenieur-hydrogeologie-geowissenschaftler-grundwasser-at-luxsearch%c2%ae-4507005871": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-clay-web-design-4505883062": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-f-m-d-at-clearops-4475334482": 1,
-    "https://www.linkedin.com/jobs/view/executive-sales-representative-at-komba-4505076323": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-flow-engineering-4361828540": 1,
     "https://www.linkedin.com/jobs/view/head-of-gtm-operations-at-heidi-4499480947": 1,
     "https://www.linkedin.com/jobs/view/head-of-gtm-operations-at-heidi-4499488316": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-firefly-at-adobe-4499388402": 1,
     "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-first-horizon-bank-4500426480": 1,
     "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-calgary-at-lightspeed-commerce-4490817264": 1,
-    "https://www.linkedin.com/jobs/view/customer-support-associate-at-hirednex-edutech-private-limited-4505729523": 1
+    "https://www.linkedin.com/jobs/view/customer-support-associate-at-hirednex-edutech-private-limited-4505729523": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-supply-chain-management-optimization-customer-outcome-senior-consultant-at-crowe-4457532070": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-supply-chain-management-optimization-customer-outcome-senior-consultant-at-crowe-4457517993": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-mimecast-4492079569": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-at-zuora-4498352115": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-plaque-at-heartflow-4477942886": 1,
+    "https://www.linkedin.com/jobs/view/director-of-marketing-operations-at-carhartt-4467431948": 1,
+    "https://www.linkedin.com/jobs/view/java-engineer-affirmative-action-for-women-at-adyen-4277924111": 1,
+    "https://www.linkedin.com/jobs/view/sr-engineer-falcon-ng-siem-global-serverless-platform-hybrid-at-crowdstrike-4497975036": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-f-m-x-claim-me-at-seven-senders-4507579643": 1,
+    "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4506594634": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8848,7 +8848,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 60,
+    "cyclesToday": 61,
     "matchedToday": 4,
     "sentToday": 4,
     "lastSummaryDate": ""
