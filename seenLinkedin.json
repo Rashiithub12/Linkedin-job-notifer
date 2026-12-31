@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-umbra-4494465278": 1,
-    "https://www.linkedin.com/jobs/view/solutions-marketing-manager-product-marketing-manager-at-assent-4506241313": 1,
     "https://www.linkedin.com/jobs/view/legal-assistant-at-clyde-co-4506270212": 1,
     "https://www.linkedin.com/jobs/view/oper-retroescavadeira-i-brusque-sc-at-aegea-saneamento-4506271197": 1,
     "https://www.linkedin.com/jobs/view/operador-refinaria-iii-at-louis-dreyfus-company-4505315889": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506740537": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-the-flex-4507826607": 1,
     "https://www.linkedin.com/jobs/view/head-of-growth-at-the-flex-4507822638": 1,
-    "https://www.linkedin.com/jobs/view/outreach-engagement-specialist-at-friend-health-4506749705": 1
+    "https://www.linkedin.com/jobs/view/outreach-engagement-specialist-at-friend-health-4506749705": 1,
+    "https://www.linkedin.com/jobs/view/account-based-marketing-abm-specialist-at-scribe-4507851006": 1,
+    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505772060": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 133,
+    "cyclesToday": 134,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
