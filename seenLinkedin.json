@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/chemical-operations-specialist-filler-site-process-at-career-update-4505853840": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-betim-mg-at-mrv-co-4507016522": 1,
-    "https://www.linkedin.com/jobs/view/ajudante-de-rasteleiro-at-jobbol-4507001464": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505873114": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505045922": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-neur-at-bitdefender-4507022172": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-%e2%80%93-healthtech-ai-w-m-d-at-medudy-4505054996": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-metacomp-4505878001": 1,
-    "https://www.linkedin.com/jobs/view/front-of-house-back-of-house-staff-arabic-speaking-at-independent-food-company-4505055957": 1,
     "https://www.linkedin.com/jobs/view/processoperat%c3%b6r-at-thomas-betong-ab-4505075202": 1,
     "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-gm-technology-4505070231": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-pine-labs-4505065585": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/associate-director-strategy-operations-at-battery-smart-4506533099": 1,
     "https://www.linkedin.com/jobs/view/environmental-compliance-specialist-waste-management-at-glolicense-solutions-4506594320": 1,
     "https://www.linkedin.com/jobs/view/hr-assistant-hr-administrator-hr-support-officer-at-the-midnight-marketer-4506582376": 1,
-    "https://www.linkedin.com/jobs/view/learning-development-specialist-analyst-m-f-at-air-liquide-4480515196": 1
+    "https://www.linkedin.com/jobs/view/learning-development-specialist-analyst-m-f-at-air-liquide-4480515196": 1,
+    "https://www.linkedin.com/jobs/view/r-d-project-manager-at-circulogy-4506587837": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507567181": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507570126": 1,
+    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507571018": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-clans-machina-4505338680": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-jagermeister-at-alchemy-wines-spirits-asia-4507551975": 1,
+    "https://www.linkedin.com/jobs/view/marketing-partnerships-executive-at-studyportals-4507391452": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-maa-althahab-4505351792": 1,
+    "https://www.linkedin.com/jobs/view/manager-crm-at-k11-concepts-limited-4506594112": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 33,
+    "cyclesToday": 34,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
