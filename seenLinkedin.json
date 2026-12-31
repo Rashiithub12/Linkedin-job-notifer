@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/director-de-desarrollo-juvenil-alpha-%24150-000-year-usd-at-alpha-school-4506250847": 1,
-    "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-adyen-4418839494": 1,
-    "https://www.linkedin.com/jobs/view/developer-as-400-rpg-at-axians-portugal-4506257461": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-rj-young-4507302648": 1,
-    "https://www.linkedin.com/jobs/view/field-sales-engineer-capital-equipment-level-ii-domestic-me2d-at-atlas-copco-4506278004": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-bobyard-4507315431": 1,
-    "https://www.linkedin.com/jobs/view/ingegnere-proposte-at-antal-international-4507017633": 1,
     "https://www.linkedin.com/jobs/view/sales-engineer-estero-at-sgb-humangest-holding-4496465613": 1,
     "https://www.linkedin.com/jobs/view/product-specialist-at-tech-data-apac%e2%80%8b-4505330220": 1,
     "https://www.linkedin.com/jobs/view/analista-de-growth-at-ativa-loca%c3%a7%c3%a3o-4505331141": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/site-reliabilitly-engineer-ase-security-at-apple-4498356146": 1,
     "https://www.linkedin.com/jobs/view/ai-security-engineer-at-alpaca-4507538068": 1,
     "https://www.linkedin.com/jobs/view/sr-sales-operations-analyst-at-samsara-4507828789": 1,
-    "https://www.linkedin.com/jobs/view/hubspot-crm-administrator-at-solvo-global-4506756391": 1
+    "https://www.linkedin.com/jobs/view/hubspot-crm-administrator-at-solvo-global-4506756391": 1,
+    "https://www.linkedin.com/jobs/view/production-team-member-at-clayton-home-building-group-4506750415": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-zum-bodenleger-m-w-d-2027-at-heinrich-schmid-4506595454": 1,
+    "https://www.linkedin.com/jobs/view/bench-joiner-at-dolmen-conservation-joinery-4507811179": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-zum-kanalbauer-m-w-d-at-grothe-bau-gmbh-4506558792": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-zum-bauger%c3%a4tef%c3%bchrer-m-w-d-at-grothe-bau-gmbh-4506576257": 1,
+    "https://www.linkedin.com/jobs/view/proposal-coordinator-at-layton-construction-4506590469": 1,
+    "https://www.linkedin.com/jobs/view/interior-site-supervisor-civil-interior-works-at-gupta-building-material-store-4506598684": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 122,
+    "cyclesToday": 123,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
