@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-consafe-logistics-group-4505826933": 1,
-    "https://www.linkedin.com/jobs/view/director-of-infrastructure-engineering-remote-at-crewlia-4507005388": 1,
     "https://www.linkedin.com/jobs/view/commercial-ops-specialist-heavy-industry-at-ge-vernova-4505834019": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-primegroupofhotels-4505001364": 1,
     "https://www.linkedin.com/jobs/view/communications-and-outreach-manager-ccse-at-kennesaw-state-university-4506897712": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-medinsight-at-milliman-medinsight-4427873512": 1,
     "https://www.linkedin.com/jobs/view/director-business-development-iot-at-newbridge-4507352529": 1,
     "https://www.linkedin.com/jobs/view/agile-delivery-lead-qa-engineer-at-luxoft-4507373805": 1,
-    "https://www.linkedin.com/jobs/view/agile-delivery-lead-qa-engineer-at-luxoft-4507387138": 1
+    "https://www.linkedin.com/jobs/view/agile-delivery-lead-qa-engineer-at-luxoft-4507387138": 1,
+    "https://www.linkedin.com/jobs/view/ingeniero-a-de-aplicaci%c3%b3n-miner%c3%ada-copiap%c3%b3-at-ecolab-4389434229": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-rep-09191-3100-west-iles-ave-at-domino-s-4505378899": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8845,7 +8845,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 13,
+    "cyclesToday": 14,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
