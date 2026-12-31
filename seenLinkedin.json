@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/leerling-stratenmaker-in-leeuwarden-axtreno-at-jobster-4506272263": 1,
-    "https://www.linkedin.com/jobs/view/betonwerker-in-monster-axtreno-at-jobster-4506263596": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-business-analyst-senior-associate-at-pwc-acceleration-center-india-4496487752": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-executive-%2310631-at-anradus-pte-ltd-4507333063": 1,
     "https://www.linkedin.com/jobs/view/director-commercial-operations-at-integer-holdings-corporation-4499458791": 1,
     "https://www.linkedin.com/jobs/view/lead-acquisition-executive-at-propstar-technologies-4505332130": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/ai-revenue-operations-manager-m-w-d-at-vamo-4505767303": 1,
     "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4507848176": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-lead-mexico-city-hybrid-at-clara-4507853149": 1,
-    "https://www.linkedin.com/jobs/view/representande-de-desenvolvimento-de-vendas-at-jobbol-4507531397": 1
+    "https://www.linkedin.com/jobs/view/representande-de-desenvolvimento-de-vendas-at-jobbol-4507531397": 1,
+    "https://www.linkedin.com/jobs/view/application-specialist-prairieland-fs-taylor-mo-at-prairieland-fs-inc-4506741982": 1,
+    "https://www.linkedin.com/jobs/view/%e3%82%bb%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%b9%e3%83%9a%e3%82%b7%e3%83%a3%e3%83%aa%e3%82%b9%e3%83%88%ef%bc%88%e4%ba%8b%e6%a5%ad%e9%96%8b%e7%99%ba%e5%96%b6%e6%a5%ad%ef%bc%89-sales-specialist-at-abb-4501915447": 1,
+    "https://www.linkedin.com/jobs/view/inside-sales-representative-at-openspace-4489953718": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 140,
+    "cyclesToday": 141,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
