@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/pre-sales-engineer-c4i-systems-at-elbit-systems-israel-4496468632": 1,
-    "https://www.linkedin.com/jobs/view/lead-market-technical-solutions-at-entegris-4499269685": 1,
-    "https://www.linkedin.com/jobs/view/emea-demand-marketing-director-at-trimble-inc-4498488455": 1,
-    "https://www.linkedin.com/jobs/view/systems-engineer-marketing-cloud-engagement-at-salesforce-4499452023": 1,
-    "https://www.linkedin.com/jobs/view/telesales-specialist-at-mbg-corporate-services-qatar-4505073460": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499495346": 1,
-    "https://www.linkedin.com/jobs/view/manager-business-finance-at-instamart-4505867532": 1,
-    "https://www.linkedin.com/jobs/view/palista-escavatorista-at-ali-professional-4505860744": 1,
-    "https://www.linkedin.com/jobs/view/graduate-planner-designer-2027-intake-at-arup-4489750255": 1,
-    "https://www.linkedin.com/jobs/view/marketplace-ads-manager-at-zigsaw-4505875247": 1,
     "https://www.linkedin.com/jobs/view/analista-de-cobro-at-holcim-abs-4505828671": 1,
     "https://www.linkedin.com/jobs/view/tecnico-commerciale-nord-est-at-hexagon-manufacturing-intelligence-4499297525": 1,
     "https://www.linkedin.com/jobs/view/salesforce-agentforce-for-life-sciences-forward-deployed-engineer-products-and-platforms-at-deloitte-4490912989": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/technical-marketing-engineer-rack-scale-infrastructure-customer-demonstrations-at-dell-technologies-4506713269": 1,
     "https://www.linkedin.com/jobs/view/technical-marketing-engineer-senior-principal-engineering-technologist-hpc-ai-at-dell-technologies-4506596881": 1,
     "https://www.linkedin.com/jobs/view/project-manager-market-research-operations-at-appinio-4507583126": 1,
-    "https://www.linkedin.com/jobs/view/project-manager-market-research-operations-at-appinio-4507577555": 1
+    "https://www.linkedin.com/jobs/view/project-manager-market-research-operations-at-appinio-4507577555": 1,
+    "https://www.linkedin.com/jobs/view/analista-ambiental-planta-cartago-at-holcim-costa-rica-4497054574": 1,
+    "https://www.linkedin.com/jobs/view/supervisor-a-de-laboratorio-at-holcim-m%c3%a9xico-4493221972": 1,
+    "https://www.linkedin.com/jobs/view/asesor-a-t%c3%a9cnico-at-holcim-m%c3%a9xico-4502749104": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-valad-infotech-solutions-4505743042": 1,
+    "https://www.linkedin.com/jobs/view/trade-marketing-product-marketing-specialist-horeca-leisure-at-the-magnum-ice-cream-company-4487186591": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-vilas-transcore-limited-4506704725": 1,
+    "https://www.linkedin.com/jobs/view/senior-growth-operations-manager-at-jobgether-4506701683": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-operations-ii-at-navokaar-4507568803": 1,
+    "https://www.linkedin.com/jobs/view/bdr-sdr-north-america-at-naboo-4507574659": 1,
+    "https://www.linkedin.com/jobs/view/outbound-telecalling-linkedin-outreach-specialist-at-bizntl-4505733516": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8843,13 +8843,14 @@
     "regional gtm manager, monday service (nam)|||monday.com": "2026-12-30T22:54:46.072Z",
     "research outreach specialist - interviewer_ jackson medical mall | jackson heart study|||university of mississippi medical center": "2026-12-31T00:34:30.720Z",
     "product marketing mgr - go to market|||oblq": "2026-12-31T02:24:53.423Z",
-    "outreach specialist - miami|||dynamic workforce solutions": "2026-12-31T04:34:45.493Z"
+    "outreach specialist - miami|||dynamic workforce solutions": "2026-12-31T04:34:45.493Z",
+    "outbound telecalling & linkedin outreach specialist|||bizntl": "2026-12-31T08:44:57.338Z"
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 52,
-    "matchedToday": 3,
-    "sentToday": 3,
+    "cyclesToday": 53,
+    "matchedToday": 4,
+    "sentToday": 4,
     "lastSummaryDate": ""
   }
 }
