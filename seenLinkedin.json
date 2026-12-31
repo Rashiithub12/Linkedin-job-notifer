@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-engineer-estero-at-sgb-humangest-holding-4496465613": 1,
-    "https://www.linkedin.com/jobs/view/product-specialist-at-tech-data-apac%e2%80%8b-4505330220": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-growth-at-ativa-loca%c3%a7%c3%a3o-4505331141": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-pr-1565689-tor-at-pareto-usa-4507325052": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-de-mensajer%c3%ada-mexicali-at-smarthire-4505848052": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-de-log%c3%adstica-y-reparto-%e2%80%93-100%25-remoto-%e2%80%93-mexicali-at-smarthire-4506268067": 1,
-    "https://www.linkedin.com/jobs/view/supervisor-de-log%c3%adstica-y-reparto-%e2%80%93-100%25-remoto-%e2%80%93-tuxtla-guti%c3%a9rrez-at-smarthire-4506251865": 1,
     "https://www.linkedin.com/jobs/view/chofer-repartidor-de-paqueter%c3%ada-%e2%80%93-tuxtla-guti%c3%a9rrez-at-smarthire-4506264265": 1,
     "https://www.linkedin.com/jobs/view/chofer-repartidor-de-paqueter%c3%ada-%e2%80%93-reynosa-at-smarthire-4506253819": 1,
     "https://www.linkedin.com/jobs/view/entry-level-brand-representative-at-true-stance-inc-4505332142": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/ausbildung-zum-kanalbauer-m-w-d-at-grothe-bau-gmbh-4506558792": 1,
     "https://www.linkedin.com/jobs/view/ausbildung-zum-bauger%c3%a4tef%c3%bchrer-m-w-d-at-grothe-bau-gmbh-4506576257": 1,
     "https://www.linkedin.com/jobs/view/proposal-coordinator-at-layton-construction-4506590469": 1,
-    "https://www.linkedin.com/jobs/view/interior-site-supervisor-civil-interior-works-at-gupta-building-material-store-4506598684": 1
+    "https://www.linkedin.com/jobs/view/interior-site-supervisor-civil-interior-works-at-gupta-building-material-store-4506598684": 1,
+    "https://www.linkedin.com/jobs/view/surfacing-operatives-at-breedon-group-plc-4498727359": 1,
+    "https://www.linkedin.com/jobs/view/carpenter-at-baker-construction-4507815620": 1,
+    "https://www.linkedin.com/jobs/view/concrete-finisher-form-setter-concrete-carpenter-at-davis-h-elliot-company-inc-4475801593": 1,
+    "https://www.linkedin.com/jobs/view/carpenter-helper-at-enterprise-precast-concrete-4507825764": 1,
+    "https://www.linkedin.com/jobs/view/zelfstandig-leerling-hovenier-met-vast-contract-tops-at-jobster-4506755155": 1,
+    "https://www.linkedin.com/jobs/view/business-analytics-team-lead-at-realplay-4506753372": 1,
+    "https://www.linkedin.com/jobs/view/founding-data-analytics-lead-at-realplay-4506756318": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 123,
+    "cyclesToday": 124,
     "matchedToday": 31,
     "sentToday": 31,
     "lastSummaryDate": ""
