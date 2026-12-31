@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/data-analyst-banking-at-smartedge-solutions-4505860723": 1,
-    "https://www.linkedin.com/jobs/view/data-analyst-at-kody-4507030019": 1,
     "https://www.linkedin.com/jobs/view/data-analyst-hk-at-kody-4507021300": 1,
     "https://www.linkedin.com/jobs/view/junior-customer-success-customer-activation-representative-at-scaffcalc-4507007906": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-mimecast-4499258352": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/ouvrier-du-b%c3%a2timent-at-mce-r%c3%a9novation-4507565866": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-alfa-ai-4505723583": 1,
     "https://www.linkedin.com/jobs/view/specialist-crm-%c8%99i-sisteme-v%c3%a2nz%c4%83ri-at-holcim-romania-4502665182": 1,
-    "https://www.linkedin.com/jobs/view/%e9%ab%98%e7%ba%a7%e5%ae%a2%e6%88%b7%e6%80%bb%e7%9b%91-at-%e5%85%88%e8%b7%af%e5%92%a8%e8%af%a2xianluconsulting-4507368588": 1
+    "https://www.linkedin.com/jobs/view/%e9%ab%98%e7%ba%a7%e5%ae%a2%e6%88%b7%e6%80%bb%e7%9b%91-at-%e5%85%88%e8%b7%af%e5%92%a8%e8%af%a2xianluconsulting-4507368588": 1,
+    "https://www.linkedin.com/jobs/view/muestreador-a-de-concreto-at-holcim-m%c3%a9xico-4495590355": 1,
+    "https://www.linkedin.com/jobs/view/analista-de-asuntos-corporativos-at-holcim-costa-rica-4503947478": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8847,7 +8847,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 50,
+    "cyclesToday": 51,
     "matchedToday": 3,
     "sentToday": 3,
     "lastSummaryDate": ""
