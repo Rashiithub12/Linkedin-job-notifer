@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505044844": 1,
-    "https://www.linkedin.com/jobs/view/seo-and-geo-lead-at-launch-cycle-4505848104": 1,
-    "https://www.linkedin.com/jobs/view/senior-ecommerce-growth-manager-at-happy-staffy-co-4505850152": 1,
-    "https://www.linkedin.com/jobs/view/concrete-laborer-at-clark-construction-group-4482752127": 1,
     "https://www.linkedin.com/jobs/view/project-supervisor-at-captain-barbershop-4505841137": 1,
     "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-jobgether-4505847293": 1,
     "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-jobgether-4505843429": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/%e5%b5%8c%e5%85%a5%e5%bc%8f%e8%bd%af%e4%bb%b6%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e9%98%bf%e6%b3%a2%e7%bd%97-%e4%b8%ad%e5%9b%bd-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505707825": 1,
     "https://www.linkedin.com/jobs/view/sales-engineer-at-vishwamitri-engineering-corporation-4505368496": 1,
     "https://www.linkedin.com/jobs/view/revenue-marketeer-at-aareon-nl-4506513429": 1,
-    "https://www.linkedin.com/jobs/view/lead-teacher-4863-at-learning-care-4483724673": 1
+    "https://www.linkedin.com/jobs/view/lead-teacher-4863-at-learning-care-4483724673": 1,
+    "https://www.linkedin.com/jobs/view/%e9%a1%b9%e7%9b%ae%e9%94%80%e5%94%ae%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88weber%e5%9c%b0%e5%9d%aa%ef%bc%89-at-%e5%9c%a3%e6%88%88%e7%8f%ad%e7%9f%b3%e8%86%8f%e5%bb%ba%e6%9d%90-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505711589": 1,
+    "https://www.linkedin.com/jobs/view/%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e5%b8%83%e7%90%85%e8%bd%b2%e9%94%b6%e7%89%b9-%e4%b8%8a%e6%b5%b7-%e6%b5%8b%e9%87%8f%e8%ae%be%e5%a4%87%e8%b4%b8%e6%98%93%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505715336": 1,
+    "https://www.linkedin.com/jobs/view/vice-president-of-revenue-operations-at-kharon-4485021778": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-thousands-of-years-media-sdn-bhd-4506586580": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8846,7 +8846,7 @@
   },
   "stats": {
     "date": "2026-12-31",
-    "cyclesToday": 19,
+    "cyclesToday": 20,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
