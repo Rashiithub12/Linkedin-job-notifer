@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sr-business-development-specialist-mandarin-speaker-at-fantuan-%e9%a5%ad%e5%9b%a2-4506580414": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-wilton-brands-4429893438": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-puregym-dk-4506538412": 1,
-    "https://www.linkedin.com/jobs/view/marketing-automation-sales-operations-administrator-at-orr-protection-4507523719": 1,
-    "https://www.linkedin.com/jobs/view/senior-data-automation-marketing-ops-lead-digital-marketing-at-palo-alto-networks-4505701558": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-anagram-4507533448": 1,
-    "https://www.linkedin.com/jobs/view/assistente-de-customer-success-at-alpe-4505395837": 1,
-    "https://www.linkedin.com/jobs/view/operador-a-de-etar-at-universidade-do-porto-4506587053": 1,
-    "https://www.linkedin.com/jobs/view/labeling-artwork-controller-consultant-at-clinchoice-4390750681": 1,
-    "https://www.linkedin.com/jobs/view/integrated-stormwater-leader-at-apex-companies-4507395502": 1,
     "https://www.linkedin.com/jobs/view/integrated-stormwater-leader-at-apex-companies-4507399319": 1,
     "https://www.linkedin.com/jobs/view/marketing-engineer-at-outmarket-ai-4507515906": 1,
     "https://www.linkedin.com/jobs/view/community-outreach-engagement-representative-entry-level-at-gem-4506569615": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/performance-media-manager-at-cornerstone-building-brands-4491635988": 1,
     "https://www.linkedin.com/jobs/view/manager-consumer-connections-chicago-or-nyc-at-suntory-global-spirits-4484294179": 1,
     "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-centurion-at-blacksmith-agency-4507915480": 1,
-    "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-rustenburg-at-blacksmith-agency-4507912498": 1
+    "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-rustenburg-at-blacksmith-agency-4507912498": 1,
+    "https://www.linkedin.com/jobs/view/civil-engineer-at-cresta-4505766185": 1,
+    "https://www.linkedin.com/jobs/view/paint-and-coatings-lab-technician-at-boulder-connect-4507116017": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-manager-remote-lima-at-blacksmith-agency-4507903729": 1,
+    "https://www.linkedin.com/jobs/view/ai-agent-engineer-remote-lima-at-blacksmith-agency-4507907855": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-specialist-for-a-large-jewish-owned-homecare-organization-at-anchor-health-home-care-4507906364": 1,
+    "https://www.linkedin.com/jobs/view/cancer-outreach-specialist-at-hartford-healthcare-4476502269": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-specialist-experienced-professional-at-hitachi-energy-4501338650": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-lead-at-braintrust-4501097397": 1,
+    "https://www.linkedin.com/jobs/view/director-gtm-operations-architecture-at-maven-clinic-4492113379": 1,
+    "https://www.linkedin.com/jobs/view/%e3%82%b7%e3%83%8b%e3%82%a2%e3%83%97%e3%83%ad%e3%83%80%e3%82%af%e3%83%88%e3%83%9e%e3%83%8d%e3%83%bc%e3%82%b8%e3%83%a3%e3%83%bc-senior-product-manager-at-smartnews-4500112353": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8889,13 +8889,16 @@
     "gtm ai operations analyst|||infoblox": "2027-01-01T14:44:24.232Z",
     "infrastructure migration and modernization gtm, worldwide specialists organization|||amazon web services (aws)": "2027-01-01T15:44:35.553Z",
     "gtm engineer, content|||collective": "2027-01-01T15:54:35.141Z",
-    "gtm - strategy, operations and analytics, lead|||owner": "2027-01-01T17:24:53.738Z"
+    "gtm - strategy, operations and analytics, lead|||owner": "2027-01-01T17:24:53.738Z",
+    "growth marketing manager (remote, lima)|||blacksmith agency": "2027-01-01T18:34:30.528Z",
+    "cancer outreach specialist|||hartford healthcare": "2027-01-01T18:34:33.638Z",
+    "director, gtm operations & architecture|||maven clinic": "2027-01-01T18:34:35.159Z"
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 112,
-    "matchedToday": 18,
-    "sentToday": 18,
+    "cyclesToday": 113,
+    "matchedToday": 21,
+    "sentToday": 21,
     "lastSummaryDate": ""
   }
 }
