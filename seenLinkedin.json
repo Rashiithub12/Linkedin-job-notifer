@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/saas-sales-development-representative-sdr-for-us-payment-solutions-company-at-paired-4505393372": 1,
-    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4505386597": 1,
-    "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505391314": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-bdr-locadora-at-grupo-barigui-4507501379": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506546219": 1,
-    "https://www.linkedin.com/jobs/view/servicetechniker-m-w-d-at-ista-express-service-gmbh-4507379910": 1,
-    "https://www.linkedin.com/jobs/view/machine-operator-2nd-shift-at-crh-4507391814": 1,
-    "https://www.linkedin.com/jobs/view/innovation-r-d-engineering-at-ecolab-4500254833": 1,
     "https://www.linkedin.com/jobs/view/staff-scientist-modeling-applications-at-chemanager-international-4506557184": 1,
     "https://www.linkedin.com/jobs/view/researcher-projectleader-sustainable-plastics-at-cpte-wur-4507366304": 1,
     "https://www.linkedin.com/jobs/view/product-specialist-ii-ap-at-tech-data-apac%e2%80%8b-4505381847": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/sales-development-representative-ukraine-at-creatio-4483671100": 1,
     "https://www.linkedin.com/jobs/view/customer-journey-marketing-manager-f-m-d-at-thinkproject-4499130812": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-connecteam-4484954727": 1,
-    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4465151765": 1
+    "https://www.linkedin.com/jobs/view/hospice-community-liaison-at-three-oaks-hospice-4465151765": 1,
+    "https://www.linkedin.com/jobs/view/docent-adviseur-raw-uav-at-crow-4475413417": 1,
+    "https://www.linkedin.com/jobs/view/technical-sales-engineer-philippines-at-geberit-north-south-east-asia-4492149725": 1,
+    "https://www.linkedin.com/jobs/view/infrastructure-migration-and-modernization-gtm-worldwide-specialists-organization-at-amazon-web-services-aws-4500885655": 1,
+    "https://www.linkedin.com/jobs/view/product-specialist-at-polynovo-limited-4440384669": 1,
+    "https://www.linkedin.com/jobs/view/marketing-specialist-korea-growth-marketing-at-hach-4473922329": 1,
+    "https://www.linkedin.com/jobs/view/staff-software-engineer-discovery-platform-at-whatnot-4475109294": 1,
+    "https://www.linkedin.com/jobs/view/land-development-associate-engineer-at-own-inc-4484491883": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-mid-market-poland-at-deel-4482220551": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8886,13 +8886,14 @@
     "gtm assistant manager|||plaud": "2027-01-01T12:44:13.504Z",
     "ai gtm (go-to-market) engineer|||ss&c technologies": "2027-01-01T14:44:18.121Z",
     "marketing/go-to-market manager (m/w/d) – agentic ai - saas/software|||ainavio": "2027-01-01T14:44:21.245Z",
-    "gtm ai operations analyst|||infoblox": "2027-01-01T14:44:24.232Z"
+    "gtm ai operations analyst|||infoblox": "2027-01-01T14:44:24.232Z",
+    "infrastructure migration and modernization gtm, worldwide specialists organization|||amazon web services (aws)": "2027-01-01T15:44:35.553Z"
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 95,
-    "matchedToday": 15,
-    "sentToday": 15,
+    "cyclesToday": 96,
+    "matchedToday": 16,
+    "sentToday": 16,
     "lastSummaryDate": ""
   }
 }
