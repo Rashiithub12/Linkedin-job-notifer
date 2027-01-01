@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-ads-executive-at-ecentric-4506272929": 1,
-    "https://www.linkedin.com/jobs/view/%e2%81%a0digital-marketing-client-servicing-executive-seo-social-media-at-nexus-fullcircle-4507358999": 1,
-    "https://www.linkedin.com/jobs/view/influencer-marketing-executive-at-mad-men-marketing-india-4507363269": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-euro-car-parts-ltd-4500007353": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4507564095": 1,
     "https://www.linkedin.com/jobs/view/outreach-specialist-miami-at-dynamic-workforce-solutions-4505723227": 1,
     "https://www.linkedin.com/jobs/view/ai-content-geo-specialist-at-sellcord-4493239952": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-mimaki-indonesia-4506704005": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-kartal-sigorta-4506012298": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-ambika-packaging-solution-4507118183": 1,
     "https://www.linkedin.com/jobs/view/svp-product-management-%e2%80%93-data-products-strategy-at-pointclickcare-4466112457": 1,
-    "https://www.linkedin.com/jobs/view/creative-lead-operations-philippines-remote-at-growthassistant-4507952046": 1
+    "https://www.linkedin.com/jobs/view/creative-lead-operations-philippines-remote-at-growthassistant-4507952046": 1,
+    "https://www.linkedin.com/jobs/view/audit-manager-director-at-cla-cliftonlarsonallen-4439943834": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-remote-at-crewlia-4507881795": 1,
+    "https://www.linkedin.com/jobs/view/apprentice-at-wayne-brothers-companies-4506797960": 1,
+    "https://www.linkedin.com/jobs/view/curriculum-support-assistant-construction-trades-at-derby-college-4500875891": 1,
+    "https://www.linkedin.com/jobs/view/leerling-betontimmerman-bbl-at-heijmans-4412122842": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 131,
+    "cyclesToday": 132,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
