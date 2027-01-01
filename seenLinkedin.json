@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/beredare-till-dammar-och-vatten-at-lkab-4499446473": 1,
-    "https://www.linkedin.com/jobs/view/subject-matter-expert-sme-%e2%80%93-k%e2%80%938-at-educart-4507359701": 1,
-    "https://www.linkedin.com/jobs/view/cement-mason-at-granite-construction-4499065895": 1,
-    "https://www.linkedin.com/jobs/view/carpenter-helper-at-baker-construction-4475832288": 1,
-    "https://www.linkedin.com/jobs/view/carpenter-apprentice-for-concrete-construction-atlanta-ga-at-ceco-concrete-construction-l-l-c-4429376025": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-euphoric-4499700503": 1,
     "https://www.linkedin.com/jobs/view/analista-de-performance-e-opera%c3%a7%c3%a3o-%e2%80%94-vendas-digitais-at-compactor-4505366358": 1,
     "https://www.linkedin.com/jobs/view/associate-media-egypt-at-wpp-media-4505368131": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-doubletree-by-hilton-resort-spa-marjan-island-at-hilton-4499858293": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/manager-donor-recruitment-at-vitalant-4507839837": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-engineer-ai-at-monolithic-power-systems-4500823056": 1,
     "https://www.linkedin.com/jobs/view/sr-analyst-gtm-adoption-product-marketing-at-salesforce-4501052556": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-french-speaking-at-netskope-4492062827": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-french-speaking-at-netskope-4492062827": 1,
+    "https://www.linkedin.com/jobs/view/remediation-engineer-at-woodard-curran-4458517286": 1,
+    "https://www.linkedin.com/jobs/view/research-and-development-packaging-specialist-rnd-at-career-update-4506790008": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-customer-success-manager-at-planday-4491612496": 1,
+    "https://www.linkedin.com/jobs/view/director-business-development-healthcare-clear1-b2b-at-clear-4501091543": 1,
+    "https://www.linkedin.com/jobs/view/remote-sales-admin-client-support-specialist-%e2%80%93-english-at-1-clean-air-4507881355": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-%e2%80%93-sweden-finland-enterprise-mid-market-at-american-express-global-business-travel-4499105865": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8877,7 +8877,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 62,
+    "cyclesToday": 63,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
