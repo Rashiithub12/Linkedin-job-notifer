@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-specification-executive-manager-hong-kong-at-dyntek-pte-ltd-4506517146": 1,
-    "https://www.linkedin.com/jobs/view/optimisation-activation-senior-specialist-germany-at-just-eat-takeaway-com-4505720340": 1,
-    "https://www.linkedin.com/jobs/view/growth-planning-operations-principal-germany-at-just-eat-takeaway-com-4505723231": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-coordinator-at-simufact-engineering-by-hexagon-4507560323": 1,
     "https://www.linkedin.com/jobs/view/generaci%c3%b3n-de-demanda-lead-generator-at-areait-4505705005": 1,
     "https://www.linkedin.com/jobs/view/advanced-process-control-lead-engineer-m-f-d-at-clariant-4467084754": 1,
     "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507551918": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/%e6%a0%b8%e5%bf%83%e9%83%a8%e4%bb%b6%e7%a0%94%e5%8f%91%e4%b8%ad%e5%bf%83%e6%80%bb%e7%9b%91-at-%e6%b7%b1%e5%9c%b3%e5%90%89%e9%98%b3%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505779298": 1,
     "https://www.linkedin.com/jobs/view/%e6%9c%ba%e5%99%a8%e4%ba%ba%e4%ba%a7%e5%93%81%e6%80%bb%e7%9b%91-at-%e6%b7%b1%e5%9c%b3%e5%90%89%e9%98%b3%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505768764": 1,
     "https://www.linkedin.com/jobs/view/%e6%95%b0%e6%8d%ae%e4%ba%a7%e5%93%81%e7%bb%8f%e7%90%86%ef%bc%88%e4%be%9b%e5%ba%94%e9%93%be%ef%bc%89-at-%e6%9d%b0%e5%88%9b%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505779459": 1,
-    "https://www.linkedin.com/jobs/view/sales-marketing-executive-4506015111": 1
+    "https://www.linkedin.com/jobs/view/sales-marketing-executive-4506015111": 1,
+    "https://www.linkedin.com/jobs/view/software-solution-architect-iot-irc282700-at-globallogic-4326097644": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-sourceloop-4506006300": 1,
+    "https://www.linkedin.com/jobs/view/supervisor-quality-assurance-at-jobot-4505796227": 1,
+    "https://www.linkedin.com/jobs/view/%e4%bd%93%e7%b3%bb%e6%b5%81%e7%a8%8b%e7%ae%a1%e7%90%86-at-%e5%8c%97%e4%ba%ac%e6%8e%8c%e4%b8%8a%e5%85%88%e6%9c%ba%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505780360": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 134,
+    "cyclesToday": 135,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
