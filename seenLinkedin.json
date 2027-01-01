@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/batcher-plant-operator-at-boral-4496873402": 1,
-    "https://www.linkedin.com/jobs/view/spezialist-f%c3%bcr-ki-anwendungen-und-prompt-engineering-m-w-d-at-dre%c3%9fler-bau-gmbh-4499895619": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-experts-at-inspizone-india-pvt-ltd-4506299862": 1,
-    "https://www.linkedin.com/jobs/view/property-administration-analyst-iii-at-nasa-jet-propulsion-laboratory-4507301471": 1,
-    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-finance-optimization-customer-outcome-manager-at-crowe-4456469251": 1,
-    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-finance-optimization-customer-outcome-manager-at-crowe-4456469250": 1,
     "https://www.linkedin.com/jobs/view/senior-adhesives-scientist-at-click-bond-4507308801": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-m-f-at-j-j-louro-pereira-4507350722": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4506511481": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-thohoyandou-at-blacksmith-agency-4507811933": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-richards-bay-at-blacksmith-agency-4507815754": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-mossel-bay-at-blacksmith-agency-4507813819": 1,
-    "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505772816": 1
+    "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505772816": 1,
+    "https://www.linkedin.com/jobs/view/graduate-archaeologist-at-dalcour-maclaren-4507870466": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-supply-chain-management-optimization-customer-outcome-senior-consultant-at-crowe-4457533062": 1,
+    "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-supply-chain-management-optimization-customer-outcome-senior-consultant-at-crowe-4457530085": 1,
+    "https://www.linkedin.com/jobs/view/market-development-specialist-business-development-specialist-at-mancini-4505794019": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-cadbara-4505780768": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-designs-lab-media-4505789410": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8876,7 +8876,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 41,
+    "cyclesToday": 42,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
