@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/executive-planning-at-wpp-media-4419665811": 1,
-    "https://www.linkedin.com/jobs/view/sales-specialist-at-workbetternow-4502709518": 1,
-    "https://www.linkedin.com/jobs/view/bilingual-community-outreach-representative-at-personal-touch-home-care-4506546799": 1,
-    "https://www.linkedin.com/jobs/view/data-analyst-banking-at-smartedge-solutions-4506537706": 1,
     "https://www.linkedin.com/jobs/view/software-development-engineer-apps-enterprise-technology-services-at-apple-4456890136": 1,
     "https://www.linkedin.com/jobs/view/operador-de-produ%c3%a7%c3%a3o-de-etanol-at-cocal-4506561291": 1,
     "https://www.linkedin.com/jobs/view/postdoctoral-fellow-christine-mcdonald-lab-at-cleveland-clinic-4506546707": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/crm-revenue-technology-analyst-at-convera-4501336834": 1,
     "https://www.linkedin.com/jobs/view/analista-de-laboratorio-metal%c3%bargico-arequipa-per%c3%ba-at-ecolab-4467946400": 1,
     "https://www.linkedin.com/jobs/view/partnership-development-representative-at-payhawk-4501347431": 1,
-    "https://www.linkedin.com/jobs/view/senior-systems-engineer-finance-revenue-at-awardco-4492115188": 1
+    "https://www.linkedin.com/jobs/view/senior-systems-engineer-finance-revenue-at-awardco-4492115188": 1,
+    "https://www.linkedin.com/jobs/view/senior-environmental-engineer-at-burns-mcdonnell-4506792579": 1,
+    "https://www.linkedin.com/jobs/view/technical-design-promotion-specialist-at-abb-4491496275": 1,
+    "https://www.linkedin.com/jobs/view/channel-systems-sales-engineer-at-forward-4496730235": 1,
+    "https://www.linkedin.com/jobs/view/systems-sales-engineer-at-forward-4497868249": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8892,7 +8892,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 103,
+    "cyclesToday": 104,
     "matchedToday": 17,
     "sentToday": 17,
     "lastSummaryDate": ""
