@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/collections-specialist-with-estonian-at-deloitte-4489765005": 1,
     "https://www.linkedin.com/jobs/view/marketing-production-specialist-at-barton-loguidice-4491559038": 1,
     "https://www.linkedin.com/jobs/view/assistant-geotechnical-engineer-at-arup-4489752289": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-manager-west-division-at-pentair-4490904024": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-westville-at-blacksmith-agency-4507808989": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-representative-remote-umlazi-at-blacksmith-agency-4507829273": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-remote-welkom-at-blacksmith-agency-4507816589": 1,
-    "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-remote-edenvale-at-blacksmith-agency-4507811938": 1
+    "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-remote-edenvale-at-blacksmith-agency-4507811938": 1,
+    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-virtustant-4505773830": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8876,7 +8876,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 43,
+    "cyclesToday": 44,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
