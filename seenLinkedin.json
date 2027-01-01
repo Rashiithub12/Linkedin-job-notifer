@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/crm-executive-retention-lifecycle-marketing-at-remdesk-4506540137": 1,
-    "https://www.linkedin.com/jobs/view/chofer-repartidor-de-paqueter%c3%ada-%e2%80%93-celaya-at-smarthire-4506266172": 1,
-    "https://www.linkedin.com/jobs/view/pmo-at-%e6%9d%b0%e5%88%9b%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505329817": 1,
-    "https://www.linkedin.com/jobs/view/tech-lead-sre-at-smartping-4506207173": 1,
-    "https://www.linkedin.com/jobs/view/business-development-executive-at-smart-techlodge-4505377147": 1,
-    "https://www.linkedin.com/jobs/view/analyst-talent-acquisition-coordinator-at-apollo-global-management-inc-4489894631": 1,
-    "https://www.linkedin.com/jobs/view/concrete-finisher-at-dynamic-concrete-pumping-inc-4507384335": 1,
-    "https://www.linkedin.com/jobs/view/apprendista-falegname-montatore-at-impronte-design-4507373721": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-frontier-labs-enterprise-at-prolific-4490658506": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-remote-work-at-indi-staffing-services-4507366992": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-cin7-4507093577": 1,
     "https://www.linkedin.com/jobs/view/bdr-at-payments-startup-%c2%a335-50k-%2b-commission-at-jumpstart-4507385349": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/low-latency-back-end-engineer-trading-execution-at-blockchain-com-4501072081": 1,
     "https://www.linkedin.com/jobs/view/applications-developer-ii-engineer-at-uber-4492717778": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-crm-campaign-manager-at-creditsea-4505787957": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-hybrid-at-rewards-network-4475807491": 1
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-hybrid-at-rewards-network-4475807491": 1,
+    "https://www.linkedin.com/jobs/view/data-partnerships-manager-remote-at-crewlia-4507884689": 1,
+    "https://www.linkedin.com/jobs/view/sales-enablement-operations-specialist-at-found-ai-4491368458": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-at-versapay-4484462987": 1,
+    "https://www.linkedin.com/jobs/view/regional-marketing-manager-anz-at-tenable-4501353392": 1,
+    "https://www.linkedin.com/jobs/view/regional-campaign-manager-na-at-serrala-4492223314": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-amazon-leo-at-amazon-4494400410": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-administrator-programs-at-arctic-wolf-4491869360": 1,
+    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-j%c3%banior-nova-igua%c3%a7u-rj-at-cielo-4491310521": 1,
+    "https://www.linkedin.com/jobs/view/banco-de-talentos-gerente-de-neg%c3%b3cios-regi%c3%a3o-norte-at-cielo-4492150726": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8887,7 +8887,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 81,
+    "cyclesToday": 82,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
