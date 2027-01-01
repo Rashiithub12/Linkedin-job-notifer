@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/education-consultant-at-trainocate-group-4506501537": 1,
-    "https://www.linkedin.com/jobs/view/cloud-infrastructure-platform-engineer-at-slash-4506500484": 1,
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507349167": 1,
-    "https://www.linkedin.com/jobs/view/head-of-developer-gtm-at-cloudflare-4505330866": 1,
     "https://www.linkedin.com/jobs/view/digital-executive-acquisition-marketing-at-exinity-4507341888": 1,
     "https://www.linkedin.com/jobs/view/social-media-the-performance-marketing-executive-immediate-joining-etl-at-easetolearn-4506293691": 1,
     "https://www.linkedin.com/jobs/view/b2b-audience-generation-executive-at-kestone-4506295733": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/backend-engineer-at-virtustant-4505782467": 1,
     "https://www.linkedin.com/jobs/view/procesoperator-b-cement-5-ploegen-vapro-b-vereist-tot-%e2%82%ac-5-500-incl-toeslag-at-booston-io-4506766639": 1,
     "https://www.linkedin.com/jobs/view/telesales-officer-b2b-meeting-setter-health-hospital-at-fulcrum-pvt-limited-4507875233": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-at-contracts-advance-4506767459": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-at-contracts-advance-4506767459": 1,
+    "https://www.linkedin.com/jobs/view/ekstr%c3%bczyon-%c3%a7%c4%b1k%c4%b1%c5%9f-ve-kesim-operat%c3%b6r%c3%bc-at-booston-io-4506776360": 1,
+    "https://www.linkedin.com/jobs/view/technical-sales-engineer-%e2%80%93-mechanical-civil-at-glolicense-solutions-4506764583": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-ymaxx-infra-projects-pvt-ltd-4505788168": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505776676": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 37,
+    "cyclesToday": 38,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
