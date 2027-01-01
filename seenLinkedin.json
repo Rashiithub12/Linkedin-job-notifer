@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-priority-software-4499592604": 1,
-    "https://www.linkedin.com/jobs/view/crm-lead-operations-manager-4507505480": 1,
-    "https://www.linkedin.com/jobs/view/area-manager-detroit-mi-at-stake-center-locating-4507524095": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-specialist-at-propstar-technologies-4505710032": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-specialist-at-propstar-technologies-4505393683": 1,
-    "https://www.linkedin.com/jobs/view/business-development-associate-at-withcoverage-4450119027": 1,
-    "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-home-building-group-4506549849": 1,
-    "https://www.linkedin.com/jobs/view/maurer-stahlbetonbauer-m-w-d-at-schwalbe-baugesellschaft-4505351794": 1,
-    "https://www.linkedin.com/jobs/view/lead-hand-%e2%80%93-outdoor-construction-general-labor-at-black-label-built-4507309252": 1,
     "https://www.linkedin.com/jobs/view/sr-pre-sales-engineer-at-neo4j-4500029967": 1,
     "https://www.linkedin.com/jobs/view/growth-engineer-at-socure-4507504751": 1,
     "https://www.linkedin.com/jobs/view/presales-engineer-at-descasio-4505393701": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-remote-hunter-4507100391": 1,
     "https://www.linkedin.com/jobs/view/social-media-and-sales-coordinator-at-virtustant-4506007419": 1,
     "https://www.linkedin.com/jobs/view/outbound-caller-at-virtustant-4505795872": 1,
-    "https://www.linkedin.com/jobs/view/field-partner-marketing-lead-at-courser-4484133754": 1
+    "https://www.linkedin.com/jobs/view/field-partner-marketing-lead-at-courser-4484133754": 1,
+    "https://www.linkedin.com/jobs/view/montador-de-formas-met%c3%a1licas-campos-dos-goytacazes-at-mrv-co-4507868783": 1,
+    "https://www.linkedin.com/jobs/view/gtm-strategy-operations-and-analytics-lead-at-owner-4492748109": 1,
+    "https://www.linkedin.com/jobs/view/director-of-marketing-operations-at-spotnana-4501087958": 1,
+    "https://www.linkedin.com/jobs/view/marketing-specialist-at-casagrand-premier-builder-limited-4506010240": 1,
+    "https://www.linkedin.com/jobs/view/sdr-bdm-at-virtustant-4505799756": 1,
+    "https://www.linkedin.com/jobs/view/partnership-development-representative-at-payhawk-4501346445": 1,
+    "https://www.linkedin.com/jobs/view/channel-sales-operations-analyst-at-thermo-fisher-scientific-4491922194": 1,
+    "https://www.linkedin.com/jobs/view/salesforce-platform-administrator-at-birchwood-automotive-group-4507871649": 1,
+    "https://www.linkedin.com/jobs/view/senior-microsoft-purview-engineer-at-heartland-business-systems-4491648782": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8888,13 +8888,14 @@
     "marketing/go-to-market manager (m/w/d) – agentic ai - saas/software|||ainavio": "2027-01-01T14:44:21.245Z",
     "gtm ai operations analyst|||infoblox": "2027-01-01T14:44:24.232Z",
     "infrastructure migration and modernization gtm, worldwide specialists organization|||amazon web services (aws)": "2027-01-01T15:44:35.553Z",
-    "gtm engineer, content|||collective": "2027-01-01T15:54:35.141Z"
+    "gtm engineer, content|||collective": "2027-01-01T15:54:35.141Z",
+    "gtm - strategy, operations and analytics, lead|||owner": "2027-01-01T17:24:53.738Z"
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 105,
-    "matchedToday": 17,
-    "sentToday": 17,
+    "cyclesToday": 106,
+    "matchedToday": 18,
+    "sentToday": 18,
     "lastSummaryDate": ""
   }
 }
