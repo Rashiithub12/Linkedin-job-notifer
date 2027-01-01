@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/integrated-stormwater-leader-at-apex-companies-4507399319": 1,
-    "https://www.linkedin.com/jobs/view/marketing-engineer-at-outmarket-ai-4507515906": 1,
-    "https://www.linkedin.com/jobs/view/community-outreach-engagement-representative-entry-level-at-gem-4506569615": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-bpo-at-pipefy-4506579252": 1,
-    "https://www.linkedin.com/jobs/view/campaign-fundraising-manager-student-visionaries-of-the-year-montgomery-county-at-blood-cancer-united-4457572784": 1,
-    "https://www.linkedin.com/jobs/view/daycare-team-lead-at-learning-care-4499856882": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-manager-at-stealth-startup-4506532519": 1,
-    "https://www.linkedin.com/jobs/view/implementation-manager-at-alight-solutions-4506526195": 1,
-    "https://www.linkedin.com/jobs/view/pf-mines-ops-geology-pphrt-at-ultratech-cement-4500265511": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-neuromodulation-at-livanova-4505704499": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-strategic-accounts-italian-speaker-at-undelucram-ro-4506569507": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-%e2%80%93-brand-acquisition-at-creyo-4506568699": 1,
     "https://www.linkedin.com/jobs/view/paint-specialist-at-duncan-aviation-4506578475": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/sales-operations-specialist-experienced-professional-at-hitachi-energy-4501338650": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-lead-at-braintrust-4501097397": 1,
     "https://www.linkedin.com/jobs/view/director-gtm-operations-architecture-at-maven-clinic-4492113379": 1,
-    "https://www.linkedin.com/jobs/view/%e3%82%b7%e3%83%8b%e3%82%a2%e3%83%97%e3%83%ad%e3%83%80%e3%82%af%e3%83%88%e3%83%9e%e3%83%8d%e3%83%bc%e3%82%b8%e3%83%a3%e3%83%bc-senior-product-manager-at-smartnews-4500112353": 1
+    "https://www.linkedin.com/jobs/view/%e3%82%b7%e3%83%8b%e3%82%a2%e3%83%97%e3%83%ad%e3%83%80%e3%82%af%e3%83%88%e3%83%9e%e3%83%8d%e3%83%bc%e3%82%b8%e3%83%a3%e3%83%bc-senior-product-manager-at-smartnews-4500112353": 1,
+    "https://www.linkedin.com/jobs/view/productiemedewerker-tegels-effect-personeelsdiensten-b-v-at-jobster-4507107302": 1,
+    "https://www.linkedin.com/jobs/view/leerling-werkplaats-timmerman-hsb-effect-personeelsdiensten-b-v-at-jobster-4507102479": 1,
+    "https://www.linkedin.com/jobs/view/landscape-crew-member-at-webby-landscaping-masonry-4506744780": 1,
+    "https://www.linkedin.com/jobs/view/project-assistant-office-administrator-buildings-west-at-bird-construction-4484730747": 1,
+    "https://www.linkedin.com/jobs/view/construction-project-coordinator-at-cresta-4505766173": 1,
+    "https://www.linkedin.com/jobs/view/assistant-site-manager-at-gardencore-4500101169": 1,
+    "https://www.linkedin.com/jobs/view/we-are-hiring-at-kuwait-jobs-here-4506758649": 1,
+    "https://www.linkedin.com/jobs/view/architectural-drafter-at-cresta-4505767164": 1,
+    "https://www.linkedin.com/jobs/view/coordenador-de-estrat%c3%a9gia-de-neg%c3%b3cios-at-ita%c3%ba-unibanco-4501310524": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-somani-realtors-4506014141": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8896,7 +8896,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 113,
+    "cyclesToday": 114,
     "matchedToday": 21,
     "sentToday": 21,
     "lastSummaryDate": ""
