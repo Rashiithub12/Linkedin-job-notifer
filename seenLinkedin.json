@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/project-manager-at-calista-brice-llc-4430160407": 1,
-    "https://www.linkedin.com/jobs/view/fliesenleger-in-m-w-d-at-kratzert-gruppe-4505381465": 1,
-    "https://www.linkedin.com/jobs/view/principal-engineer-segment-marketing-%e2%80%93-power-solutions-at-analog-devices-4497963611": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-marketing-specialist-at-emrn-medical-equipment-4506521822": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-axonify-4491775709": 1,
-    "https://www.linkedin.com/jobs/view/product-builder-growth-at-alt-4462465776": 1,
     "https://www.linkedin.com/jobs/view/campaign-manager-at-youtrip-4484001289": 1,
     "https://www.linkedin.com/jobs/view/process-delivery-specialist-marketing-operations-at-ibm-4497965136": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-gqeberha-at-blacksmith-agency-4507080523": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/head-of-growth-at-the-flex-4507837028": 1,
     "https://www.linkedin.com/jobs/view/lead-teacher-pathways-learning-academy-at-northpoint-church-at-learning-care-4492235895": 1,
     "https://www.linkedin.com/jobs/view/tech-lead-at-jobot-4505790489": 1,
-    "https://www.linkedin.com/jobs/view/field-canvassing-team-lead-at-leaf-home-4501305842": 1
+    "https://www.linkedin.com/jobs/view/field-canvassing-team-lead-at-leaf-home-4501305842": 1,
+    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507891422": 1,
+    "https://www.linkedin.com/jobs/view/head-of-tutor-strategy-operations-at-classdojo-4484747176": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-theguarantors-4476931766": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-connecteam-4484959559": 1,
+    "https://www.linkedin.com/jobs/view/%e5%9b%a2%e9%98%9f%e8%b4%9f%e8%b4%a3%e4%ba%ba%ef%bc%88saas-ai%ef%bc%89-at-%e6%89%be%e9%92%a2%e7%bd%91-4505764874": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-loadsmart-4475146087": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8887,7 +8887,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 83,
+    "cyclesToday": 84,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
