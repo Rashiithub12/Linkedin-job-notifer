@@ -1,18 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/business-development-representative-bdr-at-deem-4506578394": 1,
-    "https://www.linkedin.com/jobs/view/crm-administrator-at-prima-partners-global-4507398990": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-manager-crm-gtm-systems-at-thomson-reuters-4506247897": 1,
-    "https://www.linkedin.com/jobs/view/alba%c3%b1il-concrete-finisher-at-rq-construction-llc-4507397288": 1,
-    "https://www.linkedin.com/jobs/view/werfleider-bouw-at-belgie-vacature-4507514640": 1,
-    "https://www.linkedin.com/jobs/view/administrativo-a-de-gesti%c3%b3n-documental-sector-construcci%c3%b3n-at-main-clue-4507374660": 1,
-    "https://www.linkedin.com/jobs/view/junior-and-senior-site-engineer-4507518348": 1,
-    "https://www.linkedin.com/jobs/view/bobcat-operator-at-brothers-paving-concrete-4416830918": 1,
-    "https://www.linkedin.com/jobs/view/production-team-member-at-oldcastle-infrastructure-4505382630": 1,
-    "https://www.linkedin.com/jobs/view/project-superintendent-at-baker-construction-4500029604": 1,
-    "https://www.linkedin.com/jobs/view/journeyman-concrete-at-dpr-construction-4506555550": 1,
-    "https://www.linkedin.com/jobs/view/concrete-finisher-at-whitaker-construction-company-inc-4505382897": 1,
-    "https://www.linkedin.com/jobs/view/el-technical-design-promotion-specialist-at-abb-4507523579": 1,
     "https://www.linkedin.com/jobs/view/sr-business-development-specialist-mandarin-speaker-at-fantuan-%e9%a5%ad%e5%9b%a2-4506580414": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-wilton-brands-4429893438": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-puregym-dk-4506538412": 1,
@@ -1999,7 +1986,20 @@
     "https://www.linkedin.com/jobs/view/community-liaison-%e2%80%93-be-the-face-of-caretech-in-st-louis-missouri-at-caretech-4507918215": 1,
     "https://www.linkedin.com/jobs/view/security-systems-technician-lead-tech-at-jobot-4505785771": 1,
     "https://www.linkedin.com/jobs/view/child-care-center-lead-teacher-childtime-of-wildwood-at-learning-care-4501076947": 1,
-    "https://www.linkedin.com/jobs/view/cybersecurity-expert-facilitator-at-thinksharp-foundation-4506004452": 1
+    "https://www.linkedin.com/jobs/view/cybersecurity-expert-facilitator-at-thinksharp-foundation-4506004452": 1,
+    "https://www.linkedin.com/jobs/view/fan-model-development-specialist-at-the-lego-group-4499181309": 1,
+    "https://www.linkedin.com/jobs/view/geologist-geological-engineer-%e2%80%93-entry-level-hybrid-at-barr-engineering-co-4456933723": 1,
+    "https://www.linkedin.com/jobs/view/custom-software-engineer-microsoft-azure-devops-microsoft-azure-data-services-2-4-yrs-at-archer-4506778405": 1,
+    "https://www.linkedin.com/jobs/view/staff-engineer-technical-marketing-at-infineon-technologies-4435588784": 1,
+    "https://www.linkedin.com/jobs/view/senior-technical-product-marketing-manager-nvidia-nemotron-at-nvidia-4466809302": 1,
+    "https://www.linkedin.com/jobs/view/marketing-audience-management-lead-analyst-at-citi-4499729087": 1,
+    "https://www.linkedin.com/jobs/view/product-engineer-x-f-m-growth-at-alan-4494180611": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-dsx-os-at-nvidia-4418226164": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-manager-urgent-care-remote-midrand-at-blacksmith-agency-4507902924": 1,
+    "https://www.linkedin.com/jobs/view/performance-media-manager-at-cornerstone-building-brands-4491635988": 1,
+    "https://www.linkedin.com/jobs/view/manager-consumer-connections-chicago-or-nyc-at-suntory-global-spirits-4484294179": 1,
+    "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-centurion-at-blacksmith-agency-4507915480": 1,
+    "https://www.linkedin.com/jobs/view/commercial-account-executive-remote-rustenburg-at-blacksmith-agency-4507912498": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8893,7 +8893,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 111,
+    "cyclesToday": 112,
     "matchedToday": 18,
     "sentToday": 18,
     "lastSummaryDate": ""
