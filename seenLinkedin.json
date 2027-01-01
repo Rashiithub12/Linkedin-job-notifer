@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/appointment-setter-at-trivium-group-4507519511": 1,
-    "https://www.linkedin.com/jobs/view/field-canvassing-team-lead-at-leaf-home-4408755423": 1,
-    "https://www.linkedin.com/jobs/view/change-and-release-manager-at-lancesoft-inc-4506277825": 1,
-    "https://www.linkedin.com/jobs/view/direct-labor-at-kerr-dental-4474603235": 1,
-    "https://www.linkedin.com/jobs/view/%c3%a7evre-m%c3%bchendisi-at-albedo-karbon-e%c4%9fitim-ve-dan%c4%b1%c5%9fmanl%c4%b1k-hizmetleri-limited-%c5%9firketi-4505395715": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-cdi-at-wiztrust-4506572333": 1,
     "https://www.linkedin.com/jobs/view/asistente-comercial-junior-at-alpa-4507533014": 1,
     "https://www.linkedin.com/jobs/view/analista-t%c3%a9cnico-a-de-calidad-y-laboratorio-morteros-y-concretos-at-impermeabilizantes-pasa%c2%ae-4506575285": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/executive-donor-outreach-at-computer-shiksha-4507104354": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-engineer-central-at-eon-io-4492930746": 1,
     "https://www.linkedin.com/jobs/view/translation-quality-manager-at-epic-4499772384": 1,
-    "https://www.linkedin.com/jobs/view/translation-quality-manager-at-epic-4499763830": 1
+    "https://www.linkedin.com/jobs/view/translation-quality-manager-at-epic-4499763830": 1,
+    "https://www.linkedin.com/jobs/view/tailings-operations-specialist-digital-at-hatch-4499776511": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-central-at-eon-io-4492935622": 1,
+    "https://www.linkedin.com/jobs/view/marketing-gtm-operations-lead-hybrid-at-opentable-4484132951": 1,
+    "https://www.linkedin.com/jobs/view/setting-out-engineer-at-s1jobs-4503474096": 1,
+    "https://www.linkedin.com/jobs/view/market-development-representative-saudi-arabia-at-ingredion-incorporated-4492213215": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8893,7 +8893,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 108,
+    "cyclesToday": 109,
     "matchedToday": 18,
     "sentToday": 18,
     "lastSummaryDate": ""
