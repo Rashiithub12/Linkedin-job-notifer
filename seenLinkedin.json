@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/werkplaatstimmerman-prefab-effect-personeelsdiensten-b-v-at-jobster-4506578698": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-tech-partner-program-at-brivo-4497853242": 1,
-    "https://www.linkedin.com/jobs/view/%e7%9b%92%e9%a9%ac%e8%b6%85%e7%9b%92%e7%ae%97nb-%e4%ba%a7%e5%93%81%e8%bf%90%e8%90%a5%e4%b8%93%e5%ae%b6-%e6%80%bb%e9%83%a8-at-%e4%b8%8a%e6%b5%b7%e7%9b%92%e9%a9%ac%e7%bd%91%e7%bb%9c%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8%e6%99%ae%e9%99%80%e5%88%86%e5%85%ac%e5%8f%b8-4505715316": 1,
-    "https://www.linkedin.com/jobs/view/%e7%94%a8%e6%88%b7%e5%a2%9e%e9%95%bf%e8%b4%9f%e8%b4%a3%e4%ba%ba-at-neocrm-4505704877": 1,
     "https://www.linkedin.com/jobs/view/%e6%b5%81%e9%87%8f%e8%bf%90%e8%90%a5%e4%b8%93%e5%ae%b6%ef%bc%88%e4%ba%a7%e5%93%81%e7%bb%8f%e7%90%86%ef%bc%89-at-%e9%a1%be%e5%ae%b6%e5%ae%b6%e5%b1%85%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505706777": 1,
     "https://www.linkedin.com/jobs/view/manager-shopper-marketing-at-georgia-pacific-llc-4481822405": 1,
     "https://www.linkedin.com/jobs/view/campaign-manager-remote-work-at-indi-staffing-services-4507376371": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/cold-calling-agent-%e2%80%93-usa-market-at-remitvista-4506009481": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-checkout-team-at-commerce-4492110714": 1,
     "https://www.linkedin.com/jobs/view/sales-operation-specialist-at-camp-digital-4507951062": 1,
-    "https://www.linkedin.com/jobs/view/senior-solutions-engineer-product-expert-housing-at-eliseai-4507956021": 1
+    "https://www.linkedin.com/jobs/view/senior-solutions-engineer-product-expert-housing-at-eliseai-4507956021": 1,
+    "https://www.linkedin.com/jobs/view/montagemedewerker-prefab-effect-personeelsdiensten-b-v-at-jobster-4506798572": 1,
+    "https://www.linkedin.com/jobs/view/montagemedewerker-effect-personeelsdiensten-b-v-at-jobster-4507103459": 1,
+    "https://www.linkedin.com/jobs/view/senior-solution-engineer-product-expert-housing-at-eliseai-4507956018": 1,
+    "https://www.linkedin.com/jobs/view/ml-ops-production-engineer-remote-at-torentify-4507944528": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 125,
+    "cyclesToday": 126,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
