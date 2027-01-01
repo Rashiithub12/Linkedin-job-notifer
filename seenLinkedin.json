@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/client-relationship-manager-at-movesmart-rentals-4491713600": 1,
-    "https://www.linkedin.com/jobs/view/senior-data-scientist-growth-at-apollo-io-4499030720": 1,
-    "https://www.linkedin.com/jobs/view/waste-water-operator-1-at-darling-ingredients-4500016021": 1,
-    "https://www.linkedin.com/jobs/view/infrastructure-materials-specialist-at-arup-4489762230": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-at-clay-4490959207": 1,
-    "https://www.linkedin.com/jobs/view/pre-sales-engineer-radio-systems-at-elbit-systems-israel-4497426545": 1,
     "https://www.linkedin.com/jobs/view/gtm-strategy-operations-manager-at-coram-ai-4500041266": 1,
     "https://www.linkedin.com/jobs/view/gtm-enablement-lead-at-aikido-security-4504868068": 1,
     "https://www.linkedin.com/jobs/view/growth-operations-analyst-at-cfo-insights-4507359794": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-abb-4483546378": 1,
     "https://www.linkedin.com/jobs/view/director-product-marketing-at-octagos-4500858408": 1,
     "https://www.linkedin.com/jobs/view/delivery-transformation-lead-marketing-channels-vice-president-at-jpmorganchase-4484406800": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-fin-4501059343": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-fin-4501059343": 1,
+    "https://www.linkedin.com/jobs/view/senior-channel-sales-engineer-at-cohesity-4492768660": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-operations-manager-south-emea-at-sentinelone-4492461235": 1,
+    "https://www.linkedin.com/jobs/view/appointment-setter-lead-generation-specialist-at-sperton-where-great-people-meet-4507875863": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-bdr-at-evolvedash-4506786396": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-mid-market-at-proservice-hawaii-4484421857": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-fenergo-4457113456": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8877,7 +8877,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 64,
+    "cyclesToday": 65,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
