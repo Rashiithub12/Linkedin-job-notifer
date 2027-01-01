@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/bms-lead-engineer-at-skillzone-4505709760": 1,
-    "https://www.linkedin.com/jobs/view/%e2%98%86joining-in-january-february-2015%e2%98%86%e3%80%90infrastructure-engineer%e3%80%91aws-design-4-days-a-week-remote-work-at-rise-for-career-jobs-in-japan-for-foreign-engineers-4505716490": 1,
     "https://www.linkedin.com/jobs/view/%e5%ae%a0%e7%89%a9%e7%be%8e%e5%ae%b9%e5%8a%a9%e7%90%86-at-%e8%b5%b7%e7%82%b9-4505726082": 1,
     "https://www.linkedin.com/jobs/view/werkplaatstimmerman-prefab-effect-personeelsdiensten-b-v-at-jobster-4506578698": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-tech-partner-program-at-brivo-4497853242": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/senior-transaction-monitoring-framework-specialist-at-pleo-4463652878": 1,
     "https://www.linkedin.com/jobs/view/%e5%89%aa%e8%be%91%e6%a0%87%e6%b3%a8%e8%ae%ad%e7%bb%83%e5%b8%88-at-%e6%be%b3%e9%b9%8f%e7%a7%91%e6%8a%80%ef%bc%88%e6%97%a0%e9%94%a1%ef%bc%89%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505782245": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-iel-empregos-4507944515": 1,
-    "https://www.linkedin.com/jobs/view/cold-calling-agent-%e2%80%93-usa-market-at-remitvista-4506009481": 1
+    "https://www.linkedin.com/jobs/view/cold-calling-agent-%e2%80%93-usa-market-at-remitvista-4506009481": 1,
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-checkout-team-at-commerce-4492110714": 1,
+    "https://www.linkedin.com/jobs/view/sales-operation-specialist-at-camp-digital-4507951062": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 123,
+    "cyclesToday": 124,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
