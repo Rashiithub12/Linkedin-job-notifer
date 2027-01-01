@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-seo-expert-at-white-bunnie-4506506752": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-engineer-vietnam-at-cohesity-4483536635": 1,
-    "https://www.linkedin.com/jobs/view/senior-application-engineer-pre-sales-engineer-at-markforged-4505312406": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-asean-market-at-datadog-4499844971": 1,
-    "https://www.linkedin.com/jobs/view/hris-analyst-jnr-at-alec-holdings-4505350884": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499800227": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-i-backend-edge-traffic-at-affirm-4499484911": 1,
     "https://www.linkedin.com/jobs/view/%c3%bcr%c3%bcn-tan%c4%b1t%c4%b1m-uzman%c4%b1-gaziantep-%c5%9fanl%c4%b1urfa-at-opella-4507068108": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/digital-marketing-specialist-night-shift-at-astha-technology-solutions-private-limited-4505731647": 1,
     "https://www.linkedin.com/jobs/view/marketing-communications-executive-conrad-singapore-orchard-at-hilton-4500270647": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-specialist-web-mobile-erp-at-zenia-mobile-4506778546": 1,
-    "https://www.linkedin.com/jobs/view/solution-architect-technical-lead-java-spring-boot-%2b-aws-at-vikhroli-at-job-search-4506770797": 1
+    "https://www.linkedin.com/jobs/view/solution-architect-technical-lead-java-spring-boot-%2b-aws-at-vikhroli-at-job-search-4506770797": 1,
+    "https://www.linkedin.com/jobs/view/seo-geo-specialist-at-recruit-voyage-4506785383": 1,
+    "https://www.linkedin.com/jobs/view/esg-specialist-at-rekeep-4498368112": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-remote-at-crewlia-4507866177": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-software-engineer-argentina-at-elevenlabs-4475512814": 1,
+    "https://www.linkedin.com/jobs/view/ai-engineer-at-expo-experts-4507803859": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8876,7 +8876,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 53,
+    "cyclesToday": 54,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
