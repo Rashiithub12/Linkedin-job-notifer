@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/%e6%96%b0%e5%ae%a2%e8%bf%90%e8%90%a5-%e6%8b%89%e6%96%b0%e8%a3%82%e5%8f%98-at-%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505327705": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-at-propstar-technologies-4505330202": 1,
     "https://www.linkedin.com/jobs/view/representante-de-desenvolvimento-de-vendas-at-mcf-capital-4505324785": 1,
     "https://www.linkedin.com/jobs/view/graduate-sales-engineer-at-%e4%b8%8a%e6%b5%b7%e6%81%a9%e8%89%be%e4%bb%aa%e5%99%a8%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505335511": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/proposal-development-consultant-at-clearesult-4505767493": 1,
     "https://www.linkedin.com/jobs/view/3d-print-optimization-engineer-june-2027-new-grads-at-crosslinked-4506764280": 1,
     "https://www.linkedin.com/jobs/view/chef-d-atelier-bois-charpente-h-f-at-emo-dlsi-4505744252": 1,
-    "https://www.linkedin.com/jobs/view/programmatic-media-manager-alle-geschlechter-at-obi-gmbh-co-deutschland-kg-4505760991": 1
+    "https://www.linkedin.com/jobs/view/programmatic-media-manager-alle-geschlechter-at-obi-gmbh-co-deutschland-kg-4505760991": 1,
+    "https://www.linkedin.com/jobs/view/proposal-development-consultant-at-clearesult-4505774227": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 11,
+    "cyclesToday": 12,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
