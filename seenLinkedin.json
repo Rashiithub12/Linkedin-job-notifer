@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/b2b-growth-demand-generation-manager-at-welabs-4506274774": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-rep-01323-2308-cleveland-ave-at-domino-s-4505317878": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-rep-01301-3100-grand-central-ave-at-domino-s-4505331425": 1,
-    "https://www.linkedin.com/jobs/view/technical-analyst-java-ai-development-at-oocl-4499629990": 1,
-    "https://www.linkedin.com/jobs/view/%e4%ba%a7%e5%93%81%e6%8e%a8%e5%b9%bf%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e6%b7%b1%e5%9c%b3%e8%b5%9b%e6%84%8f%e6%b3%95%e5%be%ae%e7%94%b5%e5%ad%90%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505336302": 1,
-    "https://www.linkedin.com/jobs/view/application-platform-engin-presales-solution-architect-rif-g-appres-arch-at-cegeka-4504837246": 1,
     "https://www.linkedin.com/jobs/view/%e6%b5%b7%e5%a4%96%e9%94%80%e5%94%ae-%e5%b8%82%e5%9c%ba%e4%b8%93%e5%91%98-at-%e4%ba%9a%e8%83%bd%e7%94%9f%e7%89%a9%e6%8a%80%e6%9c%af%ef%bc%88%e6%b7%b1%e5%9c%b3%ef%bc%89%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505329545": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-talentpluto-4507339103": 1,
     "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e7%b1%bb%e7%ae%a1%e5%9f%b9%e7%94%9f-%e4%b8%9c%e9%a3%8e%e7%95%85%e8%a1%8c-mj017657-at-%e4%b8%8a%e6%b5%b7%e8%b7%af%e6%b8%b8%e4%bf%a1%e6%81%af%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505321950": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-meta-google-ads-in-bangalore-at-lagorii-4507843742": 1,
     "https://www.linkedin.com/jobs/view/%e3%80%90%e5%ae%89%e9%81%94%e7%94%a2%e9%9a%aa%e3%80%91%e7%9b%b4%e6%95%88%e8%a1%8c%e9%8a%b7%e9%83%a8%e7%b6%93%e7%90%86-at-chubb-4507845720": 1,
     "https://www.linkedin.com/jobs/view/business-development-representative-at-fortinet-4507860017": 1,
-    "https://www.linkedin.com/jobs/view/we-are-hiring-%e2%80%93-kuwait-at-kuwait-jobs-here-4506762470": 1
+    "https://www.linkedin.com/jobs/view/we-are-hiring-%e2%80%93-kuwait-at-kuwait-jobs-here-4506762470": 1,
+    "https://www.linkedin.com/jobs/view/waste-treatment-operator-crew-d-grand-forks-nd-at-simplot-company-4506726009": 1,
+    "https://www.linkedin.com/jobs/view/oper-retroescavadeira-i-palho%c3%a7a-sc-at-aegea-saneamento-4499712949": 1,
+    "https://www.linkedin.com/jobs/view/water-industry-plant-operator-labourer-at-fraser-coast-regional-council-4498323751": 1,
+    "https://www.linkedin.com/jobs/view/sat%c4%b1%c5%9f-ve-pazarlama-uzman%c4%b1-at-yayc%c4%b1l%c4%b1-uluslararas%c4%b1-nakliyat-4505742697": 1,
+    "https://www.linkedin.com/jobs/view/field-outreach-representative-at-monogram-health-4507821209": 1,
+    "https://www.linkedin.com/jobs/view/allround-operator-intersnack-at-start-people-4506748936": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 8,
+    "cyclesToday": 9,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
