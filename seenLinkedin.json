@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/lab-research-analyst-i-at-duke-university-4506284421": 1,
-    "https://www.linkedin.com/jobs/view/lead-laboratory-technician-at-spl-4505336204": 1,
-    "https://www.linkedin.com/jobs/view/carpenter-laborer-arizona-at-ledcor-4507309972": 1,
-    "https://www.linkedin.com/jobs/view/senior-executive-marketing-at-olympus-corporation-4506292108": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-junoxen-4505318772": 1,
     "https://www.linkedin.com/jobs/view/business-development-executive-at-revenue-flip-4500746809": 1,
     "https://www.linkedin.com/jobs/view/b2b-growth-demand-generation-manager-at-welabs-4506274774": 1,
     "https://www.linkedin.com/jobs/view/customer-service-rep-01323-2308-cleveland-ave-at-domino-s-4505317878": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-techsee-4505726855": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-the-flex-4507818847": 1,
     "https://www.linkedin.com/jobs/view/vendor-consultant-arabic-vendor-consultant-program-at-amazon-4490503197": 1,
-    "https://www.linkedin.com/jobs/view/senior-search-engine-optimization-expert-manager-at-lead-academy-4506595530": 1
+    "https://www.linkedin.com/jobs/view/senior-search-engine-optimization-expert-manager-at-lead-academy-4506595530": 1,
+    "https://www.linkedin.com/jobs/view/sr-field-process-engineer-taiwan-hsinchu-taichung-tainan-kaoshiung-at-crosslinked-4506753819": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-4505772245": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-meta-google-ads-in-bangalore-at-lagorii-4507843742": 1,
+    "https://www.linkedin.com/jobs/view/%e3%80%90%e5%ae%89%e9%81%94%e7%94%a2%e9%9a%aa%e3%80%91%e7%9b%b4%e6%95%88%e8%a1%8c%e9%8a%b7%e9%83%a8%e7%b6%93%e7%90%86-at-chubb-4507845720": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-fortinet-4507860017": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 6,
+    "cyclesToday": 7,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
