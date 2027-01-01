@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/learning-development-specialist-analyst-m-f-at-air-liquide-4480515196": 1,
     "https://www.linkedin.com/jobs/view/r-d-project-manager-at-circulogy-4506587837": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507567181": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507570126": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4507936928": 1,
     "https://www.linkedin.com/jobs/view/carpenter-at-boulder-connect-4507107495": 1,
     "https://www.linkedin.com/jobs/view/beton-und-stahlbetonbauer-m-w-d-at-gbj-geithner-betonmanufaktur-joachimsthal-gmbh-4507119293": 1,
-    "https://www.linkedin.com/jobs/view/manager-marketing-analytics-bi-reporting-at-scotiabank-4499704839": 1
+    "https://www.linkedin.com/jobs/view/manager-marketing-analytics-bi-reporting-at-scotiabank-4499704839": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-engineer-growth-at-alpaca-4507956193": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 144,
+    "cyclesToday": 145,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
