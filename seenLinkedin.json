@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4507354006": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-rebelcorp-4505342585": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-amclub-4505356180": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-talentrabbit-4505341784": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-operations-at-torentify-4507343567": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/responsable-administratif-et-financier-h-f-at-axione-4489495534": 1,
     "https://www.linkedin.com/jobs/view/director-of-sales-industrial-precision-at-aeva-4500589807": 1,
     "https://www.linkedin.com/jobs/view/lab-engineer-lab-operations-amazon-leo-at-amazon-4499865420": 1,
-    "https://www.linkedin.com/jobs/view/satellite-payload-operations-engineer-leo-networking-software-at-amazon-4495239122": 1
+    "https://www.linkedin.com/jobs/view/satellite-payload-operations-engineer-leo-networking-software-at-amazon-4495239122": 1,
+    "https://www.linkedin.com/jobs/view/senior-manager-%e2%80%93-marketing-automation-digital-demand-generation-f-m-d-at-gea-group-4484090423": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-representative-jp-at-eteam-4507348395": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 29,
+    "cyclesToday": 30,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
