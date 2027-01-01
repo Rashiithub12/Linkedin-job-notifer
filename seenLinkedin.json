@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/field-marketing-specialist-at-socure-4507552155": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-associate-in-noida-at-viable-outsource-solution-4507551138": 1,
-    "https://www.linkedin.com/jobs/view/operator-intersnack-at-start-people-4506590228": 1,
-    "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-at-arup-4489747615": 1,
-    "https://www.linkedin.com/jobs/view/r-d-process-engineer-at-carlisle-construction-materials-4483642402": 1,
     "https://www.linkedin.com/jobs/view/field-demand-generation-specialist-at-ptc-4507516683": 1,
     "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e8%bf%90%e8%90%a5%e7%ae%a1%e7%90%86%e4%b8%93%e5%91%98%ef%bc%88%e6%b7%b1%e5%9c%b3%ef%bc%89-at-%e7%bb%b4%e8%b0%9b%e6%8a%80%e6%9c%af%ef%bc%88vertiv-china%ef%bc%89-4505321976": 1,
     "https://www.linkedin.com/jobs/view/wastewater-treatment-operator-at-rust-oleum-corporation-4507535348": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/concrete-finisher-at-big-d-construction-4467282093": 1,
     "https://www.linkedin.com/jobs/view/leerling-betontimmerman-bbl-at-heijmans-4412125617": 1,
     "https://www.linkedin.com/jobs/view/regional-marketing-manager-japan-at-mongodb-4492401271": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketer-at-farmayan-4506005559": 1
+    "https://www.linkedin.com/jobs/view/performance-marketer-at-farmayan-4506005559": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-saudi-nationals-at-prime-build-construction-chemicals-4506003716": 1,
+    "https://www.linkedin.com/jobs/view/sales-marketing-executive-at-expandova-digital-4506016149": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-ai-and-marketing-operations-at-nvidia-4500113335": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-senior-manager-london-at-medallia-4478823940": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-dailypay-4499707599": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 116,
+    "cyclesToday": 117,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
