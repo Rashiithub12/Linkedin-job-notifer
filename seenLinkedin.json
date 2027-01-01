@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/grant-financial-and-billing-consultant-at-american-electric-power-4500354124": 1,
-    "https://www.linkedin.com/jobs/view/sr-research-development-lab-technician-at-mohawk-industries-4498637961": 1,
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507335969": 1,
-    "https://www.linkedin.com/jobs/view/sr-backend-engineer-charlotte-ai-hybrid-toronto-at-crowdstrike-4505359013": 1,
-    "https://www.linkedin.com/jobs/view/machine-operator-at-oldcastle-apg-4505361030": 1,
-    "https://www.linkedin.com/jobs/view/incoming-quality-control-engineer-at-channelplay-limited-4506297537": 1,
     "https://www.linkedin.com/jobs/view/manager-demand-operations-ai-enablement-at-adp-4505357162": 1,
     "https://www.linkedin.com/jobs/view/locker-location-sales-lead-at-instabee-4506292858": 1,
     "https://www.linkedin.com/jobs/view/%e8%b7%a8%e5%a2%83%e7%94%b5%e5%95%86%e8%bf%90%e8%90%a5%e5%8a%a9%e7%90%86-at-%e5%8c%97%e4%ba%ac%e6%9c%aa%e7%9f%a5%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505344100": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/dip-operator-5th-shift-at-precision-castparts-4484287615": 1,
     "https://www.linkedin.com/jobs/view/alba%c3%b1iles-at-oficina-de-empleo-%e2%96%aa%ef%b8%8f-comunidad-de-madrid-4498725813": 1,
     "https://www.linkedin.com/jobs/view/%e9%ab%98%e7%ba%a7%e6%b5%8b%e8%af%95leader-at-%e7%ba%ac%e5%88%9b%e8%bd%af%e4%bb%b6%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505775646": 1,
-    "https://www.linkedin.com/jobs/view/analista-opera%c3%a7%c3%b5es-log%c3%adsticas-amzl-edsp-amzl-edsp-at-amazon-4487529103": 1
+    "https://www.linkedin.com/jobs/view/analista-opera%c3%a7%c3%b5es-log%c3%adsticas-amzl-edsp-amzl-edsp-at-amazon-4487529103": 1,
+    "https://www.linkedin.com/jobs/view/senior-sediment-remediation-engineer-at-arcadis-4505781468": 1,
+    "https://www.linkedin.com/jobs/view/senior-sediment-remediation-engineer-at-arcadis-4505781470": 1,
+    "https://www.linkedin.com/jobs/view/%e9%ab%98%e7%ba%a7%e8%bf%90%e8%90%a5%e7%bb%8f%e7%90%86-at-%e5%b9%bf%e5%b7%9e%e5%80%ac%e4%ba%bf%e8%b4%b8%e6%98%93%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505782298": 1,
+    "https://www.linkedin.com/jobs/view/growth-strategy-operations-manager-at-scale-4500443449": 1,
+    "https://www.linkedin.com/jobs/view/senior-marketing-specialist-demand-generation-operations-at-aveva-4492151544": 1,
+    "https://www.linkedin.com/jobs/view/chief-marketing-officer-at-ledx-4505786289": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 32,
+    "cyclesToday": 33,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
