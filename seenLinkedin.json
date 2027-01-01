@@ -1,20 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-samsearch-4507097189": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-uk-public-sector-at-cohere-4456846503": 1,
-    "https://www.linkedin.com/jobs/view/integration-engineer-at-remarcable-4474469245": 1,
-    "https://www.linkedin.com/jobs/view/commercial-sales-development-representative-italian-speaking-at-opentext-4497946451": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-brand-retailer-at-faire-4491438679": 1,
-    "https://www.linkedin.com/jobs/view/outreach-specialist-homeless-services-nashville-tn-at-mental-health-cooperative-4492700728": 1,
-    "https://www.linkedin.com/jobs/view/provincial-engineer-at-ducks-unlimited-canada-4500081310": 1,
-    "https://www.linkedin.com/jobs/view/territory-manager-nc-fayetteville-at-charlie-health-4490121514": 1,
-    "https://www.linkedin.com/jobs/view/chief-of-staff-gtm-at-tenstorrent-4490913014": 1,
-    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-perk-4505366932": 1,
-    "https://www.linkedin.com/jobs/view/central-sales-strategy-operations-lead-at-notion-4499057675": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-r-g-kaveri-enterprises-4505375612": 1,
-    "https://www.linkedin.com/jobs/view/regional-marketing-executive-at-luxasia-4499878697": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-kunyo-gears-tech-pvt-ltd-4501465235": 1,
-    "https://www.linkedin.com/jobs/view/senior-executive-digital-marketing-at-agewell-care-4505355214": 1,
     "https://www.linkedin.com/jobs/view/crm-executive-retention-lifecycle-marketing-at-remdesk-4506540137": 1,
     "https://www.linkedin.com/jobs/view/chofer-repartidor-de-paqueter%c3%ada-%e2%80%93-celaya-at-smarthire-4506266172": 1,
     "https://www.linkedin.com/jobs/view/pmo-at-%e6%9d%b0%e5%88%9b%e6%99%ba%e8%83%bd%e7%a7%91%e6%8a%80%e8%82%a1%e4%bb%bd%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505329817": 1,
@@ -1999,7 +1984,22 @@
     "https://www.linkedin.com/jobs/view/director-marketing-technology-and-operations-at-riveron-india-4491168959": 1,
     "https://www.linkedin.com/jobs/view/senior-specialist-campaign-operations-at-sanofi-4500890060": 1,
     "https://www.linkedin.com/jobs/view/head-of-marketing-operations-at-verkada-4365218661": 1,
-    "https://www.linkedin.com/jobs/view/go-to-market-gtm-growth-manager-at-trsb-inc-4485118250": 1
+    "https://www.linkedin.com/jobs/view/go-to-market-gtm-growth-manager-at-trsb-inc-4485118250": 1,
+    "https://www.linkedin.com/jobs/view/produktionsmitarbeiter-bauger%c3%a4tef%c3%bchrer-m-w-d-at-holcim-germany-4507886664": 1,
+    "https://www.linkedin.com/jobs/view/ccr-operator-production-roller-press-at-jsw-steel-4502148979": 1,
+    "https://www.linkedin.com/jobs/view/rct-paint-operator-at-lucy-group-ltd-4490882111": 1,
+    "https://www.linkedin.com/jobs/view/operador-de-eta-at-jobbol-4507598915": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-de-producci%c3%b3n-planta-dur%c3%a1n-vacante-afirmativa-para-personas-con-discapacidad-at-cargill-4490828331": 1,
+    "https://www.linkedin.com/jobs/view/technical-officer-cfd-wind-energy-at-slr-consulting-4492127849": 1,
+    "https://www.linkedin.com/jobs/view/principal-soil-scientist-at-slr-consulting-4484168250": 1,
+    "https://www.linkedin.com/jobs/view/head-of-communications-remote-at-crewlia-4507901068": 1,
+    "https://www.linkedin.com/jobs/view/infrastructure-migration-and-modernization-gtm-worldwide-specialists-organization-at-amazon-web-services-aws-4500035665": 1,
+    "https://www.linkedin.com/jobs/view/ua-manager-socialpoint-at-zynga-4484493190": 1,
+    "https://www.linkedin.com/jobs/view/field-engineer-at-bauer-foundation-corp-4507886958": 1,
+    "https://www.linkedin.com/jobs/view/low-latency-back-end-engineer-trading-execution-at-blockchain-com-4501072081": 1,
+    "https://www.linkedin.com/jobs/view/applications-developer-ii-engineer-at-uber-4492717778": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-crm-campaign-manager-at-creditsea-4505787957": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-manager-hybrid-at-rewards-network-4475807491": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8887,7 +8887,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 80,
+    "cyclesToday": 81,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
