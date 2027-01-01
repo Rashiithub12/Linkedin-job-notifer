@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/investor-relations-manager-at-michael-page-4503076379": 1,
-    "https://www.linkedin.com/jobs/view/non-financial-regulatory-reporting-manager-at-alpaca-4499493268": 1,
-    "https://www.linkedin.com/jobs/view/site-reliability-engineer-big-data-1-to-3-years-at-phonepe-4497415058": 1,
-    "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-node-js-typescript-react-scale-up-60%e2%80%9380-k%e2%82%ac-at-joppy-4505869184": 1,
-    "https://www.linkedin.com/jobs/view/project-sales-engineer-at-arab-union-glass-4507356240": 1,
     "https://www.linkedin.com/jobs/view/gtm-specialist-at-almashines-inc-4504251887": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-connecteam-4507342872": 1,
     "https://www.linkedin.com/jobs/view/head-of-commercial-electronic-saudi-market-at-leader-investment-group-lig-4507347605": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/%ef%bc%882027%e7%a7%8b%e6%8b%9b%ef%bc%89%e9%94%80%e5%94%ae%e7%ae%a1%e5%9f%b9%e7%94%9f-at-%e8%bf%9b%e8%bf%ad%e6%97%b6%e7%a9%ba%ef%bc%88%e6%9d%ad%e5%b7%9e%ef%bc%89%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505772584": 1,
     "https://www.linkedin.com/jobs/view/montagespecialist-werktuigbouwkunde-at-kropman-4507856864": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-genesis-systems-4505792108": 1,
-    "https://www.linkedin.com/jobs/view/director-growth-marketing-at-league-4507855616": 1
+    "https://www.linkedin.com/jobs/view/director-growth-marketing-at-league-4507855616": 1,
+    "https://www.linkedin.com/jobs/view/data-martech-manager-analytics-automation-crm-at-ofinto-4505749853": 1,
+    "https://www.linkedin.com/jobs/view/software-engineer-growth-at-mixpanel-4484236880": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-candidates-from-vidhyadhar-nagar-jhotwara-jaipur-preferred-4506779070": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-edenvale-at-blacksmith-agency-4507809954": 1,
+    "https://www.linkedin.com/jobs/view/backend-engineer-at-virtustant-4505782467": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 35,
+    "cyclesToday": 36,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
