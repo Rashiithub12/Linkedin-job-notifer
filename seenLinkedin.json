@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/payroll-lohnexperte-im-produktmanagement-m-w-d-at-selectline-holding-gmbh-4505356622": 1,
-    "https://www.linkedin.com/jobs/view/head-of-facility-at-autolink-4486800275": 1,
     "https://www.linkedin.com/jobs/view/operational-controlling-lead-at-lifecell-ukraine-4505364763": 1,
     "https://www.linkedin.com/jobs/view/outreach-team-lead-at-syncup-4505868509": 1,
     "https://www.linkedin.com/jobs/view/senior-director-transport-strategy-at-cornerstone-global-partners-cgp-group-4499350376": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/maurer-stahlbetonbauer-m-w-d-at-schwalbe-baugesellschaft-4505799943": 1,
     "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4506002826": 1,
     "https://www.linkedin.com/jobs/view/manager-marketing-versioning-at-crunchyroll-4484562073": 1,
-    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4506020048": 1
+    "https://www.linkedin.com/jobs/view/auto-detailing-operator-lamar-sekarang-at-zerone-japan-4506020048": 1,
+    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4507893350": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-remote-canada-at-the-sales-factory-4506798525": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 141,
+    "cyclesToday": 142,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
