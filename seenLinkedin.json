@@ -1,6 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/crm-technical-administrator-at-rs-americas-4489729786": 1,
     "https://www.linkedin.com/jobs/view/crm-technical-administrator-at-rs-4490289555": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-workflow-coordinator-at-par-technology-4499016409": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-workflow-coordinator-at-par-technology-4499011734": 1,
@@ -1999,7 +1998,8 @@
     "https://www.linkedin.com/jobs/view/social-media-pr-lead-at-glitch-over-4505793264": 1,
     "https://www.linkedin.com/jobs/view/apple-servicetechniker-m-w-d-at-implement-it-gmbh-4507867688": 1,
     "https://www.linkedin.com/jobs/view/qdigi-refrigerator-engineers-chennai-cochin%0a44-days-ago-at-onsitego-4507842193": 1,
-    "https://www.linkedin.com/jobs/view/d2c-influencer-marketing-executive-at-beyond-border-consultants-4506787084": 1
+    "https://www.linkedin.com/jobs/view/d2c-influencer-marketing-executive-at-beyond-border-consultants-4506787084": 1,
+    "https://www.linkedin.com/jobs/view/principal-linux-platform-engineer-at-keyloop-4444483075": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8876,7 +8876,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 49,
+    "cyclesToday": 50,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
