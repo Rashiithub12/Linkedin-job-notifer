@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-manager-two-wheeler-loans-at-skilllabs-4506291082": 1,
-    "https://www.linkedin.com/jobs/view/customer-service-rep-01319-1631-washington-st-e-at-domino-s-4505320792": 1,
-    "https://www.linkedin.com/jobs/view/%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d8%a7%d9%84-%d9%88%d8%ae%d8%af%d9%85%d8%a9-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-4505325500": 1,
-    "https://www.linkedin.com/jobs/view/application-consultant-d365-project-operations-at-cegeka-4129449645": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-evona-4487186582": 1,
     "https://www.linkedin.com/jobs/view/brand-marketing-executive-at-pubrio-4507316966": 1,
     "https://www.linkedin.com/jobs/view/lab-research-analyst-i-at-duke-university-4506284421": 1,
     "https://www.linkedin.com/jobs/view/lead-laboratory-technician-at-spl-4505336204": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/lead-generation-executive-at-propstar-technologies-4505759815": 1,
     "https://www.linkedin.com/jobs/view/marketing-growth-associate-at-wone-global-4505752623": 1,
     "https://www.linkedin.com/jobs/view/construction-craft-laborer-at-indiana-university-bloomington-4507836830": 1,
-    "https://www.linkedin.com/jobs/view/productiemedewerker-beton-olympia-at-jobster-4506747943": 1
+    "https://www.linkedin.com/jobs/view/productiemedewerker-beton-olympia-at-jobster-4506747943": 1,
+    "https://www.linkedin.com/jobs/view/stakeholder-engagement-specialist-at-clearesult-4500360309": 1,
+    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-remote-at-gigamon-4506757736": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-techsee-4505726855": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-the-flex-4507818847": 1,
+    "https://www.linkedin.com/jobs/view/vendor-consultant-arabic-vendor-consultant-program-at-amazon-4490503197": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 4,
+    "cyclesToday": 5,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
