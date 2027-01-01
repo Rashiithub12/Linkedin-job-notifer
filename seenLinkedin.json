@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operador-maquinas-florestais-ii-at-klabin-4507388379": 1,
-    "https://www.linkedin.com/jobs/view/sp%c3%a9cialiste-en-marketing-et-ventes-4505391072": 1,
-    "https://www.linkedin.com/jobs/view/central-sales-strategy-operations-lead-at-notion-4499066255": 1,
-    "https://www.linkedin.com/jobs/view/advertising-promotions-a-p-executive-at-knight-frank-4420287924": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4506522973": 1,
-    "https://www.linkedin.com/jobs/view/marketing-lead-generation-executive-specialist-4506524973": 1,
     "https://www.linkedin.com/jobs/view/marketing-manager-digital-health-m-w-x-at-opta-data-4505388343": 1,
     "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-talentpluto-4507394171": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-agentic-platform-at-cohere-4418823250": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/associate-tax-at-apollo-global-management-inc-4466892017": 1,
     "https://www.linkedin.com/jobs/view/production-team-lead-satellite-electronics-subsystems-at-iceye-4484720043": 1,
     "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-j%c3%banior-bras%c3%adlia-df-at-cielo-4497987796": 1,
-    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-j%c3%banior-bras%c3%adlia-df-at-cielo-4491306886": 1
+    "https://www.linkedin.com/jobs/view/gerente-de-neg%c3%b3cios-j%c3%banior-bras%c3%adlia-df-at-cielo-4491306886": 1,
+    "https://www.linkedin.com/jobs/view/field-sales-engineer-north-spain-at-hach-4507358137": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-benelux-at-camunda-4491351708": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-barcelona-at-cato-networks-4483064881": 1,
+    "https://www.linkedin.com/jobs/view/demo-specialist-at-ninjaone-4501318463": 1,
+    "https://www.linkedin.com/jobs/view/sr-gtm-bd-specialist-aws-wwso-cds-at-amazon-web-services-aws-4490053888": 1,
+    "https://www.linkedin.com/jobs/view/email-marketing-manager-amazon-autos-at-amazon-4497263268": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8887,7 +8887,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 88,
+    "cyclesToday": 89,
     "matchedToday": 12,
     "sentToday": 12,
     "lastSummaryDate": ""
