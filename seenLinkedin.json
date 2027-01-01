@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/data-business-analyst-banking-at-smartedge-solutions-4506504886": 1,
-    "https://www.linkedin.com/jobs/view/data-business-analyst-banking-at-smartedge-solutions-4506507676": 1,
-    "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-finance-domain-at-smartedge-solutions-4506510606": 1,
     "https://www.linkedin.com/jobs/view/beredare-till-dammar-och-vatten-at-lkab-4499446473": 1,
     "https://www.linkedin.com/jobs/view/subject-matter-expert-sme-%e2%80%93-k%e2%80%938-at-educart-4507359701": 1,
     "https://www.linkedin.com/jobs/view/cement-mason-at-granite-construction-4499065895": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/marketing-manager-at-trackforce-4506757803": 1,
     "https://www.linkedin.com/jobs/view/regional-marketing-manager-anz-at-cloudbeds-4483739163": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-payhawk-4391149594": 1,
-    "https://www.linkedin.com/jobs/view/manager-donor-recruitment-at-vitalant-4507839837": 1
+    "https://www.linkedin.com/jobs/view/manager-donor-recruitment-at-vitalant-4507839837": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-engineer-ai-at-monolithic-power-systems-4500823056": 1,
+    "https://www.linkedin.com/jobs/view/sr-analyst-gtm-adoption-product-marketing-at-salesforce-4501052556": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-french-speaking-at-netskope-4492062827": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8872,13 +8872,14 @@
     "go to market (gtm) operations manager - tiktok live streaming platform (south korea)|||tiktok": "2026-12-31T19:35:20.231Z",
     "go-to-market manager europe (m/w/d) it services & security solutions|||compugroup medical se & co. kgaa": "2026-12-31T19:35:23.342Z",
     "growth marketing manager|||the flex": "2026-12-31T19:44:36.032Z",
-    "gtm engineer|||goml": "2027-01-01T06:24:28.644Z"
+    "gtm engineer|||goml": "2027-01-01T06:24:28.644Z",
+    "analyst, gtm & adoption product marketing|||salesforce": "2027-01-01T10:13:52.143Z"
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 61,
-    "matchedToday": 1,
-    "sentToday": 1,
+    "cyclesToday": 62,
+    "matchedToday": 2,
+    "sentToday": 2,
     "lastSummaryDate": ""
   }
 }
