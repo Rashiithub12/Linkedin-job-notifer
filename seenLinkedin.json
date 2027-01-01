@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/vice-president-of-revenue-operations-at-kharon-4485021778": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-thousands-of-years-media-sdn-bhd-4506586580": 1,
     "https://www.linkedin.com/jobs/view/remote-sales-development-specialist-%241-500-guarantee-at-spinwheel-sales-llc-4506598068": 1,
     "https://www.linkedin.com/jobs/view/%e5%8d%8a%e5%af%bc%e4%bd%93%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e5%9f%83%e5%9c%b0%e6%b2%83%e5%85%b9%e8%b4%b8%e6%98%93-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505709747": 1,
     "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-atica-4507551078": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/territory-lead-at-jelou-ai-4506793327": 1,
     "https://www.linkedin.com/jobs/view/strategic-finance-b2b-partnerships-marketplace-at-openai-4499716679": 1,
     "https://www.linkedin.com/jobs/view/manager-%e2%80%93-business-processes-sox-at-paypal-4484762403": 1,
-    "https://www.linkedin.com/jobs/view/software-development-engineer-in-test-%e2%80%93-apps-identity-management-services-at-apple-4456879833": 1
+    "https://www.linkedin.com/jobs/view/software-development-engineer-in-test-%e2%80%93-apps-identity-management-services-at-apple-4456879833": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-atlas-the-recruitment-platform-4507932393": 1,
+    "https://www.linkedin.com/jobs/view/assistant-director-marketing-analytics-data-engineer-at-archer-4500101745": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 120,
+    "cyclesToday": 121,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
