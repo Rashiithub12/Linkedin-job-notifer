@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/field-demand-generation-specialist-at-ptc-4507516683": 1,
-    "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e8%bf%90%e8%90%a5%e7%ae%a1%e7%90%86%e4%b8%93%e5%91%98%ef%bc%88%e6%b7%b1%e5%9c%b3%ef%bc%89-at-%e7%bb%b4%e8%b0%9b%e6%8a%80%e6%9c%af%ef%bc%88vertiv-china%ef%bc%89-4505321976": 1,
-    "https://www.linkedin.com/jobs/view/wastewater-treatment-operator-at-rust-oleum-corporation-4507535348": 1,
-    "https://www.linkedin.com/jobs/view/production-operator-multiple-openings-available-at-charter-casting-4505396901": 1,
-    "https://www.linkedin.com/jobs/view/betontimmerman-effect-personeelsdiensten-b-v-at-jobster-4506583438": 1,
-    "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-energywell-4506592173": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-medinsight-at-milliman-medinsight-4427873512": 1,
-    "https://www.linkedin.com/jobs/view/director-business-development-iot-at-newbridge-4507352529": 1,
-    "https://www.linkedin.com/jobs/view/agile-delivery-lead-qa-engineer-at-luxoft-4507373805": 1,
-    "https://www.linkedin.com/jobs/view/agile-delivery-lead-qa-engineer-at-luxoft-4507387138": 1,
     "https://www.linkedin.com/jobs/view/ingeniero-a-de-aplicaci%c3%b3n-miner%c3%ada-copiap%c3%b3-at-ecolab-4389434229": 1,
     "https://www.linkedin.com/jobs/view/customer-service-rep-09191-3100-west-iles-ave-at-domino-s-4505378899": 1,
     "https://www.linkedin.com/jobs/view/m%c5%82odszy-specjalista-m%c5%82odsza-specjalistka-at-top-100-kancelarii-4506585617": 1,
@@ -1999,7 +1989,17 @@
     "https://www.linkedin.com/jobs/view/sales-marketing-executive-at-expandova-digital-4506016149": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-ai-and-marketing-operations-at-nvidia-4500113335": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-senior-manager-london-at-medallia-4478823940": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-dailypay-4499707599": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-dailypay-4499707599": 1,
+    "https://www.linkedin.com/jobs/view/production-operator-at-boulder-connect-4506799839": 1,
+    "https://www.linkedin.com/jobs/view/productiemedewerker-2-ploegen-groei-door-tot-operator-effect-personeelsdiensten-b-v-at-jobster-4507112025": 1,
+    "https://www.linkedin.com/jobs/view/support-dmt-mbr-ops-4-at-aditya-birla-group-4501389497": 1,
+    "https://www.linkedin.com/jobs/view/oper-ete-ii-at-corsan-4498791646": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-manager-%e2%80%93-gtm-sales-h-f-at-letsignit-4507104842": 1,
+    "https://www.linkedin.com/jobs/view/tiktok-shop-merchant-growth-strategy-operations-manager-platform-logistics-at-tiktok-4507113347": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-manager-m-w-d-at-my-project-box-4506796965": 1,
+    "https://www.linkedin.com/jobs/view/convenience-store-cashier-at-tsp-talent-4507108299": 1,
+    "https://www.linkedin.com/jobs/view/customer-service-team-member-at-tsp-talent-4507115171": 1,
+    "https://www.linkedin.com/jobs/view/staff-software-engineer-at-instawork-4492427589": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 117,
+    "cyclesToday": 118,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
