@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-planning-operations-manager-m-w-d-at-cuju-4505356151": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-m-w-d-quereinsteiger-willkommen%21-at-roger-4505356167": 1,
-    "https://www.linkedin.com/jobs/view/associate-lead-cost-management-mep-global-capability-centre-at-linesight-4506289290": 1,
-    "https://www.linkedin.com/jobs/view/brand-manager-at-street-value-4506289291": 1,
-    "https://www.linkedin.com/jobs/view/head-of-equipment-management-at-autolink-4486127898": 1,
-    "https://www.linkedin.com/jobs/view/construction-laborer-installer-chittenango-ny-at-clayton-4507359141": 1,
     "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4507354006": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-rebelcorp-4505342585": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-amclub-4505356180": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/building-envelope-specialist-at-walker-consultants-4506765504": 1,
     "https://www.linkedin.com/jobs/view/applied-research-engineer-model-training-remote-at-crewlia-4507852847": 1,
     "https://www.linkedin.com/jobs/view/sr-campaign-ops-associate-global-shared-service-gss-campaign-ops-prime-video-at-prime-video-amazon-mgm-studios-4476188219": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-multilingual-dutch-english-at-trevipay-4506771236": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-multilingual-dutch-english-at-trevipay-4506771236": 1,
+    "https://www.linkedin.com/jobs/view/lead-web-marketing-automation-engineer-at-trendai-4491767008": 1,
+    "https://www.linkedin.com/jobs/view/tiktok-shop-campaign-executive-%e2%80%93-japanese-english-speaker-at-grail-talent-4507592803": 1,
+    "https://www.linkedin.com/jobs/view/responsable-administratif-et-financier-h-f-at-axione-4489495534": 1,
+    "https://www.linkedin.com/jobs/view/director-of-sales-industrial-precision-at-aeva-4500589807": 1,
+    "https://www.linkedin.com/jobs/view/lab-engineer-lab-operations-amazon-leo-at-amazon-4499865420": 1,
+    "https://www.linkedin.com/jobs/view/satellite-payload-operations-engineer-leo-networking-software-at-amazon-4495239122": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 28,
+    "cyclesToday": 29,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
