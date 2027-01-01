@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sr-pre-sales-engineer-at-neo4j-4500029967": 1,
-    "https://www.linkedin.com/jobs/view/growth-engineer-at-socure-4507504751": 1,
-    "https://www.linkedin.com/jobs/view/presales-engineer-at-descasio-4505393701": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-stellar-ai-4506577196": 1,
-    "https://www.linkedin.com/jobs/view/email-acquisition-lead-at-boost-mobile-4506540800": 1,
-    "https://www.linkedin.com/jobs/view/business-development-manager-at-carlson-construction-group-4506577155": 1,
-    "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-home-building-group-4506561438": 1,
-    "https://www.linkedin.com/jobs/view/construction-laborer-installer-loudon-tn-at-clayton-home-building-group-4506550823": 1,
-    "https://www.linkedin.com/jobs/view/coordinaci%c3%b3n-de-marketing-b2b-operaci%c3%b3n-multimarca-ai-first-at-spot2-mx-4506565591": 1,
-    "https://www.linkedin.com/jobs/view/solutions-engineer-pre-sales-at-harmony-4500509325": 1,
-    "https://www.linkedin.com/jobs/view/director-of-revenue-operations-at-harmony-4500510293": 1,
-    "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-go-to-market-at-oblq-4506577219": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-at-asia-retail-academy-asiarac-4506565636": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-e-commerce-m-w-d-at-weck-4506563759": 1,
     "https://www.linkedin.com/jobs/view/appointment-setter-at-trivium-group-4507510789": 1,
@@ -1999,7 +1987,19 @@
     "https://www.linkedin.com/jobs/view/partnership-development-representative-at-payhawk-4501346445": 1,
     "https://www.linkedin.com/jobs/view/channel-sales-operations-analyst-at-thermo-fisher-scientific-4491922194": 1,
     "https://www.linkedin.com/jobs/view/salesforce-platform-administrator-at-birchwood-automotive-group-4507871649": 1,
-    "https://www.linkedin.com/jobs/view/senior-microsoft-purview-engineer-at-heartland-business-systems-4491648782": 1
+    "https://www.linkedin.com/jobs/view/senior-microsoft-purview-engineer-at-heartland-business-systems-4491648782": 1,
+    "https://www.linkedin.com/jobs/view/chief-climate-officer-at-kyc-kisan-yuva-club-4506798294": 1,
+    "https://www.linkedin.com/jobs/view/solid-waste-lead-at-burns-mcdonnell-4507109019": 1,
+    "https://www.linkedin.com/jobs/view/prin-appl-sys-sales-engineer-at-honeywell-technologies-4492211147": 1,
+    "https://www.linkedin.com/jobs/view/technical-sales-engineer-account-manager-at-nov-4491607418": 1,
+    "https://www.linkedin.com/jobs/view/analyst-marketing-performance-at-basware-4492198194": 1,
+    "https://www.linkedin.com/jobs/view/manager-retail-media-strategy-activation-at-kepler-4499732054": 1,
+    "https://www.linkedin.com/jobs/view/wealth-management-marketing-manager-at-clients-blackbox-inc-4507909152": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-manager-at-clients-blackbox-inc-4507899616": 1,
+    "https://www.linkedin.com/jobs/view/marketing-technology-analyst-at-thompson-coburn-llp-4492516419": 1,
+    "https://www.linkedin.com/jobs/view/marketing-technology-analyst-at-thompson-coburn-llp-4484140420": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-development-representative-tj-2043053-at-recruit-ai-4507897905": 1,
+    "https://www.linkedin.com/jobs/view/executive-donor-outreach-at-computer-shiksha-4507104354": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8893,7 +8893,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 106,
+    "cyclesToday": 107,
     "matchedToday": 18,
     "sentToday": 18,
     "lastSummaryDate": ""
