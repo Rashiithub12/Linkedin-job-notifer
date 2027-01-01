@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-street-group-4497320640": 1,
-    "https://www.linkedin.com/jobs/view/quartz-mold-line-1-operator-b-shift-at-mohawk-industries-4499003620": 1,
-    "https://www.linkedin.com/jobs/view/doppellehre-hoch-und-betonbauer-in-at-strabag-4507365199": 1,
-    "https://www.linkedin.com/jobs/view/lehre-hochbauer-in-oder-betonbauer-in-at-strabag-4507358625": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-snapwill-legaplan-sdn-bhd-4506510688": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-datadog-4499866016": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-london-hybrid-at-firstup-4499048313": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-automotive-at-podium-4493061224": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/cs-qa-lead-at-marvelsoft-4505787568": 1,
     "https://www.linkedin.com/jobs/view/qdigi-refrigerator-engineers-chennai-cochin%0a45-days-ago-at-onsitego-4507842193": 1,
     "https://www.linkedin.com/jobs/view/android-trainee-at-careerspace-4506719770": 1,
-    "https://www.linkedin.com/jobs/view/analista-de-programaci%c3%b3n-as-400-rpg-at-aubay-spain-4505746630": 1
+    "https://www.linkedin.com/jobs/view/analista-de-programaci%c3%b3n-as-400-rpg-at-aubay-spain-4505746630": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-arvyo-ltd-4506785406": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-foodella-foods-4505793327": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-talentrabbit-4505778959": 1,
+    "https://www.linkedin.com/jobs/view/sales-ops-consultant-at-deloitte-4475179446": 1,
+    "https://www.linkedin.com/jobs/view/life-sciences-sales-ops-senior-consultant-at-deloitte-4475761351": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8876,7 +8876,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 57,
+    "cyclesToday": 58,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
