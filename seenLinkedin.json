@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/additive-design-technician-at-clark-schaefer-hackett-4505729128": 1,
-    "https://www.linkedin.com/jobs/view/lead-production-technician-at-clark-schaefer-hackett-4505720453": 1,
-    "https://www.linkedin.com/jobs/view/community-health-navigator-at-reema-health-4507565248": 1,
     "https://www.linkedin.com/jobs/view/building-envelope-specialist-at-walker-consultants-4506597429": 1,
     "https://www.linkedin.com/jobs/view/sales-development-representative-at-trinet-4483766764": 1,
     "https://www.linkedin.com/jobs/view/channel-manager-vietnam%ef%bc%89-at-gstarsoft-co-ltd-4497270481": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/analista-de-opera%c3%a7%c3%b5es-fulfillment-center-at-amazon-4501085097": 1,
     "https://www.linkedin.com/jobs/view/platform-operations-engineer-at-akamai-technologies-4500850153": 1,
     "https://www.linkedin.com/jobs/view/consultant-technical-at-appian-4484098366": 1,
-    "https://www.linkedin.com/jobs/view/no-code-developer-at-ajackus-4506793154": 1
+    "https://www.linkedin.com/jobs/view/no-code-developer-at-ajackus-4506793154": 1,
+    "https://www.linkedin.com/jobs/view/operador-a-ii-precipita%c3%a7%c3%a3o-vaga-afirmativa-para-pcd-pessoa-com-defici%c3%aancia-bebedouro-sp-at-cargill-4491670318": 1,
+    "https://www.linkedin.com/jobs/view/investment-casting-mold-press-machine-operator-at-boulder-connect-4507101798": 1,
+    "https://www.linkedin.com/jobs/view/maurer-stahlbetonbauer-m-w-d-at-schwalbe-baugesellschaft-4505799943": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 136,
+    "cyclesToday": 137,
     "matchedToday": 22,
     "sentToday": 22,
     "lastSummaryDate": ""
