@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/administrative-assistant-customer-service-representative-at-mr-streamer-4506547460": 1,
-    "https://www.linkedin.com/jobs/view/production-officer-at-holcim-4500283213": 1,
-    "https://www.linkedin.com/jobs/view/asphalt-plant-manager-at-crh-4507506350": 1,
-    "https://www.linkedin.com/jobs/view/operador-de-equipamentos-i-at-veolia-brasil-4505386755": 1,
-    "https://www.linkedin.com/jobs/view/engineer-field-sales-at-analog-devices-4490927066": 1,
-    "https://www.linkedin.com/jobs/view/technical-marketing-engineer-ai-platform-software-at-nvidia-4447404429": 1,
-    "https://www.linkedin.com/jobs/view/principal-engineer-segment-marketing-%e2%80%93-power-solutions-at-analog-devices-4497972274": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-san-salvador-at-blacksmith-agency-4507391996": 1,
     "https://www.linkedin.com/jobs/view/junior-software-engineer-at-alarm-com-4474080344": 1,
     "https://www.linkedin.com/jobs/view/japan-broker-dealer-compliance-associate-at-alpaca-4490173586": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/ops-manager-impl%c3%a9mentation-data-at-leonar-4507102208": 1,
     "https://www.linkedin.com/jobs/view/dir-technical-support-at-palo-alto-networks-4490467452": 1,
     "https://www.linkedin.com/jobs/view/grant-compliance-consultant-at-american-electric-power-4500344593": 1,
-    "https://www.linkedin.com/jobs/view/translation-quality-manager-at-epic-4499773288": 1
+    "https://www.linkedin.com/jobs/view/translation-quality-manager-at-epic-4499773288": 1,
+    "https://www.linkedin.com/jobs/view/machine-operator-at-oldcastle-apg-4506015030": 1,
+    "https://www.linkedin.com/jobs/view/senior-building-consultant-technical-lead-at-crawford-company-4492785371": 1,
+    "https://www.linkedin.com/jobs/view/associate-data-partnerships-manager-remote-at-crewlia-4507895682": 1,
+    "https://www.linkedin.com/jobs/view/domain-researcher-legal-remote-at-crewlia-4507896700": 1,
+    "https://www.linkedin.com/jobs/view/ansvarlig-for-partnerrelationer-at-clever-4501338715": 1,
+    "https://www.linkedin.com/jobs/view/head-of-communications-remote-at-crewlia-4507906152": 1,
+    "https://www.linkedin.com/jobs/view/coordinator-e-commerce-marketing-at-new-era-cap-4492067415": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8892,7 +8892,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 100,
+    "cyclesToday": 101,
     "matchedToday": 17,
     "sentToday": 17,
     "lastSummaryDate": ""
