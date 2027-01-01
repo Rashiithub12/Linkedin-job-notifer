@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/digital-executive-acquisition-marketing-at-exinity-4507341888": 1,
-    "https://www.linkedin.com/jobs/view/social-media-the-performance-marketing-executive-immediate-joining-etl-at-easetolearn-4506293691": 1,
-    "https://www.linkedin.com/jobs/view/b2b-audience-generation-executive-at-kestone-4506295733": 1,
-    "https://www.linkedin.com/jobs/view/team-lead-sales-onsite-gurugram-3-5-yrs-exp-2026-123-at-skill-arbitrage-4506293792": 1,
-    "https://www.linkedin.com/jobs/view/qu%e1%ba%a3n-tr%e1%bb%8b-vi%c3%aan-h%e1%bb%87-th%e1%bb%91ng-at-apollo-solutions-vn-4506508241": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-luxury-google-ads-and-meta-ads-4506502544": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-performance-manager-in-m-w-d-at-dorotheum-gmbh-co-kg-4505570638": 1,
-    "https://www.linkedin.com/jobs/view/forward-integration-engineer-fie-at-aleph-formerly-red-alpha-cyber-4505358317": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-leadtech-group-4506502614": 1,
-    "https://www.linkedin.com/jobs/view/shi-cte-specialist-at-sealaska-4504615278": 1,
-    "https://www.linkedin.com/jobs/view/concrete-plant-operator-at-b%c3%a9ton-adam-inc-4507345809": 1,
     "https://www.linkedin.com/jobs/view/chemical-operations-specialist-filler-site-process-at-career-update-4505851852": 1,
     "https://www.linkedin.com/jobs/view/b2b-marketing-and-sales-specialist-at-cg-4506298826": 1,
     "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-gene-solutions-4505356364": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/ekstr%c3%bczyon-%c3%a7%c4%b1k%c4%b1%c5%9f-ve-kesim-operat%c3%b6r%c3%bc-at-booston-io-4506776360": 1,
     "https://www.linkedin.com/jobs/view/technical-sales-engineer-%e2%80%93-mechanical-civil-at-glolicense-solutions-4506764583": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-ymaxx-infra-projects-pvt-ltd-4505788168": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505776676": 1
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4505776676": 1,
+    "https://www.linkedin.com/jobs/view/bouwhulp-at-booston-io-4506765761": 1,
+    "https://www.linkedin.com/jobs/view/bouwhulp-at-booston-io-4506774391": 1,
+    "https://www.linkedin.com/jobs/view/bouwhulp-at-booston-io-4506778313": 1,
+    "https://www.linkedin.com/jobs/view/leerling-betonreperateur-at-booston-io-4506781170": 1,
+    "https://www.linkedin.com/jobs/view/allround-gevelmedewerker-at-booston-io-4506764761": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-goml-4507865759": 1,
+    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479723332": 1,
+    "https://www.linkedin.com/jobs/view/senior-technical-marketing-engineer-quantum-computing-applications-at-nvidia-4506780338": 1,
+    "https://www.linkedin.com/jobs/view/hpc-eda-technical-gtm-specialist-wwso-hpc-team-at-amazon-web-services-aws-4455916978": 1,
+    "https://www.linkedin.com/jobs/view/hpc-eda-technical-gtm-specialist-wwso-hpc-team-at-amazon-web-services-aws-4455921410": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-phalaborwa-at-blacksmith-agency-4507824429": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8871,13 +8871,14 @@
     "director, gtm product marketing|||salesforce": "2026-12-31T18:04:46.348Z",
     "go to market (gtm) operations manager - tiktok live streaming platform (south korea)|||tiktok": "2026-12-31T19:35:20.231Z",
     "go-to-market manager europe (m/w/d) it services & security solutions|||compugroup medical se & co. kgaa": "2026-12-31T19:35:23.342Z",
-    "growth marketing manager|||the flex": "2026-12-31T19:44:36.032Z"
+    "growth marketing manager|||the flex": "2026-12-31T19:44:36.032Z",
+    "gtm engineer|||goml": "2027-01-01T06:24:28.644Z"
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 38,
-    "matchedToday": 0,
-    "sentToday": 0,
+    "cyclesToday": 39,
+    "matchedToday": 1,
+    "sentToday": 1,
     "lastSummaryDate": ""
   }
 }
