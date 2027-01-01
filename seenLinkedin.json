@@ -1,21 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/dip-operator-5th-shift-at-precision-castparts-4484284732": 1,
-    "https://www.linkedin.com/jobs/view/comet-department-manager-at-raba-kistner-inc-4500019075": 1,
-    "https://www.linkedin.com/jobs/view/process-engineer-at-crosslinked-4506519639": 1,
-    "https://www.linkedin.com/jobs/view/head-of-clm-%e2%80%93-retention-at-cheffelo-4507360878": 1,
-    "https://www.linkedin.com/jobs/view/placement-coordinator-at-upcurvv-4506509928": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-propy-proptech-4505369443": 1,
-    "https://www.linkedin.com/jobs/view/director-ecosystem-operations-at-gitlab-4500044309": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-manager-systems-automation-m-f-d-at-buynomics-4497752645": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-2648-408482-at-levelup-4495615371": 1,
-    "https://www.linkedin.com/jobs/view/principal-product-builder-data-at-apollo-io-4499024978": 1,
-    "https://www.linkedin.com/jobs/view/associate-sales-reporting-at-apollo-global-management-inc-4499025385": 1,
-    "https://www.linkedin.com/jobs/view/helfer-m-w-d-betoninstandhaltung-korrosionsschutz-at-hwp-handwerkspartner-gmbh-4505354455": 1,
-    "https://www.linkedin.com/jobs/view/montador-de-forma-juiz-de-fora-at-mrv-co-4507340994": 1,
-    "https://www.linkedin.com/jobs/view/bauhelfer-m-w-d-mach-bauwerke-wieder-stark%21-at-hwp-handwerkspartner-gmbh-4505351623": 1,
-    "https://www.linkedin.com/jobs/view/maurer-betonbauer-m-w-d-ab-19%e2%82%ac-std-berlin-betoninstandsetzung-at-hwp-handwerkspartner-gmbh-4505347785": 1,
-    "https://www.linkedin.com/jobs/view/stahlbetonbauer-quereinsteiger-mit-erfahrung-m-w-d-at-hwp-handwerkspartner-gmbh-4505348740": 1,
     "https://www.linkedin.com/jobs/view/revenue-operations-manager-systems-automation-m-f-d-at-buynomics-4497748762": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-specialist-at-litmos-4502235320": 1,
     "https://www.linkedin.com/jobs/view/manager-revenue-strategy-operations-dach-at-airwallex-4490478180": 1,
@@ -1999,7 +1983,23 @@
     "https://www.linkedin.com/jobs/view/director-lifecycle-technology-operations-at-crunchyroll-4474665761": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-floqast-4500655602": 1,
     "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-in-house-at-legora-4491620159": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-flourish-4365179159": 1
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-flourish-4365179159": 1,
+    "https://www.linkedin.com/jobs/view/produktionsmitarbeiter-m-w-d-betonfertigteile-at-ehl-ag-a-crh-company-4507891351": 1,
+    "https://www.linkedin.com/jobs/view/fertigungsangestellter-m-w-d-at-ehl-ag-a-crh-company-4507900004": 1,
+    "https://www.linkedin.com/jobs/view/geological-or-environmental-engineer-%e2%80%93-entry-level-hybrid-at-barr-engineering-co-4491352233": 1,
+    "https://www.linkedin.com/jobs/view/principal-soil-scientist-at-slr-consulting-4484161590": 1,
+    "https://www.linkedin.com/jobs/view/senior-hydrogeologist-at-fugro-4166366804": 1,
+    "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-at-fugro-4309721088": 1,
+    "https://www.linkedin.com/jobs/view/process-engineer-materials-development-at-dart-container-4454926098": 1,
+    "https://www.linkedin.com/jobs/view/associate-gtm-engineer-at-g2-4484714119": 1,
+    "https://www.linkedin.com/jobs/view/solutions-engineer-fed-civ-d-c-area-only-at-dynatrace-4458235068": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-remote-east-coast-at-mimecast-4507839995": 1,
+    "https://www.linkedin.com/jobs/view/senior-solutions-engineer-remote-europe-at-n8n-4494200346": 1,
+    "https://www.linkedin.com/jobs/view/sales-engineer-banking-at-fireblocks-4491494951": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-%e2%80%93-managed-services-at-ibex-4489564681": 1,
+    "https://www.linkedin.com/jobs/view/telemarketing-expert-low-current-experience-at-quadratech-for-information-technology-s-a-e-4507881701": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506796079": 1,
+    "https://www.linkedin.com/jobs/view/manager-gtm-systems-at-handshake-4476363882": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8878,13 +8878,14 @@
     "ai engineer - go to market|||verizon": "2027-01-01T11:29:15.288Z",
     "gtm engineer|||conduct": "2027-01-01T11:34:48.989Z",
     "gtm strategy & operations, emea lead|||factory": "2027-01-01T11:44:38.261Z",
-    "gtm enablement operations lead|||langchain": "2027-01-01T11:44:41.586Z"
+    "gtm enablement operations lead|||langchain": "2027-01-01T11:44:41.586Z",
+    "manager, gtm systems|||handshake": "2027-01-01T11:54:28.199Z"
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 72,
-    "matchedToday": 7,
-    "sentToday": 7,
+    "cyclesToday": 73,
+    "matchedToday": 8,
+    "sentToday": 8,
     "lastSummaryDate": ""
   }
 }
