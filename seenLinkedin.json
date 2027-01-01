@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/analista-de-performance-e-opera%c3%a7%c3%a3o-%e2%80%94-vendas-digitais-at-compactor-4505366358": 1,
-    "https://www.linkedin.com/jobs/view/associate-media-egypt-at-wpp-media-4505368131": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-doubletree-by-hilton-resort-spa-marjan-island-at-hilton-4499858293": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-consumer-marketing-at-esthetics-international-group-4507339904": 1,
-    "https://www.linkedin.com/jobs/view/process-innovation-professional-marketing-operations-at-ibm-4505371306": 1,
-    "https://www.linkedin.com/jobs/view/cloud-business-development-representative-at-randstad-malaysia-4505371211": 1,
-    "https://www.linkedin.com/jobs/view/delivery-driver-at-unity-star-import-and-export-fze-llc-4506504987": 1,
     "https://www.linkedin.com/jobs/view/client-relationship-manager-at-movesmart-rentals-4491713600": 1,
     "https://www.linkedin.com/jobs/view/senior-data-scientist-growth-at-apollo-io-4499030720": 1,
     "https://www.linkedin.com/jobs/view/waste-water-operator-1-at-darling-ingredients-4500016021": 1,
@@ -1999,7 +1992,14 @@
     "https://www.linkedin.com/jobs/view/enterprise-customer-success-manager-at-planday-4491612496": 1,
     "https://www.linkedin.com/jobs/view/director-business-development-healthcare-clear1-b2b-at-clear-4501091543": 1,
     "https://www.linkedin.com/jobs/view/remote-sales-admin-client-support-specialist-%e2%80%93-english-at-1-clean-air-4507881355": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-%e2%80%93-sweden-finland-enterprise-mid-market-at-american-express-global-business-travel-4499105865": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-%e2%80%93-sweden-finland-enterprise-mid-market-at-american-express-global-business-travel-4499105865": 1,
+    "https://www.linkedin.com/jobs/view/montador-de-formas-met%c3%a1licas-betim-mg-at-mrv-co-4507884024": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-low-voltage-systems-at-abb-4492459401": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-floqast-4500668380": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-abb-4483546378": 1,
+    "https://www.linkedin.com/jobs/view/director-product-marketing-at-octagos-4500858408": 1,
+    "https://www.linkedin.com/jobs/view/delivery-transformation-lead-marketing-channels-vice-president-at-jpmorganchase-4484406800": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-fin-4501059343": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8877,7 +8877,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 63,
+    "cyclesToday": 64,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
