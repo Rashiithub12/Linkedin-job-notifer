@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/chemical-operations-specialist-filler-site-process-at-career-update-4505851852": 1,
-    "https://www.linkedin.com/jobs/view/b2b-marketing-and-sales-specialist-at-cg-4506298826": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-gene-solutions-4505356364": 1,
-    "https://www.linkedin.com/jobs/view/analyst-cross-border-payments-travel-esim-at-tng-digital-4507353346": 1,
-    "https://www.linkedin.com/jobs/view/community-specialist-whaler-s-village-at-lululemon-4505333975": 1,
-    "https://www.linkedin.com/jobs/view/customer-support-specialist-at-sportserve-4501326085": 1,
-    "https://www.linkedin.com/jobs/view/operador-a-de-estacionamento-intermitente-casa-gourmet-at-park-indigo-brasil-4507336864": 1,
-    "https://www.linkedin.com/jobs/view/e-b2b-growth-manager-digital-sales-rtc-at-heineken-vietnam-4506292966": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-f-b-at-gf-culinary-4506515234": 1,
     "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-skillit-academy-4505354491": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-at-khashsoft-4506500687": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/senior-technical-marketing-engineer-quantum-computing-applications-at-nvidia-4506780338": 1,
     "https://www.linkedin.com/jobs/view/hpc-eda-technical-gtm-specialist-wwso-hpc-team-at-amazon-web-services-aws-4455916978": 1,
     "https://www.linkedin.com/jobs/view/hpc-eda-technical-gtm-specialist-wwso-hpc-team-at-amazon-web-services-aws-4455921410": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-phalaborwa-at-blacksmith-agency-4507824429": 1
+    "https://www.linkedin.com/jobs/view/lead-generation-representative-remote-phalaborwa-at-blacksmith-agency-4507824429": 1,
+    "https://www.linkedin.com/jobs/view/leerling-dakdekker-at-booston-io-4506783032": 1,
+    "https://www.linkedin.com/jobs/view/concrete-coating-installer-at-checkmate-coatings-4506768541": 1,
+    "https://www.linkedin.com/jobs/view/bouwhulp-at-booston-io-4506763821": 1,
+    "https://www.linkedin.com/jobs/view/hpc-eda-technical-gtm-specialist-wwso-hpc-team-at-amazon-web-services-aws-4455932241": 1,
+    "https://www.linkedin.com/jobs/view/hpc-eda-technical-gtm-specialist-wwso-hpc-team-at-amazon-web-services-aws-4455921409": 1,
+    "https://www.linkedin.com/jobs/view/hpc-eda-technical-gtm-specialist-wwso-hpc-team-at-amazon-web-services-aws-4455926271": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4505783480": 1,
+    "https://www.linkedin.com/jobs/view/sr-devops-engineer-at-keyloop-4475889216": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8876,7 +8876,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 39,
+    "cyclesToday": 40,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
