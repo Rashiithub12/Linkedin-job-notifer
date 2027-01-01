@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/crm-technical-administrator-at-rs-4490289555": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-workflow-coordinator-at-par-technology-4499016409": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-workflow-coordinator-at-par-technology-4499011734": 1,
-    "https://www.linkedin.com/jobs/view/head-of-r-d-at-rock-flour-company-4505357517": 1,
     "https://www.linkedin.com/jobs/view/promotions-campaigns-lead-at-castlery-4507359500": 1,
     "https://www.linkedin.com/jobs/view/technical-sales-support-specialist-at-relement-4496115273": 1,
     "https://www.linkedin.com/jobs/view/product-marketing-manager-at-intuitive-4457579742": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/apple-servicetechniker-m-w-d-at-implement-it-gmbh-4507867688": 1,
     "https://www.linkedin.com/jobs/view/qdigi-refrigerator-engineers-chennai-cochin%0a44-days-ago-at-onsitego-4507842193": 1,
     "https://www.linkedin.com/jobs/view/d2c-influencer-marketing-executive-at-beyond-border-consultants-4506787084": 1,
-    "https://www.linkedin.com/jobs/view/principal-linux-platform-engineer-at-keyloop-4444483075": 1
+    "https://www.linkedin.com/jobs/view/principal-linux-platform-engineer-at-keyloop-4444483075": 1,
+    "https://www.linkedin.com/jobs/view/vice-president-revenue-operations-at-resource-pro-4493647125": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-field-commercial-readiness-at-microsoft-4491572662": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-proceed-branding-marketing-sales-4505797090": 1,
+    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507855474": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8876,7 +8876,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 50,
+    "cyclesToday": 51,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
