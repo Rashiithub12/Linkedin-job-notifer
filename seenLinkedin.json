@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sr-gtm-systems-architect-at-meridianlink-4499478131": 1,
-    "https://www.linkedin.com/jobs/view/%e6%b5%8b%e8%af%95%e5%b7%a5%e7%a8%8b%e5%b8%88-at-%e9%98%bf%e6%b3%a2%e7%bd%97-%e4%b8%ad%e5%9b%bd-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505343080": 1,
-    "https://www.linkedin.com/jobs/view/facilitador-a-de-bienestar-socioemocional-y-aprendizaje-para-j%c3%b3venes-at-clap-4506290271": 1,
-    "https://www.linkedin.com/jobs/view/ecommerce-campaign-executive-at-con-cung-corporation-concung-com-4506296048": 1,
-    "https://www.linkedin.com/jobs/view/%e8%bf%90%e8%90%a5%e7%ae%a1%e5%9f%b9%e7%94%9f%e6%8b%9b%e8%81%98-at-%e4%b8%8a%e6%b5%b7%e7%82%b9%e7%be%8e%e6%8a%95%e8%b5%84%e5%92%a8%e8%af%a2%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505329804": 1,
     "https://www.linkedin.com/jobs/view/%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5%e6%80%bb%e7%9b%91-at-momenta-4505327737": 1,
     "https://www.linkedin.com/jobs/view/director-channel-sales-at-appiron-4506293071": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-specialist-anz-at-bentley-systems-4501467227": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/iron-worker-helper-1-at-the-shaw-group-4491853393": 1,
     "https://www.linkedin.com/jobs/view/%e4%b8%9a%e5%8a%a1%e6%8b%93%e5%b1%95%e4%b8%93%e5%91%98-at-%e6%b1%89%e8%90%a8%e7%a6%8f%e8%8e%b1%e6%9f%af%e6%80%9d%e6%b6%b2%e5%8e%8b%e6%8a%80%e6%9c%af-%e4%b8%8a%e6%b5%b7-%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505786129": 1,
     "https://www.linkedin.com/jobs/view/gtm-strategist-at-everpure-4491878856": 1,
-    "https://www.linkedin.com/jobs/view/ce%e4%bc%98%e5%8c%96%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e6%95%b0%e5%ad%97%e5%8c%96%e6%96%b9%e5%90%91%ef%bc%89-at-%e6%9d%ad%e5%b7%9e%e8%82%af%e5%be%b7%e5%9f%ba%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505771573": 1
+    "https://www.linkedin.com/jobs/view/ce%e4%bc%98%e5%8c%96%e5%b7%a5%e7%a8%8b%e5%b8%88%ef%bc%88%e6%95%b0%e5%ad%97%e5%8c%96%e6%96%b9%e5%90%91%ef%bc%89-at-%e6%9d%ad%e5%b7%9e%e8%82%af%e5%be%b7%e5%9f%ba%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505771573": 1,
+    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4507853812": 1,
+    "https://www.linkedin.com/jobs/view/service-desk-at-crusoe-4483105693": 1,
+    "https://www.linkedin.com/jobs/view/manager-business-development-at-coda-4484005001": 1,
+    "https://www.linkedin.com/jobs/view/walk-in-legal-editor-at-eastern-book-company-4506731131": 1,
+    "https://www.linkedin.com/jobs/view/marketing-automation-demand-generation-manager-m-w-d-at-jumo-gmbh-co-kg-4505781064": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8875,7 +8875,7 @@
   },
   "stats": {
     "date": "2027-01-01",
-    "cyclesToday": 19,
+    "cyclesToday": 20,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
