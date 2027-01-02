@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/operador-a-de-cami%c3%b3n-planta-cedros-at-holcim-m%c3%a9xico-4500887693": 1,
-    "https://www.linkedin.com/jobs/view/operador-a-de-equipo-pesado-cantera-tanquero-guayaquil-at-holcim-ecuador-4502734504": 1,
-    "https://www.linkedin.com/jobs/view/operador-a-de-mixer-r%c3%ado-cuarto-c%c3%b3rdoba-at-holcim-argentina-4469955018": 1,
-    "https://www.linkedin.com/jobs/view/operador-a-de-pala-proyecto-r%c3%ado-cuarto-at-holcim-argentina-4432421564": 1,
-    "https://www.linkedin.com/jobs/view/conducteur-de-centrale-b%c3%a9ton-h-f-cdi-bercy-12%c3%a8me-at-lafarge-france-4496743643": 1,
     "https://www.linkedin.com/jobs/view/operador-a-de-mixer-villa-at-holcim-4473577172": 1,
     "https://www.linkedin.com/jobs/view/operador-a-de-mixer-callao-at-holcim-per%c3%ba-4449682527": 1,
     "https://www.linkedin.com/jobs/view/produktionsmitarbeiter-m-w-d-at-holcim-germany-4311133214": 1,
@@ -1999,7 +1994,12 @@
     "https://www.linkedin.com/jobs/view/enterprise-account-executive-remote-durbanville-at-blacksmith-agency-4507915522": 1,
     "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e5%8f%8a%e5%ba%94%e7%94%a8%e5%b7%a5%e7%a8%8b%e5%b8%88-%e5%b7%a5%e4%b8%9a%e7%9c%9f%e7%a9%ba-at-shenzhen-laibao-hi-tech-co-ltd-4506011664": 1,
     "https://www.linkedin.com/jobs/view/%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5%e4%b8%93%e5%ae%b6-at-%e5%b9%bf%e5%b7%9e%e5%80%ac%e4%ba%bf%e8%b4%b8%e6%98%93%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4506028097": 1,
-    "https://www.linkedin.com/jobs/view/sr-analyst-marketing-%e7%9b%b4%e6%92%ad%e8%90%a5%e9%94%80%e4%b8%8e%e7%a4%be%e7%be%a4%e8%bf%90%e8%90%a5-at-%e9%9d%92%e5%b2%9b%e8%b6%8a%e6%b4%8b%e5%b7%a5%e7%a8%8b%e5%92%a8%e8%af%a2%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4506006976": 1
+    "https://www.linkedin.com/jobs/view/sr-analyst-marketing-%e7%9b%b4%e6%92%ad%e8%90%a5%e9%94%80%e4%b8%8e%e7%a4%be%e7%be%a4%e8%bf%90%e8%90%a5-at-%e9%9d%92%e5%b2%9b%e8%b6%8a%e6%b4%8b%e5%b7%a5%e7%a8%8b%e5%92%a8%e8%af%a2%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4506006976": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-associate-at-eliseai-4507963290": 1,
+    "https://www.linkedin.com/jobs/view/vp-of-revenue-operations-at-eliseai-4507955606": 1,
+    "https://www.linkedin.com/jobs/view/%e5%b9%bf%e5%91%8a%e5%ae%a2%e6%88%b7%e6%80%bb%e7%9b%91-at-social-touch-beijing-co-ltd-4506023336": 1,
+    "https://www.linkedin.com/jobs/view/%e7%ba%bf%e4%b8%8a%e8%bf%90%e8%90%a5%e6%80%bb%e7%9b%91-at-%e4%b8%8a%e6%b5%b7%e5%ad%a6%e7%8f%8d%e4%bc%81%e4%b8%9a%e7%ae%a1%e7%90%86%e5%92%a8%e8%af%a2%e4%ba%8b%e5%8a%a1%e6%89%80-4506024238": 1,
+    "https://www.linkedin.com/jobs/view/motor-insurance-claims-investigator-at-highlight-investigations-limited-4507959434": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 21,
+    "cyclesToday": 22,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
