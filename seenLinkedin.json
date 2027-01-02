@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/gtm-systems-at-legora-4391084407": 1,
-    "https://www.linkedin.com/jobs/view/sales-ops-consultant-at-deloitte-4475185100": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-spec-at-hmh-tech-india-4498398958": 1,
-    "https://www.linkedin.com/jobs/view/carwash-operator-lamar-sekarang-at-zerone-japan-4505741306": 1,
-    "https://www.linkedin.com/jobs/view/senior-geotechnical-engineer-at-su-yapi-engineering-consulting-inc-4506701839": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-consultant-met-projectmanagement-skills-groningen-at-cbee-remarkable-4505741144": 1,
     "https://www.linkedin.com/jobs/view/convergeprosperity-lead-product-forward-deployed-engineer-for-fsi-signals-products-platforms-at-deloitte-4459017466": 1,
     "https://www.linkedin.com/jobs/view/channel-solutions-engineer-at-netskope-4500276050": 1,
     "https://www.linkedin.com/jobs/view/associate-marketplace-dashpass-s-o-at-doordash-4491327924": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/b2b-marketing-manager-at-coderound-ai-4507974553": 1,
     "https://www.linkedin.com/jobs/view/technical-officer-at-als-4499141805": 1,
     "https://www.linkedin.com/jobs/view/go-to-market-engineer-groundiq-at-fugro-4492139581": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-enterprise-remote-us-at-yelp-4501330084": 1
+    "https://www.linkedin.com/jobs/view/sales-development-representative-enterprise-remote-us-at-yelp-4501330084": 1,
+    "https://www.linkedin.com/jobs/view/water-systems-operations-associate-at-kritsnam-technologies-4506034281": 1,
+    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4507955727": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-r-cube-events-pvt-ltd-4503166255": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-neeva-overseas-4507123957": 1,
+    "https://www.linkedin.com/jobs/view/expression-of-interest-tunnel-shift-engineers-at-suburban-connect-4419231315": 1,
+    "https://www.linkedin.com/jobs/view/life-sciences-sales-ops-senior-consultant-at-deloitte-4475767199": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 57,
+    "cyclesToday": 58,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
