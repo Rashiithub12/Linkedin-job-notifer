@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/mechanical-site-engineer-at-clarity-contracting-company-4507585158": 1,
-    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4507010643": 1,
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-4507569983": 1,
-    "https://www.linkedin.com/jobs/view/marketing-specialist-distribucija-in-razvoj-trga-m-%c5%be-at-sika-4498392849": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-zenweb-malaysia-4506701964": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-bstv-news-4505722993": 1,
     "https://www.linkedin.com/jobs/view/marketing-communications-executive-at-peacock-southeast-asia-4506701864": 1,
     "https://www.linkedin.com/jobs/view/marketing-executive-automotive-at-rtc1-recruitment-services-4505729800": 1,
     "https://www.linkedin.com/jobs/view/senior-marketing-executive-pet-at-kohnan-vietnam-4506703913": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/civil-engineer-for-lab-at-novelty-test-house-pvt-ltd-4507120925": 1,
     "https://www.linkedin.com/jobs/view/azulejista-betim-mg-at-mrv-co-4507981185": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-expert-low-current-experience-at-quadratech-for-information-technology-s-a-e-4507881701": 1,
-    "https://www.linkedin.com/jobs/view/growth-marketer-customer-vendor-acquisition-at-vendrush-4507981094": 1
+    "https://www.linkedin.com/jobs/view/growth-marketer-customer-vendor-acquisition-at-vendrush-4507981094": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-potafo-4507119968": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-at-bigbee-marketing-agency-4507950542": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4507983104": 1,
+    "https://www.linkedin.com/jobs/view/growth-marketer-d2c-fashion-at-linen-trail-4507126531": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-choice-talents-ltd-4507964884": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-jobsphere-4507139370": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 52,
+    "cyclesToday": 53,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
