@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/direct-acquisition-manager%e2%80%8b-at-marsh-4490447405": 1,
-    "https://www.linkedin.com/jobs/view/paid-search-manager-at-omnicom-media-4483666730": 1,
-    "https://www.linkedin.com/jobs/view/salesforce-specialist-at-exame-4498304293": 1,
-    "https://www.linkedin.com/jobs/view/sales-ops-consultant-at-deloitte-4475182300": 1,
     "https://www.linkedin.com/jobs/view/sales-ops-consultant-at-deloitte-4475177472": 1,
     "https://www.linkedin.com/jobs/view/shotcrete-finishers-denver-co-at-concrete-frame-associates-llc-4475111208": 1,
     "https://www.linkedin.com/jobs/view/rasteleiro-at-jobbol-4507558467": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/regeneration-operator-at-kelly-science-engineering-technology-telecom-4501581318": 1,
     "https://www.linkedin.com/jobs/view/digital-media-manager-at-opella-4492725521": 1,
     "https://www.linkedin.com/jobs/view/data-analytics-bi-manager-at-abb-4507958802": 1,
-    "https://www.linkedin.com/jobs/view/commercial-brick-block-laborer-at-lang-masonry-restoration-contractors-4507953860": 1
+    "https://www.linkedin.com/jobs/view/commercial-brick-block-laborer-at-lang-masonry-restoration-contractors-4507953860": 1,
+    "https://www.linkedin.com/jobs/view/territory-sales-manager-ed-tech-b2b-2-7-years-at-face-prep-4507128554": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-aaryavikshana-services-and-solutions-pvt-ltd-4507111969": 1,
+    "https://www.linkedin.com/jobs/view/avp-sales-technology-lead-at-metlife-4491763272": 1,
+    "https://www.linkedin.com/jobs/view/%e5%8d%9a%e5%a3%ab%e7%ae%a1%e5%9f%b9%e7%94%9f-%e7%a1%95%e5%a3%ab%e7%ae%a1%e5%9f%b9%e7%94%9f-at-%e6%b5%b7%e4%ba%ae%e6%95%99%e8%82%b2%e9%9b%86%e5%9b%a2-4506010680": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 31,
+    "cyclesToday": 32,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
