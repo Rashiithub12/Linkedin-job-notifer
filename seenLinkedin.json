@@ -1,20 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/production-chemist-at-clean-science-and-technology-ltd-4505399247": 1,
-    "https://www.linkedin.com/jobs/view/senior-engineer-ii-packaging-at-great-lakes-cheese-4432102322": 1,
-    "https://www.linkedin.com/jobs/view/marketing-engineer-at-gradial-4491865924": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-at-nilemed-4505388870": 1,
-    "https://www.linkedin.com/jobs/view/go-to-market-product-specialist-otomoto-at-otomoto-4492026089": 1,
-    "https://www.linkedin.com/jobs/view/marketing-engineer-at-diligent-4498304970": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-ads-executive-at-nextjobz-4500694104": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-impact-com-4491651666": 1,
-    "https://www.linkedin.com/jobs/view/driver-operations-lead-at-lalamove-4475180967": 1,
-    "https://www.linkedin.com/jobs/view/%e3%82%b7%e3%83%8b%e3%82%a2%e3%83%90%e3%83%83%e3%82%af%e3%82%a8%e3%83%b3%e3%83%89%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2-at-michael-page-4457559292": 1,
-    "https://www.linkedin.com/jobs/view/product-analytics-manager-at-olx-4502722433": 1,
-    "https://www.linkedin.com/jobs/view/data-analytics-bi-manager-at-abb-4507552920": 1,
-    "https://www.linkedin.com/jobs/view/specialist-i-water-quality-at-liberty-4500437179": 1,
-    "https://www.linkedin.com/jobs/view/quality-control-technician-i-at-amrize-4481801907": 1,
-    "https://www.linkedin.com/jobs/view/vesist%c3%b6asiantuntija-at-ramboll-4505431066": 1,
     "https://www.linkedin.com/jobs/view/solutions-engineer-at-reducto-4339044744": 1,
     "https://www.linkedin.com/jobs/view/retail-support-merchandiser-at-winston-retail-4507564367": 1,
     "https://www.linkedin.com/jobs/view/manager-campaign-strategist-at-visa-4500609163": 1,
@@ -1999,7 +1984,22 @@
     "https://www.linkedin.com/jobs/view/yesero-1-at-e-k-companies-inc-4343110123": 1,
     "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-ayvens-4506024837": 1,
     "https://www.linkedin.com/jobs/view/field-marketing-manager-%e2%80%93-public-sector-at-teradata-4492194382": 1,
-    "https://www.linkedin.com/jobs/view/field-marketing-manager-%e2%80%93-healthcare-and-lifesciences-at-teradata-4492197300": 1
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-%e2%80%93-healthcare-and-lifesciences-at-teradata-4492197300": 1,
+    "https://www.linkedin.com/jobs/view/production-associate-iii-at-mohawk-industries-4467127937": 1,
+    "https://www.linkedin.com/jobs/view/tile-glaze-line-operator-d-shift-at-mohawk-industries-4492838722": 1,
+    "https://www.linkedin.com/jobs/view/operator-cleanroom-3-ploegen-at-umicore-4485328629": 1,
+    "https://www.linkedin.com/jobs/view/senior-technical-marketing-engineer-at-zscaler-4492715997": 1,
+    "https://www.linkedin.com/jobs/view/specialist-field-applications-at-entegris-4492764833": 1,
+    "https://www.linkedin.com/jobs/view/convergeprosperity-lead-product-forward-deployed-engineer-for-fsi-signals-products-platforms-at-deloitte-4459016524": 1,
+    "https://www.linkedin.com/jobs/view/convergeprosperity-lead-product-forward-deployed-engineer-for-fsi-signals-products-platforms-at-deloitte-4458799738": 1,
+    "https://www.linkedin.com/jobs/view/federal-senior-sales-engineer-hawaii-at-cohesity-4468325890": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-application-engineer-amt-at-ingersoll-rand-4492950617": 1,
+    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-global-mss-ai-4507124011": 1,
+    "https://www.linkedin.com/jobs/view/manager-growth-and-segment-marketing-at-prudential-financial-4484587449": 1,
+    "https://www.linkedin.com/jobs/view/business-banking-marketing-campaign-manager-at-jpmorganchase-4485294376": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-eastern-time-zone-at-akamai-technologies-4501540068": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-specialist-at-precisecloud-4507143129": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-enterprise-remote-us-at-yelp-4501319354": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8898,7 +8898,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 61,
+    "cyclesToday": 62,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
