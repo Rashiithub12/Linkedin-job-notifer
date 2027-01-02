@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/concrete-laborer-at-davis-h-elliot-company-inc-4475596715": 1,
-    "https://www.linkedin.com/jobs/view/sales-engineer-brazil-at-orca-security-4499051735": 1,
-    "https://www.linkedin.com/jobs/view/spezialist-f%c3%bcr-vertrieb-und-marketing-event-manufaktur-bonn-w-m-d-at-sander-gruppe-4502109757": 1,
-    "https://www.linkedin.com/jobs/view/senior-worldwide-gtm-specialist-storage-data-ai-gtm-at-amazon-web-services-aws-4476500890": 1,
-    "https://www.linkedin.com/jobs/view/product-specialist-minya-governorate-at-inova-pharmaceuticals-4490434712": 1,
-    "https://www.linkedin.com/jobs/view/%e5%b8%82%e5%9c%ba%e6%8e%a8%e5%b9%bf%e4%b8%93%e5%91%98-at-%e5%8c%97%e4%ba%ac%e5%b0%8f%e7%9d%bf%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505715487": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-specialist-at-experian-4500260369": 1,
-    "https://www.linkedin.com/jobs/view/ai-lead-generation-gtm-automation-specialist-at-komtora-4505742451": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-at-sanofi-4507800179": 1,
     "https://www.linkedin.com/jobs/view/partner-development-representative-accounting-at-warp-4498316641": 1,
     "https://www.linkedin.com/jobs/view/head-of-marketing-at-strategic-staffing-solutions-4507571967": 1,
     "https://www.linkedin.com/jobs/view/senior-agentic-developer-line-manager-at-engineering-software-lab-serbia-4505734596": 1,
@@ -1999,7 +1990,16 @@
     "https://www.linkedin.com/jobs/view/backend-software-engineer-ii-at-foodpanda-4500158098": 1,
     "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-braincrew-4504948760": 1,
     "https://www.linkedin.com/jobs/view/dedicated-to-human-rights-peace-promoter-professional-enumerator-and-community-mobilizer-4507967888": 1,
-    "https://www.linkedin.com/jobs/view/manager-revops-ai-automatione-at-sawyer-sportbusiness-4507972724": 1
+    "https://www.linkedin.com/jobs/view/manager-revops-ai-automatione-at-sawyer-sportbusiness-4507972724": 1,
+    "https://www.linkedin.com/jobs/view/geotechnical-engineering-specialist-at-van-oord-4461254708": 1,
+    "https://www.linkedin.com/jobs/view/carpenter-helper-at-baker-construction-4485267275": 1,
+    "https://www.linkedin.com/jobs/view/concrete-finisher-at-granite-construction-4457649812": 1,
+    "https://www.linkedin.com/jobs/view/marketing-specialist-m-w-d-schwerpunkt-automation-at-crown-gabelstapler-gmbh-co-kg-deutschland-4477143271": 1,
+    "https://www.linkedin.com/jobs/view/senior-lead-management-specialist-at-cloudflare-4466610510": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-representative-%e2%80%94-outbound-calling-at-langford-staffing-4484578385": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-tigi-hr-4506503605": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-iterable-4501358012": 1,
+    "https://www.linkedin.com/jobs/view/enterprise-business-development-representative-at-fenergo-4500147006": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8898,7 +8898,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 65,
+    "cyclesToday": 66,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
