@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/help-desk-shift-manager-at-sqlink-group-4505733515": 1,
-    "https://www.linkedin.com/jobs/view/tl-sales-revenue-founder-s-office-onsite-gurugram-sector-48-311226-001-3-5-yr-exp-at-skill-arbitrage-4506593700": 1,
-    "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-finance-at-smartedge-solutions-4506711456": 1,
-    "https://www.linkedin.com/jobs/view/tech-lead-agent-quality-at-lovable-4499013781": 1,
-    "https://www.linkedin.com/jobs/view/%e5%94%ae%e5%90%8e%e7%bb%8f%e7%90%86-at-%e6%b7%b1%e5%9c%b3%e5%b8%82%e8%8a%af%e5%90%af%e6%ba%90%e7%a7%91%e6%8a%80%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4505712571": 1,
-    "https://www.linkedin.com/jobs/view/night-shift-supervisor-at-slash-plus-4506709503": 1,
     "https://www.linkedin.com/jobs/view/seo-associate-at-cracku-4505731614": 1,
     "https://www.linkedin.com/jobs/view/manager-product-marketing-launch-coordination-strategy-at-trimble-inc-4499621231": 1,
     "https://www.linkedin.com/jobs/view/social-media-the-performance-marketing-executive-immediate-joining-etl-at-easetolearn-4506594979": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507949953": 1,
     "https://www.linkedin.com/jobs/view/associate-forward-deployed-engineer-afde-remote-at-crewlia-4507898614": 1,
     "https://www.linkedin.com/jobs/view/founding-gtm-specialist-at-lilyo-4506012806": 1,
-    "https://www.linkedin.com/jobs/view/campus-ambassador-at-xpertconnect-4507127102": 1
+    "https://www.linkedin.com/jobs/view/campus-ambassador-at-xpertconnect-4507127102": 1,
+    "https://www.linkedin.com/jobs/view/procesoperator-3-ploegen-at-umicore-4491610328": 1,
+    "https://www.linkedin.com/jobs/view/senior-sediment-remediation-engineer-at-arcadis-4506018592": 1,
+    "https://www.linkedin.com/jobs/view/ai-revenue-operations-manager-m-w-d-at-vamo-4506015772": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4507129445": 1,
+    "https://www.linkedin.com/jobs/view/%e4%ba%a7%e5%93%81%e8%bf%90%e7%bb%b4%e5%b7%a5%e7%a8%8b%e5%b8%88-at-chinanetcenter-the-leading-cdn-idc-provider-in-china-4506025072": 1,
+    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-edenvale-at-blacksmith-agency-4507916474": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 26,
+    "cyclesToday": 27,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
