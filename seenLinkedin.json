@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/seo-associate-at-cracku-4505731614": 1,
-    "https://www.linkedin.com/jobs/view/manager-product-marketing-launch-coordination-strategy-at-trimble-inc-4499621231": 1,
-    "https://www.linkedin.com/jobs/view/social-media-the-performance-marketing-executive-immediate-joining-etl-at-easetolearn-4506594979": 1,
-    "https://www.linkedin.com/jobs/view/senior-sales-development-representative-at-gozenix-4506707664": 1,
     "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-vancouver-at-lightspeed-commerce-4490824161": 1,
     "https://www.linkedin.com/jobs/view/sales-operations-workflow-coordinator-at-par-technology-4499019291": 1,
     "https://www.linkedin.com/jobs/view/avp-sales-technology-lead-at-metlife-4491763272": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/ai-revenue-operations-manager-m-w-d-at-vamo-4506015772": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-talentgigs-4507129445": 1,
     "https://www.linkedin.com/jobs/view/%e4%ba%a7%e5%93%81%e8%bf%90%e7%bb%b4%e5%b7%a5%e7%a8%8b%e5%b8%88-at-chinanetcenter-the-leading-cdn-idc-provider-in-china-4506025072": 1,
-    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-edenvale-at-blacksmith-agency-4507916474": 1
+    "https://www.linkedin.com/jobs/view/full-cycle-account-executive-remote-edenvale-at-blacksmith-agency-4507916474": 1,
+    "https://www.linkedin.com/jobs/view/corporate-communications-manager-korea-at-apple-4457446364": 1,
+    "https://www.linkedin.com/jobs/view/finance-manager-hedge-fund-120k-at-michael-page-4506779651": 1,
+    "https://www.linkedin.com/jobs/view/engineering-manager-hands-on-canada-at-alpaca-4507940825": 1,
+    "https://www.linkedin.com/jobs/view/director-of-strategic-sales-housing-at-eliseai-4507949872": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 27,
+    "cyclesToday": 28,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
