@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/residential-outreach-specialist-ii-at-franklin-energy-4483723096": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-manager-m-f-salesforce-crm-revenue-operations-commercial-excellence-%e2%80%93-esam-region-at-rib-software-4491596128": 1,
-    "https://www.linkedin.com/jobs/view/press-operator-at-cleveland-cliffs-4474094486": 1,
     "https://www.linkedin.com/jobs/view/process-project-production-engineer-5-at-clariant-4500409916": 1,
     "https://www.linkedin.com/jobs/view/executive-ii-sales-engineering-at-asian-paints-4507800687": 1,
     "https://www.linkedin.com/jobs/view/senior-solutions-engineer-apac-at-semgrep-4491716668": 1,
@@ -1999,7 +1996,10 @@
     "https://www.linkedin.com/jobs/view/demand-generation-manager-industries-%e2%80%93-financial-services-at-box-4501513751": 1,
     "https://www.linkedin.com/jobs/view/software-engineer-at-planet-4472060039": 1,
     "https://www.linkedin.com/jobs/view/production-service-operations-executive-at-crystalball-ai-4506021689": 1,
-    "https://www.linkedin.com/jobs/view/senior-transaction-monitoring-framework-specialist-at-pleo-4463651990": 1
+    "https://www.linkedin.com/jobs/view/senior-transaction-monitoring-framework-specialist-at-pleo-4463651990": 1,
+    "https://www.linkedin.com/jobs/view/sales-operations-lead-at-watershed-4492521397": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-ryan-4483670956": 1,
+    "https://www.linkedin.com/jobs/view/head-of-korea-at-speak-4477187828": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8906,7 +8906,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 84,
+    "cyclesToday": 85,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
