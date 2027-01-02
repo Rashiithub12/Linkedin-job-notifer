@@ -1,21 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/director-of-engineering-internal-platforms-remote-at-crewlia-4507589941": 1,
-    "https://www.linkedin.com/jobs/view/domain-researcher-legal-remote-at-crewlia-4507589949": 1,
-    "https://www.linkedin.com/jobs/view/mechanical-design-engineer-get-%40ahmedabad-4505750422": 1,
-    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507589935": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479730008": 1,
-    "https://www.linkedin.com/jobs/view/revops-engineer-at-airtame-4484085938": 1,
-    "https://www.linkedin.com/jobs/view/workforce-solutions-lead-youtube-at-google-4506717683": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-savvy-4498310941": 1,
-    "https://www.linkedin.com/jobs/view/director-of-marketing-operations-at-search-partner-group-llc-4498241648": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-manager-amazon-leo-at-amazon-4480113529": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507594752": 1,
-    "https://www.linkedin.com/jobs/view/senior-associate-marketing-automation-hubspot-at-riveron-india-4491186229": 1,
-    "https://www.linkedin.com/jobs/view/digital-marketing-operations-ii-at-torentify-4507597620": 1,
-    "https://www.linkedin.com/jobs/view/director-of-marketing-transformation-at-honeywell-technologies-4491480463": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507804195": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-north-america-at-deel-4456503363": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-executive-at-unnati-peeth-4505751462": 1,
     "https://www.linkedin.com/jobs/view/enrollment-development-specialist-i-in-orange-county-at-altamed-health-services-4370830896": 1,
     "https://www.linkedin.com/jobs/view/lead-data-analyst-at-similarweb-4465582294": 1,
@@ -1999,7 +1983,23 @@
     "https://www.linkedin.com/jobs/view/head-of-revops-h-f-x-at-kolecto-4491038971": 1,
     "https://www.linkedin.com/jobs/view/growth-marketing-programs-manager-public-safety-at-skydio-4501566979": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-campaign-manager-at-figma-4492513407": 1,
-    "https://www.linkedin.com/jobs/view/nest-talent-manager-at-smartlog-group-4507911153": 1
+    "https://www.linkedin.com/jobs/view/nest-talent-manager-at-smartlog-group-4507911153": 1,
+    "https://www.linkedin.com/jobs/view/head-of-communications-remote-at-crewlia-4507974834": 1,
+    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-figma-4457650994": 1,
+    "https://www.linkedin.com/jobs/view/gtm-engineer-at-advarra-4492520371": 1,
+    "https://www.linkedin.com/jobs/view/demand-generation-campaign-manager-at-figma-4492520197": 1,
+    "https://www.linkedin.com/jobs/view/marketing-campaign-operations-specialist-at-g2-4463111994": 1,
+    "https://www.linkedin.com/jobs/view/gbf-gtm-operations-analyst-%e2%80%93-territory-compensation-planning-at-archer-4489552241": 1,
+    "https://www.linkedin.com/jobs/view/%e9%ab%98%e7%ba%a7%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5%e7%bb%8f%e7%90%86-at-%e7%99%be%e8%81%94%e9%9b%86%e5%9b%a2%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4506019459": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-specialist-operations-analyst-at-colegio-technology-4507963528": 1,
+    "https://www.linkedin.com/jobs/view/director-national-recruitment-digital-operations-and-applicant-experience-at-per-scholas-4482554458": 1,
+    "https://www.linkedin.com/jobs/view/%e7%94%b5%e5%95%86%e7%94%a8%e6%88%b7%e8%bf%90%e8%90%a5%e7%bb%8f%e7%90%86-at-penghua-fund-management-co-ltd-4506020281": 1,
+    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-langford-staffing-4484580335": 1,
+    "https://www.linkedin.com/jobs/view/lead-prospector-with-swedish-google-ads-products-at-tp-4497681055": 1,
+    "https://www.linkedin.com/jobs/view/business-generation-executive-at-optimised-4507112979": 1,
+    "https://www.linkedin.com/jobs/view/business-generation-executive-at-optimised-4507129414": 1,
+    "https://www.linkedin.com/jobs/view/founding-sdr-at-tracebit-4492418838": 1,
+    "https://www.linkedin.com/jobs/view/member-marketing-manager-strategy-and-ai-at-hello-heart-4501539431": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8900,13 +8900,14 @@
     "gtm systems admin|||basis": "2027-01-02T12:04:55.007Z",
     "gtm systems engineer|||basis": "2027-01-02T12:04:56.665Z",
     "forward deployed engineer, gtm|||kong": "2027-01-02T12:14:19.887Z",
-    "gtm engineer, pipeline generation|||equinix": "2027-01-02T12:14:21.602Z"
+    "gtm engineer, pipeline generation|||equinix": "2027-01-02T12:14:21.602Z",
+    "gbf gtm operations analyst – territory & compensation planning|||archer": "2027-01-02T12:34:51.903Z"
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 75,
-    "matchedToday": 7,
-    "sentToday": 7,
+    "cyclesToday": 76,
+    "matchedToday": 8,
+    "sentToday": 8,
     "lastSummaryDate": ""
   }
 }
