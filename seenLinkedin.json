@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/growth-marketing-manager-social-programmatic-at-capital-one-4500471244": 1,
-    "https://www.linkedin.com/jobs/view/strategic-marketing-manager-at-evara-health-4471504676": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-smb-at-deel-4498341120": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-opentable-4498719210": 1,
-    "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-api-cpaas-at-vonage-4492419325": 1,
-    "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-coforge-4497342048": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-3-kubernetes-at-mongodb-4491724476": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-connecteam-4484958588": 1,
     "https://www.linkedin.com/jobs/view/crm-and-email-marketing-analyst-at-authority-brands-4497978734": 1,
     "https://www.linkedin.com/jobs/view/associate-forward-deployed-engineer-afde-at-crewlia-4507804284": 1,
     "https://www.linkedin.com/jobs/view/senior-software-engineer-at-impact-com-4499834936": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/associate-forward-deployed-engineer-afde-at-crewlia-4507992033": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-industries-%e2%80%93-financial-services-at-box-4501509816": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-cato-networks-4483412043": 1,
-    "https://www.linkedin.com/jobs/view/%c2%a1descansa-domingos%c2%a1-ingreso-directo-capa-9am-a-4pm-semifull-par-time-%2bbono-de-movilidad-at-partner-service-4507988494": 1
+    "https://www.linkedin.com/jobs/view/%c2%a1descansa-domingos%c2%a1-ingreso-directo-capa-9am-a-4pm-semifull-par-time-%2bbono-de-movilidad-at-partner-service-4507988494": 1,
+    "https://www.linkedin.com/jobs/view/marketing-technology-engineer-at-aj-bell-4499179042": 1,
+    "https://www.linkedin.com/jobs/view/revenue-operations-at-doctrine-4469198898": 1,
+    "https://www.linkedin.com/jobs/view/analytics-engineer-ii-at-mollie-4501380607": 1,
+    "https://www.linkedin.com/jobs/view/digitalization-engineer-senior-engineer-data-reporting-at-stmicroelectronics-4458574988": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-hid-4474455688": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-outbound-benelux-at-rippling-4468324437": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-factorial-at-winsig-4506026905": 1,
+    "https://www.linkedin.com/jobs/view/head-of-india-at-taptap-send-4466837819": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8906,7 +8906,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 81,
+    "cyclesToday": 82,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
