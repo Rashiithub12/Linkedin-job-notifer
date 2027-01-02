@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-platform-ai-at-ironclad-4491781573": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-m-w-d-at-instaffo-4458163907": 1,
-    "https://www.linkedin.com/jobs/view/apac-marketing-manager-hip-at-enovis-4500277030": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-emea-at-hightouch-4492061475": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-barcelona-hybrid-at-elastic-4439322018": 1,
-    "https://www.linkedin.com/jobs/view/marketing-coordinator-at-kincaid-retirement-and-wealth-management-4492045261": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-mid-market-enterprise-at-jet-hr-4507580736": 1,
-    "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507820038": 1,
     "https://www.linkedin.com/jobs/view/pedreiro-at-jobbol-4507598923": 1,
     "https://www.linkedin.com/jobs/view/ajudante-de-obras-at-jobbol-4507552924": 1,
     "https://www.linkedin.com/jobs/view/field-patching-crew-member-at-fabcon-4474652505": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/partnership-development-representative-at-payhawk-4501345558": 1,
     "https://www.linkedin.com/jobs/view/community-ambassador-at-taskus-4491961459": 1,
     "https://www.linkedin.com/jobs/view/lms-executive-at-skill-college-4506043330": 1,
-    "https://www.linkedin.com/jobs/view/lms-executive-at-skill-college-4506045215": 1
+    "https://www.linkedin.com/jobs/view/lms-executive-at-skill-college-4506045215": 1,
+    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4507973777": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-engineer-central-eastern-europe-polish-speaking-ideally-based-in-poland-at-edb-4477422198": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-solutions-at-verkada-4477479838": 1,
+    "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-at-gong-4421317075": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-at-cloudpay-4501383335": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-at-cloudpay-4501379713": 1,
+    "https://www.linkedin.com/jobs/view/senior-specialist-marketing-technology-data-operations-at-osler-hoskin-harcourt-llp-4499177733": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-mid-market-at-trustpilot-4492961066": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8906,7 +8906,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 87,
+    "cyclesToday": 88,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
