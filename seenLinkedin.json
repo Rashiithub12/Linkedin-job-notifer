@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-and-marketing-specialist-at-leadway-4507590006": 1,
-    "https://www.linkedin.com/jobs/view/manager-marketing-operations-ai-at-flywheel-4474294521": 1,
-    "https://www.linkedin.com/jobs/view/head-of-revenue-operations-at-funding-circle-uk-4483701966": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-haystack-4506526818": 1,
-    "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-firefly-at-adobe-4499388402": 1,
-    "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-first-horizon-bank-4500426480": 1,
     "https://www.linkedin.com/jobs/view/outbound-sales-development-representative-calgary-at-lightspeed-commerce-4490817264": 1,
     "https://www.linkedin.com/jobs/view/customer-support-associate-at-hirednex-edutech-private-limited-4505729523": 1,
     "https://www.linkedin.com/jobs/view/microsoft-dynamics-365-supply-chain-management-optimization-customer-outcome-senior-consultant-at-crowe-4457532070": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/ausbildung-2027-ahlen-produktionsfachkraft-chemie-at-dow-4450496795": 1,
     "https://www.linkedin.com/jobs/view/saas-account-executive-remote-jeffreys-bay-at-blacksmith-agency-4507925006": 1,
     "https://www.linkedin.com/jobs/view/backend-engineer-ii-remote-opportunity-at-torentify-4507961875": 1,
-    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4506031174": 1
+    "https://www.linkedin.com/jobs/view/appointment-setter-%e2%80%93-full-time-at-virtustant-4506031174": 1,
+    "https://www.linkedin.com/jobs/view/scieur-carotteur-at-dbts-sp%c3%a9cialiste-de-la-d%c3%a9coupe-b%c3%a9ton-4507961696": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-brand-medix-4493494794": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-mobius-bloom-4506035044": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-talentrabbit-4506018735": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-and-ai-automation-executive-at-ocl-services-4506012896": 1,
+    "https://www.linkedin.com/jobs/view/marketing-executive-arabic-and-must-be-in-qatar-at-cosmetica-trading-qatar-4507970539": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 38,
+    "cyclesToday": 39,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
