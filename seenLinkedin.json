@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/partner-development-representative-at-eab-4499370633": 1,
-    "https://www.linkedin.com/jobs/view/ai-operations-associate-at-food-hospitality-startup-%c2%a345-57k-at-jumpstart-4507371747": 1,
-    "https://www.linkedin.com/jobs/view/operator-digital-press-at-imagine-4475889796": 1,
-    "https://www.linkedin.com/jobs/view/deployment-strategist-enterprise-ai-at-crewlia-4507591728": 1,
-    "https://www.linkedin.com/jobs/view/modelling-hydrogeologist-at-slr-consulting-4483821862": 1,
-    "https://www.linkedin.com/jobs/view/technicien-bureau-d%e2%80%99%c3%a9tudes-m%c3%a9thodes-h-f-at-kicklox-4507804114": 1,
-    "https://www.linkedin.com/jobs/view/staff-process-development-engineer-etch-at-crosslinked-4506720438": 1,
-    "https://www.linkedin.com/jobs/view/project-manager-assistant-at-jdh-remodeling-4505748335": 1,
     "https://www.linkedin.com/jobs/view/staff-field-engineer-us-remote-at-grafana-labs-4492047524": 1,
     "https://www.linkedin.com/jobs/view/sr-go-to-market-specialist-database-aws-at-amazon-web-services-aws-4455908945": 1,
     "https://www.linkedin.com/jobs/view/pazar-geli%c5%9ftirme-k%c4%b1demli-uzman%c4%b1-at-agt-a%c4%9fa%c3%a7-sanayi-ve-ticaret-a-%c5%9f-4505740734": 1,
@@ -1999,7 +1991,15 @@
     "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-royal-york-property-management-4483081974": 1,
     "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-royal-york-property-management-4483085875": 1,
     "https://www.linkedin.com/jobs/view/lead-generation-representative-%e2%80%94-outbound-calling-at-langford-staffing-4484580330": 1,
-    "https://www.linkedin.com/jobs/view/executive-recruiting-director-%e2%80%93-emea-at-alixpartners-4446243567": 1
+    "https://www.linkedin.com/jobs/view/executive-recruiting-director-%e2%80%93-emea-at-alixpartners-4446243567": 1,
+    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4507983394": 1,
+    "https://www.linkedin.com/jobs/view/marketing-specialist-m-w-d-im-bereich-emea-aftermarket-at-dana-incorporated-4492719722": 1,
+    "https://www.linkedin.com/jobs/view/paid-media-junior-at-rosa-clar%c3%a1-group-4506035330": 1,
+    "https://www.linkedin.com/jobs/view/sales-executive-inside-sales-b2b-at-bayut-com-4484916467": 1,
+    "https://www.linkedin.com/jobs/view/business-development-representative-at-jfrog-4500513952": 1,
+    "https://www.linkedin.com/jobs/view/backend-engineer-growth-agents-at-evenup-4439463349": 1,
+    "https://www.linkedin.com/jobs/view/lead-gtm-systems-admin-at-basis-4492184526": 1,
+    "https://www.linkedin.com/jobs/view/lead-gtm-systems-engineer-at-basis-4492194155": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8896,13 +8896,15 @@
     "industry operations manager - go-to-market, singapore|||tiktok": "2027-01-01T18:54:51.144Z",
     "manager, gtm product marketing|||salesforce": "2027-01-02T09:44:09.933Z",
     "gtm strategy & operations, amer lead|||factory": "2027-01-02T11:04:48.270Z",
-    "gtm bi analyst|||qualys": "2027-01-02T11:44:14.780Z"
+    "gtm bi analyst|||qualys": "2027-01-02T11:44:14.780Z",
+    "gtm systems admin|||basis": "2027-01-02T12:04:55.007Z",
+    "gtm systems engineer|||basis": "2027-01-02T12:04:56.665Z"
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 72,
-    "matchedToday": 3,
-    "sentToday": 3,
+    "cyclesToday": 73,
+    "matchedToday": 5,
+    "sentToday": 5,
     "lastSummaryDate": ""
   }
 }
