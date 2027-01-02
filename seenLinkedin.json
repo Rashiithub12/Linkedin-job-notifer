@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/regional-head-at-goodspace-ai-4505735495": 1,
-    "https://www.linkedin.com/jobs/view/data-business-analyst-banking-at-smartedge-solutions-4506700946": 1,
-    "https://www.linkedin.com/jobs/view/%e4%b8%9a%e5%8a%a1%e6%80%bb%e7%9b%91-at-%e9%b1%bc%e5%bf%ab%e5%88%9b%e9%a2%86-4505726018": 1,
-    "https://www.linkedin.com/jobs/view/social-media-project-lead-at-salt-4506596939": 1,
     "https://www.linkedin.com/jobs/view/annual-salary-of-5-to-8-million-yen-stable-construction-project-management-position-at-rise-for-career-jobs-in-japan-for-foreign-engineers-4505717416": 1,
     "https://www.linkedin.com/jobs/view/barista-cum-waiter-at-jobsanjal-com-4506597900": 1,
     "https://www.linkedin.com/jobs/view/final-mile-driver-at-sleep-outfitters-usa-4505730122": 1,
@@ -1999,7 +1995,11 @@
     "https://www.linkedin.com/jobs/view/senior-sediment-remediation-engineer-at-arcadis-4506027305": 1,
     "https://www.linkedin.com/jobs/view/senior-sediment-remediation-engineer-at-arcadis-4506010962": 1,
     "https://www.linkedin.com/jobs/view/sales-force-administrator-salesforce-expert-crm-business-process-automation-at-winsearch-vlaanderen-4506011944": 1,
-    "https://www.linkedin.com/jobs/view/performance-associate-marketing-meta-google-ads-wfo-at-brightchamps-4506020562": 1
+    "https://www.linkedin.com/jobs/view/performance-associate-marketing-meta-google-ads-wfo-at-brightchamps-4506020562": 1,
+    "https://www.linkedin.com/jobs/view/assistant-foreperson-at-bailey-nurseries-4507924380": 1,
+    "https://www.linkedin.com/jobs/view/senior-global-marketing-manager-digital-solutions-at-livanova-4506006690": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-operations-manager-at-wise-advertisement-4507117800": 1,
+    "https://www.linkedin.com/jobs/view/lead-generation-specialist-at-lkcareers-4507140057": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 35,
+    "cyclesToday": 36,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
