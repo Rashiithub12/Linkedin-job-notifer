@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/head-of-sales-enablement-and-intelligence-apac-go-to-market-operations-at-google-4499385351": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-at-wispr-flow-4474000548": 1,
-    "https://www.linkedin.com/jobs/view/marketing-manager-programmatic-advertising-amazon-autos-at-amazon-4487749518": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-aircall-4491468148": 1,
-    "https://www.linkedin.com/jobs/view/software-engineer-r2-gateway-at-cloudflare-4459979621": 1,
-    "https://www.linkedin.com/jobs/view/senior-engineer-shopper-backend-at-shipt-4447586944": 1,
     "https://www.linkedin.com/jobs/view/product-growth-engineer-at-tailscale-4497493999": 1,
     "https://www.linkedin.com/jobs/view/ai-engineer-forward-deployment-pod-transformation-office-at-viewsonic-4485405380": 1,
     "https://www.linkedin.com/jobs/view/water-quality-technician-at-slr-consulting-4410417144": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/programmatic-and-display-manager-senior-associate-at-jpmorganchase-4483021899": 1,
     "https://www.linkedin.com/jobs/view/performance-marketing-manager-in-m-w-d-at-witty-gmbh-co-kg-4506017325": 1,
     "https://www.linkedin.com/jobs/view/enrollment-outreach-specialist-at-ombudsman-educational-services-4501566322": 1,
-    "https://www.linkedin.com/jobs/view/revenue-operations-lead-at-bedrock-robotics-4500550106": 1
+    "https://www.linkedin.com/jobs/view/revenue-operations-lead-at-bedrock-robotics-4500550106": 1,
+    "https://www.linkedin.com/jobs/view/metadata-librarian-at-clarivate-4501396742": 1,
+    "https://www.linkedin.com/jobs/view/gtm-bi-analyst-at-qualys-4469615295": 1,
+    "https://www.linkedin.com/jobs/view/senior-sales-operations-manager-emea-central-at-sentinelone-4492471003": 1,
+    "https://www.linkedin.com/jobs/view/member-of-technical-staff-growth-engineering-at-gc-ai-4421854888": 1,
+    "https://www.linkedin.com/jobs/view/sap-customer-checkout-consultant-w-m-d-at-instaffo-4492475238": 1,
+    "https://www.linkedin.com/jobs/view/customer-support-team-lead-at-simple-life-app-4501391478": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8895,13 +8895,14 @@
     "director, gtm operations & architecture|||maven clinic": "2027-01-01T18:34:35.159Z",
     "industry operations manager - go-to-market, singapore|||tiktok": "2027-01-01T18:54:51.144Z",
     "manager, gtm product marketing|||salesforce": "2027-01-02T09:44:09.933Z",
-    "gtm strategy & operations, amer lead|||factory": "2027-01-02T11:04:48.270Z"
+    "gtm strategy & operations, amer lead|||factory": "2027-01-02T11:04:48.270Z",
+    "gtm bi analyst|||qualys": "2027-01-02T11:44:14.780Z"
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 70,
-    "matchedToday": 2,
-    "sentToday": 2,
+    "cyclesToday": 71,
+    "matchedToday": 3,
+    "sentToday": 3,
     "lastSummaryDate": ""
   }
 }
