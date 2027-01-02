@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/outbound-telecalling-linkedin-outreach-specialist-at-bizntl-4505733516": 1,
-    "https://www.linkedin.com/jobs/view/lead-crm-at-paisabazaar-4507565934": 1,
-    "https://www.linkedin.com/jobs/view/marketing-executive-at-sk-jewellery-sdn-bhd-4506596882": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-haris-co-4505727763": 1,
-    "https://www.linkedin.com/jobs/view/performance-marketing-executive-at-talent-to-opportunity-4507569897": 1,
-    "https://www.linkedin.com/jobs/view/associate-marketplace-dashpass-s-o-at-doordash-4491328938": 1,
     "https://www.linkedin.com/jobs/view/help-desk-shift-manager-at-sqlink-group-4505733515": 1,
     "https://www.linkedin.com/jobs/view/tl-sales-revenue-founder-s-office-onsite-gurugram-sector-48-311226-001-3-5-yr-exp-at-skill-arbitrage-4506593700": 1,
     "https://www.linkedin.com/jobs/view/senior-lead-data-analyst-banking-finance-at-smartedge-solutions-4506711456": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/software-engineer-new-grad-remote-at-crewlia-4507971160": 1,
     "https://www.linkedin.com/jobs/view/graduate-sales-engineer-at-%e4%b8%8a%e6%b5%b7%e6%81%a9%e8%89%be%e4%bb%aa%e5%99%a8%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4506020333": 1,
     "https://www.linkedin.com/jobs/view/%e9%94%80%e5%94%ae%e6%96%b9%e6%a1%88%e4%bc%81%e5%88%92%e4%b8%93%e5%91%98-at-%e7%88%b1%e6%99%ae%e7%94%9f%ef%bc%88%e4%b8%ad%e5%9b%bd%ef%bc%89%e6%9c%89%e9%99%90%e5%85%ac%e5%8f%b8-4506022370": 1,
-    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507950990": 1
+    "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4507950990": 1,
+    "https://www.linkedin.com/jobs/view/operational-excellence-lead-continuous-improvement-at-castlery-4501925971": 1,
+    "https://www.linkedin.com/jobs/view/human-data-manager-new-grad-remote-at-crewlia-4507970220": 1,
+    "https://www.linkedin.com/jobs/view/it-operations-engineer-at-crewlia-4507949953": 1,
+    "https://www.linkedin.com/jobs/view/associate-forward-deployed-engineer-afde-remote-at-crewlia-4507898614": 1,
+    "https://www.linkedin.com/jobs/view/founding-gtm-specialist-at-lilyo-4506012806": 1,
+    "https://www.linkedin.com/jobs/view/campus-ambassador-at-xpertconnect-4507127102": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 25,
+    "cyclesToday": 26,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
