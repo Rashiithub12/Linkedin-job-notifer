@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-backend-engineer-id105570-at-agileengine-4506729375": 1,
-    "https://www.linkedin.com/jobs/view/backend-engineer-golang-mid%e2%80%93senior-at-product-studio-hq-4505749475": 1,
-    "https://www.linkedin.com/jobs/view/lead-generation-executive-at-bystratumco-4505753288": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-postscript-4491429702": 1,
-    "https://www.linkedin.com/jobs/view/business-development-representative-at-beyondtrust-4499386517": 1,
-    "https://www.linkedin.com/jobs/view/email-marketing-manager-amazon-autos-at-amazon-4497251614": 1,
-    "https://www.linkedin.com/jobs/view/general-manager-category-at-lead-group-4507572123": 1,
-    "https://www.linkedin.com/jobs/view/partnerships-lead-banking-capital-markets-at-chainlink-labs-4484068138": 1,
-    "https://www.linkedin.com/jobs/view/it-service-desk-team-leader-europe-%0ailava-at-bizlink-group-4446743513": 1,
-    "https://www.linkedin.com/jobs/view/seo-specialist-at-skrap-ai-4506723570": 1,
-    "https://www.linkedin.com/jobs/view/technical-product-marketing-engineer-at-allegro-microsystems-4479728084": 1,
     "https://www.linkedin.com/jobs/view/go-to-market-specialist-at-verisure-4505742805": 1,
     "https://www.linkedin.com/jobs/view/sr-gtm-specialist-hybrid-edge-portfolio-north-america-wwso-hybrid-edge-at-amazon-web-services-aws-4500440747": 1,
     "https://www.linkedin.com/jobs/view/housing-outreach-specialist-at-rosecrance-behavioral-health-4505303303": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/senior-consultant-at-appian-4422475082": 1,
     "https://www.linkedin.com/jobs/view/customers-quality-head-at-euroapi-4492910435": 1,
     "https://www.linkedin.com/jobs/view/product-specialist-cybersecurity-%e2%80%93-end-to-end-solutions-at-axis-communications-4501373550": 1,
-    "https://www.linkedin.com/jobs/view/especialista-em-sistemas-aut%c3%b4nomos-ahs-at-pronto-4501548708": 1
+    "https://www.linkedin.com/jobs/view/especialista-em-sistemas-aut%c3%b4nomos-ahs-at-pronto-4501548708": 1,
+    "https://www.linkedin.com/jobs/view/ausbildung-verfahrensmechaniker-transportbeton-m-w-d-at-holcim-germany-4507984406": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-haystack-4506787831": 1,
+    "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-datasnipper-4484996250": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-clio-4475762542": 1,
+    "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-field-services-at-intuit-4476930992": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-evergreensquarein-4507153172": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-trove-innovations-india-private-limited-4506050103": 1,
+    "https://www.linkedin.com/jobs/view/digital-marketing-executive-at-smart-seo-tech-4507140667": 1,
+    "https://www.linkedin.com/jobs/view/saas-account-executive-remote-bellville-at-blacksmith-agency-4507923153": 1,
+    "https://www.linkedin.com/jobs/view/outbound-appointment-setter-at-royal-york-property-management-4483088805": 1,
+    "https://www.linkedin.com/jobs/view/sales-development-representative-at-haystack-4507102083": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8906,7 +8906,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 79,
+    "cyclesToday": 80,
     "matchedToday": 9,
     "sentToday": 9,
     "lastSummaryDate": ""
