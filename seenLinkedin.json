@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/senior-demand-generation-and-abm-manager-americas-at-sentinelone-4492046564": 1,
-    "https://www.linkedin.com/jobs/view/manager-direct-mail-marketing-at-design-within-reach-4438321517": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-manager-at-juo-4507589185": 1,
-    "https://www.linkedin.com/jobs/view/marketing-growth-staff-engineer-at-courtyard-4478926429": 1,
-    "https://www.linkedin.com/jobs/view/paid-growth-manager-at-olx-4490318824": 1,
-    "https://www.linkedin.com/jobs/view/gtm-engineer-sales-assist-at-clay-4499625472": 1,
     "https://www.linkedin.com/jobs/view/production-chemist-at-clean-science-and-technology-ltd-4505399247": 1,
     "https://www.linkedin.com/jobs/view/senior-engineer-ii-packaging-at-great-lakes-cheese-4432102322": 1,
     "https://www.linkedin.com/jobs/view/marketing-engineer-at-gradial-4491865924": 1,
@@ -1999,7 +1993,13 @@
     "https://www.linkedin.com/jobs/view/sales-manager-at-isprout-managed-office-space-4507128940": 1,
     "https://www.linkedin.com/jobs/view/sales-manager-at-isprout-managed-office-space-4507147044": 1,
     "https://www.linkedin.com/jobs/view/campaign-operations-manager-marketing-specialist-at-blackbaud-india-4492161952": 1,
-    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-american-express-global-business-travel-4491603429": 1
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-american-express-global-business-travel-4491603429": 1,
+    "https://www.linkedin.com/jobs/view/process-operator-at-xylem-4477499223": 1,
+    "https://www.linkedin.com/jobs/view/commercial-brick-block-laborer-at-lang-masonry-restoration-contractors-4507967918": 1,
+    "https://www.linkedin.com/jobs/view/yesero-1-at-e-k-companies-inc-4343110123": 1,
+    "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-ayvens-4506024837": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-%e2%80%93-public-sector-at-teradata-4492194382": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-%e2%80%93-healthcare-and-lifesciences-at-teradata-4492197300": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8898,7 +8898,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 60,
+    "cyclesToday": 61,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
