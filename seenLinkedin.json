@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-f-m-x-claim-me-at-seven-senders-4507579643": 1,
-    "https://www.linkedin.com/jobs/view/outside-sales-representative-at-welbehealth-4506594634": 1,
     "https://www.linkedin.com/jobs/view/gtm-engineer-at-speakup-4507574832": 1,
     "https://www.linkedin.com/jobs/view/operations-engineer-starship-at-spacex-4500089040": 1,
     "https://www.linkedin.com/jobs/view/user-operation-and-growth-manager-remittance-at-worldfirst-4468099497": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/analista-de-asuntos-corporativos-at-holcim-costa-rica-4507978200": 1,
     "https://www.linkedin.com/jobs/view/consultant-cqv-utilit%c3%a9s-h-f-at-cophaclean-4507942862": 1,
     "https://www.linkedin.com/jobs/view/technical-design-promotion-specialist-at-abb-4494120183": 1,
-    "https://www.linkedin.com/jobs/view/pilates-instructor-4506016965": 1
+    "https://www.linkedin.com/jobs/view/pilates-instructor-4506016965": 1,
+    "https://www.linkedin.com/jobs/view/responsable-commercial-at-interoil-angola-lda-4506028368": 1,
+    "https://www.linkedin.com/jobs/view/merchant-operations-lead-at-plov-4507967681": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8897,7 +8897,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 42,
+    "cyclesToday": 43,
     "matchedToday": 0,
     "sentToday": 0,
     "lastSummaryDate": ""
