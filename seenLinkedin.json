@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/leads-manager-h-f-at-groupama-paris-val-de-loire-4500481244": 1,
-    "https://www.linkedin.com/jobs/view/demand-generation-program-manager-emea-fire-security-at-johnson-controls-4498330344": 1,
     "https://www.linkedin.com/jobs/view/senior-demand-generation-and-abm-manager-americas-at-sentinelone-4492046564": 1,
     "https://www.linkedin.com/jobs/view/manager-direct-mail-marketing-at-design-within-reach-4438321517": 1,
     "https://www.linkedin.com/jobs/view/demand-generation-manager-at-juo-4507589185": 1,
@@ -1999,7 +1997,9 @@
     "https://www.linkedin.com/jobs/view/senior-business-applications-analyst-salesforce-admin-cpq-at-nice-4499183137": 1,
     "https://www.linkedin.com/jobs/view/head-of-marketing-miwid-at-storebox-%e2%80%a2-urban-logistics-4492056527": 1,
     "https://www.linkedin.com/jobs/view/sales-manager-at-isprout-managed-office-space-4507128940": 1,
-    "https://www.linkedin.com/jobs/view/sales-manager-at-isprout-managed-office-space-4507147044": 1
+    "https://www.linkedin.com/jobs/view/sales-manager-at-isprout-managed-office-space-4507147044": 1,
+    "https://www.linkedin.com/jobs/view/campaign-operations-manager-marketing-specialist-at-blackbaud-india-4492161952": 1,
+    "https://www.linkedin.com/jobs/view/product-marketing-manager-at-american-express-global-business-travel-4491603429": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8898,7 +8898,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 59,
+    "cyclesToday": 60,
     "matchedToday": 1,
     "sentToday": 1,
     "lastSummaryDate": ""
