@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.linkedin.com/jobs/view/tile-press-operator-b-shift-at-mohawk-industries-4499618321": 1,
-    "https://www.linkedin.com/jobs/view/sales-development-representative-at-oneflow-4500806052": 1,
-    "https://www.linkedin.com/jobs/view/senior-software-engineer-at-vouch-insurance-4487625592": 1,
-    "https://www.linkedin.com/jobs/view/senior-staff-go-backend-engineer-remote-friendly-at-qonto-4482953109": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-manager-crm-gtm-systems-at-jobgether-4506709985": 1,
-    "https://www.linkedin.com/jobs/view/senior-product-manager-crm-gtm-systems-at-jobgether-4506712816": 1,
-    "https://www.linkedin.com/jobs/view/sales-operations-program-lead-at-braze-4500455857": 1,
-    "https://www.linkedin.com/jobs/view/founding-member-senior-identity-access-management-engineer-iam-technical-lead-delhi-ncr-hybrid-at-j-s-held-llc-4500480687": 1,
-    "https://www.linkedin.com/jobs/view/field-canvassing-team-lead-at-leaf-home-4491752796": 1,
-    "https://www.linkedin.com/jobs/view/client-relationship-manager-at-movesmart-rentals-4491726412": 1,
-    "https://www.linkedin.com/jobs/view/coordinating-producer-latam-prime-video-live-sports-at-prime-video-amazon-mgm-studios-4478001122": 1,
     "https://www.linkedin.com/jobs/view/solutions-engineering-analyst-at-yipitdata-4475885626": 1,
     "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-harness-4465250685": 1,
     "https://www.linkedin.com/jobs/view/sales-engineer-required-%e2%80%93-recent-graduate-at-madar-egypt-4507589365": 1,
@@ -1999,7 +1988,18 @@
     "https://www.linkedin.com/jobs/view/coordonnateur-trice-%e2%80%93-programmation-et-op%c3%a9rations-at-pelmorex-4501376811": 1,
     "https://www.linkedin.com/jobs/view/translation-quality-manager-at-epic-4499766565": 1,
     "https://www.linkedin.com/jobs/view/is-operations-manager-for-operational-technology-service-onboarding-support-at-abb-4507974663": 1,
-    "https://www.linkedin.com/jobs/view/translation-quality-manager-at-epic-4499763809": 1
+    "https://www.linkedin.com/jobs/view/translation-quality-manager-at-epic-4499763809": 1,
+    "https://www.linkedin.com/jobs/view/ausbildungsplatz-beton-und-stahlbetonbauer-m-w-d-at-bemo-tunnelling-4507129962": 1,
+    "https://www.linkedin.com/jobs/view/el-product-marketing-specialist-at-abb-4507967966": 1,
+    "https://www.linkedin.com/jobs/view/martech-platform-engineer-12-months-contract-at-canadian-tire-corporation-4467227430": 1,
+    "https://www.linkedin.com/jobs/view/ai-analytics-engineer-at-monks-4477646436": 1,
+    "https://www.linkedin.com/jobs/view/analyst-operations-strategy-at-clarity-formerly-hiive-4491664299": 1,
+    "https://www.linkedin.com/jobs/view/marketing-manager-at-qualys-4468567041": 1,
+    "https://www.linkedin.com/jobs/view/digital-campaigns-manager-at-odevo-4500851664": 1,
+    "https://www.linkedin.com/jobs/view/campaign-manager-virtual-events-at-lucanet-4501377662": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-exabeam-4499523040": 1,
+    "https://www.linkedin.com/jobs/view/field-marketing-manager-at-cognizant-4500132483": 1,
+    "https://www.linkedin.com/jobs/view/support-techniker-in-at-smart-energy-link-ag-4505796610": 1
   },
   "sentTitles": {
     "director of gtm revenue operations|||lensa": "2026-03-16T05:33:10.244Z",
@@ -8899,7 +8899,7 @@
   },
   "stats": {
     "date": "2027-01-02",
-    "cyclesToday": 67,
+    "cyclesToday": 68,
     "matchedToday": 2,
     "sentToday": 2,
     "lastSummaryDate": ""
